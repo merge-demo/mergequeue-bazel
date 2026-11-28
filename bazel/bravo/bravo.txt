@@ -7565,7 +7565,7 @@ beweeps 3
 bombilate
 bastardize
 bloodripe 2
-begiggle
+begiggle 1
 barnacle
 bewhisker 2
 biplicate 5
