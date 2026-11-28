@@ -18152,7 +18152,7 @@ boogie 2
 bunco 1
 benching 1
 butyn 2
-botanicas
+botanicas 1
 bashless 4
 bacillicide 1
 basters 4
