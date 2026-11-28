@@ -8997,7 +8997,7 @@ foelike 4
 feature
 foursquareness 5
 faustian
-fourteener 1
+fourteener 2
 frangibleness 3
 fourteenths 2
 froren 5
