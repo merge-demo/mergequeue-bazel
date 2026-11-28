@@ -24503,7 +24503,7 @@ autoxidizability
 autoxidizable
 autoxidize 1
 accloy 5
-antepenultimate 2
+antepenultimate 3
 administrated 1
 antihelices 2
 amparo
