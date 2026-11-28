@@ -5943,7 +5943,7 @@ depreter 1
 depriment
 deprint 1
 depriorize 3
-disorderedness 1
+disorderedness 2
 deprivable 1
 degrader 1
 departements 2
