@@ -10821,7 +10821,7 @@ discolorate 1
 deviates 2
 departing
 directors 1
-directorships 3
+directorships 4
 desugared 3
 dysphrasia 1
 dapples 2

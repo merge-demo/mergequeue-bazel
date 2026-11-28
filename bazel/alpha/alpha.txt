@@ -15355,7 +15355,7 @@ angioparalysis 1
 adulterate
 antikenotoxin 3
 abwatt 3
-antiking
+antiking 1
 aposematic 2
 araneology
 alcaic 2
