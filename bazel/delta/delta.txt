@@ -16199,7 +16199,7 @@ draconic 3
 dialector 1
 deerskins 2
 dizens 1
-deallocates
+deallocates 1
 defats 2
 doweress 2
 dingeys 2
