@@ -561,7 +561,7 @@ garde 6
 goolah 6
 gazometer 2
 galempong 3
-getfd 2
+getfd 3
 growls 1
 gableended 3
 gravamem 3
