@@ -9870,7 +9870,7 @@ cycle 1
 chemoprophylactic
 cruiser 2
 coaxer 2
-candent 2
+candent 3
 chemoreception 1
 chemoreceptive 2
 chemoreceptivity
