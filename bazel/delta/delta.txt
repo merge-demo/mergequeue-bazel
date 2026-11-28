@@ -1054,7 +1054,7 @@ darndest 1
 darnels 1
 destandardize
 diplohedral 2
-dishes
+dishes 1
 diacodium 1
 deas
 disobliging
