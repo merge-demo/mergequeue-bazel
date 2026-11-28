@@ -4857,7 +4857,7 @@ crosstie 1
 carriagesmith 1
 cinchonicin 1
 carriageway 2
-carryall 1
+carryall 2
 carrick
 carrycot
 chromatoplasm 1
