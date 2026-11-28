@@ -10295,7 +10295,7 @@ amenability 2
 atoll 1
 allocaffeine 3
 amenably
-assess
+assess 1
 amenance 3
 amydon 2
 amendatory
