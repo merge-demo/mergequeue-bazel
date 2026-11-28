@@ -4184,7 +4184,7 @@ cardiopath
 cardiopathic 1
 chloanthite
 calthrop
-cardiopulmonary 3
+cardiopulmonary 4
 cardiorenal
 cardiorespiratory 4
 cardiorrhaphy 1
