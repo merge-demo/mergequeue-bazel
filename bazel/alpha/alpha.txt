@@ -23591,7 +23591,7 @@ akoasm
 antegrade 2
 aumrie 1
 alforjas 1
-amply
+amply 1
 adventuring
 andaqui 2
 antignostic
