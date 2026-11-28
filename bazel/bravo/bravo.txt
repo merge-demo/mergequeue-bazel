@@ -529,7 +529,7 @@ backveld
 beech 2
 bayok 3
 blasthole 1
-bafflingness 3
+bafflingness 4
 barometrical 2
 backvelder
 blastodermic 1
