@@ -1589,7 +1589,7 @@ eglomerate
 eaglets 1
 eglomise 1
 errite
-entires 4
+entires 5
 enumerator 2
 eucaines 3
 eff 2
