@@ -3548,7 +3548,7 @@ blonds 3
 bathylithic
 bipinnaria 1
 bathymetry 2
-bathymetrical 2
+bathymetrical 3
 biggonet 1
 bathing
 bastinadoes 1
