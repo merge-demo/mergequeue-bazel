@@ -6632,7 +6632,7 @@ fireweeds 2
 fairgrass 2
 fruitery 2
 funds 3
-fancymonger
+fancymonger 1
 fatuousness 1
 focussed 2
 fetlocked 5
