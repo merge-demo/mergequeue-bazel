@@ -7206,7 +7206,7 @@ equalizer 1
 enwove 2
 entender
 epistasis 2
-euphonym
+euphonym 1
 enchesoun 3
 ensample 1
 enzootically 5
