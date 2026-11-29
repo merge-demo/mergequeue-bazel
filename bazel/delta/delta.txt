@@ -1238,7 +1238,7 @@ doucine
 dibstones 2
 drivehead 3
 disembarkation 2
-defecating
+defecating 1
 disemplane
 disobligation
 dateless 1
