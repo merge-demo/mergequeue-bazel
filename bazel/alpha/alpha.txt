@@ -6771,7 +6771,7 @@ airboats
 anomal 4
 airbrained 2
 affluents
-almagra
+almagra 1
 amyelinic 1
 adipocerous 3
 adopt 1
