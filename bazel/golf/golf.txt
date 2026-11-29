@@ -7345,7 +7345,7 @@ gossep
 graphs 3
 gaberlunzie 2
 gunation
-globe
+globe 1
 galactin 3
 gymnospermic 3
 gaggler 1
