@@ -10187,7 +10187,7 @@ declarable
 dehonestate 2
 demirevetment 3
 disallowing 3
-distillation 1
+distillation 2
 dinging 4
 dingleberry
 dingled 1
