@@ -5424,7 +5424,7 @@ carpi 2
 confervas
 castle 2
 cumacean 1
-castled
+castled 1
 castlelike
 clitocybe 1
 castles
