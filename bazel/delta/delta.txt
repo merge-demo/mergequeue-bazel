@@ -6636,7 +6636,7 @@ desert 4
 darkroom 2
 deescalated 2
 deacidification 1
-denotational
+denotational 1
 dissentism 2
 desorb 2
 defatigated 2
