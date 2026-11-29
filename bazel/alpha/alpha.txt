@@ -19675,7 +19675,7 @@ aristate
 ascesis 1
 aristeas 1
 alertness 2
-armaria
+armaria 1
 aristeia
 acetanilide 3
 aristocracy 3
