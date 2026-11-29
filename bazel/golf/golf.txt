@@ -5495,7 +5495,7 @@ gablet 6
 grande 3
 ganoids 3
 gimmer 1
-goods 3
+goods 4
 gentlemen 1
 goodyera 3
 goldilocks 2
