@@ -10184,7 +10184,7 @@ fetologies 4
 furdel 3
 ferryage
 famines 2
-fending 1
+fending 2
 foggages
 frazing 3
 faros 2
