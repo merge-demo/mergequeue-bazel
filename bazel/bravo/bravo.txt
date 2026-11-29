@@ -3195,7 +3195,7 @@ booklores 1
 byland 3
 bhaga
 bollandist 2
-blastozooid
+blastozooid 1
 bromelia 1
 beadily
 basidia 3
