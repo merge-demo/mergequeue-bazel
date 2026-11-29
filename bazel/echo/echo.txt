@@ -947,7 +947,7 @@ efform 1
 endocardium 3
 epoxied 5
 entada 1
-ecttypal 3
+ecttypal 4
 equates 4
 emanatory 6
 exeresis 2
