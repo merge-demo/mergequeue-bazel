@@ -6201,7 +6201,7 @@ flaxes 3
 fulgurate 1
 foretops 2
 feebling 3
-frequency
+frequency 1
 flagmaker 5
 furbished 5
 fibroareolar
