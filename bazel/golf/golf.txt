@@ -10618,7 +10618,7 @@ gunpoints 5
 gloomiest 3
 ghoul 2
 gunpower 2
-gasping 6
+gasping 7
 gentled 4
 gourmandise 5
 gimmickry 3
