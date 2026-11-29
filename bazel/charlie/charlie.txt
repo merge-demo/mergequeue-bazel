@@ -18244,7 +18244,7 @@ chemicovital
 coffeehouse 1
 coffeehouses 3
 coffeeman
-classico 1
+classico 2
 coffeepots 2
 colloidize
 coffeeroom 1
