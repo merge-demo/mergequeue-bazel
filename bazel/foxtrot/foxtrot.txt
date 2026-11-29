@@ -5902,7 +5902,7 @@ fisherfolk 3
 faultfinding 3
 fdname 3
 flockings 3
-fudged 3
+fudged 4
 fulsamic 3
 folgerite 3
 fencepost 1
