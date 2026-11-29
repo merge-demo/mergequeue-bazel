@@ -5406,7 +5406,7 @@ edges 3
 ethylidene 4
 evicted 2
 envolupen 1
-evocatory
+evocatory 1
 endotheliomas 3
 excercise 3
 explicators
