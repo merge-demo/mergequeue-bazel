@@ -5923,7 +5923,7 @@ belowground 1
 brandenburgs 2
 biggety 1
 buffaloes 2
-beltane
+beltane 1
 belauding 1
 bimetalic 4
 belter 1
