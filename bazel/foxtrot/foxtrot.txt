@@ -9332,7 +9332,7 @@ flane 1
 fewmets 5
 fromward 4
 ferromagnesian 2
-frangulic 1
+frangulic 2
 forjudge 1
 flichter 1
 fishless 2
