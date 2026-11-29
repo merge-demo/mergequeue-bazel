@@ -16498,7 +16498,7 @@ cucumbers 1
 classical 2
 cloggier
 chiliasm
-clogginess
+clogginess 1
 cuve 2
 changoan 1
 commercialisation 1
