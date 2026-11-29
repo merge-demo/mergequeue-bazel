@@ -8996,7 +8996,7 @@ biomedicine
 bondieuserie 1
 bashing
 baginda 2
-biomes
+biomes 1
 beanlike 2
 beavery 2
 babelike 1
