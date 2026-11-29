@@ -15638,7 +15638,7 @@ deponent 1
 doorstone 1
 daggers 2
 dissembler
-departement 3
+departement 4
 directable 3
 doorstop
 devotionality 1
