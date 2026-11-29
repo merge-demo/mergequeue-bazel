@@ -9762,7 +9762,7 @@ fatigability 3
 fishworm 3
 farfel 4
 fluentness 1
-faerie 1
+faerie 2
 foresettled 1
 flyspeck 4
 flummoxed 3
