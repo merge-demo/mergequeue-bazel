@@ -6278,7 +6278,7 @@ benthic
 barbar 1
 bagfuls 3
 bevors 2
-benthoscope
+benthoscope 1
 bemoat 3
 bulgar 1
 benthoses 2
