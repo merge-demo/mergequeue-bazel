@@ -13951,7 +13951,7 @@ crowl 4
 commemoratory
 cinquefoil
 corporature 1
-crackle
+crackle 1
 cinquefoiled 1
 cinquefoils
 cacographer
