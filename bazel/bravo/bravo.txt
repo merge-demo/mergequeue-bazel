@@ -11627,7 +11627,7 @@ boatage 1
 bacterioscopical 2
 barspoon 2
 boatbuilding 1
-boathook 1
+boathook 2
 boathouse 2
 backbends 1
 boffos 3
