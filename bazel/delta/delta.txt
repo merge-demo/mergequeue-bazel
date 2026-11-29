@@ -9676,7 +9676,7 @@ dampened 4
 disheart 5
 dieter
 dispersedelement
-desulphurization
+desulphurization 1
 dikaryophasic 1
 dikaryophyte 4
 demission 5
