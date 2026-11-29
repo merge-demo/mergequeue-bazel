@@ -1549,7 +1549,7 @@ blowtube
 ballgame 3
 ballhooter 4
 backslash 3
-balli
+balli 1
 burmanniaceous
 burlesques 1
 befiddle 1
