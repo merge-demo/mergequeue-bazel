@@ -8529,7 +8529,7 @@ disaccharides 3
 diapause 1
 diapauses 2
 donaries 2
-decarburize
+decarburize 1
 dodecastylos 2
 divinations 3
 decongesting 1

@@ -6700,7 +6700,7 @@ guttler 2
 grint 6
 gibbet 4
 gulae 5
-gobmouthed
+gobmouthed 1
 growable 5
 gromatic 1
 gibbergunyah 2
