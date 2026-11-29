@@ -2054,7 +2054,7 @@ dramaturge
 desiatin 1
 disaccommodate
 downhanging
-decay
+decay 1
 dadding 2
 dramas 1
 dessiatine 2
