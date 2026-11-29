@@ -9466,7 +9466,7 @@ biotope 2
 battlefront 1
 birodo 2
 bisulphide 2
-brittling 2
+brittling 3
 babingtonite 4
 biron 1
 byronesque 1
