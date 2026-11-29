@@ -17980,7 +17980,7 @@ charioteers
 coelodont
 comet 2
 claymores 3
-coelom 1
+coelom 2
 coeloma
 coelomata 1
 companies
