@@ -7608,7 +7608,7 @@ gemmula
 grus 5
 grabhook 2
 grabouche 3
-gripsack
+gripsack 1
 gigolo 5
 gerenda
 garpike 3
