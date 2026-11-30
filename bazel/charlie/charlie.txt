@@ -2309,7 +2309,7 @@ canalboat 2
 charales 1
 canale 1
 canaled
-cobs
+cobs 1
 cithrens
 carthaginian
 canaler 1
