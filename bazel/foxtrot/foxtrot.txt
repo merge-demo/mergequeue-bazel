@@ -6363,7 +6363,7 @@ flang 4
 fullterm 3
 fluoran 1
 fennish 3
-fluorane 4
+fluorane 5
 francois 3
 florentium 2
 fishtailing 2
