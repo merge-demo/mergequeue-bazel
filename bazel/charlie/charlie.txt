@@ -9524,7 +9524,7 @@ checklist 1
 checkman
 congruencies 1
 checkmate 2
-chirosophist 1
+chirosophist 2
 cautioning 1
 circumferences 1
 cultriform
