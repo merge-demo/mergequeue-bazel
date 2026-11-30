@@ -3599,7 +3599,7 @@ degass
 degassed 1
 disappears 1
 dodecant 1
-destituting
+destituting 1
 diatonous 3
 degener 3
 declaredness 4
