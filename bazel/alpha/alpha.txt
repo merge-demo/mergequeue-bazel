@@ -6309,7 +6309,7 @@ abvolt 1
 adjectively
 aute 1
 animative 2
-ambulances
+ambulances 1
 aggress
 artsman 2
 agrarianly
