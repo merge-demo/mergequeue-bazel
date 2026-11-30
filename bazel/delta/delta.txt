@@ -5786,7 +5786,7 @@ depopulation 2
 denitrize 1
 debeak 3
 depopulative 2
-dowve 1
+dowve 2
 disimitation 5
 demipuppet 1
 dicyanodiamide
