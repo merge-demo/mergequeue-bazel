@@ -29524,7 +29524,7 @@ cristobalite
 cerebrums 1
 crystoleum 1
 crystolon
-crit
+crit 1
 criteria 1
 cryptogamous
 criteriia 1
