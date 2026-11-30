@@ -12816,7 +12816,7 @@ dialogs 2
 dorsomedian 3
 decreptitude 4
 dehydrogenized 3
-downhaul 1
+downhaul 2
 dyemaking 2
 daubs
 devolutive
