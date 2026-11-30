@@ -11572,7 +11572,7 @@ cholecystenterorrhaphy
 cholecystenterostomy 2
 cholecystgastrostomy 1
 carburisation 1
-cholecystic 1
+cholecystic 2
 cholecystis
 complimenting 1
 cholecystitis
