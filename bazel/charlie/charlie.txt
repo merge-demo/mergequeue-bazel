@@ -29203,7 +29203,7 @@ criosphinxes
 catrigged 1
 cryostat 3
 cryosurgeon
-cryosurgery 1
+cryosurgery 2
 cryptogamia 2
 cryosurgical
 crenelating 1
