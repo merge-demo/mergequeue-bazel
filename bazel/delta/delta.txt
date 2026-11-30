@@ -11234,7 +11234,7 @@ depredator 1
 domesticability 1
 dangler 2
 decrescendos
-dissyllabification
+dissyllabification 1
 depurating 1
 dissweeten 3
 disparish
