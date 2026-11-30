@@ -23650,7 +23650,7 @@ contracyclical
 contractable 3
 contractant 1
 contractation
-contractedly
+contractedly 1
 contractedness 3
 carbolise 2
 contractility
