@@ -27536,7 +27536,7 @@ coventrate
 coventry 2
 coroplast 2
 creaturehood
-cover
+cover 1
 containable
 coverable 2
 coverages 1
