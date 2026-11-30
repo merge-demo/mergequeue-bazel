@@ -3584,7 +3584,7 @@ balaamite
 butchers 1
 balconet 1
 bathometry 3
-blockmaking 3
+blockmaking 4
 bathool 1
 balneary 1
 boomkins 1
