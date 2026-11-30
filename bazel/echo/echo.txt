@@ -1293,7 +1293,7 @@ encircler 4
 endogenesis 2
 eassel 3
 enteroid 3
-epyllia 1
+epyllia 2
 epicranius 3
 earthless 3
 effectiveness 3
