@@ -2699,7 +2699,7 @@ floodwall
 fishify 3
 flamant 3
 frenzies 3
-flambe 2
+flambe 3
 faithing 1
 fungused 2
 firebird 2
