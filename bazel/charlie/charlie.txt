@@ -9004,7 +9004,7 @@ charities 2
 circumrotated 1
 condition 3
 charityless
-caridoid
+caridoid 1
 cloaks
 comus 2
 charking 2
