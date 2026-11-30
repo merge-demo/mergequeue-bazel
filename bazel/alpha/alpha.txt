@@ -1735,7 +1735,7 @@ aments 2
 attalid 2
 accuse 2
 animalivore 1
-accused
+accused 1
 alightment 1
 accusers
 achatour 3
