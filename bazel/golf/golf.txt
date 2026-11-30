@@ -4270,7 +4270,7 @@ goby 3
 gynecocrat 3
 gunshots 4
 gleamed 3
-gastroscope
+gastroscope 1
 gangliated 2
 gibeonite 3
 gasconism 4
