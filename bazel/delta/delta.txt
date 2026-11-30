@@ -16383,7 +16383,7 @@ downway
 disdain 1
 drunkery 1
 downwardly 1
-devourment
+devourment 1
 delocalized
 dispellable 2
 dogtrotted 4
