@@ -15573,7 +15573,7 @@ briss
 backwoodsman 2
 bolsterer 1
 brist 3
-bombproof 2
+bombproof 3
 bristled 1
 bakhtiari 2
 biomagnetism 1
