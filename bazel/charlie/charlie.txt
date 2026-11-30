@@ -24698,7 +24698,7 @@ coppices
 crepehanger
 coppin 1
 charkhana
-corkscrewing
+corkscrewing 1
 canyons 1
 cell 1
 coldish 1
