@@ -10840,7 +10840,7 @@ gyrofrequency 3
 genethlialogical 5
 gyrograph 2
 guttar 1
-guaiacum 3
+guaiacum 4
 guzul 3
 genotypical 1
 gasworker 1
