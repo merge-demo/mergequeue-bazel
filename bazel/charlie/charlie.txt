@@ -19544,7 +19544,7 @@ columban
 czar 2
 chlorazide 2
 capabilities 2
-columbaria
+columbaria 1
 columbaries 1
 clours 1
 columbate
