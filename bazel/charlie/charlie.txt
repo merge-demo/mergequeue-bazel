@@ -5522,7 +5522,7 @@ cataclysmic
 cataclysmically
 crowboot
 cpm 2
-catacombs
+catacombs 1
 cyanamide
 catacorner 1
 catacorolla 1
