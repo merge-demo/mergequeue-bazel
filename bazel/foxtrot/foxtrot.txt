@@ -1641,7 +1641,7 @@ foreannounce 1
 fellowless
 fipenny 1
 four 5
-fdnames
+fdnames 1
 forthcut 2
 fluible 1
 flamboyantly 5
