@@ -10401,7 +10401,7 @@ buonamano
 botong 3
 breaker 1
 blanketlike 1
-brimborion
+brimborion 1
 blankets 1
 bhoot 3
 blobbiness 2
