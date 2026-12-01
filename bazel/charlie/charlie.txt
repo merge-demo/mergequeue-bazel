@@ -5746,7 +5746,7 @@ catchline
 catchphrase 2
 cocona 2
 cynoscion
-catchpoled
+catchpoled 1
 commation 1
 catchpoll
 catchpolling 2
@@ -10194,7 +10194,7 @@ compurgatory
 carps 1
 chamomilla 2
 chorisepalous 2
-chiarooscuro 1
+chiarooscuro 2
 chiaroscuros 1
 chuvash
 coulis
