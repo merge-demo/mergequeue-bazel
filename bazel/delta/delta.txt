@@ -1742,7 +1742,7 @@ dysenteric 3
 deathless 1
 decad 1
 decumaria 1
-deathlessness 1
+deathlessness 2
 deathlikeness 2
 dundees 4
 deathliness 3
@@ -3176,7 +3176,7 @@ defecator 2
 daneflower
 defect 3
 degusting
-divots 2
+divots 3
 draughtily 2
 defectible 1
 defecting 2
@@ -7234,7 +7234,7 @@ digitate
 decertify 2
 dolorous 2
 damnified 2
-detectible 4
+detectible 5
 detection 4
 diamantiferous 2
 deadlight 1
@@ -17991,7 +17991,7 @@ digladiation 4
 dulcets 1
 discordantly 2
 dulcianas
-dulcify 1
+dulcify 2
 dulcification 3
 dropforging 1
 dislodgeable 1
