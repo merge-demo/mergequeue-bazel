@@ -4928,7 +4928,7 @@ chondriosomes
 cesarean
 circumambages 2
 cartelist 2
-costars 1
+costars 2
 cartelistic 3
 cupeling 1
 cassava 1
@@ -15506,7 +15506,7 @@ clarty 1
 clartier 1
 caries
 clartiest 1
-convulsionist 2
+convulsionist 3
 clarts
 clash 1
 clashee 1
@@ -21558,7 +21558,7 @@ concurrentness 1
 corsepresent 1
 concrescible 1
 calyceraceous
-coercer
+coercer 1
 cofinal 1
 concurring 4
 concurs 1
@@ -27343,7 +27343,7 @@ courbettes
 carcaneted 4
 cantillation 1
 courgette 1
-courida
+courida 1
 cherokees
 courlan 3
 charging 5
