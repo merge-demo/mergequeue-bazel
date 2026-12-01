@@ -12616,7 +12616,7 @@ deodorise 1
 definitise 1
 dephase 2
 dae 3
-disinvagination
+disinvagination 1
 deepfroze 1
 directs 1
 dargsman 1
@@ -15587,7 +15587,7 @@ doodlesack 4
 demeanors 5
 dentolingual 1
 deconcatenate 1
-drying 3
+drying 4
 determinedly 2
 dool 2
 duumviri 1
