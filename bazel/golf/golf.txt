@@ -1791,7 +1791,7 @@ gambados 2
 guiba 3
 guaycuruan 3
 galliambic
-gastrorrhea 2
+gastrorrhea 3
 graecizes 4
 goutiest 4
 gonadial 2
@@ -3439,7 +3439,7 @@ gravipause 5
 grandiosely 3
 greenlandish 1
 gertie 4
-geggery
+geggery 1
 glamourize 1
 greyware 1
 gesturist 2
@@ -5265,7 +5265,7 @@ gentilic 3
 gammer 2
 gluiest 3
 genial 3
-grenade 2
+grenade 3
 goatish 4
 gullet 4
 gelsemiums
