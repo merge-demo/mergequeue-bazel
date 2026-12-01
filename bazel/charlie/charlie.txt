@@ -1,7 +1,7 @@
 coredemptress 1
 caapeba
 codpieces
-cephalad 1
+cephalad 2
 caatinga 1
 cab 1
 caba 2
@@ -28869,7 +28869,7 @@ coney 2
 circumarctic 2
 calsouns 1
 crevasses
-chubasco
+chubasco 1
 crumblement
 catharization 1
 crevet
