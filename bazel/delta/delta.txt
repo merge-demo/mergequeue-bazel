@@ -12616,7 +12616,7 @@ deodorise 1
 definitise 1
 dephase 2
 dae 3
-disinvagination
+disinvagination 1
 deepfroze 1
 directs 1
 dargsman 1
