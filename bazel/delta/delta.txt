@@ -883,7 +883,7 @@ dermotherm 2
 daguerrean 1
 dripproof 1
 dieting 4
-demency 2
+demency 3
 disincrustant 1
 decrescendo
 dandling 2
@@ -16302,7 +16302,7 @@ downplays
 dozenth 1
 disagreeable 2
 decidability
-douche
+douche 1
 diosmotic 3
 discredits 2
 dispeace
