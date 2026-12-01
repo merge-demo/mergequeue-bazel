@@ -8915,7 +8915,7 @@ explosible 4
 encephalomalaxis 1
 ergotism 1
 ergotizing 1
-erichthoid 1
+erichthoid 2
 ewder 4
 ergotoxine 6
 ergots 1
@@ -9070,7 +9070,7 @@ erythrocytoschisis 2
 epenthesis
 editorialist
 erythrocytosis 1
-embryogony 2
+embryogony 3
 ectasia 1
 epistropheus 1
 equivocations 2
