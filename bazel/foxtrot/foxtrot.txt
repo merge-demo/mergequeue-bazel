@@ -5892,7 +5892,7 @@ flushes 1
 flaxier 1
 flocker 1
 filaree 2
-fasts 1
+fasts 2
 frogged 3
 furandi 6
 flockiest 2
@@ -8547,7 +8547,7 @@ flusterate 3
 figs
 fumaroles 1
 fortification 4
-flatweed 3
+flatweed 4
 formulated 3
 forgainst 3
 formulisation 3
