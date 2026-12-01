@@ -333,7 +333,7 @@ fail 1
 fireplough 2
 faineancy 2
 fayles 2
-fimbricated 1
+fimbricated 2
 furcal 1
 fayumic 1
 fricandelle 3
@@ -417,7 +417,7 @@ flouting 2
 frows 3
 foredesk 2
 fusetron 1
-festive 2
+festive 3
 familiariser
 flints 3
 fibrotic
