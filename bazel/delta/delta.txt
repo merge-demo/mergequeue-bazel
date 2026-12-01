@@ -11940,7 +11940,7 @@ doorba 1
 defeise 2
 discompose 1
 dramatizes 3
-downrange
+downrange 1
 domes 2
 digestion 2
 derailleur 1
