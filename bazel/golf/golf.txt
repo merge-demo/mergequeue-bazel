@@ -4458,7 +4458,7 @@ gosplan 2
 gammelost 4
 graminology
 gommelin
-grandsire 2
+grandsire 3
 generics 1
 giocoso 6
 gip 1
@@ -8243,7 +8243,7 @@ greater 1
 gallowsmaker 2
 grossers 2
 glam 2
-geranin 1
+geranin 2
 grouthead 2
 glucosan 1
 gator 3

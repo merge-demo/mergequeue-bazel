@@ -13570,7 +13570,7 @@ cymbalom 3
 cimbaloms
 cymbalon 1
 cymbel 1
-cymbid 2
+cymbid 3
 clochard 4
 cymbidium 2
 catchpollery 1
@@ -19808,7 +19808,7 @@ cassareep 1
 comely 1
 coursings 1
 comelier 1
-comeling 2
+comeling 3
 comendite
 comers 2
 catachresti
