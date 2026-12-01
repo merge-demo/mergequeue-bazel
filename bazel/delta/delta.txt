@@ -2573,7 +2573,7 @@ driblets 1
 declinational
 decasualization 1
 dipneumones 2
-dimmed 2
+dimmed 3
 distelfink 1
 dynasty
 declinatory 1
@@ -6124,7 +6124,7 @@ dropout 4
 dimission 3
 durgen
 deckedout 1
-derated 3
+derated 4
 diphtheroid 2
 derater
 dijudicant 1
@@ -11940,7 +11940,7 @@ doorba 1
 defeise 2
 discompose 1
 dramatizes 3
-downrange
+downrange 1
 domes 2
 digestion 2
 derailleur 1

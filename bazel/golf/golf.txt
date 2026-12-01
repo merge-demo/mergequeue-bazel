@@ -2201,7 +2201,7 @@ gunyeh 2
 gombo 2
 graphanalysis 1
 granitiferous 2
-granes 3
+granes 4
 guarantying 4
 ghosting
 guberniya 2
@@ -3732,7 +3732,7 @@ gasterosteus 5
 groundedness 3
 garnierite 3
 ghoulishly 3
-gastrocystis 2
+gastrocystis 3
 gyse 2
 galvanoplastics 2
 granaries 2
@@ -5479,7 +5479,7 @@ germiculture 1
 gandhism 3
 grazings 2
 glaciating 2
-galet 1
+galet 2
 gemellus 1
 guipure 3
 groundskeep 1
@@ -6156,7 +6156,7 @@ grammar 1
 gowiddie 5
 generalizing 3
 gyre 2
-grommet 6
+grommet 7
 garters 3
 gadfly
 geelbec 1
@@ -9837,7 +9837,7 @@ guayaqui 4
 gawcie 4
 goldbrick 6
 ghebeta 4
-guaymie 4
+guaymie 5
 geoponical 2
 grilles 2
 gabbarts 1
