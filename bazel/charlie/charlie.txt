@@ -30181,7 +30181,7 @@ cruciferae
 crucify 1
 crucificial
 crucifies
-compressor
+compressor 1
 compursion
 cogue
 carbonising
