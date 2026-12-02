@@ -4644,7 +4644,7 @@ alismad
 acoemetic 2
 attractivity
 aedeagi 1
-assyriologist
+assyriologist 1
 aedeagus 1
 aviculture
 aedicule
@@ -11385,7 +11385,7 @@ autocephaly 1
 absorptance
 aiguiere 1
 amplication 1
-amplicative 1
+amplicative 2
 autoelectrolytic 1
 amplificate
 aftercause 1
