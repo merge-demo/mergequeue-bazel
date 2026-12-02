@@ -885,7 +885,7 @@ endship 1
 euphonies 2
 elle 3
 enterprised 2
-ectoplastic 2
+ectoplastic 3
 elusiveness 5
 enucleation 2
 endore 1
@@ -2984,7 +2984,7 @@ equipede 2
 elbowchair 3
 enjoining 2
 encephalopsychesis 3
-exister 4
+exister 5
 extraovate 3
 eliminable 2
 etymologizing
@@ -12594,7 +12594,7 @@ embrawn 4
 epsomite
 etymologist 4
 euphon 3
-ethion 2
+ethion 3
 eunuchry 1
 exocoelar 2
 exocoele 2
@@ -13233,7 +13233,7 @@ enlightenedness 4
 explanted 5
 explanting 3
 explat
-empurples 2
+empurples 3
 exertive 2
 ety 2
 endemical 4
