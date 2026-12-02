@@ -1301,7 +1301,7 @@ diphycercal 3
 dauber 1
 distinguishingly 2
 dauberies
-dramatic 3
+dramatic 4
 dumpings 1
 diastaltic 2
 decoloured 1
@@ -4616,7 +4616,7 @@ dishtowel 2
 demipomada 3
 damned 3
 deproceduring
-diazid
+diazid 1
 drabbest 1
 deaconship 3
 discharm
@@ -6895,7 +6895,7 @@ deadheading 1
 desolates
 desolating
 doffers 1
-drabber 1
+drabber 2
 diabasic 2
 desolatingly 1
 duniewassal 3
@@ -7392,7 +7392,7 @@ disowned 2
 detonations 1
 dusking 2
 demean 1
-detonative 1
+detonative 2
 detonize
 detour 2
 duncifying
@@ -18507,7 +18507,7 @@ diacritic 1
 duration
 durations 2
 durbachite 3
-dissimulating
+dissimulating 1
 dustwoman 1
 diocesans 1
 decolonisation 4
