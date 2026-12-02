@@ -26475,7 +26475,7 @@ cotrustee
 cottiform 1
 couther
 cots 1
-cephalomelus
+cephalomelus 1
 cotset
 crub 1
 cotsetland 3
@@ -27974,7 +27974,7 @@ charactonym 1
 craftsmanship 1
 craftsmaster
 cistophori
-craftspeople
+craftspeople 1
 concubinaries
 cheeriness
 craftwork
