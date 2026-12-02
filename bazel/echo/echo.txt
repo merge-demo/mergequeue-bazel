@@ -7205,7 +7205,7 @@ etheostoma 3
 equalizer 1
 enwove 2
 entender
-epistasis 2
+epistasis 3
 euphonym
 enchesoun 3
 ensample 1
@@ -13990,7 +13990,7 @@ emboitement 3
 epitoniidae
 embargoist 1
 epicoracohumeral 2
-exaltate
+exaltate 1
 extralimital 4
 enfigure
 extrapolatory 4
