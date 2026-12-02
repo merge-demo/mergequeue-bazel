@@ -11727,7 +11727,7 @@ chondriomere 2
 chondriosphere 1
 connaturally 1
 cacophony
-chondrites
+chondrites 1
 chondritic 1
 chondroalbuminoid 1
 chondroangioma 1
