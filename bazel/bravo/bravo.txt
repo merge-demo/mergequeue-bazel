@@ -142,7 +142,7 @@ beachcomb 2
 butyrically 3
 bestab 1
 backlog 2
-bashara 3
+bashara 4
 bethylidae 3
 babkas
 beinness 3
@@ -1634,7 +1634,7 @@ bolshies 1
 bedrabbled
 broomrape 1
 braizes
-bambara 7
+bambara 8
 barbuts 1
 blandiloquious 1
 bogtrot 2
@@ -2489,7 +2489,7 @@ bhut
 bedark 3
 barocco 2
 brachyoura 2
-barge 3
+barge 4
 bergere
 bult 1
 bargelike 2
@@ -2677,7 +2677,7 @@ barmcloth 1
 brither 3
 birdcage 4
 bascules 1
-balmlike 3
+balmlike 4
 barnabas 1
 bales
 barnaby 1
@@ -6269,7 +6269,7 @@ bucolics 1
 benthal 4
 birkie
 beaverwood 1
-beys
+beys 1
 burying 4
 benthamism 3
 btise
@@ -11405,7 +11405,7 @@ bluefin
 blaseness 2
 belonosphaerite
 barmkin 2
-bluegrass
+bluegrass 1
 bluffy
 brownian 2
 bekko 4
@@ -14428,7 +14428,7 @@ brainstorms 1
 balkanic 1
 brainteaser
 brainward 2
-ballistae 1
+ballistae 2
 biontic 1
 brow
 brachygraphy
