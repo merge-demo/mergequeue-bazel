@@ -12341,7 +12341,7 @@ cantred 1
 chrysomonadine 1
 chromatically
 carcinogen 1
-chromatician 1
+chromatician 2
 chromaticness 1
 chromatid 2
 conuses 1
@@ -15404,7 +15404,7 @@ centrosome 2
 clapt
 chicane 1
 cautio 2
-cabins 1
+cabins 2
 claptraps 2
 clapwort
 culbuter 2
