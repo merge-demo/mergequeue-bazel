@@ -27974,7 +27974,7 @@ charactonym 1
 craftsmanship 1
 craftsmaster
 cistophori
-craftspeople
+craftspeople 1
 concubinaries
 cheeriness
 craftwork
