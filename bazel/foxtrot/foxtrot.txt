@@ -5425,7 +5425,7 @@ feasten 4
 forefigure 1
 furor
 flurt 1
-fault 2
+fault 3
 firstfruits 1
 finnip 1
 fleecy 2
