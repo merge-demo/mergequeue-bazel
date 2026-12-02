@@ -20028,7 +20028,7 @@ commending 1
 commendment 1
 chloric 2
 commensal
-chemurgies
+chemurgies 1
 cadmus
 chrosperma
 commensally
@@ -23794,7 +23794,7 @@ contrasts 1
 contrasuggestible 1
 cruiskeen
 catface 1
-contratenor 1
+contratenor 2
 contravalence 1
 cubitoplantar 3
 contravene
