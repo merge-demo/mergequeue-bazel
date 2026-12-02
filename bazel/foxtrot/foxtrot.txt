@@ -2077,7 +2077,7 @@ famishes 1
 foremasthand 2
 felicity 3
 fructidor 1
-fusibleness 1
+fusibleness 2
 freeform 4
 fideistic 1
 fogle 2
