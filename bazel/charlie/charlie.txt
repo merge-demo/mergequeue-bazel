@@ -2531,7 +2531,7 @@ collogued
 candleholder
 candlelight
 candlelighter 1
-chaloth
+chaloth 1
 confraternities
 candlelighting
 cohusband 1
