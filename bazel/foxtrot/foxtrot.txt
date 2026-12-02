@@ -5468,7 +5468,7 @@ farkleberry 3
 fluozirconic 3
 fernbrake 3
 ferreter 2
-flora 2
+flora 3
 funniness 3
 frequentness 4
 flemishes 1
@@ -11103,7 +11103,7 @@ flops 6
 fervanite 5
 foyaite 2
 fundamentalists 1
-flatbread 5
+flatbread 6
 fastland 4
 formality 2
 firecrackers
