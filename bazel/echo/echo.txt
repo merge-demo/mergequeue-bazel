@@ -2790,7 +2790,7 @@ empalement
 elementalistic 3
 extrathoracic 1
 estrangements 4
-elementalize 1
+elementalize 2
 ephori 2
 elementaloid 2
 emperil 1
@@ -13428,7 +13428,7 @@ eventuality
 expressionlessness
 etchimin 5
 expresso 3
-erogate 3
+erogate 4
 ethnodicy 3
 eponymous 6
 electrotechnical 2
