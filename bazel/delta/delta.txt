@@ -1382,7 +1382,7 @@ deworm
 dave 2
 davenport 1
 disna 3
-disableness
+disableness 1
 dollars 2
 daftar
 daunders 2
