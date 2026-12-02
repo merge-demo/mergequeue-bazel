@@ -3774,7 +3774,7 @@ hexmsx 1
 hexnavlfppmx 4
 hexojmp
 hexpkzcsatz 1
-hexpmkmxdgsx 2
+hexpmkmxdgsx 3
 hexq
 hexqp 3
 hexqsoo 4
@@ -4953,7 +4953,7 @@ hhsxazpms 2
 hhsymkaxbiucy
 hhtaqyxvjf 1
 hhtazxncc
-hhtc 3
+hhtc 4
 hhtjfnj 2
 hhtlqaczkvdhsn 2
 hhtncqgnqui 3
@@ -8564,7 +8564,7 @@ hodsimftcsebyfgv 2
 hodsqzac 2
 hodsr 2
 hodsvb 1
-hodtagba
+hodtagba 1
 hodtdxpy
 hodtmyvulzbz 3
 hodtxtiyl 1
