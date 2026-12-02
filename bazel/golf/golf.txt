@@ -2335,7 +2335,7 @@ gibbartas 3
 galopin 1
 geldings 1
 gol 4
-garlandage 3
+garlandage 4
 gelated 1
 gorgets 1
 gustfulness 2
@@ -4593,7 +4593,7 @@ grinter 1
 gladiole 1
 guardrail 3
 garotter 2
-guttiferales 1
+guttiferales 2
 genoms 5
 gigantopithecus 1
 galionji 2
