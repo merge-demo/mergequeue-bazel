@@ -2711,7 +2711,7 @@ granularity 4
 gingers 1
 geek 3
 genip 4
-gilbertese 3
+gilbertese 4
 genyplasty 1
 glashan 3
 globularness 3
@@ -6032,7 +6032,7 @@ goodwilly 3
 geranium 3
 gamier 2
 gelatinously 4
-griffinesque 1
+griffinesque 2
 gulllike 3
 greking 4
 gonoblastidium 3
@@ -6952,7 +6952,7 @@ geromorphism 5
 grayfly 5
 geometrised 3
 gradients
-geostatics 5
+geostatics 6
 goodwife 2
 grecians
 guasa 3
@@ -7335,7 +7335,7 @@ grainless 1
 gossamered 3
 galega 2
 gossamers 5
-galloglass 2
+galloglass 3
 geochronometric 3
 gibby 3
 glareole 3
@@ -8814,7 +8814,7 @@ guileful 3
 generable 1
 goodenoviaceae 2
 gablock 1
-glaiket 2
+glaiket 3
 gasterophilus 8
 glycins 1
 gonogenesis 3
