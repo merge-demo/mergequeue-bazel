@@ -15278,7 +15278,7 @@ afflue
 antigovernmentally
 antigrammatical 1
 aminoacetanilide 2
-arcadings 1
+arcadings 2
 anisotropal 2
 arar 1
 acetimetry 2
@@ -15433,7 +15433,7 @@ amylums
 antiprogressive 1
 asslike 2
 antimason
-antimasque
+antimasque 1
 antimasquer 2
 attitude 2
 abba 2
