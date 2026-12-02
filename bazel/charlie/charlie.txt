@@ -13674,7 +13674,7 @@ cinch 1
 colleges 3
 cytomorphology 1
 cinches
-crankcase
+crankcase 1
 cinching 2
 cincholoipon
 countercharging
