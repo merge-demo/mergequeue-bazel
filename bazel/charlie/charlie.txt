@@ -10949,7 +10949,7 @@ ceramic
 chiromantic
 cabret 1
 crudites
-coalition
+coalition 1
 cicatrixes 3
 chiromantis 1
 chirometer 1
@@ -13674,7 +13674,7 @@ cinch 1
 colleges 3
 cytomorphology 1
 cinches
-crankcase
+crankcase 1
 cinching 2
 cincholoipon
 countercharging
@@ -23738,7 +23738,7 @@ chuffy 1
 contrapose 1
 contraposed
 clinospore 1
-chalcograph
+chalcograph 1
 contraposit
 cataplexy 1
 contrapositive 2
@@ -31144,7 +31144,7 @@ cupay
 cupania
 chelone
 ctenostome
-cupboard 2
+cupboard 3
 canaling
 cupcakes 1
 cupel 1
