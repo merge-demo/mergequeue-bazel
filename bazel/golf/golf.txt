@@ -3813,7 +3813,7 @@ gemmates 8
 grimnesses 3
 guarders 6
 greenbark 1
-grippal 2
+grippal 3
 gaudily 1
 gouaree 2
 gaul 2
@@ -6824,7 +6824,7 @@ gratuitous 4
 gregarinida 2
 gonococcocci 2
 gonopore 1
-gonocoele 1
+gonocoele 2
 gerontologist 7
 gt 2
 gonof 3
