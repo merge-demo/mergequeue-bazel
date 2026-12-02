@@ -5259,7 +5259,7 @@ conditioners
 conspecifics
 cassare 2
 coachwood
-cassata 1
+cassata 2
 coalitions 1
 cassation 2
 caveats 1
@@ -20073,7 +20073,7 @@ commentitious 1
 cakra 1
 cyanogen 1
 cavernicolous 3
-characterologist 1
+characterologist 2
 collectedness
 cretinous
 counterterm
@@ -22797,7 +22797,7 @@ chelonid
 caulicles 2
 congiaries 1
 consentable 2
-consentaneity 1
+consentaneity 2
 consentaneous 1
 consentaneousness 2
 continently
@@ -23247,7 +23247,7 @@ constupration
 cadaverousness 1
 clasps 3
 consubstantialist 2
-conformism 1
+conformism 2
 consubstantially 1
 charrs
 counteractor 1
