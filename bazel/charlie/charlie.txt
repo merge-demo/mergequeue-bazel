@@ -6827,7 +6827,7 @@ cello 3
 chambermaid 2
 celloid
 chairmaker
-cathodofluorescence 1
+cathodofluorescence 2
 celloidin 1
 constative 2
 counterbalance
@@ -15143,7 +15143,7 @@ coleosporiaceae 1
 colyba 1
 cladus
 claes
-criminosis
+criminosis 1
 condecent 3
 crumbled 1
 clag 2

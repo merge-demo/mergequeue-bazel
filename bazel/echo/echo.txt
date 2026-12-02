@@ -730,7 +730,7 @@ economism 2
 engrossingness
 enormity 2
 economized 1
-enharmonical 2
+enharmonical 3
 elucidated
 esthesises 6
 edifice 2
@@ -7167,7 +7167,7 @@ enwall
 epistemonic
 eucaryote 1
 extraequilibrium 3
-enwallow 3
+enwallow 4
 excandescence 3
 earthshine 4
 endymion 2
@@ -7820,7 +7820,7 @@ ectodynamomorphic 3
 extenuation 1
 echolalia 1
 exodermis 1
-empirical
+empirical 1
 endopoditic 3
 equivocators 1
 extrudes 1
@@ -10774,7 +10774,7 @@ euchloric
 examiners 3
 enchodontoid 2
 embryomas 2
-eumemorrhea 3
+eumemorrhea 4
 englishwoman 3
 entrapped 3
 epharmony
@@ -13256,7 +13256,7 @@ exult 4
 evasiveness 2
 entomological 1
 equiliria 1
-execrable 1
+execrable 2
 explicates 3
 euglenoidina
 eyewitness
