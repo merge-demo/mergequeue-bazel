@@ -3261,7 +3261,7 @@ binormal 3
 bitumens 2
 bolted 1
 basinal 2
-bushland 3
+bushland 4
 broader 1
 boniform 2
 blunderful 2
@@ -16984,7 +16984,7 @@ behears 2
 bonser 2
 bulby 1
 bidens
-buckskins
+buckskins 1
 bulbier 3
 batrachoid
 biplanar 4
