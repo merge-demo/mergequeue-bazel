@@ -1958,7 +1958,7 @@ gustoso 2
 gastrilegous 1
 gamasidae 4
 gobans 1
-gauleiter 3
+gauleiter 4
 gastrohepatic 2
 grated 4
 grasser 1
@@ -5758,7 +5758,7 @@ gunfighter 1
 glossoptosis 3
 gloomth 2
 gradin 1
-goings
+goings 1
 gleeds 2
 gish 2
 grimmish 2
@@ -6009,7 +6009,7 @@ goldbricker 3
 gibetting 2
 grin 3
 gentry 2
-gusting 1
+gusting 2
 gazoz 5
 glossoplasty 2
 gnar 5
