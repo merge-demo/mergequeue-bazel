@@ -1529,7 +1529,7 @@ diagnosable 2
 dowsabel 1
 diglucoside 5
 decontaminations 2
-doatish 3
+doatish 4
 diddlers 2
 denture 1
 dieugard 5
@@ -3671,7 +3671,7 @@ degold 3
 decathlon
 disinhibition
 decomposite 1
-dysteleological 1
+dysteleological 2
 degorge 3
 degradative 2
 degraded 2
@@ -11192,7 +11192,7 @@ disbelievers 3
 diascordium 5
 droich 2
 devocalise 2
-dazingly 3
+dazingly 4
 dratted 3
 disbelieves 2
 disavowals 2
@@ -12602,7 +12602,7 @@ disinters 1
 deditician 1
 deodorants
 defoamers
-diapiric 2
+diapiric 3
 downmost 2
 dragoness 1
 dechenite 1
@@ -13435,7 +13435,7 @@ dramatise
 dialogging
 domic 2
 disreport 3
-disreputability 2
+disreputability 3
 desolater 1
 deposing 2
 dumpily 1
@@ -13999,7 +13999,7 @@ dentoid 4
 diphosphide 4
 donary 2
 dependably 3
-distracter 1
+distracter 2
 deaurate 4
 distraction 3
 distractions
@@ -14612,7 +14612,7 @@ duodenectomy 3
 drevel 1
 dibucaine 1
 dialogued 1
-debag
+debag 1
 dichroiscopic
 draine 1
 dumpiest 1
