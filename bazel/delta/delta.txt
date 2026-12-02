@@ -363,7 +363,7 @@ demonifuge
 defames 1
 daylights 2
 deutomalar 3
-desalters 1
+desalters 2
 dayman 1
 droughtiness 1
 detruss 1
@@ -1243,7 +1243,7 @@ disemplane
 disobligation
 dateless 1
 datelessness 3
-denizate
+denizate 1
 disserve 3
 datelining
 datemark
@@ -3143,7 +3143,7 @@ domesticity 2
 duringly 3
 defaulted 1
 defaultless
-depauperization 1
+depauperization 2
 downfolded 1
 defaults 1
 decked
@@ -5144,7 +5144,7 @@ druffen 3
 dindled 1
 downgrading
 deletion
-drills
+drills 1
 dasyurid 1
 dendrophilous 2
 densation 2
@@ -10394,7 +10394,7 @@ dioxane 1
 dioxanes 1
 demonises 1
 droiture 1
-diplosphene 1
+diplosphene 2
 dioxy 4
 defecate 1
 discourtship
@@ -15545,7 +15545,7 @@ draegerman
 dessert 2
 directness 1
 duggler 1
-donkeywork 2
+donkeywork 3
 dilator 5
 diascord 4
 demodulator 2
@@ -16447,7 +16447,7 @@ dacoities 1
 drabbling
 doubler 2
 drabler 2
-dished 1
+dished 2
 dextropinene 1
 dublin 1
 dilutee 1
