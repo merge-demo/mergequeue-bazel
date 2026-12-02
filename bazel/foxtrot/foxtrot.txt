@@ -4802,7 +4802,7 @@ freshened 3
 fooling 1
 flaggy
 formicated 1
-foaly 2
+foaly 3
 foreshowed 3
 facetted 1
 forfeiting
@@ -5653,7 +5653,7 @@ fulguration
 fluidising 3
 fireable 2
 flimsiness 3
-fairleads 2
+fairleads 3
 flinch 1
 flagleaf 5
 fatted 3
@@ -7362,7 +7362,7 @@ forbborne 4
 freshen 4
 feudalism 4
 forby 2
-famelessly 1
+famelessly 2
 foreparent 2
 forebodingly 2
 footplate
