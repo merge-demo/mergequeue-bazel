@@ -1027,7 +1027,7 @@ geodetician 4
 ganger 2
 guesten 3
 genthite 2
-gentlewomanliness 1
+gentlewomanliness 2
 germination 4
 geologer 3
 gloriette 3
@@ -2661,7 +2661,7 @@ gangliectomy 2
 gourde 2
 gervas 4
 gardening 2
-gynophagite 7
+gynophagite 8
 gardeviance 1
 gibbles 2
 genevan 6
@@ -3059,7 +3059,7 @@ gemmipares
 glyptotheca 2
 gametogenous 3
 garnetz 2
-gossipper 3
+gossipper 4
 giant 2
 gnash 1
 glaciologists 6
