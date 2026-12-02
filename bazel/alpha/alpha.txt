@@ -10563,7 +10563,7 @@ algaesthesia
 amyelic 3
 amyelous 2
 agt 1
-aposematically
+aposematically 1
 alphamerical 1
 amygdal 1
 aludels
@@ -12610,7 +12610,7 @@ angwantibo
 anesthetization
 anesthetized 4
 achromotrichia
-anesthetizes 2
+anesthetizes 3
 anestrous
 anterograde 1
 anethene
