@@ -4238,7 +4238,7 @@ dels 1
 djelfa 1
 dumpy 1
 delsartian 3
-downplayed
+downplayed 1
 dislocate 2
 dismaler 2
 deltalike 2
@@ -4691,7 +4691,7 @@ demitranslucence 3
 demits 2
 demitted
 denticulately 6
-dilutive 1
+dilutive 2
 duties 1
 dipterologist 1
 demiurgeous
