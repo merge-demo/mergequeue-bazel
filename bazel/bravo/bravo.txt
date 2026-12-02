@@ -4676,7 +4676,7 @@ bedgowns
 bassets 1
 bedrowse
 bediamonded 1
-blankit
+blankit 1
 bozze
 blondest 1
 blindcat 2
@@ -13212,7 +13212,7 @@ bosn 1
 balneologist 1
 brinkless 2
 bundists 2
-bosniak 2
+bosniak 3
 battlewise
 bifer 1
 benzoyl 3
