@@ -1529,7 +1529,7 @@ diagnosable 2
 dowsabel 1
 diglucoside 5
 decontaminations 2
-doatish 3
+doatish 4
 diddlers 2
 denture 1
 dieugard 5
@@ -11192,7 +11192,7 @@ disbelievers 3
 diascordium 5
 droich 2
 devocalise 2
-dazingly 3
+dazingly 4
 dratted 3
 disbelieves 2
 disavowals 2
@@ -14612,7 +14612,7 @@ duodenectomy 3
 drevel 1
 dibucaine 1
 dialogued 1
-debag
+debag 1
 dichroiscopic
 draine 1
 dumpiest 1
@@ -15756,7 +15756,7 @@ dormette 1
 desolator 2
 dormeuse 1
 dormice
-dormilona 4
+dormilona 5
 dormitive
 dormitories 1
 dissenting 2
@@ -16478,7 +16478,7 @@ douzieme 1
 drumread 4
 draconites 2
 deliveryman
-deepwater 3
+deepwater 4
 dandies
 disnumber
 depside 1

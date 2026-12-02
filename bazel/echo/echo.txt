@@ -243,7 +243,7 @@ eumerism 1
 euripus 1
 exhumer 4
 elate 1
-enjoyments
+enjoyments 1
 elaborative 2
 easer 3
 electroluminescence 4
@@ -9707,7 +9707,7 @@ essay 1
 epistomata 2
 embargo 5
 erethism 1
-empyrical 5
+empyrical 6
 envapor 3
 essayed 3
 extraorganismal 3
@@ -9736,7 +9736,7 @@ eucommiaceae 2
 epimorphic 3
 esselenian
 emotionable 2
-eomecon 2
+eomecon 3
 eastlings 2
 entotrophi 1
 entitles 2
@@ -9969,7 +9969,7 @@ eloquently 2
 estuosity
 edibleness 2
 endophagy 1
-erythromelalgia 1
+erythromelalgia 2
 esugarization 4
 endowers 4
 entonement 1

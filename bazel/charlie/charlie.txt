@@ -1210,7 +1210,7 @@ calebites
 cichar 1
 coprophilia
 cancerating
-caledonia
+caledonia 1
 caffoy
 commoditable
 clobbering 2
@@ -7850,7 +7850,7 @@ cervuline 2
 cervus 2
 cesare 1
 cesareans 1
-cesarevitch
+cesarevitch 1
 caramelizing 1
 cesarian 1
 cesarians 1
@@ -13840,7 +13840,7 @@ cingula 3
 chazzan
 chorei 1
 chronogenetic 3
-cheapie
+cheapie 1
 contiguously
 carina
 cingulectomy 2
@@ -25296,7 +25296,7 @@ chaetophorous 1
 cochin 1
 cornada
 cornage
-cornballs 1
+cornballs 2
 cornberry 1
 counterscale
 cornbind 2
@@ -26637,7 +26637,7 @@ countability 1
 cellos
 corbels 2
 curtlax
-ciliolum
+ciliolum 1
 countably 4
 coccyges
 cicatrizant
