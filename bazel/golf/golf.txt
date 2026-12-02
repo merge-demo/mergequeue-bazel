@@ -3069,7 +3069,7 @@ greensauce 4
 gerbils 2
 gamelin 3
 genepi 1
-glom 3
+glom 4
 grypanian 1
 gluttonized 3
 gerate 2
@@ -6947,7 +6947,7 @@ glumous 3
 gomeral 5
 galavanted 4
 goodrich 2
-guides 4
+guides 5
 geromorphism 5
 grayfly 5
 geometrised 3
@@ -7259,7 +7259,7 @@ gribble 4
 gleby 3
 gingernut 2
 gemination 6
-gammas 2
+gammas 3
 gromyl 3
 gormand 1
 gibbus 2
