@@ -3445,7 +3445,7 @@ extradoses 2
 exteriors 1
 enteropneustan 1
 embed 4
-expenditures 2
+expenditures 3
 electrosynthetic 1
 equaled 1
 evacuate 1
@@ -10527,7 +10527,7 @@ everymen 4
 endogastritis 1
 extraplacental 3
 epilachnides 3
-estop 2
+estop 3
 eucharistial 1
 eurylaimoid 1
 eudaemony 1
@@ -13967,7 +13967,7 @@ embezzles 2
 embrocations 2
 extraperineal
 emceed 1
-embosked 3
+embosked 4
 enwreathed 5
 endears 2
 exundance 3
