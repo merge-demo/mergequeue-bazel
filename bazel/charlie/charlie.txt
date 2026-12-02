@@ -10949,7 +10949,7 @@ ceramic
 chiromantic
 cabret 1
 crudites
-coalition
+coalition 1
 cicatrixes 3
 chiromantis 1
 chirometer 1
@@ -13674,7 +13674,7 @@ cinch 1
 colleges 3
 cytomorphology 1
 cinches
-crankcase
+crankcase 1
 cinching 2
 cincholoipon
 countercharging
