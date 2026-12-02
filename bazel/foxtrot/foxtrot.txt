@@ -7819,7 +7819,7 @@ fluidimeter 4
 fashes 4
 frounces 1
 forenote 1
-fastness 2
+fastness 3
 feltyflier 4
 fleamy 4
 fashionableness 2
@@ -10367,7 +10367,7 @@ francium 2
 flashcube 2
 fletcherite 1
 formatting 4
-frontierless 2
+frontierless 3
 fireproofness 1
 farmyards 1
 fungite 2
