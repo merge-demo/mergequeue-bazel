@@ -1270,7 +1270,7 @@ faineants 1
 fibroblast 3
 formicide 3
 flabbergasts 2
-figurine 4
+figurine 5
 foresaw
 fleys 3
 fertileness 1
@@ -1685,7 +1685,7 @@ falsies 4
 felonous 2
 fearingly 4
 ferineness 1
-fearless 1
+fearless 2
 forehammer 5
 frangible 4
 ferrament 5
@@ -2315,7 +2315,7 @@ franchises 3
 feminizes 3
 friday 1
 forbysen 6
-fens 2
+fens 3
 fluctuates 1
 furrowless 3
 frangipane 4
