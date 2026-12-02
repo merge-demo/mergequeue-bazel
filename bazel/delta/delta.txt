@@ -2704,7 +2704,7 @@ deltoidei
 deconsecrate
 duels 1
 dareful 4
-deconsecrated
+deconsecrated 1
 detailedness 3
 demitrain
 deconsideration 2
