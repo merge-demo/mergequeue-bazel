@@ -14904,7 +14904,7 @@ bugologist
 bayoneted 3
 breakthroughs
 breakweather 3
-brain 1
+brain 2
 bankings
 brachets 3
 blastemal 2
@@ -15782,7 +15782,7 @@ begowned 1
 bimester 2
 broigne 1
 blueprinting
-bunds 5
+bunds 6
 broiled 1
 bastide 1
 bullaria 1
