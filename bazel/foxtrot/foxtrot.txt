@@ -3912,7 +3912,7 @@ ferocactus 4
 financer 3
 fripperies 5
 followers 2
-fevertrap 3
+fevertrap 4
 footslogged 2
 fluidextract 2
 findable 1
@@ -4678,7 +4678,7 @@ flatnose
 figurante 2
 flaunched 5
 flections 3
-flexibilities 2
+flexibilities 3
 frighten 4
 fumariaceae 1
 fragrantly 2
