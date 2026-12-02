@@ -6781,7 +6781,7 @@ electrocutions
 estatesman 2
 enemied 4
 ergon 1
-educator
+educator 1
 extramural 5
 entire 2
 epithumetic 2
