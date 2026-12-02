@@ -3947,7 +3947,7 @@ capra
 carburetors
 carburets 3
 cuffer
-cosponsored
+cosponsored 1
 cataphracta
 carburetter
 calcaneoastragalar 1
@@ -6823,7 +6823,7 @@ cellite
 currs 1
 continua 1
 cellmates 1
-cello 3
+cello 4
 chambermaid 2
 celloid
 chairmaker
