@@ -1299,7 +1299,7 @@ argentinize 1
 autodrainage 1
 acates
 acatholic 2
-attemptless
+attemptless 1
 aromatic 1
 aggregant 2
 acaudate 1
