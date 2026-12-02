@@ -416,7 +416,7 @@ forthon 1
 flouting 2
 frows 3
 foredesk 2
-fusetron 1
+fusetron 2
 festive 3
 familiariser
 flints 3
@@ -5269,7 +5269,7 @@ flockier 1
 fideicommissa 3
 frostbird 1
 fockle 2
-fabricable 2
+fabricable 3
 fomenter 2
 foresightedness 1
 ferricyanate 8
