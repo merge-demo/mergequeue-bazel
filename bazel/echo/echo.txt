@@ -5114,7 +5114,7 @@ enslavers 1
 eremitic 1
 endochorion 1
 endochorionic
-engrains 3
+engrains 4
 elatha 2
 endocyst
 epodic 3
@@ -12806,7 +12806,7 @@ ebullition 3
 engraves 4
 elementary
 exostrae 2
-exoteric 3
+exoteric 4
 exoterica 1
 elementalistically 5
 excitomotor 2
