@@ -1855,7 +1855,7 @@ bushie 3
 bandie 1
 bandied 1
 bilinear 2
-bandikai 2
+bandikai 3
 batrachoplasty 4
 biparty 5
 bimetalism 2
@@ -8971,7 +8971,7 @@ baybush 3
 bronzen 1
 bioinstrument 1
 biolinguistics 3
-belted 1
+belted 2
 biolyses
 bouleverse
 beneficium
