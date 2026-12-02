@@ -5992,7 +5992,7 @@ exempts
 erogenic
 encoronet 4
 enisled 2
-enisles
+enisles 1
 echinoderidae 5
 expeditated 2
 ejectors 2
