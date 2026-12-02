@@ -5114,7 +5114,7 @@ enslavers 1
 eremitic 1
 endochorion 1
 endochorionic
-engrains 3
+engrains 4
 elatha 2
 endocyst
 epodic 3
@@ -8031,7 +8031,7 @@ ehtanethial
 enoplion 1
 employers 3
 eliminators 1
-emetin
+emetin 1
 envapour 3
 emigating 3
 epipanies 2
@@ -12806,7 +12806,7 @@ ebullition 3
 engraves 4
 elementary
 exostrae 2
-exoteric 3
+exoteric 4
 exoterica 1
 elementalistically 5
 excitomotor 2
@@ -13421,7 +13421,7 @@ expressional 3
 erupted 1
 eikones 3
 ebionitic 1
-ectogenic 2
+ectogenic 3
 excitingly 3
 expressionists 6
 eventuality
