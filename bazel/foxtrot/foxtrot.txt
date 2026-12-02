@@ -10676,7 +10676,7 @@ fruitstalk 2
 fg 1
 foreset 5
 foresheets 2
-fleuretty 1
+fleuretty 2
 fortuneless 5
 fringilla 4
 fecks 3
