@@ -3650,7 +3650,7 @@ fielder 3
 floatsman 3
 froglets 1
 figurate 3
-facticide 1
+facticide 2
 fretsaws 1
 footwarmers
 filigrained 3
@@ -5784,7 +5784,7 @@ fluorocarbon 3
 faunated
 foreheads 2
 fulgurant 1
-fribble 4
+fribble 5
 family 5
 fevertwig 5
 flambee 1
@@ -5898,7 +5898,7 @@ furandi 6
 flockiest 2
 frankliniana 4
 forbysening 1
-fisherfolk 3
+fisherfolk 4
 faultfinding 3
 fdname 3
 flockings 3
@@ -6995,7 +6995,7 @@ formalazine 3
 fumant 4
 flannels 1
 fineries
-freemason 2
+freemason 3
 fondly 2
 fluorspar 1
 flop 2
@@ -11316,7 +11316,7 @@ flathat 1
 femorocaudal 3
 faceted
 fictional 1
-formful 3
+formful 4
 furfures 1
 fusulina 2
 foldless 5

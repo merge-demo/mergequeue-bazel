@@ -1535,7 +1535,7 @@ arthrodesis 1
 aegithalos
 archetto
 accomplishes 1
-accomplishments 2
+accomplishments 3
 alloerotic
 adenoncus 1
 alkoranic
@@ -2595,7 +2595,7 @@ adjacent 1
 acquest 1
 armenite 1
 actutate 3
-applies 1
+applies 2
 arriswise
 acquiesce
 addiction
@@ -4116,7 +4116,7 @@ admonitrix 1
 alkalinize 1
 admrx 3
 archetypist 3
-appendectomies 3
+appendectomies 4
 adnascent 1
 adnate 2
 absolvent 1
@@ -7367,7 +7367,7 @@ apometabolic 2
 ariosos
 alberghi 1
 albergo 1
-albert 1
+albert 2
 albertin
 albertine 1
 albertist
@@ -9586,7 +9586,7 @@ autoharp
 accountableness 1
 alture
 altus 2
-algivorous
+algivorous 1
 alpaca 1
 amazia 1
 antirennet 5
@@ -10379,7 +10379,7 @@ antidancing 2
 audio
 americanizing 1
 americanly 2
-aguroth
+aguroth 1
 alacriously 1
 almuds 1
 adlumia 1
@@ -15377,7 +15377,7 @@ antilegomena
 antilemic
 androgonidium
 abrosia 2
-antilethargic 4
+antilethargic 5
 antiliberal 3
 appetizer
 antilibration 2
@@ -18153,7 +18153,7 @@ aeolid 1
 allowably 4
 anticontagiousness 3
 autolytic 2
-aquarius 1
+aquarius 2
 astint 2
 anacusia 3
 adequately 1
@@ -22357,7 +22357,7 @@ achromatolysis 2
 africanist
 anthropolitic 5
 abigeus 1
-animableness 2
+animableness 3
 antilia 2
 autoscopy
 accreting
@@ -22825,7 +22825,7 @@ aby 3
 armsful 1
 atmolysis
 atmolyzation 2
-atmolyze 3
+atmolyze 4
 atmologic 2
 anisotropous 1
 alterability
