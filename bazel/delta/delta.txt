@@ -3794,7 +3794,7 @@ donning 2
 disseizoress
 defibrillation 2
 deicers 2
-defacingly
+defacingly 1
 deicides 3
 dismutation 1
 deictical
@@ -17242,7 +17242,7 @@ drizzly 1
 drizzlier 1
 drizzliest 3
 diablery 2
-digresser 2
+digresser 3
 dirigo 3
 dentinasal 2
 droger
