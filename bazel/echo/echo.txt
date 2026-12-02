@@ -5221,7 +5221,7 @@ existibility 1
 eagled 4
 embossment 2
 epigastrial 4
-endointoxication 4
+endointoxication 5
 euryalida 1
 endorser 2
 empathizing 2
@@ -5886,7 +5886,7 @@ ethiops 2
 episyntheton 1
 estamp
 endophytous 2
-erasures 2
+erasures 3
 erg 1
 engreaten 4
 evirtuate 1
@@ -10664,7 +10664,7 @@ epimyth 2
 embryotrophe 1
 eunuchs 3
 expediment 1
-easeless 5
+easeless 6
 echolocation 4
 enarbor 3
 excrements 1
