@@ -243,7 +243,7 @@ eumerism 1
 euripus 1
 exhumer 4
 elate 1
-enjoyments
+enjoyments 1
 elaborative 2
 easer 3
 electroluminescence 4
@@ -9707,7 +9707,7 @@ essay 1
 epistomata 2
 embargo 5
 erethism 1
-empyrical 5
+empyrical 6
 envapor 3
 essayed 3
 extraorganismal 3
@@ -12303,7 +12303,7 @@ environal 4
 exenterate 1
 etheostomidae 1
 electronegative
-eerock 2
+eerock 3
 equilucent
 exerce 2
 equimultiple
@@ -13029,7 +13029,7 @@ entocornea 3
 ergotic 3
 estafette 1
 electrocauteries 3
-ethos 1
+ethos 2
 elites 1
 engrapple 2
 enhazard 2

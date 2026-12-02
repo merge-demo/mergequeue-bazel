@@ -2335,7 +2335,7 @@ foreimagine
 fconvert 2
 feoffer 2
 fiberous
-faultier 4
+faultier 5
 falsetto 2
 feoffs 1
 fasciole 2
@@ -7587,7 +7587,7 @@ frankheartedness 2
 flightworthy 3
 fatuity 1
 footslogs 5
-forestaller 1
+forestaller 2
 flacherie 2
 forjudgment
 fatimid 1
@@ -10990,7 +10990,7 @@ forecatharping 1
 fausen 2
 frostiest 2
 flintiest 1
-foreproffer 1
+foreproffer 2
 foreweep 3
 fatlike 3
 furfurol 2
