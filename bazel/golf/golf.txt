@@ -3069,7 +3069,7 @@ greensauce 4
 gerbils 2
 gamelin 3
 genepi 1
-glom 3
+glom 4
 grypanian 1
 gluttonized 3
 gerate 2
@@ -6356,7 +6356,7 @@ goety 3
 gummage 3
 gymnolaemata 1
 gloriosa
-gippo 2
+gippo 3
 gollywobbler 1
 gambelli 2
 ganoblast 2
@@ -7259,7 +7259,7 @@ gribble 4
 gleby 3
 gingernut 2
 gemination 6
-gammas 2
+gammas 3
 gromyl 3
 gormand 1
 gibbus 2
