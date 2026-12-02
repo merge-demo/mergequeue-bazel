@@ -10367,7 +10367,7 @@ francium 2
 flashcube 2
 fletcherite 1
 formatting 4
-frontierless 2
+frontierless 3
 fireproofness 1
 farmyards 1
 fungite 2
@@ -10699,7 +10699,7 @@ faradays 1
 fartlek 1
 fortran 1
 flunkeyistic 2
-flashtubes 2
+flashtubes 3
 forelaid 3
 fil 4
 fellmongering 5

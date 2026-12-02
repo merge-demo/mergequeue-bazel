@@ -797,7 +797,7 @@ blake
 baffies 1
 benting 4
 bibliotist
-bangalow
+bangalow 1
 bafflement 4
 baklawa 3
 bonnetmen 2
@@ -9762,7 +9762,7 @@ bystreet 2
 bistres 1
 boeotarch
 brights 3
-borg 2
+borg 3
 bewitching 2
 barleymow 1
 beja 1
