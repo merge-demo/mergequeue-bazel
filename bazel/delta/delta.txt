@@ -944,7 +944,7 @@ dauts 2
 detachers 3
 directives 1
 dewed
-dures 2
+dures 3
 darb 1
 deserters 2
 darby 1
@@ -9735,7 +9735,7 @@ diffracts 1
 days
 dilatedness 1
 dreamtide
-dumpler 3
+dumpler 4
 disrespectful 2
 demultiplexes
 dab 1
