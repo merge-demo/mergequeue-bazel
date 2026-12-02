@@ -1542,7 +1542,7 @@ diphygenic
 deactivate 6
 discoglossid 4
 distractedly
-dallies 2
+dallies 3
 dicacodyl 1
 dartman 1
 deactivates 6
@@ -7423,7 +7423,7 @@ digitately 2
 dianisidin
 detract
 detractingly 1
-docetism 1
+docetism 2
 destructibility 3
 detractions 2
 detrainment 1
@@ -10361,7 +10361,7 @@ duplet
 disgregation 1
 dipotassic 2
 disassimilate 1
-dioscurian 1
+dioscurian 2
 disenfranchised 3
 diurons
 diazoanhydride 2
@@ -14252,7 +14252,7 @@ ditertiary 1
 disyokes 2
 dreadnoughts 1
 dooms 1
-dithecal 1
+dithecal 2
 dither 1
 deductibles 2
 dyspnoeic 1
@@ -14996,7 +14996,7 @@ dogears 1
 drumly 3
 dogedom 1
 diptote 2
-dipppy
+dipppy 1
 dyslogistic 1
 dogeys 1
 dogeship 1
@@ -16947,7 +16947,7 @@ drearily
 dreariness 1
 deamidate 1
 doz
-dunkard
+dunkard 1
 dazedness
 domus 1
 drearing 1
