@@ -7128,7 +7128,7 @@ enlaced 2
 ectosphenotic 4
 edicts 1
 engaud
-enemy
+enemy 1
 exported 4
 entices
 epiplexis
@@ -13801,7 +13801,7 @@ ecteron 1
 esparto 2
 eukaryote 2
 endebt 4
-expurgated 5
+expurgated 6
 expressionism 1
 elative 2
 epithelialize 3
