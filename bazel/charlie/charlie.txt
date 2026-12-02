@@ -30502,7 +30502,7 @@ cub 2
 chilblains
 cuba
 cubages 1
-cubicovariant
+cubicovariant 1
 corozos 1
 cubane 1
 cubangle 1
