@@ -9267,7 +9267,7 @@ analemmas 2
 acellular
 aloetical
 anthracocide 4
-aloft 3
+aloft 4
 alogy 2
 afghanets
 allover 3
@@ -9537,7 +9537,7 @@ antiparasitical 1
 altiloquence 1
 advehent
 academia
-arenig
+arenig 1
 altimeters 3
 aspidomancy 1
 anthema 1
@@ -10643,7 +10643,7 @@ archilochian 1
 amyloidosis
 anguille
 amusias 1
-amyloleucite 1
+amyloleucite 2
 afterwrath 1
 archiepiscopality
 amylolysis 3
@@ -20468,7 +20468,7 @@ arteriectopia 1
 ananda 2
 arteried 2
 absey
-astate
+astate 1
 alaunian 1
 axers 1
 adjectivally 4
@@ -20683,7 +20683,7 @@ ayurvedas
 axiolitic 3
 articulacy
 aleuroscope
-anoa 2
+anoa 3
 actinons
 acrobatholithic 3
 asterion 2
@@ -24436,7 +24436,7 @@ argentol 1
 autosuppression
 autotelegraph
 autotelism 1
-antipharmic 1
+antipharmic 2
 appendiculariidae 1
 antiutilitarianism 3
 autoanticomplement 1
