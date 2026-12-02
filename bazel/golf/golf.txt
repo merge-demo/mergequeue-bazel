@@ -2702,7 +2702,7 @@ gelidium 2
 guptavidya 1
 grippingly 4
 grabble 1
-gaud 3
+gaud 4
 gestae 5
 genyophrynidae 6
 geodesic 3
@@ -3282,7 +3282,7 @@ gordiacea 3
 gluteofemoral 2
 gutty 1
 ghawazee 2
-gerfalcon 2
+gerfalcon 3
 gudesake 1
 gothite
 gahnites 2
@@ -7068,7 +7068,7 @@ gliocyte 3
 gutturopalatal 2
 gastrosoph 3
 gelidity 1
-groundplot 1
+groundplot 2
 ganglioneure 3
 goosegog 3
 guignardia 1
@@ -8653,7 +8653,7 @@ gapers 1
 gavelet 1
 gisel 4
 greaved 2
-garlopa 1
+garlopa 2
 galvaniser 5
 grossulaceous 3
 gigartinales 4
