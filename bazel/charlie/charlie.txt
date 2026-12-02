@@ -29850,7 +29850,7 @@ circummeridian
 cablets 1
 coronillo 4
 chronos
-cryptopin 2
+cryptopin 3
 calculate
 crossband 1
 cystoparalysis
