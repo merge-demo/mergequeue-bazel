@@ -9613,7 +9613,7 @@ deil 2
 deadline 1
 drayed 2
 differentiating
-deepmost
+deepmost 1
 dihedron
 dhootie 1
 dodecatemory
