@@ -3851,7 +3851,7 @@ adipoid 1
 angiology 1
 aube 1
 amati 1
-aziola 2
+aziola 3
 antitropous 2
 angiorrhexis 1
 anartismos
@@ -24436,7 +24436,7 @@ argentol 1
 autosuppression
 autotelegraph
 autotelism 1
-antipharmic 1
+antipharmic 2
 appendiculariidae 1
 antiutilitarianism 3
 autoanticomplement 1
@@ -25063,7 +25063,7 @@ awrist 1
 angiokinetic
 alkylating
 alacha
-aor 4
+aor 5
 awrong 2
 acromyodian 1
 anural 1
