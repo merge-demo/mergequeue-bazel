@@ -7081,7 +7081,7 @@ codex
 centerpunch 1
 crackdown 2
 centesimal 3
-crosscurrented 1
+crosscurrented 2
 catalpa
 centesimo
 caelus 2
@@ -20691,7 +20691,7 @@ clunist 1
 cneoraceous 1
 criance 1
 communes
-celative 1
+celative 2
 completory
 chooser
 complex
