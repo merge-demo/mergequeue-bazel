@@ -10970,7 +10970,7 @@ bookcase 3
 blissom 1
 balden
 buxomer 1
-blistered 1
+blistered 2
 baclin 1
 bunodonta 2
 botaurinae 3
@@ -12789,7 +12789,7 @@ bookworm
 bookwright 3
 booleans 3
 booleys 2
-bardy 1
+bardy 2
 booly 3
 backhanding 2
 betatters 3

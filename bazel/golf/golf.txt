@@ -8,7 +8,7 @@ gummous 1
 gunrooms 2
 gabber 3
 gabbers
-gobi 4
+gobi 5
 guepard 1
 grasswork 5
 gratuities 2
@@ -2128,7 +2128,7 @@ gormaw 3
 guarabu 2
 gazebo 7
 gazeboes 2
-guestship 1
+guestship 2
 genderless 2
 gen 1
 glumiferous 3
