@@ -88,7 +88,7 @@ folkright 1
 flattening 2
 flowerfence
 foliobranch 2
-fiendish 4
+fiendish 5
 flagrantness 4
 famousness 1
 facetely 3
@@ -3909,7 +3909,7 @@ fortuitously 1
 fecundating 2
 fluidness 4
 ferocactus 4
-financer 2
+financer 3
 fripperies 5
 followers 2
 fevertrap 3
@@ -7819,7 +7819,7 @@ fluidimeter 4
 fashes 4
 frounces 1
 forenote 1
-fastness 2
+fastness 3
 feltyflier 4
 fleamy 4
 fashionableness 2
@@ -8602,7 +8602,7 @@ foam 2
 farmplace 1
 frequence 3
 fiscs 1
-forrard 3
+forrard 4
 flammigerous 1
 familiarism 1
 flatworks 3
@@ -10367,7 +10367,7 @@ francium 2
 flashcube 2
 fletcherite 1
 formatting 4
-frontierless 2
+frontierless 3
 fireproofness 1
 farmyards 1
 fungite 2
