@@ -1243,7 +1243,7 @@ disemplane
 disobligation
 dateless 1
 datelessness 3
-denizate
+denizate 1
 disserve 3
 datelining
 datemark
@@ -3143,7 +3143,7 @@ domesticity 2
 duringly 3
 defaulted 1
 defaultless
-depauperization 1
+depauperization 2
 downfolded 1
 defaults 1
 decked
@@ -5144,7 +5144,7 @@ druffen 3
 dindled 1
 downgrading
 deletion
-drills
+drills 1
 dasyurid 1
 dendrophilous 2
 densation 2
@@ -6927,7 +6927,7 @@ diplegia 1
 diarthroses 1
 dunamis
 dehydrogenating 1
-despairfully 1
+despairfully 2
 delphinid 1
 deaconize 1
 despairing 1
@@ -7198,7 +7198,7 @@ disguised
 deveined 3
 detaching 1
 denarcotization 3
-diaphorase 1
+diaphorase 2
 diemaking 3
 dotting 1
 detaches
@@ -10394,7 +10394,7 @@ dioxane 1
 dioxanes 1
 demonises 1
 droiture 1
-diplosphene 1
+diplosphene 2
 dioxy 4
 defecate 1
 discourtship

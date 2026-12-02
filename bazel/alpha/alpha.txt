@@ -4471,7 +4471,7 @@ advantageously 1
 assignat
 antipruritic 2
 annonaceae 1
-azolla 2
+azolla 3
 accumulate
 assaut
 advects
@@ -5685,7 +5685,7 @@ agalena 1
 agalenidae
 ambalam 3
 asperating 1
-agallochs
+agallochs 1
 acupunctuation 2
 afunction 1
 aquafortist
@@ -5778,7 +5778,7 @@ apluda
 aleurodidae 1
 acephalia 3
 acculturative 1
-agaroid 5
+agaroid 6
 alloeosis 1
 agaroses 1
 agarwal
@@ -20161,7 +20161,7 @@ arrayals 1
 away 2
 auscultated
 arrangers
-aiders
+aiders 1
 avoided 2
 aromata 1
 arranges 2
@@ -23014,7 +23014,7 @@ armenian
 atropidae 1
 altigraph 2
 atropine
-atropisms 3
+atropisms 4
 atropos
 atropous
 atrorubent
