@@ -4924,7 +4924,7 @@ english 3
 erythroneocytosis 3
 evolves 2
 ephyrula
-eyednesses 5
+eyednesses 6
 enterocoelic 3
 electrodialysis 2
 endable 3
@@ -6020,7 +6020,7 @@ enjoiners 4
 extravillar 4
 estafa 3
 exigence
-electrodesiccate 4
+electrodesiccate 5
 electricalness 3
 embolomerism 2
 electrodynamism 1
@@ -11315,7 +11315,7 @@ ecurie 2
 englander
 enrank
 entirety
-eightfold 2
+eightfold 3
 eagles 1
 exalbuminous
 evaporimeter 2
@@ -11636,7 +11636,7 @@ embordering
 epulosis 5
 economics 3
 ew 2
-exacerbatingly 2
+exacerbatingly 3
 etoiles 1
 expulses 4
 enddamaged 1
