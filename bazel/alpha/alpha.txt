@@ -7634,7 +7634,7 @@ archership
 alchemizing 1
 alchimy 1
 amphicarpic 1
-antisepticist 2
+antisepticist 3
 alcidine
 abstracter
 alcine 1
@@ -17682,7 +17682,7 @@ ancyroid 1
 allicin 1
 arbitrational
 applauders 3
-aponeuroses
+aponeuroses 1
 autogeneses 2
 angia 2
 alborak 1
@@ -19934,7 +19934,7 @@ armors 1
 aqueous 2
 apophyge 1
 artistically 2
-acle 4
+acle 5
 armouchiquois
 ammine 2
 armour 1
