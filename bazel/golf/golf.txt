@@ -5258,7 +5258,7 @@ glucolipin 2
 golf 4
 gab 3
 gunter 3
-gorgonzola 4
+gorgonzola 5
 gamecraft 3
 garten 3
 gentilic 3
@@ -10119,7 +10119,7 @@ gropers 3
 glairin 1
 greynesses 3
 gardyloo 2
-grano
+grano 1
 guffawed
 gamy 5
 grassers 5
