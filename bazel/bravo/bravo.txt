@@ -4602,7 +4602,7 @@ baptise 1
 bedbugs 2
 boden 1
 bedtick 1
-bedchair 6
+bedchair 7
 butterine 5
 bedchairs
 buffers 2
