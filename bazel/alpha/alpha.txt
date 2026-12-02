@@ -5922,7 +5922,7 @@ amblygeusia 1
 agglutogenic 4
 accompanists 1
 aggrade 2
-aggrades 1
+aggrades 2
 accademia 2
 auge
 arminianism 1
@@ -13757,7 +13757,7 @@ anonymously
 anonymuncule
 anoopsia
 anopheles
-anophelinae 2
+anophelinae 3
 anophoria 1
 anaptyctic 1
 anophthalmos
@@ -17044,7 +17044,7 @@ alumian 3
 artily 2
 alcid 2
 angulus 3
-addy
+addy 1
 arthrotropic
 apocopes 3
 apocrenic

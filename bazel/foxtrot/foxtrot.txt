@@ -88,7 +88,7 @@ folkright 1
 flattening 2
 flowerfence
 foliobranch 2
-fiendish 4
+fiendish 5
 flagrantness 4
 famousness 1
 facetely 3
@@ -3909,7 +3909,7 @@ fortuitously 1
 fecundating 2
 fluidness 4
 ferocactus 4
-financer 2
+financer 3
 fripperies 5
 followers 2
 fevertrap 3
@@ -4853,7 +4853,7 @@ fickleness 5
 fooless 4
 flagstick 2
 flagworm 4
-fandangle 2
+fandangle 3
 feramorz 3
 fittedness 3
 florida 3
@@ -10699,7 +10699,7 @@ faradays 1
 fartlek 1
 fortran 1
 flunkeyistic 2
-flashtubes 2
+flashtubes 3
 forelaid 3
 fil 4
 fellmongering 5

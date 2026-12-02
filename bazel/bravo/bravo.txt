@@ -797,7 +797,7 @@ blake
 baffies 1
 benting 4
 bibliotist
-bangalow
+bangalow 1
 bafflement 4
 baklawa 3
 bonnetmen 2
@@ -14575,7 +14575,7 @@ billhooks 1
 blume
 buri 2
 buggyman 2
-brandisite 5
+brandisite 6
 boyar 2
 brandling 4
 bayardly
