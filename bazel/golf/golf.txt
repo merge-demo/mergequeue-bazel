@@ -7543,7 +7543,7 @@ geodesies 2
 greenths 5
 garbled 1
 goldarns 2
-gravimeter 3
+gravimeter 4
 gallycrow 2
 ganocephalous 4
 gilaki 1
@@ -8036,7 +8036,7 @@ gabby 2
 grayer 3
 goatbeard 4
 graphologist 2
-glycosides 4
+glycosides 5
 gynaecomorphous 5
 guildry 1
 gnabble 3
