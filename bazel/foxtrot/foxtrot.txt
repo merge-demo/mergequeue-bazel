@@ -2733,7 +2733,7 @@ forelimbs 2
 fyce 3
 fraela 4
 folklore 4
-faunas 2
+faunas 3
 framing 4
 feedy 1
 fedity 1
@@ -10093,7 +10093,7 @@ fordam 2
 faki 2
 filmset 2
 frithy 3
-firstly 3
+firstly 4
 fenetre 1
 fluviometer 2
 fiberizing 2
