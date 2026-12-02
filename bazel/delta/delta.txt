@@ -1686,7 +1686,7 @@ derides 3
 dyne
 deposition 2
 deadeners
-dottel 1
+dottel 2
 dephysicalization 2
 decrementless 1
 dehumanisation 3
@@ -12103,7 +12103,7 @@ diamondback 3
 dojiggy 1
 disentrancing 3
 daisies 3
-destemper
+destemper 1
 diagnoseable 2
 drusedom 1
 disentwining 2
@@ -14996,7 +14996,7 @@ dogears 1
 drumly 3
 dogedom 1
 diptote 2
-dipppy
+dipppy 1
 dyslogistic 1
 dogeys 1
 dogeship 1
@@ -15036,7 +15036,7 @@ decided 2
 deformer 3
 doggerelling 2
 deposals 1
-disbutton 3
+disbutton 4
 decnet 1
 drysalteries 1
 doggers 2
