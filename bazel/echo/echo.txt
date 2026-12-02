@@ -5221,7 +5221,7 @@ existibility 1
 eagled 4
 embossment 2
 epigastrial 4
-endointoxication 4
+endointoxication 5
 euryalida 1
 endorser 2
 empathizing 2
@@ -6201,7 +6201,7 @@ endeavorer 4
 enniche 5
 elytrum 3
 engraft
-eccrinology 4
+eccrinology 5
 episememe
 entrappingly 2
 entocondyloid 1
