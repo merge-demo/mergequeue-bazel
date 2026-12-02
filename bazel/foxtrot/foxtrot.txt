@@ -2335,7 +2335,7 @@ foreimagine
 fconvert 2
 feoffer 2
 fiberous
-faultier 4
+faultier 5
 falsetto 2
 feoffs 1
 fasciole 2
@@ -7587,7 +7587,7 @@ frankheartedness 2
 flightworthy 3
 fatuity 1
 footslogs 5
-forestaller 1
+forestaller 2
 flacherie 2
 forjudgment
 fatimid 1
@@ -8167,7 +8167,7 @@ foundlings 1
 fingerboards
 fuliginous 2
 fidgeting 1
-fulicinae 3
+fulicinae 4
 foreverness 2
 fellowshiping 1
 foreview 3
