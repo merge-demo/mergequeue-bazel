@@ -1149,7 +1149,7 @@ dropflower
 depaint 1
 duracine 2
 dasyatis 2
-daylit
+daylit 1
 dire
 distractingly 1
 dasiphora 1
@@ -3483,7 +3483,7 @@ drogh 1
 didelphous 2
 dorism 2
 defoil 1
-dorsobranchiata 6
+dorsobranchiata 7
 defoliants 1
 defoliate 2
 defoliations 1
@@ -4258,7 +4258,7 @@ dineros 2
 danseuses
 deltohedron 2
 dogvanes 1
-delubra 1
+delubra 2
 deluce
 delude 2
 didunculus 1
