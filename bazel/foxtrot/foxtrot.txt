@@ -4241,7 +4241,7 @@ formed 2
 fohat 2
 firepinks 4
 fireplace 2
-fiendishness 3
+fiendishness 4
 fraist 3
 fussification 3
 flanky 1
@@ -5767,7 +5767,7 @@ freckliness 2
 foehns 3
 finebent 2
 finings 4
-fulth 1
+fulth 2
 ferrochrome 5
 flitfold 3
 flytiers 4
@@ -8381,7 +8381,7 @@ fruitcakes 1
 fullery 1
 felicitating 4
 filed 2
-frass 2
+frass 3
 foot 2
 framers 5
 federalized 1
@@ -9080,7 +9080,7 @@ finochios 1
 frixion 2
 frolicsomeness 1
 flavors 2
-formably 2
+formably 3
 fehmic 7
 frication 2
 figging 3
