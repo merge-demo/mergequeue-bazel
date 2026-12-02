@@ -10917,7 +10917,7 @@ chirms
 crumena
 chirocosmetics 3
 chirogale 1
-chirogymnast 1
+chirogymnast 2
 cautel 2
 cornu
 chirognomy
@@ -12581,7 +12581,7 @@ chronographer
 chronography 5
 choreas 3
 crosslap 1
-cauterizing
+cauterizing 1
 circumventable
 chronoisothermal 2
 cellucotton
@@ -23619,7 +23619,7 @@ contorts 1
 commos
 contour
 clarichord 1
-contoured 1
+contoured 2
 copestone
 cleping 1
 chivvies
@@ -31339,7 +31339,7 @@ curetted
 curetting
 canales 1
 cawk 1
-consolitorily 2
+consolitorily 3
 cruziero
 curfew
 curfewed 1
