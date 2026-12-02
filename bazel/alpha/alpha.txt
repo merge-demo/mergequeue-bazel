@@ -4471,7 +4471,7 @@ advantageously 1
 assignat
 antipruritic 2
 annonaceae 1
-azolla 2
+azolla 3
 accumulate
 assaut
 advects
@@ -5778,7 +5778,7 @@ apluda
 aleurodidae 1
 acephalia 3
 acculturative 1
-agaroid 5
+agaroid 6
 alloeosis 1
 agaroses 1
 agarwal
@@ -6796,7 +6796,7 @@ aggrandizer 2
 aortae
 agrimonia
 airdate 2
-avowing 1
+avowing 2
 animally 2
 afterband 1
 affable
@@ -15829,7 +15829,7 @@ alloisomeric 5
 antiphrases 2
 antiphthisic 1
 amberiferous
-antiepileptic 3
+antiepileptic 4
 amphisbaenian 1
 afloat
 authorization 2

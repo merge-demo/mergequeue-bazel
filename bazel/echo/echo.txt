@@ -366,7 +366,7 @@ endevil 3
 embouchement 2
 excentral 6
 eyestone 4
-erethistic 1
+erethistic 2
 eeler 1
 enthroned 1
 eavesdropping 3
@@ -6500,7 +6500,7 @@ embrocated 1
 electrolyzing 1
 epizoisms 2
 ensurance 4
-ensuring 3
+ensuring 4
 equators 1
 enswathement 2
 elementariness 3
@@ -8765,7 +8765,7 @@ enfume
 elementarist 3
 equoidean 2
 embrue 2
-erade 1
+erade 2
 exhedra 3
 enfeebler 1
 euphyllite 3
@@ -9655,7 +9655,7 @@ electrocoagulation 5
 escrows 1
 espinal
 electrogalvanic 1
-expressmen 2
+expressmen 3
 enters
 epilogize 2
 excitable 2
@@ -10143,7 +10143,7 @@ earstone
 epithalami 1
 errs 1
 expositress
-enumerators 3
+enumerators 4
 eurhodine 4
 effluent 3
 expressionful 1
@@ -13845,7 +13845,7 @@ eelpot 5
 equivocation 1
 evaporize 1
 ethionic 1
-ellasar 1
+ellasar 2
 extractability
 eluated 3
 enmities 3
@@ -14111,7 +14111,7 @@ extrinsicalness 3
 extrinsication 1
 enthralls 1
 exhortatively 1
-emplastrum 1
+emplastrum 2
 exposers 2
 extroitive
 extremist 4
