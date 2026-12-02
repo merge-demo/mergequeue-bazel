@@ -2127,7 +2127,7 @@ fulsome 3
 favours 2
 foddered 2
 fellatrice 2
-fluoresage 2
+fluoresage 3
 floruit 3
 frigate 2
 fletch 1
@@ -5670,7 +5670,7 @@ freckles 3
 funeration 2
 forbearant 2
 finite 3
-flancards 1
+flancards 2
 friended 4
 fuzz 2
 firking 5
@@ -6042,7 +6042,7 @@ frontooccipital 3
 flanker 2
 fictionise 5
 fluoresce 3
-fleam 2
+fleam 3
 finking 5
 fractal 1
 fluviology 4
