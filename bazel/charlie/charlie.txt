@@ -28301,7 +28301,7 @@ craterlet 1
 craterlike 1
 covariance 2
 cheepily
-copywise
+copywise 1
 craticular
 cratinean 1
 crating
