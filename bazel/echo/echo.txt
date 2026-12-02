@@ -7010,7 +7010,7 @@ exiting
 effecting 4
 excisor 2
 encauma 1
-entrelac 1
+entrelac 2
 emetically 1
 epilogued 3
 escalops 2
