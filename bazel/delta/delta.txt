@@ -43,7 +43,7 @@ dackered 2
 daduchus 1
 demount
 duettino 2
-dacoity 3
+dacoity 4
 deorusumduction 3
 dacryagogue 2
 discursiveness 1
@@ -6927,7 +6927,7 @@ diplegia 1
 diarthroses 1
 dunamis
 dehydrogenating 1
-despairfully 1
+despairfully 2
 delphinid 1
 deaconize 1
 despairing 1
@@ -7198,7 +7198,7 @@ disguised
 deveined 3
 detaching 1
 denarcotization 3
-diaphorase 1
+diaphorase 2
 diemaking 3
 dotting 1
 detaches
@@ -8268,7 +8268,7 @@ dispopularize
 dizzy 2
 draped 3
 disputableness 1
-diagonal
+diagonal 1
 diagonalizable 2
 diagonalization 1
 diagnosing 1
@@ -8551,7 +8551,7 @@ dampishness 2
 debateful 3
 daimonion 1
 dewfall 3
-diaphanously
+diaphanously 1
 douglas 1
 diaphyseal 2
 discommodious
