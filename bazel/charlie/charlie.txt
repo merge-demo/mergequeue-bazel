@@ -9861,7 +9861,7 @@ curiological 1
 chemokinetic 1
 chemolysis 1
 cicero 1
-chemolyze 1
+chemolyze 2
 correspondentially
 clamp
 chemophysiology 2
@@ -28081,7 +28081,7 @@ compotator 1
 cranberries 1
 cranch
 chondrigen 3
-crandall 1
+crandall 2
 curded 2
 cynicism
 crandallite 1
