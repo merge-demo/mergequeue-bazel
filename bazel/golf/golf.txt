@@ -537,7 +537,7 @@ getters 6
 gnetaceous 6
 gamodemes 4
 galler 2
-grandmammy 4
+grandmammy 5
 grandsirs 1
 germanium
 gastraea 1
@@ -1227,7 +1227,7 @@ grocerymen 3
 gleetier 7
 gripiest 2
 gatewards 3
-grannybush 2
+grannybush 3
 goodeniaceae 1
 galavants
 gramy 5
@@ -4453,7 +4453,7 @@ glucuronide 5
 gobby 2
 giobertite 4
 grazierdom 3
-grainsickness 3
+grainsickness 4
 gosplan 2
 gammelost 4
 graminology
@@ -10233,7 +10233,7 @@ gweduck 3
 gobbet 2
 gunless 1
 guillotinist 2
-glutaraldehyde 4
+glutaraldehyde 5
 ginzo 2
 gonophorous 5
 gastroptosis 2
