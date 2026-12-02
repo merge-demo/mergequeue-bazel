@@ -5492,7 +5492,7 @@ declamation 2
 deoxidisation 1
 dissolubility 1
 deadest 5
-devoiced 1
+devoiced 2
 dorsiventrality 2
 deoxidize
 doryphoros 1
@@ -18007,7 +18007,7 @@ dehydrogenizer 1
 dulciloquent 2
 delouses 4
 dungon 1
-diplex
+diplex 1
 denitrated 1
 disgallant 4
 doroscentral 1
