@@ -13000,7 +13000,7 @@ clough
 curpel 2
 cyanochroia 1
 cyanocobalamin 1
-cyanocobalamine 1
+cyanocobalamine 2
 cyanoderma 1
 catchland 1
 cantrap 1
@@ -13107,7 +13107,7 @@ canopied
 crimpiest
 convulsional 1
 cicadas 3
-cliffiest 2
+cliffiest 3
 cycadeoid 1
 cycadeoidea
 cycadite 2
