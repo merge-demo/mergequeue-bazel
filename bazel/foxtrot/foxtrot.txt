@@ -5044,7 +5044,7 @@ faconne 1
 fulmarus 5
 flapdock 2
 fluvialist 4
-familiarized 4
+familiarized 5
 flowered 2
 fissures 1
 forecourse 3
@@ -9933,7 +9933,7 @@ freckled 3
 fa 2
 frigage 2
 frigates 5
-flocculated 1
+flocculated 2
 flavin 3
 frightens 1
 fontes 1
