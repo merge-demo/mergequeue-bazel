@@ -18507,7 +18507,7 @@ diacritic 1
 duration
 durations 2
 durbachite 3
-dissimulating
+dissimulating 1
 dustwoman 1
 diocesans 1
 decolonisation 4
