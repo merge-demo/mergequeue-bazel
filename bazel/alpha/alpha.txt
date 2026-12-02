@@ -8125,7 +8125,7 @@ arrowheads 2
 algerian 2
 algerienne
 alizarins
-algerines
+algerines 1
 algerite 1
 aciduric 2
 algernon
