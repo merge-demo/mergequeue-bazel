@@ -1011,7 +1011,7 @@ gangamopteris 1
 givers 2
 gangava 3
 groundward 4
-gynobase 4
+gynobase 5
 ghassanid 2
 gilse 3
 gurnetty 1
@@ -1059,7 +1059,7 @@ gymnoconia 6
 glyceridic 3
 gift 1
 gymnospermism 2
-gruffish 2
+gruffish 3
 glaceing 4
 guck 4
 grandfatherly 8
@@ -2977,7 +2977,7 @@ gastrotheca 1
 glitterance 2
 geogeny 2
 gerara 2
-gullability 3
+gullability 4
 grogger 5
 gardenias 2
 geognosy 2
@@ -3732,7 +3732,7 @@ gasterosteus 5
 groundedness 3
 garnierite 3
 ghoulishly 3
-gastrocystis 2
+gastrocystis 3
 gyse 2
 galvanoplastics 2
 granaries 2
@@ -8425,7 +8425,7 @@ gauntree 1
 gratifiable 5
 guaco 1
 gelsemium 2
-gilten
+gilten 1
 ghetchoo 4
 girondism 2
 ganderteeth 4
