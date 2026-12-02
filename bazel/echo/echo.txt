@@ -9346,7 +9346,7 @@ echinuliform 1
 effierce 5
 esbatement 3
 exercite 1
-enlock 1
+enlock 2
 ectomorphic 2
 exolution 4
 emotionally 3
@@ -9380,7 +9380,7 @@ erlking 3
 enchiladas 1
 engraced 4
 expatriates 3
-embryogenic
+embryogenic 1
 epoptic 2
 euspongia 2
 erythrolitmin 6
