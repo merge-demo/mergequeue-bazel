@@ -1100,7 +1100,7 @@ calcifugous 1
 chamaesiphonaceous 3
 calcimined 1
 calciminer
-calcimines 1
+calcimines 2
 crudeness 1
 calcimining
 choppin 1
@@ -6693,7 +6693,7 @@ ceiling 1
 ceilings 3
 ceilingwards 1
 copiability
-celtophobia
+celtophobia 1
 ceilometer 1
 couac
 ceylonite 1
