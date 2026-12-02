@@ -9457,7 +9457,7 @@ cheatery 2
 campulitropous
 copyrights 2
 cussword 1
-cheatry
+cheatry 1
 collumelliaceous
 chirayta 1
 cheats 1
@@ -28301,7 +28301,7 @@ craterlet 1
 craterlike 1
 covariance 2
 cheepily
-copywise
+copywise 1
 craticular
 cratinean 1
 crating
