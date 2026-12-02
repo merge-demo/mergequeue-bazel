@@ -15097,7 +15097,7 @@ conducta 1
 chlorophyceous
 conidia
 clade 1
-cornucopia 1
+cornucopia 2
 casabas 1
 cladocarpous
 cladocera 1
@@ -16751,7 +16751,7 @@ cloudship
 cursedest
 chalcophile 1
 cloudward
-cloudwards
+cloudwards 1
 calamiferous 1
 coactivity
 clouee
@@ -30972,7 +30972,7 @@ comoedia 1
 cheimatophobia
 cleidotomy 1
 cumar
-cumara
+cumara 1
 cumarins 1
 cuvage
 collocal
