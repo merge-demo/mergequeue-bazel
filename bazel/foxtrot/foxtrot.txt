@@ -4689,7 +4689,7 @@ fibroreticulate 1
 fortitudes
 fixer 3
 fluey 1
-forefeeling
+forefeeling 1
 fixidity 7
 fixing 1
 flannelleaf 2
