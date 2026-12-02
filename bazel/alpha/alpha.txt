@@ -1224,7 +1224,7 @@ acanthuridae 2
 acanthuthi 1
 ascetical
 adenocarcinomata
-articulator 1
+articulator 2
 adelite 1
 antiproductiveness
 acarapis
@@ -18771,7 +18771,7 @@ adamas
 archegony 2
 albania 3
 archegonial
-amative
+amative 1
 archelenis
 alisier 1
 archelogy

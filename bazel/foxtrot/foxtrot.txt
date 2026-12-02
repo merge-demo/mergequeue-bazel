@@ -418,7 +418,7 @@ frows 3
 foredesk 2
 fusetron 2
 festive 3
-familiariser
+familiariser 1
 flints 3
 fibrotic
 festae 1
@@ -10618,7 +10618,7 @@ forwaste 3
 fleeting 2
 flatnesses 2
 frugalities 2
-farrandly 3
+farrandly 4
 frugalness 3
 freck 1
 fetiches 1
