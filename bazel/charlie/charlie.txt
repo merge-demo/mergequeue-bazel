@@ -8044,7 +8044,7 @@ carromata 1
 chanidae
 clanks
 chaetifera
-chaetiferous 1
+chaetiferous 2
 cocytean 2
 chaetochloa
 chaetodon 2
@@ -11303,7 +11303,7 @@ coincider
 chlorococcus 1
 chlorocresol
 chlorodyne 1
-condyloid 1
+condyloid 2
 chlorodize 1
 consderations 2
 clairvoyantly 2
@@ -18931,7 +18931,7 @@ conceding
 collaret
 counterbracing
 collarette
-carnifices 1
+carnifices 2
 clypeaster 3
 carpuspi
 coupelet
@@ -26040,7 +26040,7 @@ cosh 1
 coshed
 cosher
 countermanded 1
-chestiness 2
+chestiness 3
 cupreine
 coshery 3
 coshers 1
@@ -30527,7 +30527,7 @@ correctives 2
 cubelium
 carsten 2
 cubera 1
-cardioptosis
+cardioptosis 1
 cure
 cubers 2
 cubes 3
@@ -30940,7 +30940,7 @@ culturize
 cleanliness 1
 culturological 1
 culturologically 1
-cavaliero
+cavaliero 1
 cardinalitial
 caroid
 costate

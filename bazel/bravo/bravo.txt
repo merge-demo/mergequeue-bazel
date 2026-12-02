@@ -7373,7 +7373,7 @@ blindfolds 3
 betime 2
 bastionet 1
 blotching 1
-bridgeward 1
+bridgeward 2
 betinge 1
 bailed 2
 betire
@@ -10441,7 +10441,7 @@ blaring 4
 bookwise
 brimborium 1
 bedeafens 1
-boatlike
+boatlike 1
 blarneys 1
 bridgetree 2
 blarny 1
@@ -14904,7 +14904,7 @@ bugologist
 bayoneted 3
 breakthroughs
 breakweather 3
-brain 1
+brain 2
 bankings
 brachets 3
 blastemal 2
@@ -15782,7 +15782,7 @@ begowned 1
 bimester 2
 broigne 1
 blueprinting
-bunds 5
+bunds 6
 broiled 1
 bastide 1
 bullaria 1
@@ -16005,7 +16005,7 @@ braced 2
 bronchoplasty 2
 backstitching 2
 bronchorrhaphy 1
-bronchorrhea
+bronchorrhea 1
 bronchos 2
 bronchoscopic 3
 benempted 2
