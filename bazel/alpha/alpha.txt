@@ -1535,7 +1535,7 @@ arthrodesis 1
 aegithalos
 archetto
 accomplishes 1
-accomplishments 2
+accomplishments 3
 alloerotic
 adenoncus 1
 alkoranic
@@ -2595,7 +2595,7 @@ adjacent 1
 acquest 1
 armenite 1
 actutate 3
-applies 1
+applies 2
 arriswise
 acquiesce
 addiction
@@ -4116,7 +4116,7 @@ admonitrix 1
 alkalinize 1
 admrx 3
 archetypist 3
-appendectomies 3
+appendectomies 4
 adnascent 1
 adnate 2
 absolvent 1
@@ -9586,7 +9586,7 @@ autoharp
 accountableness 1
 alture
 altus 2
-algivorous
+algivorous 1
 alpaca 1
 amazia 1
 antirennet 5
@@ -22357,7 +22357,7 @@ achromatolysis 2
 africanist
 anthropolitic 5
 abigeus 1
-animableness 2
+animableness 3
 antilia 2
 autoscopy
 accreting
