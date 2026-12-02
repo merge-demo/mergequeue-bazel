@@ -6402,7 +6402,7 @@ cauterise 1
 collision
 cauterising
 cloudland 1
-cauterism
+cauterism 1
 carafe 1
 correcter
 conchfish
