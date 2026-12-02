@@ -10441,7 +10441,7 @@ blaring 4
 bookwise
 brimborium 1
 bedeafens 1
-boatlike
+boatlike 1
 blarneys 1
 bridgetree 2
 blarny 1
@@ -16005,7 +16005,7 @@ braced 2
 bronchoplasty 2
 backstitching 2
 bronchorrhaphy 1
-bronchorrhea
+bronchorrhea 1
 bronchos 2
 bronchoscopic 3
 benempted 2
