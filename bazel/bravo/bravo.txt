@@ -984,7 +984,7 @@ boat 5
 bayamos 1
 brownier 3
 brigand
-bayano 4
+bayano 5
 birlie
 bewitch 2
 bourdon 1
@@ -1101,7 +1101,7 @@ bloodnoun
 buxine 3
 bladish
 bordermark
-bioscience 5
+bioscience 6
 brownback 2
 bairnish
 bairnly 1
