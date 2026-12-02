@@ -24,7 +24,7 @@ flawy 5
 fashional 6
 fanciest 3
 furiouser 4
-febricula 2
+febricula 3
 freeman 2
 fasciculately 1
 floodlet 5
@@ -3909,7 +3909,7 @@ fortuitously 1
 fecundating 2
 fluidness 4
 ferocactus 4
-financer 2
+financer 3
 fripperies 5
 followers 2
 fevertrap 3
@@ -4853,7 +4853,7 @@ fickleness 5
 fooless 4
 flagstick 2
 flagworm 4
-fandangle 2
+fandangle 3
 feramorz 3
 fittedness 3
 florida 3
@@ -8239,7 +8239,7 @@ finestra 1
 faltering 1
 forgat 2
 flavines 4
-footwork 4
+footwork 5
 forgather 4
 fossulet 2
 falsifications 2
@@ -9976,7 +9976,7 @@ firelike 1
 frigotherapy 4
 facial 4
 fibrosities 4
-fencings 2
+fencings 3
 fliest 2
 fairness 2
 fossilising 2

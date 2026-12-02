@@ -3644,7 +3644,7 @@ billheads 2
 bioplasm 1
 batoon 2
 biconjugate 2
-backsettler 1
+backsettler 2
 batophobia 1
 benzdioxazine 2
 balloonery 1
@@ -6788,7 +6788,7 @@ balize 1
 berhyme 4
 banjore 2
 bert 2
-blowhole 4
+blowhole 5
 berteroa
 berthas 2
 bulkages 4
@@ -14575,7 +14575,7 @@ billhooks 1
 blume
 buri 2
 buggyman 2
-brandisite 5
+brandisite 6
 boyar 2
 brandling 4
 bayardly
@@ -16865,7 +16865,7 @@ breards
 bufflehead
 breekums
 bounders 1
-buffont
+buffont 1
 bactericidally 3
 buffooneries 3
 benzoxycamphor 2
