@@ -7128,7 +7128,7 @@ enlaced 2
 ectosphenotic 4
 edicts 1
 engaud
-enemy
+enemy 1
 exported 4
 entices
 epiplexis
