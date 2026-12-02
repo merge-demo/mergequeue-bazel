@@ -4924,7 +4924,7 @@ aerograph 2
 americium 4
 amphidetic
 aristogenic 1
-alluvia 1
+alluvia 2
 acculturized 1
 aerographical 2
 aerohydrodynamic
@@ -12631,7 +12631,7 @@ arrayan 1
 aesopic 1
 advene 3
 allochroite 1
-algosis
+algosis 1
 aneurisms 1
 arithmetician
 anfract 1
