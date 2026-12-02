@@ -6693,7 +6693,7 @@ ceiling 1
 ceilings 3
 ceilingwards 1
 copiability
-celtophobia
+celtophobia 1
 ceilometer 1
 couac
 ceylonite 1
