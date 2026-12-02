@@ -1579,7 +1579,7 @@ gout 3
 gassing 5
 gismos 5
 gondoliere 3
-globicephala 4
+globicephala 5
 gymnura 4
 gauntlet 2
 gutteral 3
@@ -9488,7 +9488,7 @@ gonyaulax 5
 gernative 1
 graceful 2
 ghylls 2
-guelphish 3
+guelphish 4
 grundlov 5
 group 2
 gland 2
