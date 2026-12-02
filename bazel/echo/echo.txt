@@ -2051,7 +2051,7 @@ entamebic 1
 eligibleness 2
 earthstar 1
 encephalometric 3
-electrograph 3
+electrograph 4
 embroilments 2
 eldin 2
 electrolyzation 1
@@ -4560,7 +4560,7 @@ emplaned 3
 embarkation 1
 encephalotome 3
 edomite 5
-ethics
+ethics 1
 epionynychia 1
 euphony 5
 epagoge 3

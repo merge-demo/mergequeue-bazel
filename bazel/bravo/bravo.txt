@@ -797,7 +797,7 @@ blake
 baffies 1
 benting 4
 bibliotist
-bangalow
+bangalow 1
 bafflement 4
 baklawa 3
 bonnetmen 2
@@ -8821,7 +8821,7 @@ benzol
 balsamiferous 3
 braeface 4
 bristle 1
-binomenclature 1
+binomenclature 2
 binomially 2
 blondness 1
 binomials 3
