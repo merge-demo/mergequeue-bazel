@@ -9080,7 +9080,7 @@ alloxuraemia
 alloxuremia 2
 apnoeas 2
 anadicrotic
-alphyl 1
+alphyl 2
 amidoacetal
 anaeroplastic 1
 allround
@@ -20277,7 +20277,7 @@ arrogates
 amphiboly 2
 attitudinizing
 acutangular 3
-adpromission
+adpromission 1
 aribin 1
 arrogation 2
 adenyls 2
@@ -22737,7 +22737,7 @@ abridgers 2
 atonia
 athort 1
 athrive 2
-athrogenic
+athrogenic 1
 algebraizing
 anaplerotic 1
 archplunderer 2
