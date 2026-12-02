@@ -924,7 +924,7 @@ electrotonic 1
 emplaces 2
 exculpatory 3
 extravagated 3
-exarillate 5
+exarillate 6
 eyelashes 1
 ectromelus 3
 efreet 2
@@ -2003,7 +2003,7 @@ exophoric 2
 ekphorias
 empetrum 1
 experienceless 2
-eryngo 5
+eryngo 6
 ekron 1
 encephalocele 4
 educement
@@ -3924,7 +3924,7 @@ emissory 3
 emitting 2
 entamebas 5
 electropathic 3
-endocrinologies 3
+endocrinologies 4
 echocardiogram 2
 engreen 3
 exogamic
@@ -8508,7 +8508,7 @@ englisher
 enwombs 2
 equableness 5
 eugeosyncline 2
-etherialized 2
+etherialized 3
 ethnologer 2
 erectility
 equal 2
