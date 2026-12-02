@@ -27187,7 +27187,7 @@ calcines
 countertype
 cooter 2
 classisms 1
-countertouch
+countertouch 1
 chait 2
 cacotrophic
 circumgyration
