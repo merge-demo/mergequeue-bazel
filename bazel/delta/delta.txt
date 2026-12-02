@@ -4344,7 +4344,7 @@ descrier
 disburden
 defatigable 1
 demandingly
-demands 3
+demands 4
 denay 2
 desyl
 dendrodic 3
@@ -4390,7 +4390,7 @@ disproportionation
 dioeciousness 1
 disclaimed 1
 dematerialized
-dematerializing
+dematerializing 1
 dematiaceae
 dimuence
 dissepiment
