@@ -4773,7 +4773,7 @@ bedread 1
 bedrench 2
 baldling
 blast 1
-bed 3
+bed 4
 bedribble 4
 bhalu 1
 burglarizes
@@ -7373,7 +7373,7 @@ blindfolds 3
 betime 2
 bastionet 1
 blotching 1
-bridgeward 1
+bridgeward 2
 betinge 1
 bailed 2
 betire
@@ -7655,7 +7655,7 @@ bezanty 1
 brassiness
 bargain 1
 bezants
-bezazzes 4
+bezazzes 5
 bilk 2
 becloaking 1
 brahmany 1
@@ -14904,7 +14904,7 @@ bugologist
 bayoneted 3
 breakthroughs
 breakweather 3
-brain 1
+brain 2
 bankings
 brachets 3
 blastemal 2
@@ -15782,7 +15782,7 @@ begowned 1
 bimester 2
 broigne 1
 blueprinting
-bunds 5
+bunds 6
 broiled 1
 bastide 1
 bullaria 1
@@ -16391,7 +16391,7 @@ baculitic 1
 brummy 1
 byth
 brumous 1
-brumstane
+brumstane 1
 brunch 1
 brunched 2
 brunching 1
