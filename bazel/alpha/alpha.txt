@@ -4116,7 +4116,7 @@ admonitrix 1
 alkalinize 1
 admrx 3
 archetypist 3
-appendectomies 3
+appendectomies 4
 adnascent 1
 adnate 2
 absolvent 1
@@ -9586,7 +9586,7 @@ autoharp
 accountableness 1
 alture
 altus 2
-algivorous
+algivorous 1
 alpaca 1
 amazia 1
 antirennet 5
@@ -17172,7 +17172,7 @@ apologues 1
 apolousis 1
 astacidae
 apolune 3
-aralie
+aralie 1
 anthracoxen 2
 ajog
 anaerobian 2
@@ -22357,7 +22357,7 @@ achromatolysis 2
 africanist
 anthropolitic 5
 abigeus 1
-animableness 2
+animableness 3
 antilia 2
 autoscopy
 accreting
