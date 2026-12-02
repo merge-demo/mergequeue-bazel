@@ -5335,7 +5335,7 @@ acceder 1
 applanate
 attaining
 adenophthalmia 2
-aluminosity 2
+aluminosity 3
 authorizations 2
 allmouth
 aspheterism 3
@@ -7300,7 +7300,7 @@ alated 1
 alatern
 annoyers 2
 aeolharmonica
-alauda 1
+alauda 2
 aphakic 2
 antihidrotic 1
 adai 4
@@ -11595,7 +11595,7 @@ acicularly 2
 algebras 1
 alleged 3
 antemingent 4
-andreaeaceae 1
+andreaeaceae 2
 advertise 1
 aubin 1
 anachronismatical 1
@@ -13816,7 +13816,7 @@ adonidin 1
 anorganology
 appartement 2
 acetylate 1
-anorn
+anorn 1
 anorogenic
 anthropologies 2
 airthing 2
@@ -15542,7 +15542,7 @@ almondlike 1
 ancoral
 angiocarp 1
 alcotate 2
-anoxemic 2
+anoxemic 3
 annulli 2
 alectoromorphae 1
 antimony 1
