@@ -3150,7 +3150,7 @@ decked
 defaulture
 dayworker 3
 dialings 3
-doat 4
+doat 5
 defeasibility 1
 dacryohelcosis 1
 dingey 1
@@ -4252,7 +4252,7 @@ dopaminergic
 disputatious 2
 deuteragonist
 delthyrial 5
-duncan
+duncan 1
 destructible
 dineros 2
 danseuses
@@ -14058,7 +14058,7 @@ doocot
 dolichocephalic
 doggrel 1
 distributer 1
-distributing 2
+distributing 3
 disacknowledgements
 dispace 1
 dialist 1
@@ -14515,7 +14515,7 @@ dyeing
 detruncated 2
 disintegratory 1
 divinability 2
-defiles 1
+defiles 2
 diviner 2
 divinesse 5
 decarburised 2
@@ -17235,7 +17235,7 @@ drizzles 1
 drunkeries 2
 demulsifier 3
 digynian 2
-dacryolith 3
+dacryolith 4
 dressmake 1
 dureresque 1
 drizzly 1
