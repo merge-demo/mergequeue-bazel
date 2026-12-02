@@ -15310,7 +15310,7 @@ diffuse 1
 diasporas
 dolphin 1
 dirling 1
-diospyros 2
+diospyros 3
 dolphinfish 2
 dolphinlike 1
 decadescent
@@ -15423,7 +15423,7 @@ disinherited 1
 doming
 domini 2
 decalomania 1
-demurer 5
+demurer 6
 denis 2
 downtowns 4
 dishwares 2
