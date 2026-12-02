@@ -9068,7 +9068,7 @@ ceratostomella
 compartmentalized
 culturalist
 charontas
-cardplayer 1
+cardplayer 2
 coleophora 2
 charophyta
 courantes
@@ -12131,7 +12131,7 @@ conjecturalist 2
 copeognatha
 chresmology
 chrestomathics
-chrestomathies 1
+chrestomathies 2
 celluliferous 1
 chimere
 chria
@@ -16729,7 +16729,7 @@ cloudberry 1
 cloudcap 3
 cloudful
 cacolike 1
-colouristic
+colouristic 1
 couthy
 cloudy
 cloudiest
