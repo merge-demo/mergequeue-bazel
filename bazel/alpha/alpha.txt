@@ -4491,7 +4491,7 @@ acrography 2
 adventual
 agromyzidae
 arundo 2
-adventured 1
+adventured 2
 adventuresome 2
 agyrate
 aprocta 2
@@ -6115,7 +6115,7 @@ agouty 2
 avianized 3
 aglycon
 altair 5
-aeonian 2
+aeonian 3
 asphodels
 aufklarung 1
 acrindolin 1
@@ -11084,7 +11084,7 @@ accessor 4
 alliances
 ampasimenite 1
 ampelidaceous
-acher 2
+acher 3
 ampelidae 1
 archespore 1
 anoxia 2
@@ -15160,7 +15160,7 @@ aggregating 1
 antievolution 2
 autocatalysis 2
 anteconsonantal 1
-antievolutionist 1
+antievolutionist 2
 antiexpansion 1
 antiexpansionism 1
 austrine
@@ -25143,7 +25143,7 @@ antiduke 1
 antritis 3
 anathemas 1
 apertum 1
-axiomatizes 1
+axiomatizes 2
 alums
 advocatrice 1
 alcoholuria 1
