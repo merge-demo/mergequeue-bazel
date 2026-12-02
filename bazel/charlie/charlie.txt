@@ -5578,7 +5578,7 @@ censused 2
 cofactor 1
 catalyses 4
 catalyte 1
-cyclopean
+cyclopean 1
 cabalassou
 cyniatria
 consigne 1
