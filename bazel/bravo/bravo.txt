@@ -1855,7 +1855,7 @@ bushie 3
 bandie 1
 bandied 1
 bilinear 2
-bandikai 2
+bandikai 3
 batrachoplasty 4
 biparty 5
 bimetalism 2
@@ -4599,7 +4599,7 @@ bedazzlingly 2
 bibliopolery 1
 beckon 1
 baptise 1
-bedbugs 1
+bedbugs 2
 boden 1
 bedtick 1
 bedchair 6
