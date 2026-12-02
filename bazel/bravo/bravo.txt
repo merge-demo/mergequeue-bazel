@@ -2489,7 +2489,7 @@ bhut
 bedark 3
 barocco 2
 brachyoura 2
-barge 3
+barge 4
 bergere
 bult 1
 bargelike 2
@@ -11405,7 +11405,7 @@ bluefin
 blaseness 2
 belonosphaerite
 barmkin 2
-bluegrass
+bluegrass 1
 bluffy
 brownian 2
 bekko 4
@@ -14428,7 +14428,7 @@ brainstorms 1
 balkanic 1
 brainteaser
 brainward 2
-ballistae 1
+ballistae 2
 biontic 1
 brow
 brachygraphy
