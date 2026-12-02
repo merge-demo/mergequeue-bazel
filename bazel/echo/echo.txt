@@ -5644,7 +5644,7 @@ encitadel 2
 enlisters 1
 egalitarianism 4
 ensconcing 3
-extispicy 2
+extispicy 3
 elevational 3
 excesses 2
 egling 2
@@ -6828,7 +6828,7 @@ extender 1
 episternalia 5
 evocativeness 5
 eumenes 1
-ectosarcs 1
+ectosarcs 2
 elix 1
 enl 1
 equestriennes 2
@@ -9435,7 +9435,7 @@ eggshell 1
 escheats
 exiture 2
 enamber 1
-eschel 2
+eschel 3
 eschele
 embroaden 4
 effulging 3
