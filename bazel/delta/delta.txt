@@ -1243,7 +1243,7 @@ disemplane
 disobligation
 dateless 1
 datelessness 3
-denizate
+denizate 1
 disserve 3
 datelining
 datemark
