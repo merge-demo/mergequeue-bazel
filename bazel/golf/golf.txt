@@ -909,7 +909,7 @@ genteeler 2
 gaverick 4
 geld 2
 guna 5
-gelatinate 3
+gelatinate 4
 gambia
 garnishable 3
 grittiness 2
@@ -4670,7 +4670,7 @@ geobiology 3
 gematrical 5
 galli 4
 gastroplenic 2
-gestes 4
+gestes 5
 guttery 1
 gyrovagues 5
 gloy 4
