@@ -3671,7 +3671,7 @@ degold 3
 decathlon
 disinhibition
 decomposite 1
-dysteleological 1
+dysteleological 2
 degorge 3
 degradative 2
 degraded 2
@@ -15756,7 +15756,7 @@ dormette 1
 desolator 2
 dormeuse 1
 dormice
-dormilona 4
+dormilona 5
 dormitive
 dormitories 1
 dissenting 2
@@ -16478,7 +16478,7 @@ douzieme 1
 drumread 4
 draconites 2
 deliveryman
-deepwater 3
+deepwater 4
 dandies
 disnumber
 depside 1
