@@ -313,7 +313,7 @@ fraternation 6
 feints 4
 fag 4
 feint
-fostell 3
+fostell 4
 finagles 4
 fibrillated 2
 finochio 4
@@ -6800,7 +6800,7 @@ foredoomed 2
 fleshhook 4
 farinulent 5
 fervescent 6
-flyers 3
+flyers 4
 forseeable 2
 fluidics 3
 foreshadowing 1
