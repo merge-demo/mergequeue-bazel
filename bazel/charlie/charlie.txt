@@ -7234,7 +7234,7 @@ centro
 centroacinar
 crawful 3
 centrobarical 1
-catechist 2
+catechist 3
 centrodesmus 1
 centrodorsal 1
 centroids
@@ -27509,7 +27509,7 @@ covariates
 covassal 2
 cove 3
 coadunate 1
-courtzilite 1
+courtzilite 2
 coved
 clavately 2
 covey
