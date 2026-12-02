@@ -83,7 +83,7 @@ flunkeyhood 1
 flocklike 2
 forme 8
 filching 2
-faces 2
+faces 3
 folkright 1
 flattening 2
 flowerfence
