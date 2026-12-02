@@ -8268,7 +8268,7 @@ dispopularize
 dizzy 2
 draped 3
 disputableness 1
-diagonal
+diagonal 1
 diagonalizable 2
 diagonalization 1
 diagnosing 1
