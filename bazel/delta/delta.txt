@@ -1542,7 +1542,7 @@ diphygenic
 deactivate 6
 discoglossid 4
 distractedly
-dallies 2
+dallies 3
 dicacodyl 1
 dartman 1
 deactivates 6
@@ -10960,7 +10960,7 @@ dropvie 3
 dendrogaean 4
 downgrade 1
 duettist
-dryopithecine 2
+dryopithecine 3
 deconventionalize 1
 disaffectation
 disaffecting 2
@@ -17071,7 +17071,7 @@ datacell 1
 dimensional
 disaffected 1
 driddle 5
-dysplastic 2
+dysplastic 3
 divi 2
 didle 1
 draughtmanship 1
@@ -17546,7 +17546,7 @@ dynamiter
 drumliest 2
 desisting 2
 drumline
-depolarised 1
+depolarised 2
 disappeared
 drumlinoid 1
 decelerated 4
