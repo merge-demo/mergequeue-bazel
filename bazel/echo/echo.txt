@@ -7106,7 +7106,7 @@ edicule 2
 equiprobability
 electrophoric 2
 enchainments 3
-epiplankton 3
+epiplankton 4
 evadible 3
 extemporizing 2
 envaye 1
