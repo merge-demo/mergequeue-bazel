@@ -835,7 +835,7 @@ baga 2
 benzenoid 1
 biniodide 1
 biochron 2
-bromodeoxyuridine 1
+bromodeoxyuridine 2
 burnishers 3
 billikin 2
 bet 2
@@ -11610,7 +11610,7 @@ barche 3
 boarspear 5
 balloter 2
 burns 2
-bevels 2
+bevels 3
 bacauan 1
 blacks
 bizant
