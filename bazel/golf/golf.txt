@@ -9031,7 +9031,7 @@ guiles 1
 geohydrologic 1
 groomer 5
 grillee 2
-gatehouse 2
+gatehouse 3
 golem 6
 gramashes 5
 granatum 2
