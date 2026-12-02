@@ -1297,7 +1297,7 @@ epyllia 1
 epicranius 3
 earthless 3
 effectiveness 3
-eesome 1
+eesome 2
 escuages 1
 explicatively 3
 ericophyte 1
@@ -4591,7 +4591,7 @@ esoterism 2
 executionist 1
 enlightened 3
 exploited 3
-enchanting
+enchanting 1
 englante
 expel 2
 expatiations 2
@@ -10676,7 +10676,7 @@ endocytosis 4
 estragon 1
 easternism 2
 eugenically 1
-eugenie 1
+eugenie 2
 eugenism 1
 epikouros 1
 elatedness 2
@@ -12594,7 +12594,7 @@ embrawn 4
 epsomite
 etymologist 4
 euphon 3
-ethion 2
+ethion 3
 eunuchry 1
 exocoelar 2
 exocoele 2

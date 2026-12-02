@@ -5282,7 +5282,7 @@ batrachoididae 4
 botulinal
 bontebuck 2
 brawn 3
-beady 1
+beady 2
 betsy 1
 beggiatoaceae 3
 bemoil 2
@@ -5428,7 +5428,7 @@ behavioural 3
 brachioradial 1
 biweeklies 1
 brisling
-brooklynite 1
+brooklynite 2
 bilch 1
 baviere
 balai 1
@@ -6099,7 +6099,7 @@ buyout 2
 biobibliographies 2
 behusband
 bendies
-bends 3
+bends 4
 bendwise 1
 begay
 balaneutics
@@ -8218,7 +8218,7 @@ bulgaric
 biforate
 biforking
 brombenzyl 1
-browache
+browache 1
 boldin
 biformed 1
 berthage 2
