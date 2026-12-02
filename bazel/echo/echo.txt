@@ -885,7 +885,7 @@ endship 1
 euphonies 2
 elle 3
 enterprised 2
-ectoplastic 3
+ectoplastic 4
 elusiveness 5
 enucleation 2
 endore 1
@@ -13725,7 +13725,7 @@ educating 2
 elfhood
 euphemised 1
 emblazoning 4
-extersive 2
+extersive 3
 exerting
 epitrochoidal 1
 ectosphere 2
