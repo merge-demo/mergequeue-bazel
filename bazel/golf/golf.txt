@@ -10838,7 +10838,7 @@ grayhead 3
 generality 2
 gyrofrequency 3
 genethlialogical 5
-gyrograph 2
+gyrograph 3
 guttar 1
 guaiacum 3
 guzul 3
