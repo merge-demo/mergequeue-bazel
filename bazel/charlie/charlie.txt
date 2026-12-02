@@ -6926,7 +6926,7 @@ cementer 1
 cementification
 cyborgs 1
 cementin
-catapuce 1
+catapuce 2
 carane 2
 cementite 1
 cannery 1
@@ -12047,7 +12047,7 @@ crisp 1
 countermachination 1
 crusca 2
 caruage 1
-chockler 1
+chockler 2
 casal
 chorusmaster 2
 chorussed 1

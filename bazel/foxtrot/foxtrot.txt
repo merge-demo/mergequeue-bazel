@@ -4284,7 +4284,7 @@ freudism 4
 fatiguability 1
 fulsomely 2
 ferdwit 2
-foreshortens
+foreshortens 1
 foiblesse 4
 foreordains 3
 fendable 2
@@ -5062,7 +5062,7 @@ foveated 1
 fezes 6
 freir 2
 foreseers 2
-fullmouth 1
+fullmouth 2
 frsiket 1
 fowler 2
 fitches 3
@@ -11648,7 +11648,7 @@ federational
 furbishing 4
 filamented 2
 funerealness 1
-forded
+forded 1
 foreknowing 1
 fusus 1
 feedlot 4
