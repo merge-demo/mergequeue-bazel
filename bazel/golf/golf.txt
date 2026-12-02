@@ -1028,7 +1028,7 @@ ganger 2
 guesten 3
 genthite 2
 gentlewomanliness 1
-germination 3
+germination 4
 geologer 3
 gloriette 3
 galvanoscopy 1
@@ -7841,7 +7841,7 @@ goosander 2
 grumble 7
 gimirrai 4
 gurlet 4
-gasometric 3
+gasometric 4
 guttide 1
 grisoutine 2
 grovelled 2

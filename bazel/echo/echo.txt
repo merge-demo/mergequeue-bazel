@@ -686,7 +686,7 @@ eclosions
 ethel 1
 engaging 2
 excursionism
-enumerative 1
+enumerative 2
 ebriated 2
 esteros 1
 epithelial 1
@@ -3100,7 +3100,7 @@ expropriates
 ellipsograph 2
 executiveness 2
 esemplastic
-ellipticity
+ellipticity 1
 extemporize 3
 elliptograph 2
 elliptoid 1
