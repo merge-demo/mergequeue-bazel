@@ -1217,7 +1217,7 @@ bruchus 2
 backslid 1
 beds 2
 bittersweetness 1
-buxbaumia
+buxbaumia 1
 becreep 3
 baldachined
 beeswaxes
@@ -18134,7 +18134,7 @@ bedfordshire 1
 battalion 1
 badmouthing 1
 butene
-butenyl 1
+butenyl 2
 babuina 1
 blurrier 1
 buteonine
