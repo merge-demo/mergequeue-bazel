@@ -2051,7 +2051,7 @@ entamebic 1
 eligibleness 2
 earthstar 1
 encephalometric 3
-electrograph 3
+electrograph 4
 embroilments 2
 eldin 2
 electrolyzation 1
@@ -8763,7 +8763,7 @@ equivoluminal 1
 explainers 2
 enfume
 elementarist 3
-equoidean 2
+equoidean 3
 embrue 2
 erade 2
 exhedra 3
