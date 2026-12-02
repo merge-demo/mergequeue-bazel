@@ -6995,7 +6995,7 @@ formalazine 3
 fumant 4
 flannels 1
 fineries
-freemason 2
+freemason 3
 fondly 2
 fluorspar 1
 flop 2
@@ -11316,7 +11316,7 @@ flathat 1
 femorocaudal 3
 faceted
 fictional 1
-formful 3
+formful 4
 furfures 1
 fusulina 2
 foldless 5
