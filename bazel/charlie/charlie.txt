@@ -7081,7 +7081,7 @@ codex
 centerpunch 1
 crackdown 2
 centesimal 3
-crosscurrented 1
+crosscurrented 2
 catalpa
 centesimo
 caelus 2
@@ -30257,7 +30257,7 @@ chooky 1
 corm 1
 caingang 1
 crumble 1
-crumbles 1
+crumbles 2
 crumblet 3
 crumbliest 1
 claqueurs
