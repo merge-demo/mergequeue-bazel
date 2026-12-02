@@ -3445,7 +3445,7 @@ extradoses 2
 exteriors 1
 enteropneustan 1
 embed 4
-expenditures 2
+expenditures 3
 electrosynthetic 1
 equaled 1
 evacuate 1
