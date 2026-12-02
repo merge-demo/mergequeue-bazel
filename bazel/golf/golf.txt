@@ -754,7 +754,7 @@ gastrohysterorrhaphy 4
 gravitater 2
 gestapos 3
 gerim 3
-gunbearer 5
+gunbearer 6
 gerkin 2
 galvanopuncture 3
 gummaker 4
@@ -10705,7 +10705,7 @@ garbanzo 4
 gu 3
 grams
 gumma 2
-gunship 1
+gunship 2
 gismondine 3
 gastrolytic 1
 gutnic 2
