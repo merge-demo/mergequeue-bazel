@@ -7373,7 +7373,7 @@ blindfolds 3
 betime 2
 bastionet 1
 blotching 1
-bridgeward 1
+bridgeward 2
 betinge 1
 bailed 2
 betire
