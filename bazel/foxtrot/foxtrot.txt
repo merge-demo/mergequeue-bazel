@@ -64,7 +64,7 @@ faster 3
 fibrolite 2
 fconv 2
 fabulously 3
-facebar 3
+facebar 4
 facebow 2
 fenchone 1
 feudalization 3
@@ -6851,7 +6851,7 @@ fnese
 foozler 3
 fraudulency 1
 freemartin 3
-foreporch 3
+foreporch 4
 fonnish 2
 folios 2
 folkish
