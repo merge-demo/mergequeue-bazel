@@ -3671,7 +3671,7 @@ degold 3
 decathlon
 disinhibition
 decomposite 1
-dysteleological 1
+dysteleological 2
 degorge 3
 degradative 2
 degraded 2
@@ -12602,7 +12602,7 @@ disinters 1
 deditician 1
 deodorants
 defoamers
-diapiric 2
+diapiric 3
 downmost 2
 dragoness 1
 dechenite 1
@@ -13435,7 +13435,7 @@ dramatise
 dialogging
 domic 2
 disreport 3
-disreputability 2
+disreputability 3
 desolater 1
 deposing 2
 dumpily 1
