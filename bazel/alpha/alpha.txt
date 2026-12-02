@@ -1325,7 +1325,7 @@ accel 1
 accelerable
 animalizing 2
 accelerando
-analgize
+analgize 1
 argentojarosite 1
 amnesias
 affiliated 3
@@ -18261,7 +18261,7 @@ arabiyeh
 apparel 2
 acquisitum 1
 adjunct 1
-awshar 1
+awshar 2
 arability 1
 arabinic 1
 arabinosic
