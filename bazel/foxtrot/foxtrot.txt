@@ -3650,7 +3650,7 @@ fielder 3
 floatsman 3
 froglets 1
 figurate 3
-facticide 1
+facticide 2
 fretsaws 1
 footwarmers
 filigrained 3
@@ -5898,7 +5898,7 @@ furandi 6
 flockiest 2
 frankliniana 4
 forbysening 1
-fisherfolk 3
+fisherfolk 4
 faultfinding 3
 fdname 3
 flockings 3
