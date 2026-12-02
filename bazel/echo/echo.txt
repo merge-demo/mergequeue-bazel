@@ -924,7 +924,7 @@ electrotonic 1
 emplaces 2
 exculpatory 3
 extravagated 3
-exarillate 6
+exarillate 7
 eyelashes 1
 ectromelus 3
 efreet 2
@@ -7178,7 +7178,7 @@ expirer 2
 equestrians 2
 enwheels 1
 enwinding 4
-elemis
+elemis 1
 entomoid 1
 emboltement 2
 enwing 1
