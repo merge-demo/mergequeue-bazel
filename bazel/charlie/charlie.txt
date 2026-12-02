@@ -11082,7 +11082,7 @@ calamus 2
 counterpaled 1
 cocos 2
 codeless
-chiton
+chiton 1
 cageling 3
 chitons
 cadence 1
