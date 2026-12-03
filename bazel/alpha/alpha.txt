@@ -1269,7 +1269,7 @@ antifoggant 1
 acarpelous 2
 augitic 1
 antisceptic 1
-ais 1
+ais 2
 acatalectic 3
 apomicts 2
 atelocardia 2
@@ -24843,7 +24843,7 @@ ascribing 1
 addnl 1
 avoids 1
 antrustionship 2
-avolate 2
+avolate 3
 ametabolian 1
 asafetida 1
 achenial 1
