@@ -11768,7 +11768,7 @@ bouquets
 bocasin 1
 bookshops 6
 boccarella 1
-bodings 3
+bodings 4
 boccaro
 bobsleding 4
 bocce
@@ -18332,7 +18332,7 @@ buttonwood 2
 baragouin 1
 bunkums 2
 buttressed 1
-bradypodidae
+bradypodidae 1
 breviped 1
 buttresslike 2
 bromiodide 3
