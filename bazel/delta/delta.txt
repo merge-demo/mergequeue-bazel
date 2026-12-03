@@ -9221,7 +9221,7 @@ dieing
 deprovincialize 1
 dagged
 dramshops 2
-derat 3
+derat 4
 dyeings
 discontented 3
 dieldrin 2
@@ -14603,7 +14603,7 @@ divorcive 1
 dietal 3
 devs 2
 divort 1
-deconsecration 2
+deconsecration 3
 dietarily 1
 desulfovibrio 2
 disillusionary 3
