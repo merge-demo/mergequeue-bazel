@@ -6600,7 +6600,7 @@ chatoyancy
 ceaselessness 1
 cryogenically
 ceases 2
-ceasing
+ceasing 1
 conferment
 calamariaceae
 cebalrai
