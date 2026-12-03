@@ -3585,7 +3585,7 @@ butchers 1
 balconet 1
 bathometry 3
 blockmaking 3
-bathool 1
+bathool 2
 balneary 1
 boomkins 1
 bathophobia 4
@@ -9531,7 +9531,7 @@ besputter
 bicipitous 3
 boarfish
 barbacoan 2
-bys 1
+bys 2
 bisagre
 basidium 1
 belays
@@ -10596,7 +10596,7 @@ bohemia
 blaunner 2
 bein
 blawing 1
-bidery 2
+bidery 3
 blawn 1
 bronchiole 3
 brigittine
