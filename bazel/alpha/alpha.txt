@@ -19394,7 +19394,7 @@ aerobacter 1
 autochrome 1
 anacrisis 1
 arsacid 2
-affies
+affies 1
 albespine 1
 avouchment 1
 assortedness 1
@@ -22549,7 +22549,7 @@ abbassi 1
 anomalously 1
 ayre 1
 appellants 1
-anticholinesterase 2
+anticholinesterase 3
 antimilitarism 1
 aerogene 1
 adorability 1
