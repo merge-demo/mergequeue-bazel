@@ -10943,7 +10943,7 @@ dampishly 2
 datolite 2
 diallist 1
 deuterocone 2
-dispenses
+dispenses 1
 disforestation 2
 doublethinking 2
 dorsoradial 2
@@ -14240,7 +14240,7 @@ deathwards
 disproportionably 3
 derivatist
 diluendo
-ditchless 1
+ditchless 2
 ditchwater 2
 downdraft 1
 delightingly 1
