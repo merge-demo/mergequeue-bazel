@@ -205,7 +205,7 @@ footstock
 freedwoman 4
 ferns 5
 formicating 1
-fazenda 3
+fazenda 4
 factotum 1
 ferrihemoglobin 2
 frasier 1
@@ -2275,7 +2275,7 @@ full 3
 flavones 2
 filamentiferous
 fantails 3
-folktale 1
+folktale 2
 fulmineous
 fragging 4
 fluorocarbons 3
@@ -4318,7 +4318,7 @@ forficulate
 freshest 5
 fease 2
 florescence 1
-forequarters 4
+forequarters 5
 fluyt 1
 factive 2
 fet 3
@@ -7215,7 +7215,7 @@ formulate 3
 faenas 2
 footpaces 2
 fifer 4
-foolocracy 2
+foolocracy 3
 factionaries 2
 fairer 2
 farers 3
@@ -8864,7 +8864,7 @@ frenzily 1
 fot 5
 florideous 3
 foreshorten 3
-fictious 2
+fictious 3
 freeholder 2
 folia 2
 fleuron
