@@ -7826,7 +7826,7 @@ cerviciplex 1
 cervicispinal 1
 cervicitis
 cervicoauricular 3
-chippable 3
+chippable 4
 cervicobasilar 1
 cervicobregmatic 1
 cobitis
@@ -17648,7 +17648,7 @@ cochleae 3
 convenery
 cochlear 3
 crystallograph
-cochleariform 3
+cochleariform 4
 cochleiform 3
 cocksfoot 1
 comedy 2
