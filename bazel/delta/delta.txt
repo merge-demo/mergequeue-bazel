@@ -1503,7 +1503,7 @@ depressure
 deaccessioning
 drawbolt 5
 dingbats 2
-draughts 1
+draughts 2
 definiendum 1
 deformers 3
 diazines 1
@@ -8523,7 +8523,7 @@ diantre 4
 dispensableness 1
 desilvering 3
 disquisitively 2
-drighten 3
+drighten 4
 dantomania 2
 disaccharides 3
 diapause 1
@@ -10409,7 +10409,7 @@ dotards
 djibouti 2
 demeritorious 1
 dioxime 1
-diverges 1
+diverges 2
 dioxindole
 decoyers 1
 dipartite
@@ -15594,7 +15594,7 @@ duumviri 1
 deviable
 doolfu
 dooly 2
-doomed 2
+doomed 3
 doomer 3
 danakil 3
 decerning 1
@@ -16732,7 +16732,7 @@ drape 1
 disharmonized
 decourse
 dolichocephaly 3
-dult 1
+dult 2
 disjoin
 dyscratic
 draperied 3
