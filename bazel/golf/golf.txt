@@ -4836,7 +4836,7 @@ glacierist 3
 graphemes 5
 glaciers 3
 gowns 3
-gymnothorax 3
+gymnothorax 4
 gladhearted 3
 greeted 4
 geometroidea 4
@@ -4983,7 +4983,7 @@ gigantic 2
 grafters 2
 goldhead
 genealogists 3
-goofballs 1
+goofballs 2
 growled 2
 guilty 4
 guariba 1
@@ -9046,7 +9046,7 @@ gilguy
 galoshes 1
 gateways 3
 gomasta 1
-gothlander 2
+gothlander 3
 gramophonical 1
 grateful 2
 granulomatous 1
@@ -9491,7 +9491,7 @@ ghylls 2
 guelphish 4
 grundlov 5
 group 2
-gland 2
+gland 3
 germanophobist 2
 gnosiological 1
 gammoner 1
@@ -10807,7 +10807,7 @@ gabbroitic 1
 gibli 2
 guttlers 2
 gainly 3
-goblinism 3
+goblinism 4
 gonenesses
 glasshouse 4
 glibbery 4

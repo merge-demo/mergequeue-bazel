@@ -4455,7 +4455,7 @@ bailment
 beached 1
 bestuur 2
 becomed 2
-bungs
+bungs 1
 becometh 1
 becomingness 3
 becoresh 2
@@ -8483,7 +8483,7 @@ barkle
 bannerer 5
 bilingually 1
 bilinguar
-balks 2
+balks 3
 berycine 3
 bijoux
 brushet 1
@@ -12148,7 +12148,7 @@ barbarianism 1
 broche 2
 begrudgingly 3
 burdeners
-bedflower 2
+bedflower 3
 bolled 2
 bemuzzle 1
 bisognio 1
@@ -16633,7 +16633,7 @@ bejewelled
 brawls 1
 butte
 bavius
-booty 4
+booty 5
 bachelors 1
 buccogingival
 boother 3
@@ -17970,7 +17970,7 @@ busybody
 bituminize 2
 baho 2
 busybodyism 2
-brachystochrone 2
+brachystochrone 3
 basilosauridae 1
 busied 1
 bagirmi 3
@@ -18105,7 +18105,7 @@ butch 1
 butcha 5
 bedoyo 2
 bolbanac 1
-butcher 1
+butcher 2
 bupleurum 1
 boosts 1
 blocklayer 2
