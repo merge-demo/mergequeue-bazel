@@ -16362,7 +16362,7 @@ dolmens 1
 defilade 3
 defrost 2
 downstrokes
-downtake
+downtake 1
 duodecane
 dewret
 downthrown 2
