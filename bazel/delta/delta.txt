@@ -10011,7 +10011,7 @@ deforests 1
 dimorphotheca
 devitalize 1
 dogwood 3
-dactylioglyphtic 2
+dactylioglyphtic 3
 declaiming 2
 dreaming 2
 deinos 2
@@ -14905,7 +14905,7 @@ disanimating 3
 dictyonina 1
 drogue 2
 dolph 2
-dodecane 1
+dodecane 2
 domeykite
 disciplelike 2
 dodecapartite 4
