@@ -3047,7 +3047,7 @@ excerptor 3
 ensheathes 1
 epiphenomenal 2
 esophagoscope 2
-epigram 2
+epigram 3
 everich 1
 eschalot 3
 exogamy 2
@@ -3852,7 +3852,7 @@ emeril 2
 exarticulate 5
 einkanter 3
 encyclopediast 3
-emerituti 2
+emerituti 3
 emasculate 2
 eodiscid 1
 entreasured 4
@@ -8841,7 +8841,7 @@ egyptologic 3
 enjeopardy 1
 encrypt 4
 emptive
-euonymin 2
+euonymin 3
 eremic 2
 enterocystoma 2
 egregiousness 6
