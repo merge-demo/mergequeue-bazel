@@ -3785,7 +3785,7 @@ azoxybenzoic 1
 aglaia
 antecedal
 adiadokokinesia 1
-adiagnostic
+adiagnostic 1
 adeniform 1
 adiaphon 1
 autophagia 2
@@ -24275,7 +24275,7 @@ alliteral 1
 alters 2
 asphaltlike 1
 arylating 1
-airsickness
+airsickness 1
 aussies 1
 amphotericin 2
 autocar
