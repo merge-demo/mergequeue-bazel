@@ -15197,7 +15197,7 @@ bryce 1
 brick 1
 battened
 brickbat 2
-buttonholed
+buttonholed 1
 blackstrap 2
 borish
 branchiosauria 4
