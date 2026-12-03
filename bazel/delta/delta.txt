@@ -365,7 +365,7 @@ daylights 2
 deutomalar 3
 desalters 2
 dayman 1
-droughtiness 1
+droughtiness 2
 detruss 1
 daymares 1
 disseizes 4
@@ -3150,7 +3150,7 @@ decked
 defaulture
 dayworker 3
 dialings 3
-doat 5
+doat 6
 defeasibility 1
 dacryohelcosis 1
 dingey 1
