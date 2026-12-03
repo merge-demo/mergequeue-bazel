@@ -11087,7 +11087,7 @@ baobabs 1
 blockmaker 3
 bimmeler 1
 blockpate
-bashawship 5
+bashawship 6
 balmiest 2
 beddings 3
 bedawn 1
@@ -16442,7 +16442,7 @@ brushback 5
 bortz 1
 butt 3
 bladesmith 2
-buttonholder
+buttonholder 1
 bestick 3
 betrace 4
 botas 2
