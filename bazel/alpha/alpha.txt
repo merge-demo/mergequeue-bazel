@@ -17729,7 +17729,7 @@ asilid
 aristarchian
 amylogenesis
 ambilaterality 1
-ambosexous
+ambosexous 1
 archdespot 1
 applications 3
 anecdotalist 1
@@ -25248,7 +25248,7 @@ afrogaean 3
 azide 1
 asclepiadeous 1
 aphasiology
-azygobranchiate 1
+azygobranchiate 2
 allemontite 2
 adjudicate
 azygote 1
