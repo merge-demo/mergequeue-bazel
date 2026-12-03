@@ -5160,7 +5160,7 @@ endocrinic 2
 existentialistic
 enterocoel 2
 emergencies 3
-entogenous 2
+entogenous 3
 enteroptotic
 extrudability 4
 eisell 2
@@ -9822,7 +9822,7 @@ econometrician 2
 eatables 2
 entrance 1
 enanthema 4
-estats 4
+estats 5
 eternise 5
 ethnolinguistic 1
 enamelware 2
@@ -11188,7 +11188,7 @@ ecumenicist 1
 ethereal 2
 embourgeoisement 3
 evolvement 3
-enterers 1
+enterers 2
 evalue
 evanesced 1
 eternalism 2
