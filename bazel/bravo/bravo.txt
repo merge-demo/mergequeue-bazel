@@ -3418,7 +3418,7 @@ bastardliness 1
 birimose 1
 bullfoot 2
 biophysically 1
-boatshop
+boatshop 1
 bleaching
 bagani 2
 belzebuth
@@ -3553,7 +3553,7 @@ biggonet 1
 bathing
 bastinadoes 1
 beckoning 3
-bridgekeeper 1
+bridgekeeper 2
 balon
 barricade
 byronish 3
