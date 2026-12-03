@@ -5091,7 +5091,7 @@ fuss 2
 flanders 1
 felter 1
 forvay 1
-flarer 2
+flarer 3
 funorin 4
 flashboard 3
 fiendliest 1
@@ -8411,7 +8411,7 @@ fm 3
 filcher 2
 futhark 4
 form 3
-fluoroscopes 5
+fluoroscopes 6
 fullerboard 1
 folksy 2
 formalesque 1
