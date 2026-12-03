@@ -761,7 +761,7 @@ bicentennially 5
 badland 3
 badlands 4
 boation 1
-buba 6
+buba 7
 bat 2
 brushcut 2
 bygoing 2
@@ -6169,7 +6169,7 @@ blotchy 2
 bedclothing 1
 bouchaleen 3
 bacteriologies 1
-beneighbored 2
+beneighbored 3
 beneme 1
 blanker 2
 baited 1
@@ -11934,7 +11934,7 @@ brut 2
 bawke
 betweens 1
 bolivianos 2
-begirdling
+begirdling 1
 boggard 2
 blindfoldly 2
 boggier 1
@@ -14117,7 +14117,7 @@ barquantine
 brachyrrhinia 4
 battleward 2
 brachystegia
-bequeathing 1
+bequeathing 2
 benzaminic 1
 budged 2
 brushups 1
