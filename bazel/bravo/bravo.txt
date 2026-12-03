@@ -2532,7 +2532,7 @@ burgus
 barye 3
 burglarise 2
 bois
-barcolongo 2
+barcolongo 3
 breadearner 1
 blepharocoloboma 2
 besnare 2
@@ -14967,7 +14967,7 @@ brigous 2
 brassicas 1
 breathe 1
 bravuraish 4
-blennophlogisma
+blennophlogisma 1
 breathes 1
 boarstaff 3
 breathiness 1
@@ -16429,7 +16429,7 @@ barmiest
 balsamum 2
 bridgeless
 bellibone
-bps 2
+bps 3
 banditry 1
 botanising 1
 brunonism 1
