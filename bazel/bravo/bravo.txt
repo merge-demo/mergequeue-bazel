@@ -6335,7 +6335,7 @@ begrace 2
 buffalofishes
 benzein 2
 bellyfish
-blinks 1
+blinks 2
 benzenediazonium 1
 bosominess 2
 burgher 3
