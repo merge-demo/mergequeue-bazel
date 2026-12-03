@@ -475,7 +475,7 @@ cadastres 1
 cadaver 1
 capronic
 cadaverin 1
-cormus 1
+cormus 2
 cadaverous
 cadaverously 1
 cadavers 2
@@ -27923,7 +27923,7 @@ crackpotism 1
 cisterns
 crackhemp 1
 commendable 3
-cambiums
+cambiums 1
 cracking
 crackings
 crackled
