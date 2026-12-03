@@ -5116,7 +5116,7 @@ endochorion 1
 endochorionic
 engrains 4
 elatha 2
-endocyst
+endocyst 1
 epodic 3
 enucleate 2
 experted 2
@@ -8437,7 +8437,7 @@ epocha 4
 embaying 2
 epollicate 3
 ethoses 3
-eponge 1
+eponge 2
 exhibitioner 4
 ethopoetic 2
 extensure 1
@@ -10683,7 +10683,7 @@ elatedness 2
 erioglaucine
 elaterins 2
 effetmen 2
-enterpriser 2
+enterpriser 3
 expectoration 2
 enveloper
 extirpatory 3
@@ -10734,7 +10734,7 @@ egriot 3
 eulachan
 ensulphur 1
 exhibiters 2
-embedder 1
+embedder 2
 epornitic 4
 eulachans 3
 eulamellibranchiata 1
@@ -11906,7 +11906,7 @@ eucalyptic 1
 earlobes 3
 exceptiousness 2
 exultation
-eyr 1
+eyr 2
 enhypostatic 2
 entrepreneurship 1
 epiphytes 1
