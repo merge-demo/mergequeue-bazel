@@ -3471,7 +3471,7 @@ bracket
 berzeliite 2
 batad 1
 barbascoes
-barrages
+barrages 1
 bagworms
 blotlessness 1
 biennium 2
@@ -15490,7 +15490,7 @@ balloonfish 2
 bearskins 1
 brinehouse 1
 brineless 2
-backsaws 4
+backsaws 5
 bakery 2
 bratstva 3
 bibliopegistic
