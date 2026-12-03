@@ -1052,7 +1052,7 @@ darlingness 2
 darn
 darndest 1
 darnels 1
-destandardize
+destandardize 1
 diplohedral 2
 dishes
 diacodium 1
