@@ -19563,7 +19563,7 @@ condemned 1
 colonizing 1
 creophagist
 columbine
-climactic
+climactic 1
 chamfrons
 cusp 2
 crocky 1
@@ -29259,7 +29259,7 @@ chondroma 4
 cutlas
 choices
 cryptobranchiate 2
-collides
+collides 1
 ciphered 1
 claquer 1
 calibrate 1
