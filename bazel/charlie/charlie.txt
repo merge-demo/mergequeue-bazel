@@ -14879,7 +14879,7 @@ cytophagic 1
 cytophagous 1
 cytopharynx 1
 coldturkey 3
-countergabble 1
+countergabble 2
 coprozoic 2
 cytophil 3
 cytophilic
@@ -30424,7 +30424,7 @@ crutch
 crutched 1
 crutching
 crutter
-cowhands 2
+cowhands 3
 crabhole
 crux
 cruxes
