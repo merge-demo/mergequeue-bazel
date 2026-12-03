@@ -1646,7 +1646,7 @@ eichhornia 3
 eichwaldite 2
 eide 1
 excommunications 6
-enactors 2
+enactors 3
 eyewashes
 eider 1
 ectomorphism 1
@@ -6288,7 +6288,7 @@ executors
 enomotarch
 epicyte 2
 eyre 4
-epigaster 4
+epigaster 5
 ethanes 6
 enrich 1
 enrichener 2
@@ -9441,7 +9441,7 @@ embroaden 4
 effulging 3
 ecod 1
 ensnarement 3
-ectrogenic 3
+ectrogenic 4
 embowering
 eschew 3
 exteriorizing 2
