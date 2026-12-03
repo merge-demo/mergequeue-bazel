@@ -4318,7 +4318,7 @@ forficulate
 freshest 5
 fease 2
 florescence 1
-forequarters 4
+forequarters 5
 fluyt 1
 factive 2
 fet 3
@@ -8864,7 +8864,7 @@ frenzily 1
 fot 5
 florideous 3
 foreshorten 3
-fictious 2
+fictious 3
 freeholder 2
 folia 2
 fleuron
