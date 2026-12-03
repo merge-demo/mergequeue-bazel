@@ -3554,7 +3554,7 @@ filamentary 5
 filament 4
 flannelleaves 1
 fishfall 1
-flagrancy 2
+flagrancy 3
 frowziness 2
 fath 2
 flaggelating 3
@@ -4184,7 +4184,7 @@ fining 2
 filaria 1
 fucaceae 4
 fanos 1
-fingent 2
+fingent 3
 floodtime
 firebrick 2
 foulmouthed 4
@@ -8308,7 +8308,7 @@ fusspots 1
 forenames 5
 forepole 3
 foregame 4
-fraternising 1
+fraternising 2
 fountaining 5
 foursome 1
 fiscalism 2
