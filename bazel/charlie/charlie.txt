@@ -19341,7 +19341,7 @@ colopuncture 1
 coloquintid
 craniotabes
 carousing 1
-cerotic
+cerotic 1
 checkstone
 color
 creational
