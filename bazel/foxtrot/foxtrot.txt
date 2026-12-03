@@ -4909,7 +4909,7 @@ funiculi 3
 fascial 3
 fruitfulness
 fireworkless 5
-fulgural 5
+fulgural 6
 flourescent 1
 fino 1
 fourscore 3
@@ -6358,7 +6358,7 @@ flatlings 2
 flowchart 2
 flagpole 2
 fluocerine 2
-fren 5
+fren 6
 flang 4
 fullterm 3
 fluoran 1
@@ -6680,7 +6680,7 @@ faqirs 4
 feted 2
 flyblow 3
 flores 1
-fogdogs 5
+fogdogs 6
 frippery 1
 fairways 2
 fogdom
