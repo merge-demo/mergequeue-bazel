@@ -1367,7 +1367,7 @@ excludability 3
 earlocks 1
 ethylated 2
 enopla 2
-exemplupla 2
+exemplupla 3
 eucalyptol 2
 echelon 2
 examinative 2
@@ -4810,7 +4810,7 @@ ergasterion 1
 enbusshe 3
 epicrisis 1
 edwardsia 4
-enneahedra 1
+enneahedra 2
 electroionic 3
 etymologize 2
 executioners 2
@@ -10159,7 +10159,7 @@ emmove 7
 earlyish 2
 exhausts 2
 encroaching 3
-embroideress 4
+embroideress 5
 emeraldine 2
 etherially
 extravagances 1
