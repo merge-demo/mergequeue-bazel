@@ -9306,7 +9306,7 @@ chauffer 2
 chauffeured
 calothrix
 crankplate 1
-chauffeurship 1
+chauffeurship 2
 chauffeuse 1
 civy
 carcoon 3
@@ -22308,7 +22308,7 @@ crooks 1
 congregant
 castanean
 congregated 1
-congregating
+congregating 1
 congregation 2
 courts 1
 coting 1

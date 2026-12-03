@@ -6163,7 +6163,7 @@ farrieries 2
 fabella 3
 flowcharted 1
 fungibles 4
-festivals 3
+festivals 4
 fragmentized 2
 finality 3
 flowerage 3
@@ -10625,7 +10625,7 @@ fetiches 1
 frugiferous 5
 flangers 3
 fewmand 1
-fatcake
+fatcake 1
 fictitious 1
 femininity 5
 freezingly 5
