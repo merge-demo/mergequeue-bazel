@@ -1666,7 +1666,7 @@ bathless
 blusher 1
 byganging
 barchan 4
-buqsha
+buqsha 1
 brilliantness
 bawdyhouse 1
 bagnios 3
@@ -3413,7 +3413,7 @@ bulletmaker 1
 bastardism 1
 blather
 bastardized
-bastardizes
+bastardizes 1
 bastardliness 1
 birimose 1
 bullfoot 2
