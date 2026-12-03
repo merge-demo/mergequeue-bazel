@@ -2860,7 +2860,7 @@ decuman
 deperm
 dihydronicotine 1
 desensitizations 1
-dramatizations 1
+dramatizations 2
 donors 4
 dynatron 2
 decumanus 1
@@ -9880,7 +9880,7 @@ dimensionally
 dimensioning 1
 dimensum 1
 disangularize 2
-diphenyl 2
+diphenyl 3
 dimer 1
 decadency 1
 deludable 2
