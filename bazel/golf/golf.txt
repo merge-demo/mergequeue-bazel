@@ -5770,7 +5770,7 @@ gossypose 1
 gonotheca 2
 gravemaker 2
 galera 2
-galactolysis
+galactolysis 1
 garbel 3
 gade 4
 graphites 3
