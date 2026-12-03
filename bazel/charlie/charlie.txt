@@ -15165,7 +15165,7 @@ clayer
 contchar 2
 clayier 2
 centetes
-clayiest 1
+clayiest 2
 calotermitid
 clayiness
 capsuler
@@ -20177,7 +20177,7 @@ commixing
 chinenses
 curvaceously
 commixtion
-commixture
+commixture 1
 commo 1
 commendatary
 caramelization 1
@@ -26165,7 +26165,7 @@ cosmopolises 2
 cosmopolitan
 cosmopolitanisation 1
 coastline 2
-cosmopolitanise 1
+cosmopolitanise 2
 charcutiers
 cosmopolitanising 1
 centurions
@@ -29497,7 +29497,7 @@ choragium 1
 crystalloidal
 crystallomagnetic 4
 cravers
-cunye 1
+cunye 2
 crystallomancy
 crystallometry
 continuist
