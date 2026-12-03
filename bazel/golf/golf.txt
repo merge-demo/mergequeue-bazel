@@ -61,7 +61,7 @@ gluemaking 2
 gablewindowed 2
 gogga 1
 gonidiophore 2
-galeenies 3
+galeenies 4
 garoo 2
 gentlemanize 3
 greffe 1
@@ -9857,7 +9857,7 @@ guajiras 2
 guama 3
 garcinia 3
 garrick 1
-glaniostomi 4
+glaniostomi 5
 guanayes 1
 groow 2
 galaxy 1
