@@ -1687,7 +1687,7 @@ fearingly 4
 ferineness 1
 fearless 2
 forehammer 5
-frangible 4
+frangible 5
 ferrament 5
 fleeching 5
 fingertip
@@ -4318,7 +4318,7 @@ forficulate
 freshest 5
 fease 2
 florescence 1
-forequarters 4
+forequarters 5
 fluyt 1
 factive 2
 fet 3
