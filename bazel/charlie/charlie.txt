@@ -8292,7 +8292,7 @@ chancelry
 chaliced
 chalicosis 1
 chalicothere 1
-chalicotheriid
+chalicotheriid 1
 carlism 1
 crummable
 chalicotheriidae
@@ -8936,7 +8936,7 @@ crowds 1
 catechumenical 3
 catholicizing
 chareter 2
-charette 1
+charette 2
 censers
 chemisms
 chargable 2
@@ -12562,7 +12562,7 @@ craddy 2
 chronique
 contingency 1
 commerceless 2
-chronocarator 2
+chronocarator 3
 citrine 2
 cuckoldy
 chronocyclegraph
@@ -19449,7 +19449,7 @@ colostration 1
 colostrous
 colostrum 2
 colotomy 1
-colotomies 1
+colotomies 2
 cockroach 1
 configurational 1
 colourably
