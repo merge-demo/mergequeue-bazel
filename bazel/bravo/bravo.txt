@@ -524,7 +524,7 @@ blennioid 4
 backtracking 1
 backtracks 3
 babies 3
-betrayment 1
+betrayment 2
 backveld
 beech 2
 bayok 3
@@ -1384,7 +1384,7 @@ bellwaver 2
 baldpatedness 6
 bulter 2
 balds 2
-baculums
+baculums 1
 bale 1
 babassu 2
 baleare 1
@@ -13502,7 +13502,7 @@ bags 2
 bigamistic 4
 bourre
 beseek
-boondoggle 3
+boondoggle 4
 boneyards 1
 botulisms 2
 brief 1
