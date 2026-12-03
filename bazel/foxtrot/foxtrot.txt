@@ -386,7 +386,7 @@ filicauline 4
 forbid 1
 fairfieldite 3
 facets 1
-faceoff 4
+faceoff 5
 fancifully 6
 fairground 3
 fairy 2
