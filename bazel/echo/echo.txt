@@ -1005,7 +1005,7 @@ enterocinetic
 epoxide 2
 endearments 2
 equisetales 3
-emblazing 2
+emblazing 3
 esophageal 1
 edder 3
 epiphora
@@ -1363,7 +1363,7 @@ essentialness 4
 exomis 2
 evasional 2
 ebcdic 3
-excludability 3
+excludability 4
 earlocks 1
 ethylated 2
 enopla 2
@@ -4373,7 +4373,7 @@ epotation
 eggars 2
 excrescence 1
 embody 1
-emphlysis 4
+emphlysis 5
 eritrean 3
 esoenteritis 1
 exotically 2
