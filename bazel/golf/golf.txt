@@ -1799,7 +1799,7 @@ genealogizer 3
 gastroscopist 5
 gavelled 2
 gasterosteid 2
-glossolaly 3
+glossolaly 4
 gutterblood 5
 gelatinotype 3
 grippelike 3
@@ -2425,7 +2425,7 @@ goaled 2
 guiac 2
 gummose 1
 gratification 3
-guardship 4
+guardship 5
 gemmological 3
 gemmologist 5
 goalkeeping 4
