@@ -3891,7 +3891,7 @@ dissect 1
 disp 2
 dyscrasite 1
 deerdog 2
-demihogshead 1
+demihogshead 2
 dewy 1
 damone 3
 deityship 1
