@@ -2769,7 +2769,7 @@ boose 2
 buboed
 boatloading 1
 bookies 3
-bookit
+bookit 1
 been 3
 baroneting
 baronetize 4
@@ -12790,7 +12790,7 @@ bookwright 3
 booleans 3
 booleys 2
 bardy 2
-booly 3
+booly 4
 backhanding 2
 betatters 3
 book 3
