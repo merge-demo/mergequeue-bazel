@@ -2698,7 +2698,7 @@ chaperone 4
 carriable 3
 cankereat
 cankered 1
-codders 2
+codders 3
 cephalosporium 1
 cording
 cubitopalmar 2
