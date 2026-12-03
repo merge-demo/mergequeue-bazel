@@ -985,7 +985,7 @@ dignitaries 1
 derequisition
 dolomitise 3
 disproportionate 2
-drest
+drest 1
 darics 3
 devwsor 3
 darien 3
@@ -12072,7 +12072,7 @@ daymare 4
 drudge 1
 depurition 2
 disentangling 6
-disputeless 1
+disputeless 2
 divinises 4
 daguerreotypy 1
 dysenterical 2
@@ -14071,7 +14071,7 @@ deluging 3
 distributionist 1
 divariant 2
 deservingness 1
-dittoed 3
+dittoed 4
 distributor
 dermal 3
 distributorship 2
