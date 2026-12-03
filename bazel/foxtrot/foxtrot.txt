@@ -429,7 +429,7 @@ frockmaker 5
 fairship 2
 feal 5
 flitting 2
-fogmen 3
+fogmen 4
 fairway 2
 fulminate 3
 fragilariaceae 1
@@ -6672,7 +6672,7 @@ foeti 1
 fumigatory 2
 fica 2
 ferbams 3
-finewed 1
+finewed 2
 fofarraw 3
 falderol 4
 fortifier 2
@@ -8603,7 +8603,7 @@ farmplace 1
 frequence 3
 fiscs 1
 forrard 4
-flammigerous 1
+flammigerous 2
 familiarism 1
 flatworks 3
 fillagreing 4
@@ -10213,7 +10213,7 @@ frailer 3
 falcated 3
 flaming 4
 frogman 1
-fluoroscopically 5
+fluoroscopically 6
 fatherlands 2
 fasciodesis 3
 frat 5
