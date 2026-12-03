@@ -8537,7 +8537,7 @@ diapedeses
 diapedetic 1
 daggletailed 1
 diplomatized
-diapente
+diapente 1
 dehydrofreeze 1
 diet 1
 diaper 2
@@ -15687,7 +15687,7 @@ doric 1
 dopped 3
 detractiveness
 disaffect 1
-dopper 2
+dopper 3
 dopperbird 1
 disespouse 2
 deflorescence 3
