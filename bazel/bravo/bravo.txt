@@ -5551,7 +5551,7 @@ bessera 2
 bontebucks
 bagnette 1
 barrette 1
-bloodguiltless
+bloodguiltless 1
 blackeners 2
 brutified 5
 brominism 3
@@ -5847,7 +5847,7 @@ biunique
 biogenetical
 balopticon 2
 bellmaking 3
-banquo 2
+banquo 3
 bachel 1
 buckbrush 2
 baronship 4
@@ -16068,7 +16068,7 @@ bentonitic 1
 bleareyed 2
 bashful
 bigamize
-bronze
+bronze 1
 bhotia 2
 brethren 3
 bannered 1
@@ -16669,7 +16669,7 @@ bebaron 3
 broilers
 bovey
 buckboards 1
-bailpiece 3
+bailpiece 4
 bloodspiller 1
 busker 3
 banalness 1
