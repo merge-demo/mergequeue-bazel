@@ -4865,7 +4865,7 @@ carried
 carryed 1
 carrier
 carryings
-carriole 1
+carriole 2
 carrioles 2
 cutwaters
 caplet 1
@@ -17347,7 +17347,7 @@ coassuming 1
 chrysolite 1
 coast
 coastal 1
-coastally
+coastally 1
 cohabitant
 coastguardman 2
 cheapskates 1
