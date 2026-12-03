@@ -6474,7 +6474,7 @@ desamidase 1
 desands 3
 desc 3
 descale 2
-downrightly 4
+downrightly 5
 descant
 dentinoblast 1
 disencumber 3
@@ -10403,7 +10403,7 @@ disfavors 2
 devoured 1
 dioxides 2
 dioxids 2
-donald
+donald 1
 dd 4
 dotards
 djibouti 2

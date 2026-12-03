@@ -1370,7 +1370,7 @@ gerodermia 2
 gauss 2
 ginners 3
 garglers 4
-graplins 3
+graplins 4
 glamorizer 2
 glyoxylic 4
 ghastly 1
@@ -10223,7 +10223,7 @@ galluses
 groundsel 1
 gonk 1
 geotonus 2
-glamourously 4
+glamourously 5
 galusha 3
 geissospermin 2
 gainsays 5
