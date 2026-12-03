@@ -1258,7 +1258,7 @@ ganomalite 2
 garbler 3
 gradings 1
 greasers 1
-galliardly 2
+galliardly 3
 grognard 4
 geneki 2
 griffes 3
@@ -4010,7 +4010,7 @@ gearksutite 2
 gonepoietic 2
 galliasses 4
 gamari 1
-galravage 3
+galravage 4
 galvanograph 1
 gteau 2
 geared 2
@@ -8082,7 +8082,7 @@ gamone 1
 gaiters 3
 geomorphogeny 3
 giblets 4
-grimily 6
+grimily 7
 granophyre 1
 gooseliver 1
 gnathostegite 1
