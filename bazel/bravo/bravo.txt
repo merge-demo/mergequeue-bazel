@@ -5551,7 +5551,7 @@ bessera 2
 bontebucks
 bagnette 1
 barrette 1
-bloodguiltless
+bloodguiltless 1
 blackeners 2
 brutified 5
 brominism 3
@@ -5847,7 +5847,7 @@ biunique
 biogenetical
 balopticon 2
 bellmaking 3
-banquo 2
+banquo 3
 bachel 1
 buckbrush 2
 baronship 4
