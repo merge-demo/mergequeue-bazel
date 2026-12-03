@@ -3915,7 +3915,7 @@ followers 2
 fevertrap 4
 footslogged 2
 fluidextract 2
-findable 1
+findable 2
 fruz 2
 function 2
 findhorn 2
