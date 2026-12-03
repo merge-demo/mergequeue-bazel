@@ -1052,7 +1052,7 @@ darlingness 2
 darn
 darndest 1
 darnels 1
-destandardize
+destandardize 1
 diplohedral 2
 dishes
 diacodium 1
@@ -17243,7 +17243,7 @@ drizzlier 1
 drizzliest 3
 diablery 2
 digresser 4
-dirigo 3
+dirigo 4
 dentinasal 2
 droger
 disthrone 1
