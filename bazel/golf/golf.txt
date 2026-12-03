@@ -730,7 +730,7 @@ galvanizers 3
 gujar 4
 gripple 4
 galvanizing 3
-gemmiferousness 2
+gemmiferousness 3
 gunner 4
 giantlikeness 1
 gollywog 2
@@ -2298,7 +2298,7 @@ gestant 5
 grosse 2
 gripmen
 geological 3
-grallatorial 1
+grallatorial 2
 gelable 4
 gymnodiniaceae 1
 galidictis 4
@@ -3784,7 +3784,7 @@ gouvernantes 2
 giarra 3
 gherao 1
 giarre 1
-gastaldo 1
+gastaldo 2
 governing
 geobios 4
 gallantry 1
@@ -4319,7 +4319,7 @@ grads 1
 gluttonous 1
 garganeys 3
 gentisein 2
-gustativeness 2
+gustativeness 3
 gnocchetti 3
 gyrostabilizer 3
 girse
@@ -4434,7 +4434,7 @@ gophers 4
 giglet 5
 goosishness 1
 gascoyne 3
-gynogenesis 1
+gynogenesis 2
 glidingly 2
 gonosomal 1
 gymnasiarchy 6
@@ -5270,7 +5270,7 @@ goatish 4
 gullet 4
 gelsemiums
 glenohumeral 4
-genomes 2
+genomes 3
 grouted 4
 garnets 4
 guitarfish 2
@@ -8732,7 +8732,7 @@ gastrolater 2
 gormandising 5
 greenery 3
 globin 2
-geraniaceous 3
+geraniaceous 4
 gismo 5
 groundenell 2
 grubby 5

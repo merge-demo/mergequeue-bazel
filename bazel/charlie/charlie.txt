@@ -5661,7 +5661,7 @@ cataplasis
 cogwood 1
 capering 1
 cataplastic 1
-casten 2
+casten 3
 catapleiite
 catapulted
 catapultic 1
@@ -15890,7 +15890,7 @@ chirker 3
 cleistogamously
 cringe
 catalectic 1
-cleistogeny 1
+cleistogeny 2
 clinium 2
 camauro 2
 cicatrisate 2
@@ -28901,7 +28901,7 @@ calendarer 1
 cradlefellow
 canular 1
 crewman 1
-crewmanship 1
+crewmanship 2
 crewmen 2
 crewneck
 capsheaf 2
