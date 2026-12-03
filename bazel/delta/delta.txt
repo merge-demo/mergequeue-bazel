@@ -8377,7 +8377,7 @@ deplanes 1
 dialysable 3
 dorobo 2
 dahabiahs
-deaconess 3
+deaconess 4
 dinitrophenylhydrazine
 dobbins 1
 dreamlessly 1
