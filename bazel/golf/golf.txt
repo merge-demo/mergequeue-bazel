@@ -1895,7 +1895,7 @@ gamenesses 2
 grecale 1
 grubstake 2
 gating 2
-guaiocum 2
+guaiocum 3
 gerontologists 6
 germ 6
 glycogenic 3
@@ -8788,7 +8788,7 @@ golems 4
 greenswarded 2
 greenware 3
 giveth 5
-greenwoods 5
+greenwoods 6
 gospodar 2
 geophilus 2
 gekko 2
