@@ -29965,7 +29965,7 @@ crossway 1
 crossways 1
 cetid 4
 calcification
-cyclopaedic
+cyclopaedic 1
 ctenocyst 1
 crayonstone 1
 cuarenta 1

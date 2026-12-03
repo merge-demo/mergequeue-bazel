@@ -2091,7 +2091,7 @@ boguing 1
 bulker
 billbeetle 1
 botoyan 4
-bloodbeat 2
+bloodbeat 3
 banshies 3
 bornan
 bronchostomy 1
@@ -6704,7 +6704,7 @@ berm
 berme 1
 bossiest
 bathe
-bologna 3
+bologna 4
 bermensch 1
 brith
 bermes 1
