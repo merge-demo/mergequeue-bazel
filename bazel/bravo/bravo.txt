@@ -3370,7 +3370,7 @@ bassa
 balaenicipites 4
 basiphobia
 besilver 4
-buccheros 2
+buccheros 3
 branchiopulmonate
 bassalia 3
 bootable 2
@@ -9841,7 +9841,7 @@ bromals 3
 bityite 1
 botcher 2
 burnsian
-banderols 2
+banderols 3
 baldpated 2
 bitmap 3
 buccaneering 1
@@ -17649,7 +17649,7 @@ bellovaci 3
 boff 3
 blockish 1
 boris
-britchel 1
+britchel 2
 belady 2
 blowier 2
 barrelfish 1
