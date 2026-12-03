@@ -30180,7 +30180,7 @@ chemicoengineering
 cruciferae
 crucify 1
 crucificial
-crucifies
+crucifies 1
 compressor 1
 compursion
 cogue
