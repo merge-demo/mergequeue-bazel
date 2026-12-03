@@ -1509,7 +1509,7 @@ gardenhood 5
 groose 3
 guaxima 4
 glandless 6
-gorlin 2
+gorlin 3
 gregarinidal 1
 grote
 genapping 1
@@ -5403,7 +5403,7 @@ glimmer 5
 graphometry 3
 groundswell 1
 generall 1
-glucosid 4
+glucosid 5
 gutwise 3
 glycaemic 5
 grimmer 2
