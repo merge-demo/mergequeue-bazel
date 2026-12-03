@@ -1463,7 +1463,7 @@ faultfind 1
 fasciculite 5
 flittern
 flix 1
-felicitators 5
+felicitators 6
 font 4
 flavorings
 fruiter 1
@@ -2668,7 +2668,7 @@ farcers 2
 falsely 1
 fittonia
 fluoridating 3
-fertilise 2
+fertilise 3
 fistular 1
 fylfots 1
 fertilizational 2
@@ -9189,7 +9189,7 @@ fraena 4
 faroff 1
 frostproofing 3
 fulfulde 1
-forward 4
+forward 5
 filices 1
 filenames 2
 fifteenths 3
