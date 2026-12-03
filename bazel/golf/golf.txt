@@ -4554,7 +4554,7 @@ germinable 3
 gummed 1
 gainpain 1
 glabrousness 2
-genocidal 1
+genocidal 2
 grademark 7
 gnarred 4
 girder 5
@@ -5770,7 +5770,7 @@ gossypose 1
 gonotheca 2
 gravemaker 2
 galera 2
-galactolysis
+galactolysis 1
 garbel 3
 gade 4
 graphites 3
@@ -5798,7 +5798,7 @@ globoid 3
 geobotanically 3
 garblers 2
 gosling 2
-gratters 2
+gratters 3
 gigamaree
 gauchos 4
 grieveship 6
