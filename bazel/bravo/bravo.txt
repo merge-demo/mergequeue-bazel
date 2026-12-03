@@ -9551,7 +9551,7 @@ burucha 3
 boeotia 3
 bogue 4
 bluejack 1
-battlements
+battlements 1
 ballhawk
 biscayan 1
 biscayanism
