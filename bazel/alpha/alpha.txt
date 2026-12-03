@@ -5314,7 +5314,7 @@ affixes
 afterpiece 1
 affixial
 aspatia 2
-authorism
+authorism 1
 armageddon 3
 agnathostomata 2
 autoboat
