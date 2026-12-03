@@ -5343,7 +5343,7 @@ borderlines 2
 balmy
 ballroom 2
 begone 3
-baryte 1
+baryte 2
 boxlike 2
 begonia 3
 begoniales 2
