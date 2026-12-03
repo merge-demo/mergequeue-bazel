@@ -4410,7 +4410,7 @@ gumdigger 2
 ghoulishness 3
 gurdwara
 ganggang 4
-galantine 1
+galantine 2
 grevillea 1
 goozle 2
 grammatist 1
@@ -6828,7 +6828,7 @@ gonocoele 2
 gerontologist 7
 gt 2
 gonof 3
-gudesire 4
+gudesire 5
 gonophs 3
 galloflavine 1
 gallowsness 3
