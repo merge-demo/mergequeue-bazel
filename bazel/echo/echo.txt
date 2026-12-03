@@ -1424,7 +1424,7 @@ epitasis 1
 epithalamia 2
 etherified 4
 essenced
-ebrious 2
+ebrious 3
 endpiece 2
 entodermal 2
 epipodialia 2
@@ -10167,7 +10167,7 @@ eyedropper
 exertion 2
 expressness 1
 electrothermally 1
-endocarpoid 4
+endocarpoid 5
 elenctical 1
 elodeaceae 4
 emerant
