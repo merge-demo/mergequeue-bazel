@@ -11402,7 +11402,7 @@ amps 2
 assigner
 approximant
 adversive
-admire 1
+admire 2
 ampul 2
 admonitory 1
 anhydremia 1
