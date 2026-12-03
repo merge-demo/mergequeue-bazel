@@ -12476,7 +12476,7 @@ bdls 3
 betaines
 brawniness 1
 bondstone
-burntness 1
+burntness 2
 bather
 bagpiped 4
 buphthalmos 1
