@@ -1746,7 +1746,7 @@ frailero 2
 famatinite 4
 flattener 3
 featheredged 3
-fanzines 4
+fanzines 5
 forejudgment 3
 feldspathoidal 3
 forehent 4
@@ -4211,7 +4211,7 @@ fidicinales 3
 fetus 1
 fructose 5
 fadding 2
-fibrospongiae 2
+fibrospongiae 3
 fruitlessness 2
 finialed 3
 fragmentally 1
