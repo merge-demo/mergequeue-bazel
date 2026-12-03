@@ -4104,7 +4104,7 @@ genus 1
 gelechiid 1
 goosemouth 8
 gaulic 1
-gamekeeper 5
+gamekeeper 6
 gaufer 2
 gudget 1
 glorification 1
@@ -5410,7 +5410,7 @@ grimmer 2
 gremmy 4
 glimmering 1
 glimmeringly 1
-garveys 3
+garveys 4
 grebo 1
 glyn 6
 galatotrophic 1
