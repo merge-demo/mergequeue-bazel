@@ -8678,7 +8678,7 @@ ferroprint 4
 forth 2
 freesia 1
 flatfooted 3
-flaunters 2
+flaunters 3
 fryers
 funiculate 1
 furicane 3
