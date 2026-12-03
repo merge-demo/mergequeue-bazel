@@ -838,7 +838,7 @@ ambiguities
 agaves 2
 araeotic 2
 albright 2
-allergy 2
+allergy 3
 assertors 1
 aerosols 2
 acesodyne
@@ -10699,7 +10699,7 @@ aminoglutaric
 aminoid 1
 agrement
 aminoketone 1
-aminomalonic
+aminomalonic 1
 analities
 anisodactyl 1
 antiorgastic 1
