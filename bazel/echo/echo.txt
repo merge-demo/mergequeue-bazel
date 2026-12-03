@@ -1646,7 +1646,7 @@ eichhornia 3
 eichwaldite 2
 eide 1
 excommunications 6
-enactors 2
+enactors 3
 eyewashes
 eider 1
 ectomorphism 1
@@ -3393,7 +3393,7 @@ espier 2
 enteropneustal
 estimator 1
 equivocally 1
-epinephelus 1
+epinephelus 2
 ebullate 1
 exurbanite 1
 exacters 3
@@ -4363,7 +4363,7 @@ eulogistical 2
 espouse
 espichellite 1
 espadrille 1
-enamours 1
+enamours 2
 episperm 3
 euphrasia 2
 ectropionized 2
@@ -5116,7 +5116,7 @@ endochorion 1
 endochorionic
 engrains 4
 elatha 2
-endocyst
+endocyst 1
 epodic 3
 enucleate 2
 experted 2
@@ -6288,7 +6288,7 @@ executors
 enomotarch
 epicyte 2
 eyre 4
-epigaster 4
+epigaster 5
 ethanes 6
 enrich 1
 enrichener 2
@@ -8915,7 +8915,7 @@ explosible 4
 encephalomalaxis 1
 ergotism 1
 ergotizing 1
-erichthoid 2
+erichthoid 3
 ewder 4
 ergotoxine 6
 ergots 1
@@ -9441,7 +9441,7 @@ embroaden 4
 effulging 3
 ecod 1
 ensnarement 3
-ectrogenic 3
+ectrogenic 4
 embowering
 eschew 3
 exteriorizing 2
@@ -11906,7 +11906,7 @@ eucalyptic 1
 earlobes 3
 exceptiousness 2
 exultation
-eyr 1
+eyr 2
 enhypostatic 2
 entrepreneurship 1
 epiphytes 1

@@ -147,7 +147,7 @@ bethylidae 3
 babkas
 beinness 3
 bolshevists
-backflap
+backflap 1
 babloh 1
 babools 2
 baboonery 3
@@ -698,7 +698,7 @@ baddie 2
 betimber 1
 bathtubs 1
 bathetically 2
-baddies
+baddies 1
 boral 2
 bade
 badness 3
@@ -5179,7 +5179,7 @@ benignly 3
 blasphemously 2
 balanoblennorrhea 2
 befriending 4
-barns 1
+barns 2
 beadhouse 1
 bondfolk 2
 barragan 1
@@ -14448,7 +14448,7 @@ bursal 2
 brainwashjng 1
 brainwave 2
 brainwood 1
-brairded 1
+brairded 2
 bratticed 2
 birdman 3
 betrayals 2
