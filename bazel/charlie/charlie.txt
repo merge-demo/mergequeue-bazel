@@ -3382,7 +3382,7 @@ capping 1
 cervelas
 cyclopite 4
 coenact 1
-comfits 1
+comfits 2
 cappings
 coagencies 1
 capple
@@ -25080,7 +25080,7 @@ chetif 1
 coreigns 2
 corejoice 3
 caryophyllene 1
-corelated
+corelated 1
 corelates 1
 corelating 2
 chemosurgical 1
