@@ -1989,7 +1989,7 @@ believably 3
 bedstand 4
 brachydiagonal 2
 baniya 5
-baning 2
+baning 3
 bandcutter 1
 bhaiachara 1
 banisher
@@ -10850,7 +10850,7 @@ blighia 1
 britskas 3
 bloodlike
 belauds 1
-blastomycetic 3
+blastomycetic 4
 blowgun 4
 blighters 3
 bestowing 1
