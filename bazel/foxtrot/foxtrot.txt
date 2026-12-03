@@ -4209,7 +4209,7 @@ featurish
 froe 2
 fidicinales 3
 fetus 1
-fructose 4
+fructose 5
 fadding 2
 fibrospongiae 2
 fruitlessness 2
@@ -10021,7 +10021,7 @@ feminacy 5
 fringetail 3
 foreplot 3
 fimbles
-farmerlike 1
+farmerlike 2
 frogskin 2
 fortune 2
 fibrocystoma
