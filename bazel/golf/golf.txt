@@ -8865,7 +8865,7 @@ groundout 1
 gyte 3
 girouettism 3
 gowkit 3
-gynaecomastia 1
+gynaecomastia 2
 great 3
 giantisms 2
 garboard 3
@@ -9384,7 +9384,7 @@ geordie 1
 gadrooned 2
 grosgrains 3
 grossed
-graphomaniacal 6
+graphomaniacal 7
 grebes 1
 ginkgoaceae 3
 griots 2
