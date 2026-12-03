@@ -3436,7 +3436,7 @@ electrophobia 2
 ennuyant 3
 ecalcavate 1
 errand 1
-exolete
+exolete 1
 exemplar 2
 ecliptic 1
 embatholithic 3
@@ -7908,7 +7908,7 @@ epil 2
 engarland
 encheson 3
 econ 3
-endorsation 2
+endorsation 3
 epeirid 1
 extrabuccal
 exquisitive 4
@@ -12093,7 +12093,7 @@ expressor 1
 easels
 emblazonry 2
 ekphoria
-expostulation 1
+expostulation 2
 extollingly 6
 erepsin
 escuage 2
@@ -12802,7 +12802,7 @@ extensional
 exostosis 4
 exarchist 4
 exostra 4
-ebullition 3
+ebullition 4
 engraves 4
 elementary
 exostrae 2
