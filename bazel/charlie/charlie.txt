@@ -1365,7 +1365,7 @@ concur 2
 colourlessness 1
 calycozoa
 cutify
-cephalobranchiate
+cephalobranchiate 1
 curveball
 caliculate 3
 calyculate 2
@@ -1623,7 +1623,7 @@ calmant 3
 cytopathology 2
 conveyor
 calmecac
-cyathophylloid 1
+cyathophylloid 2
 courtrooms
 collectibles
 calmed
