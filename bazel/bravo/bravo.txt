@@ -12651,7 +12651,7 @@ braccia 1
 bestowable 1
 boogeymen 1
 bane
-bellical
+bellical 1
 buhrs 3
 bec 4
 bolivares 1
