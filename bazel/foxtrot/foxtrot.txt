@@ -11605,7 +11605,7 @@ fetch 3
 forcarve 3
 frough 2
 frack 2
-forewinning 2
+forewinning 3
 fulgour 5
 formulizer 1
 fragilely 2
