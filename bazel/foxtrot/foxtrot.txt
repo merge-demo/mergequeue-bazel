@@ -1818,7 +1818,7 @@ forane 2
 forgets 1
 featured 2
 fluidify 1
-featureful
+featureful 1
 featurelessness 3
 featureliness 2
 furrows 7
