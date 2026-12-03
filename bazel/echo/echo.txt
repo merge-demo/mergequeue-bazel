@@ -9983,7 +9983,7 @@ earsplitting 3
 etalage 3
 endamnify 3
 ensures 2
-etamins
+etamins 1
 enamdar
 entepicondylar 2
 etape
