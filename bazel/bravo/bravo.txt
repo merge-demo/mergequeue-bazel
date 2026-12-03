@@ -147,7 +147,7 @@ bethylidae 3
 babkas
 beinness 3
 bolshevists
-backflap
+backflap 1
 babloh 1
 babools 2
 baboonery 3
@@ -3732,7 +3732,7 @@ bronchiectasis 2
 bovver
 beautifully 2
 behatted
-bibliothque 2
+bibliothque 3
 bemist 2
 battologise 1
 bastile 3
