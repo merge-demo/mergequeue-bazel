@@ -4246,7 +4246,7 @@ enterochlorophyll
 empuzzle 2
 eosinophilous 3
 eerie 3
-empirically 2
+empirically 3
 epicurism 2
 euascomycetes 1
 estradiot 2
@@ -12869,7 +12869,7 @@ embarked 4
 expandable 3
 escropulo 3
 erotopathic 3
-erethisms 1
+erethisms 2
 exsert 2
 endamoeba 2
 expandedly 3
@@ -13261,7 +13261,7 @@ explicates 3
 euglenoidina
 eyewitness
 explicator 1
-eriodendron 2
+eriodendron 3
 epilobiaceae 1
 endotoxoid 3
 evangelicism
