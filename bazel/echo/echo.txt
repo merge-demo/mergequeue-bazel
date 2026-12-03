@@ -4568,7 +4568,7 @@ echinodermal 1
 emberizidae 3
 electing 1
 embeggar 2
-earthmove 1
+earthmove 2
 erica 1
 enrol
 ee 5
@@ -9126,7 +9126,7 @@ erythroxylon 3
 embouchment 2
 entotympanic 1
 ethnoses 2
-epitela 5
+epitela 6
 enlargements 2
 entwining 2
 endosiphuncle 1
