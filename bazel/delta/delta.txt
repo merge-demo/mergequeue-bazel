@@ -3060,7 +3060,7 @@ desegregation
 deers 1
 deerstalkers 1
 detailist
-deerstalking 1
+deerstalking 2
 deerweed 2
 dollyway 2
 deescalate 1
