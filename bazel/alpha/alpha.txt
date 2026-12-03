@@ -3135,7 +3135,7 @@ allotrophic 2
 antispirochetic 1
 antisupernaturalist 2
 actionably 2
-assoc
+assoc 1
 avertin 2
 adalat 1
 airplays
@@ -3672,7 +3672,7 @@ archaize 2
 advisorily
 armeriaceae 1
 autodigestion 1
-abnegation 2
+abnegation 3
 adenophorous 1
 abyssinian 5
 acephalite 1
@@ -9017,7 +9017,7 @@ anthroropolith 2
 angelon
 allineate
 annulata
-akoluthia 2
+akoluthia 3
 algebraized 1
 aminobenzine 1
 allotments 2

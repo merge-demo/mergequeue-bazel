@@ -16068,7 +16068,7 @@ bentonitic 1
 bleareyed 2
 bashful
 bigamize
-bronze
+bronze 1
 bhotia 2
 brethren 3
 bannered 1
@@ -16669,7 +16669,7 @@ bebaron 3
 broilers
 bovey
 buckboards 1
-bailpiece 3
+bailpiece 4
 bloodspiller 1
 busker 3
 banalness 1
