@@ -4161,7 +4161,7 @@ beastlike 1
 bodywise
 bengalic 3
 bumpkinish
-buoyantness
+buoyantness 1
 brinsell 2
 bracteal
 beastlily 2
