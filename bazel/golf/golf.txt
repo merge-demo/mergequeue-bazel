@@ -1724,7 +1724,7 @@ governmentally 3
 gnarlier
 gallicize 3
 gulf
-guardrails 5
+guardrails 6
 gremmies 1
 glunch 6
 governail 5
@@ -2454,7 +2454,7 @@ gastraeum 2
 ghettoed 1
 geographers 2
 gemologist 3
-glacionatant 3
+glacionatant 4
 groping 4
 gloaming 3
 gaiting 4
@@ -3263,7 +3263,7 @@ gere 3
 gereagle 1
 gleeful 4
 gauze 4
-geotropically 3
+geotropically 4
 galagala 1
 gaut 1
 guarantor 2
@@ -8871,7 +8871,7 @@ giantisms 2
 garboard 3
 grieved 3
 gateless 2
-gyroceracone
+gyroceracone 1
 genappe 1
 guesthouses 3
 greyfly 1
