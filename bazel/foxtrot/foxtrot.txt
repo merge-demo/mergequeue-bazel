@@ -7170,7 +7170,7 @@ flagfish 4
 fend 5
 fishified 2
 fishers 1
-fixative
+fixative 1
 fourche 2
 furnariidae 3
 fraileros 4
@@ -7385,7 +7385,7 @@ floodlighting 2
 forbiddingly 1
 farfels 1
 fewnes 2
-flatworms 2
+flatworms 3
 floatplane 8
 frost 6
 fattened 3
