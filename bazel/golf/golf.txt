@@ -4980,7 +4980,7 @@ galling 3
 glew 3
 goodwilled 4
 gigantic 2
-grafters 1
+grafters 2
 goldhead
 genealogists 3
 goofballs 1
@@ -6167,7 +6167,7 @@ goadsman 1
 grihastha 4
 genovino 5
 gazetteers 1
-groveling 5
+groveling 6
 goal 6
 griffithite 2
 galactophore 2
