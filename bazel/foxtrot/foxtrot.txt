@@ -3762,7 +3762,7 @@ familiarising 2
 fibers 4
 flambeing 3
 folliculina 8
-fertilizability 3
+fertilizability 4
 funnily 5
 flippantness 1
 faultlessly 2
@@ -9892,7 +9892,7 @@ frits 4
 friskier 2
 folliculous 1
 foliaceousness 1
-fibrofatty 3
+fibrofatty 4
 freckly 2
 ferreters 2
 friendlessness
