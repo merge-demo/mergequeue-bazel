@@ -5208,7 +5208,7 @@ epilithic 2
 endogenae 2
 efference 1
 euchres 2
-echeloning 2
+echeloning 3
 enchanter 1
 expedition 3
 endogenous 3
@@ -10825,7 +10825,7 @@ extrusive 1
 enthralling 2
 extracultural 2
 eupatorium 1
-ethnobiology 3
+ethnobiology 4
 eupatrids 2
 eluent 1
 exemplars 2
