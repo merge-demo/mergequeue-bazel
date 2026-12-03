@@ -1873,7 +1873,7 @@ fanback 1
 frisson 3
 fallacious 2
 flexional 3
-frohlich 1
+frohlich 2
 fecundator 3
 fuligula 2
 feedwater 6
@@ -5584,7 +5584,7 @@ fader 2
 fibrinocellular 4
 flycatchers 4
 flicflac 2
-flintiness 3
+flintiness 4
 flicker 3
 fixity 1
 flocculently 1
