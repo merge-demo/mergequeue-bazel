@@ -1804,7 +1804,7 @@ debarment
 debarrance 3
 duryl 1
 debarring 2
-drummock 6
+drummock 7
 delectible 1
 dispiteous 4
 detubation 2
@@ -2034,7 +2034,7 @@ detenus 2
 dothidella 1
 daimen
 duplicitas
-dichloramin 2
+dichloramin 3
 decagram 1
 dourness 1
 decagrams 2
@@ -5021,7 +5021,7 @@ disnest 1
 dannie 1
 demurrant 4
 dually 1
-driveling 2
+driveling 3
 demonstratedly 2
 divisibly 1
 dramaturgical 1
@@ -10863,7 +10863,7 @@ dirichletian 2
 diencephalon 1
 desulfuriser 2
 dominicans 2
-dipppiest 3
+dipppiest 4
 drogherman
 disyoke 3
 deindustrialize
@@ -16312,7 +16312,7 @@ downshift 2
 downshifted 1
 downshore
 dephlegmatize 2
-dibbler
+dibbler 1
 dragonism
 dainteth 4
 deplored 2
@@ -16437,7 +16437,7 @@ derivately 1
 defogger 1
 dwaible 2
 delirate 1
-diachyma 1
+diachyma 2
 drabbler 1
 datum
 difflugia 2
