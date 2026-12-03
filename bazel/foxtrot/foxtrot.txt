@@ -386,7 +386,7 @@ filicauline 4
 forbid 1
 fairfieldite 3
 facets 1
-faceoff 4
+faceoff 5
 fancifully 6
 fairground 3
 fairy 2
@@ -1880,7 +1880,7 @@ feedwater 6
 fallow 4
 fewer 3
 fecundize 4
-flintier 5
+flintier 6
 footingly 2
 foredoom
 footstep 4
@@ -11604,7 +11604,7 @@ for 4
 fetch 3
 forcarve 3
 frough 2
-frack 2
+frack 3
 forewinning 3
 fulgour 5
 formulizer 1

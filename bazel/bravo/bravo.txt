@@ -4924,7 +4924,7 @@ buccin 1
 barkentines
 bepride 1
 burhinidae 2
-bract 3
+bract 4
 bilobular 2
 blackwash 3
 bunomastodontidae 1
@@ -14050,7 +14050,7 @@ brachycrany 1
 bowpot 1
 bricktimber 1
 brachydactylia
-bakehouse 2
+bakehouse 3
 bathhouses 1
 bicuspidate 1
 brachydactylism 3
@@ -16038,7 +16038,7 @@ brisance 1
 brahmanaspati 1
 bludgeoning
 bishoprics
-bronk 1
+bronk 2
 boxwallah 2
 burgullian
 brontides 2
