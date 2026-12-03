@@ -10601,7 +10601,7 @@ blawn 1
 bronchiole 3
 brigittine
 bajulate 3
-blaze 2
+blaze 3
 blazers
 bursts 1
 blazes 3
@@ -15434,7 +15434,7 @@ boxthorns
 battledoring
 brilliancies 1
 bagged 5
-brilliandeer
+brilliandeer 1
 budgerigars 2
 buonamani 4
 brilliant 1
