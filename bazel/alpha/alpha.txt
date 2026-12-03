@@ -5210,7 +5210,7 @@ arbutinase
 atoneness 4
 affectional
 affectionally
-affectionateness
+affectionateness 1
 affectioned 1
 anemographic 1
 affections 1
