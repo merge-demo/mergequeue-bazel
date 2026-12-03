@@ -5990,7 +5990,7 @@ floorboard 1
 fixures 4
 flashness 3
 floorcloths 2
-fumid 2
+fumid 3
 fluidizing 2
 folkways 3
 foreplays 1
