@@ -9660,7 +9660,7 @@ bismerpund 4
 buoyages
 bristleless
 bipartisanism 1
-bourette 1
+bourette 2
 bismite 3
 bankrupcy 1
 bismuthal 1
@@ -9844,7 +9844,7 @@ burnsian
 banderols 2
 baldpated 2
 bitmap 3
-buccaneering
+buccaneering 1
 bimbos 4
 bitmapped 2
 bito
