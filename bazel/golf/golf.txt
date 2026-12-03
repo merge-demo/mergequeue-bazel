@@ -1540,7 +1540,7 @@ grype 2
 gulfiest 2
 grandiloquence 4
 gasometrical 4
-gearless 3
+gearless 4
 gurt 3
 granddaughters 4
 guara 4
@@ -3345,7 +3345,7 @@ gildhalls 1
 gonydial 3
 gahnite 4
 globed 2
-gasogen 3
+gasogen 4
 groovelike 1
 garrulinae 3
 germifuge 4
@@ -10583,7 +10583,7 @@ garnisher 2
 grilly 2
 gymnogene
 geologic 3
-gelds 2
+gelds 3
 gens 2
 greaser 6
 grandisonian 6
