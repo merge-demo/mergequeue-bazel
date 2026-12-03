@@ -4319,7 +4319,7 @@ grads 1
 gluttonous 1
 garganeys 3
 gentisein 2
-gustativeness 2
+gustativeness 3
 gnocchetti 3
 gyrostabilizer 3
 girse
@@ -5270,7 +5270,7 @@ goatish 4
 gullet 4
 gelsemiums
 glenohumeral 4
-genomes 2
+genomes 3
 grouted 4
 garnets 4
 guitarfish 2
