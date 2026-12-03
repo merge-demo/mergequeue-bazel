@@ -4991,7 +4991,7 @@ fact 3
 forestcraft 2
 fadeaway 2
 fringiest 3
-focused 2
+focused 3
 frappeed 3
 flibbertigibbety 2
 figbird 3
@@ -9907,7 +9907,7 @@ fogeater 2
 fevercup 1
 fenestrone 2
 formalin 3
-formalizes 1
+formalizes 2
 foretells 1
 fistfuls
 falconry 3
