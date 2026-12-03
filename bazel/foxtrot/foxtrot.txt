@@ -1292,7 +1292,7 @@ fastuousness 4
 fluctuous 3
 flarfishes 2
 feminophobe 4
-falconoid 3
+falconoid 4
 fatalists 3
 fop 2
 fleeced 2
@@ -10582,7 +10582,7 @@ furfurals 2
 filiation
 francophobe 3
 feeblebrained 2
-fanteeg 2
+fanteeg 3
 forwarn 1
 freakouts 2
 fibrination
@@ -10885,7 +10885,7 @@ finished 3
 fucused 5
 foreteller 1
 fractural 2
-ferris 4
+ferris 5
 fulled 5
 feeing 2
 fieldwort 1
