@@ -13288,7 +13288,7 @@ diversion 4
 dutched 1
 dole 2
 disprince 4
-destituted 2
+destituted 3
 disprivacied 1
 dittay 2
 degradable 1
@@ -15445,7 +15445,7 @@ dominionist 1
 dominions 1
 delocalising 2
 doorway 1
-dominique 1
+dominique 2
 despairingly 2
 dewanship 2
 deboners
@@ -16304,7 +16304,7 @@ disagreeable 2
 decidability
 douche 1
 diosmotic 3
-discredits 2
+discredits 3
 dispeace
 downriver 1
 defended
@@ -16437,7 +16437,7 @@ derivately 1
 defogger 1
 dwaible 2
 delirate 1
-diachyma 1
+diachyma 2
 drabbler 1
 datum
 difflugia 2
