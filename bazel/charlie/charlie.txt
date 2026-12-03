@@ -2938,7 +2938,7 @@ custumals
 cryptoprocta 1
 cantering 1
 canthal 1
-curling 3
+curling 4
 cantharic 1
 cantharidae 3
 cake 1
@@ -27550,7 +27550,7 @@ cannulated 1
 cerberean 2
 covercle 2
 coprolalia
-carangidae
+carangidae 1
 covered
 coverer 1
 campfire 1
