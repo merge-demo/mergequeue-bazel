@@ -3764,7 +3764,7 @@ circumnutate 1
 cowquake
 circum 2
 carbanilid 1
-cantatrices
+cantatrices 1
 convenership
 cunan 1
 coworking 1
@@ -17980,7 +17980,7 @@ charioteers
 coelodont
 comet 2
 claymores 3
-coelom 1
+coelom 2
 coeloma
 coelomata 1
 companies
