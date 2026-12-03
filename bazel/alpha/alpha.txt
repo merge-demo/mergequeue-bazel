@@ -24275,7 +24275,7 @@ alliteral 1
 alters 2
 asphaltlike 1
 arylating 1
-airsickness
+airsickness 1
 aussies 1
 amphotericin 2
 autocar
