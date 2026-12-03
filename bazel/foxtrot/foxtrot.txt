@@ -2561,7 +2561,7 @@ fervency 2
 freshmanship 1
 feedsman 4
 fiduciaries 3
-fanti 3
+fanti 4
 fimbriatum 1
 flappy 2
 filicidal 1
@@ -5456,7 +5456,7 @@ fleeter 3
 fermentatively 5
 flex 4
 fusionless 3
-firefighter 2
+firefighter 3
 forevow 1
 firearmed 2
 falsifiable 1
@@ -8638,7 +8638,7 @@ forsythia 1
 fontinalis 3
 findon 3
 flamberge 3
-freightless 4
+freightless 5
 filterability 2
 fourposters 1
 futharks
