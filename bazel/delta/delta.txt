@@ -17997,7 +17997,7 @@ dropforging 1
 dislodgeable 1
 disseminator 1
 deporture 3
-dentelle
+dentelle 1
 dyers 5
 dulcified 3
 dulcifluous 1
