@@ -2904,7 +2904,7 @@ aubrietas 2
 anguilliform 3
 alvus 2
 allege 2
-ameristic 2
+ameristic 3
 alice 2
 assaultive 3
 autotuberculin 3
@@ -3665,7 +3665,7 @@ adenopharyngeal 1
 adenophlegmon 1
 appulsively 4
 antestature 1
-adenophora 1
+adenophora 2
 abscissas 4
 avianizing
 archaize 2
@@ -7877,7 +7877,7 @@ animoseness 2
 antinihilism
 anthotropism
 alveola 2
-alecup
+alecup 1
 alefs 1
 ambary 1
 astringes 2
