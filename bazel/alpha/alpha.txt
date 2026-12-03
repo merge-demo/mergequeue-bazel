@@ -2019,7 +2019,7 @@ allegoristic 1
 aeneas
 achaean 1
 antiexpressionistic 2
-aperistalsis 1
+aperistalsis 2
 aequoreal 1
 actinogram 1
 agglutinating 1
@@ -10488,7 +10488,7 @@ anatinae
 amyclas
 alboranite 2
 arrythmical 4
-amicous 2
+amicous 3
 absolutistically 1
 amicronucleate 1
 aubaine 2
@@ -22216,7 +22216,7 @@ antiman 1
 advised
 antepaschal 2
 anthropophagism
-argumentativeness 3
+argumentativeness 4
 astogeny 1
 aglutition
 arrestees 3
