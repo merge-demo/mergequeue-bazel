@@ -3371,7 +3371,7 @@ firmisternia 4
 flashers 3
 fieldish 1
 funereality 3
-fattener 3
+fattener 4
 furriners 2
 fibromatous 2
 fossores 2
@@ -5930,7 +5930,7 @@ factitude 5
 familic 3
 frats 1
 fructiferous 4
-flannelflower 4
+flannelflower 5
 fineable 1
 flaughts
 flubdubs

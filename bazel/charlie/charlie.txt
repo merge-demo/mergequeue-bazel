@@ -19125,7 +19125,7 @@ crystallographer 2
 cauked
 cartomancy 1
 collocating
-chkfile
+chkfile 1
 carambola
 calfskins
 carrow 2
@@ -31947,5 +31947,5 @@ caitanyas
 czechoslovak 3
 curricularization
 charites 1
-czechs 1
+czechs 2
 czigany 2
