@@ -6538,7 +6538,7 @@ cauliculi 3
 cavitated
 consulter
 changefulness 1
-cavity 1
+cavity 2
 cavitied 1
 cavorted
 cavorting 2
@@ -14370,7 +14370,7 @@ crepitant 1
 circumvallation 2
 circumvented
 circumventing 2
-circumvention 1
+circumvention 2
 circumventions
 camphor 1
 circumventor 1
@@ -22771,7 +22771,7 @@ consecrater 2
 chieftess 1
 contramarque
 consecrates 1
-clearage
+clearage 1
 citrals
 coticular
 clovers

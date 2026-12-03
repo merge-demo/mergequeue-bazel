@@ -11436,7 +11436,7 @@ belzebub 1
 blueprint 2
 blancmange 4
 blazingly 1
-bluesy 1
+bluesy 2
 bluesman 2
 bromisms 2
 beaverkill 2
@@ -11982,7 +11982,7 @@ bogued 1
 bogus 2
 baume 2
 bottled
-bohemian 4
+bohemian 5
 bohemianism 1
 bohemium 2
 bidders 4
