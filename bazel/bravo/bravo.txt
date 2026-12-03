@@ -18367,7 +18367,7 @@ bordrage 3
 bimesters 1
 buz 1
 buzane 1
-blawort 2
+blawort 3
 bortsch 2
 bepaint 3
 buzz 4
