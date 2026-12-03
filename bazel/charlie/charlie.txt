@@ -19125,7 +19125,7 @@ crystallographer 2
 cauked
 cartomancy 1
 collocating
-chkfile
+chkfile 1
 carambola
 calfskins
 carrow 2
