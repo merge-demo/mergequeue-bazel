@@ -1810,7 +1810,7 @@ conceptacular 2
 cann 2
 calzoneras 1
 calzones 1
-cannonry 2
+cannonry 3
 consigneeship 3
 costocentral 1
 cam 1
@@ -9869,7 +9869,7 @@ chemoprophyalctic
 cycle 1
 chemoprophylactic
 cruiser 2
-coaxer 2
+coaxer 3
 candent 2
 chemoreception 1
 chemoreceptive 2
@@ -26869,7 +26869,7 @@ counterguerilla 1
 courtless
 coraciiformes 3
 counterhaft
-commensurableness 2
+commensurableness 3
 counterhypothesis 1
 corflambo
 chandrakhi 2

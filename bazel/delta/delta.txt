@@ -609,7 +609,7 @@ delated 1
 dutchman 1
 demoses
 dramamine 1
-deposes 1
+deposes 2
 doff
 damnability 2
 damnabilities 2
@@ -7015,7 +7015,7 @@ debrided
 dachshound 1
 despoilments 1
 dilapidating
-diabolepsy
+diabolepsy 1
 diatesseron
 diversiflorous 2
 decadence 2
@@ -13062,7 +13062,7 @@ disesteeming 4
 dispatches 2
 drillings 1
 dimethylsulfoxide 2
-discocarpium 1
+discocarpium 2
 decimalised 1
 decimals 2
 daulias 2
@@ -14262,7 +14262,7 @@ depravers 1
 deisms 1
 downcrying
 defoliator
-deviationist
+deviationist 1
 donkeymen 1
 demulceate 2
 deb 1
@@ -17408,7 +17408,7 @@ dogeships
 dinarchy 1
 diener 2
 duvetyns 2
-danged
+danged 1
 droseraceae 2
 droseraceous 1
 droplets 2
@@ -18185,7 +18185,7 @@ divinifying 2
 dunch 1
 devilizing 1
 disconcertion 1
-dasypeltis 1
+dasypeltis 2
 daniel
 dinucleotide
 dorsulum 1
