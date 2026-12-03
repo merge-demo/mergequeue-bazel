@@ -1047,7 +1047,7 @@ decimeter 2
 dharmasutra 3
 darling
 disobligingness 1
-divorcer
+divorcer 1
 darlingness 2
 darn
 darndest 1
@@ -6872,7 +6872,7 @@ desmopathology 2
 desmopexia 1
 deheathenize 3
 dreamer 2
-dentary 2
+dentary 3
 desmorrhexis 1
 deifies 2
 desmoscolecidae 1
