@@ -71,7 +71,7 @@ feudalization 3
 faceharden 4
 flagships 2
 flecken
-facellite 2
+facellite 3
 felonious 2
 furthers 3
 flysch 2
@@ -836,7 +836,7 @@ fermi 1
 fashioner
 faddishness
 finestill 4
-fractures 2
+fractures 3
 freckened 2
 freedoot 3
 fervorous 3
@@ -4209,7 +4209,7 @@ featurish
 froe 2
 fidicinales 3
 fetus 1
-fructose 4
+fructose 5
 fadding 2
 fibrospongiae 2
 fruitlessness 2
@@ -10107,7 +10107,7 @@ footlight 2
 functionality 3
 frithles 1
 fluoroscopist 4
-federatist 1
+federatist 2
 fellowheirship 1
 forklifts 1
 flatwashes 1
