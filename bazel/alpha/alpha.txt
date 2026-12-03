@@ -641,7 +641,7 @@ athamantin
 adherend 2
 abolitionized 2
 archibenthos 1
-abolitionizing 5
+abolitionizing 6
 abollae 5
 aboma 4
 abomasum 3
@@ -18029,7 +18029,7 @@ arborescent
 aquaria
 anguiform
 attrap 3
-appropriativeness
+appropriativeness 1
 antipodean
 archimandrites 1
 aprioristically
