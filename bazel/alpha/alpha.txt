@@ -11650,7 +11650,7 @@ anacruses
 anaculture 2
 aortitis
 anacusic 3
-anadems
+anadems 1
 autointellectual
 anadenia
 anadesm 2
@@ -12910,7 +12910,7 @@ acinetaria 1
 anglophilic
 autotype 1
 adenine 2
-anglophobia 1
+anglophobia 2
 abattoirs 1
 apyrase 1
 anglophobiac 1
@@ -14437,7 +14437,7 @@ anthradiol
 anthraflavic 1
 aerographics 2
 acetochloral 1
-abandonable 1
+abandonable 2
 amyloid 2
 aequiculi 1
 anthrahydroquinone
