@@ -3703,7 +3703,7 @@ carapax 5
 climacterial
 coachable 1
 carbonadoes 1
-carapidae
+carapidae 1
 cineastes 2
 clawlike
 carapine
@@ -29738,7 +29738,7 @@ compactify 1
 cuartillo
 communicated
 coachway
-cronies 1
+cronies 2
 cronyisms
 cardipaludism
 chloroguanide 2
