@@ -4309,7 +4309,7 @@ boebera 3
 barly 1
 becalm 2
 becalming 1
-biaural 2
+biaural 3
 beakiest 2
 bulkheaded
 braquemard
@@ -5258,7 +5258,7 @@ borderer 2
 bedabbling
 begem 1
 bridesmaiding 1
-bestseller 3
+bestseller 4
 blankbook 1
 bloods
 begetter 1
@@ -7048,7 +7048,7 @@ biodegrade 2
 barbute 1
 billiardist 2
 besouth 2
-blaming 2
+blaming 3
 bedazzlement
 bespangle 2
 bespangling
