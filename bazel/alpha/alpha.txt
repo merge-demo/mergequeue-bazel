@@ -13754,7 +13754,7 @@ antiabrasion
 aeolian 2
 anonymity 2
 anonymously
-anonymuncule
+anonymuncule 1
 anoopsia
 anopheles
 anophelinae 3
@@ -14463,7 +14463,7 @@ arsenical 1
 anthratriol
 asymmetry
 anthraxylon
-anthrenus 2
+anthrenus 3
 aphasia 2
 atwitch 4
 anthribidae 1
