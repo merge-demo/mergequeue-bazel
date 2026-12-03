@@ -6266,7 +6266,7 @@ castrated 3
 caulicolous 1
 customed 1
 controversed
-conche
+conche 1
 cameloid
 caulinar
 caulinary
@@ -24566,7 +24566,7 @@ copiapite
 copyboy 4
 copyboys
 cupelers
-cod
+cod 1
 cakehouse 2
 characinidae
 contagiously
