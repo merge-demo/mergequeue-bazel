@@ -7171,7 +7171,7 @@ centrarchoid 1
 clar 1
 compare 3
 centraxonial 1
-centre 1
+centre 2
 clinoaxis
 centreboard 3
 centred
