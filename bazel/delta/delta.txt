@@ -5750,7 +5750,7 @@ deconsider 2
 depoh 3
 decd 3
 depolarise 3
-dehumidify 3
+dehumidify 4
 depolarization 2
 dernly
 depolarize 3
@@ -17957,7 +17957,7 @@ dugway
 deaerator 2
 doornboom 1
 desamidization 1
-dui 2
+dui 3
 duikerboks
 dantonesque 4
 droskies 2
