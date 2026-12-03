@@ -664,7 +664,7 @@ goodheartedly 3
 goury 3
 gilour 3
 galgulidae 1
-glint 4
+glint 5
 geropiga 3
 gangboard 3
 gallows 3
@@ -7735,7 +7735,7 @@ graecophil 1
 guilfat 2
 gittern 2
 grassroots
-gloea
+gloea 1
 gutturopalatine
 grenelle 4
 gauloiserie 4
