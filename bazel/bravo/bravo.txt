@@ -1741,7 +1741,7 @@ baluch
 bitripinnatifid 2
 broquery 2
 baronnes 3
-becollier 2
+becollier 3
 buses 1
 biome
 biretta 1
@@ -12476,7 +12476,7 @@ bdls 3
 betaines
 brawniness 1
 bondstone
-burntness 1
+burntness 2
 bather
 bagpiped 4
 buphthalmos 1
