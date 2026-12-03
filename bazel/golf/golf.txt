@@ -664,7 +664,7 @@ goodheartedly 3
 goury 3
 gilour 3
 galgulidae 1
-glint 4
+glint 5
 geropiga 3
 gangboard 3
 gallows 3
@@ -6365,7 +6365,7 @@ gustables 4
 gofer 2
 given 2
 getspace
-goldspink 1
+goldspink 2
 glimmered 4
 glucosone 1
 granolithic 3
