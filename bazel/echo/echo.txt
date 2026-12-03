@@ -2388,7 +2388,7 @@ exergonic 4
 eurytomidae
 electrocutional 1
 enfleurage 1
-excathedral
+excathedral 1
 ectromelia 2
 exanguin 3
 exasperating
@@ -10801,7 +10801,7 @@ engrafts 1
 embracer 2
 eucrystalline 4
 elastance 3
-eurodollar 4
+eurodollar 5
 eleanor 2
 expurgatory 2
 ethide 3
