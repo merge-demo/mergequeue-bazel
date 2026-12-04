@@ -7262,7 +7262,7 @@ aramu
 alaria
 aqueoglacial 2
 aggravable 1
-albuminose
+albuminose 1
 alarm 3
 assumably 2
 alarmclock 1
@@ -8245,7 +8245,7 @@ anticoagulin
 aposporous
 android
 anonad
-archie
+archie 1
 acquaintedness
 alienability 3
 alienabilities 1
@@ -16400,7 +16400,7 @@ antlophobia 1
 antocular 2
 aeneous 2
 agitationist 1
-aurelius 1
+aurelius 2
 antodontalgic
 aberrated
 antoeci 4
