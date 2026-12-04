@@ -2658,7 +2658,7 @@ eiry 3
 entad 4
 exemplarity 2
 ethnocentrism 3
-electrosmosis
+electrosmosis 1
 excelling 1
 exegetist 3
 enquiries 1
@@ -2690,7 +2690,7 @@ enfant 3
 extendibility
 eudaemonics 3
 engenderment 2
-electrotelegraphy 2
+electrotelegraphy 3
 exhort 1
 epispadia 3
 electrotherapeutical 2
@@ -2792,7 +2792,7 @@ extrathoracic 1
 estrangements 4
 elementalize 2
 ephori 2
-elementaloid 2
+elementaloid 3
 emperil 1
 essang 4
 encoronate 2
@@ -6313,7 +6313,7 @@ embryologies 1
 efformative 1
 earmarking
 enrollers 1
-eche 1
+eche 2
 excitants 3
 examined 6
 etang 1
@@ -8169,7 +8169,7 @@ ephippium
 entrepas 4
 engyscope 1
 episcopization 1
-enlighteners 1
+enlighteners 2
 ecospecies
 emballonurine 1
 ethmosphenoid 4
@@ -12839,7 +12839,7 @@ eloignment 2
 erythrolysis 8
 eupomatia 4
 ern 3
-ecphorization 2
+ecphorization 3
 echoic 5
 emendated 3
 extinctor 3
