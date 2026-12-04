@@ -13994,7 +13994,7 @@ carbonated 1
 cyphomandra 1
 cyphonism
 constrain
-celiorrhaphy 1
+celiorrhaphy 2
 caziques 1
 cargador 2
 cyphosis 1
@@ -15725,7 +15725,7 @@ clavipectoral 1
 chips 1
 clavolet 1
 cumulonimbus
-chapel 2
+chapel 3
 clawed 1
 clawer 2
 cubbishly
@@ -16795,7 +16795,7 @@ cloverley
 cycadophyte
 cloverroot 1
 crepitus 2
-clovewort
+clovewort 1
 castling 1
 coauditor
 corporealist
@@ -24677,7 +24677,7 @@ constructionism
 capsuled 1
 copperheadism
 coppering
-commentary 1
+commentary 2
 christie
 copperize 1
 copens 2
@@ -25990,7 +25990,7 @@ corneum 1
 coppled
 coscet 1
 coscinomancy 2
-chn 2
+chn 3
 cose 4
 capsized 1
 creatorrhea 1

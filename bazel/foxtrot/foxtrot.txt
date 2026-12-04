@@ -325,7 +325,7 @@ flamingo 1
 fessed 1
 fittage
 fornicatory
-fplot 2
+fplot 3
 fluxionary 2
 feods 2
 forces 4
@@ -2538,7 +2538,7 @@ fados 1
 freeboot 2
 fem 5
 functionalistic 1
-foresightful 4
+foresightful 5
 falerno 4
 foreconceive 2
 fairyhood 2
@@ -2817,7 +2817,7 @@ folacins 1
 finlander 2
 flattops 6
 fumigatories 3
-fcomp 1
+fcomp 2
 fretted 6
 faunae 6
 faveolate 2
@@ -4489,7 +4489,7 @@ fashioned 2
 furthermost 3
 foreloop 2
 fishspear 1
-fluffier 1
+fluffier 2
 fountainwise 2
 faldage 2
 frangulin 2
@@ -6821,7 +6821,7 @@ foveiform 2
 forepretended 4
 fjelds 1
 frette 2
-freeing 4
+freeing 5
 foraminiferan 1
 fikery 4
 feuille 9
@@ -8019,7 +8019,7 @@ fatbirds 2
 fontina
 fellmongered 3
 forestage
-frivolled 4
+frivolled 5
 fae 3
 ferie 1
 froebelian 2
@@ -8641,7 +8641,7 @@ flamberge 3
 freightless 5
 filterability 2
 fourposters 1
-futharks
+futharks 1
 feet 2
 fuzes 3
 finites 3
@@ -8743,7 +8743,7 @@ flavonols 4
 fortuitous 1
 furrieries 1
 flote 1
-faussebraie 2
+faussebraie 3
 fala 5
 frizzled 2
 featheriest 4
@@ -9300,7 +9300,7 @@ foremost 4
 fabrikoid 2
 fruticeta 3
 flukey 2
-forsado
+forsado 1
 fluidise 3
 faulting
 flappers 4
@@ -9988,7 +9988,7 @@ foreshroud 3
 framableness
 fenceless 1
 fanga 1
-forerevelation 5
+forerevelation 6
 fecundations 5
 foredeclare 3
 frilled 4

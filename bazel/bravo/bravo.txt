@@ -4608,7 +4608,7 @@ bedchairs
 buffers 2
 bellowing
 buntal 2
-brachelytrous 1
+brachelytrous 2
 blader 1
 boanerges 3
 bouts
@@ -7107,7 +7107,7 @@ bastardies
 blurters 2
 butanolid 2
 besplatter 1
-bicarbs 4
+bicarbs 5
 bespoke
 boethusian 3
 boss
@@ -10725,7 +10725,7 @@ boney 2
 bathycolpian 1
 byssus 4
 beaverboard 1
-balls 4
+balls 5
 batties
 baalisms 1
 blennogenous 2
@@ -16611,7 +16611,7 @@ bewitchful
 bracings 3
 buenos
 buccaneer 3
-buccaneerish
+buccaneerish 1
 buccaning 1
 beraunite 2
 buccanned 1
@@ -18005,7 +18005,7 @@ biking
 bankruptcies 1
 benevolence
 bacteriophobia 1
-baryphonic 1
+baryphonic 2
 businesslikeness 1
 brutification 2
 barbotte 3
