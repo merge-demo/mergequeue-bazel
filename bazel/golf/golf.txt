@@ -4793,7 +4793,7 @@ gorgoniaceous 4
 gentlewomanly 4
 gizzard 5
 glimmerings 2
-gizzern 1
+gizzern 2
 glycogenize 2
 gjedost 3
 gastropleuritis 2
@@ -6228,7 +6228,7 @@ garrisoned 5
 gastrimargy 5
 guillotinade 3
 gamopetalae 2
-gp
+gp 1
 galactophagist 2
 glucosamine
 goaty 1
