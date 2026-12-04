@@ -789,7 +789,7 @@ fanfaronading 1
 folkloric 1
 footworn 2
 fatality 3
-froster 1
+froster 2
 forensicality 5
 flipe 1
 flea
@@ -6151,7 +6151,7 @@ frustration 3
 fetidity 2
 fantom
 frequented 5
-foredoor 7
+foredoor 8
 fraughts 1
 furiosity 1
 ferrums 5
