@@ -3615,7 +3615,7 @@ diodont 3
 docosane 1
 deprecatorily
 dragonhead 2
-degenerately
+degenerately 1
 degenerateness 2
 degenerescence
 diammonium 2
@@ -5348,7 +5348,7 @@ dysteleology 3
 displant 2
 deadheadism 4
 dentelure
-duftry 2
+duftry 3
 dealable 1
 dorsoventrad 2
 derider 1
@@ -6687,7 +6687,7 @@ dactylis 3
 dodecasyllabic 2
 dioptres 1
 diminutely 1
-defoliation 1
+defoliation 2
 desesperance 1
 desexualized 1
 desexualizing 2

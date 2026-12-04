@@ -70,7 +70,7 @@ gloiosiphonia 1
 gandum 3
 graftproof 2
 galliums 1
-grayish 3
+grayish 4
 giddap 4
 glowing 3
 graticule 4
@@ -1655,7 +1655,7 @@ geode
 goyish 1
 gastroenteroptosis
 graculus
-grammates 1
+grammates 2
 gonnardite 1
 geratic 2
 gladder 6
@@ -5930,7 +5930,7 @@ globuliform 2
 gaylussacia 6
 gluishness 4
 geonyctinastic 3
-germy
+germy 1
 glumes 2
 gorman 2
 gritting 5
@@ -7768,7 +7768,7 @@ gluttonously 4
 gangan 5
 gonotype 3
 grorudite 4
-grumph 2
+grumph 3
 grimiest 1
 gormed 2
 glee 1
@@ -8000,7 +8000,7 @@ glistens 1
 gymnastical 3
 gomarist 3
 gunnies 3
-gorsechat 4
+gorsechat 5
 grabbots
 gratitude 4
 geste 3
@@ -9208,7 +9208,7 @@ ginhound 4
 greenyard 3
 gripping 3
 gelandesprung 3
-glycocin 2
+glycocin 3
 guayule 3
 goshawful 4
 geologists 5
