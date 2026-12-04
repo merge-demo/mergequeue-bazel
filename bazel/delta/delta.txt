@@ -11278,7 +11278,7 @@ drawstring 3
 discanted 2
 dermochelys 1
 dragon 2
-dropt
+dropt 1
 duckwheat 1
 debussyan 2
 disarm
@@ -12022,7 +12022,7 @@ dagoes
 demideity
 desmodus 2
 disenfranchisement 2
-devanagari 4
+devanagari 5
 demonkind 2
 disenfranchises 1
 disintertwine 5
