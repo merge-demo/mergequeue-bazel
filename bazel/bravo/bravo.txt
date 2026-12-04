@@ -1100,7 +1100,7 @@ bryophyte
 bloodnoun
 buxine 3
 bladish
-bordermark
+bordermark 1
 bioscience 6
 brownback 2
 bairnish
