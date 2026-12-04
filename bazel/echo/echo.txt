@@ -9103,7 +9103,7 @@ enveil 1
 escrowee 3
 ephors 3
 equinoxes
-evasion
+evasion 1
 embordered
 erythropsia 3
 electrograving 1
