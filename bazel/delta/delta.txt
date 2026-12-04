@@ -2503,7 +2503,7 @@ dishonourary 2
 declaim
 dichorisandra 2
 dresser 1
-declaimer 1
+declaimer 2
 dilaters
 declamatory 2
 dateable 1
