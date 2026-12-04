@@ -2380,7 +2380,7 @@ futures 2
 footganger 4
 fetial 2
 fortunetellers 3
-frondage 3
+frondage 4
 feriation 5
 falsedad 1
 flinting 2
@@ -10223,7 +10223,7 @@ funders 2
 frogmarch 2
 flowerful 1
 flossier 2
-frighted 1
+frighted 2
 franconian 4
 finespun 4
 formolit 1
@@ -10726,7 +10726,7 @@ foldboat 2
 forcedly 2
 fimbria 3
 fuder 5
-frustrating 5
+frustrating 6
 fairing 4
 fingerless 3
 frustrative
