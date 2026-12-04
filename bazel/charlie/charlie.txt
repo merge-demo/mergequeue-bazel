@@ -9835,7 +9835,7 @@ chemigraphic
 caudotibialis 1
 chemiloon 1
 chemiluminescence
-chemiotactic 3
+chemiotactic 4
 chemiotaxic
 carvone
 chemiotaxis
@@ -17694,7 +17694,7 @@ comoid 1
 charmeuse
 cockaigne 2
 cunjer 2
-cockal 1
+cockal 2
 carboloy
 counternoise
 cockpit
@@ -24171,7 +24171,7 @@ cruddy 1
 crepeiest
 comedial 2
 cleaverwort
-contemplamen 1
+contemplamen 2
 coxwain 2
 cropped 3
 convincingly 3
@@ -27710,7 +27710,7 @@ coordinately
 cowl 1
 cowle
 citrin
-conduits 2
+conduits 3
 credibleness 2
 cowlitz
 caramoussal 1
