@@ -2474,7 +2474,7 @@ eches 2
 ethanol 2
 electrogalvanization
 equivalence 2
-electrogenic
+electrogenic 1
 electrogild
 eudemonia 2
 exhilarates 5
