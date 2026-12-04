@@ -16795,7 +16795,7 @@ cloverley
 cycadophyte
 cloverroot 1
 crepitus 2
-clovewort
+clovewort 1
 castling 1
 coauditor
 corporealist
