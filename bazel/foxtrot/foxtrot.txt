@@ -11380,7 +11380,7 @@ fosters 4
 furnaces 4
 ferromagneticism
 flashlamp 4
-furnariides 1
+furnariides 2
 flect 4
 facies
 furnish 5
