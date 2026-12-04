@@ -201,7 +201,7 @@ feuar 3
 foreignism 2
 florin 1
 folletage 4
-footstock
+footstock 1
 freedwoman 4
 ferns 5
 formicating 1
@@ -2120,7 +2120,7 @@ fellation 1
 fluttersome 4
 fellations 1
 frowningly 4
-fireplow 2
+fireplow 3
 feldsparphyre 5
 foreprize 3
 fulsome 3
@@ -3055,7 +3055,7 @@ forficiform 1
 fetichize 3
 forceput 3
 fibred 2
-fibrefill 6
+fibrefill 7
 fenestra 1
 fasciolidae 6
 foursquare
@@ -5316,7 +5316,7 @@ fascioplasty 2
 flaxman 5
 foreplanting 5
 formonitrile 2
-festuca 2
+festuca 3
 fingerprinting 2
 ferry 4
 faitery 1
@@ -8887,7 +8887,7 @@ fiberizer 3
 flatteners 1
 fouled 1
 fling 3
-fatiloquent 2
+fatiloquent 3
 feedstuff 4
 forethough
 fidation 2
@@ -9311,7 +9311,7 @@ furfurole 2
 forgivingly 1
 filmstrip 2
 furlough 2
-flushest 2
+flushest 3
 fantasies 4
 footrest 3
 finnicky
