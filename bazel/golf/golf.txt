@@ -5962,7 +5962,7 @@ gensengs 3
 graylag 1
 geodesics 4
 gazogenes 2
-galactopathy 1
+galactopathy 2
 grubs 2
 ginkgoes 1
 geoemtry
@@ -7147,7 +7147,7 @@ greenfly 4
 gile 2
 gore 2
 gorebill 4
-gordioid 2
+gordioid 3
 gearboxes 2
 gored 2
 gores 1
