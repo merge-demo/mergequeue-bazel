@@ -4802,7 +4802,7 @@ covariables 2
 carpopodite 2
 carpopoditic 3
 coordinating
-carved
+carved 1
 carpoptosia 1
 completion 3
 carbodiimide 1
@@ -17694,7 +17694,7 @@ comoid 1
 charmeuse
 cockaigne 2
 cunjer 2
-cockal 1
+cockal 2
 carboloy
 counternoise
 cockpit
@@ -20180,7 +20180,7 @@ commixtion
 commixture 1
 commo 1
 commendatary
-caramelization 1
+caramelization 2
 chappie 1
 cowlick 2
 commodata
