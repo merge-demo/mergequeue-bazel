@@ -1524,7 +1524,7 @@ bdl 3
 bouton 1
 backsword 3
 ballastic 2
-ballata 2
+ballata 3
 brisked 2
 batikulin 1
 ballatoon 1
