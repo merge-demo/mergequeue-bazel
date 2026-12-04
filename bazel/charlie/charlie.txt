@@ -4146,7 +4146,7 @@ cardiodilator 1
 conformable 1
 chiropractor 1
 cardiodynia
-coadjacent 1
+coadjacent 2
 calfret 1
 coalheugh 2
 chronologists 1
@@ -9795,7 +9795,7 @@ contrails 1
 chelonian
 cheloniidae
 crucialness
-cunit 1
+cunit 2
 chemehuevi 1
 consence
 chemiatric
