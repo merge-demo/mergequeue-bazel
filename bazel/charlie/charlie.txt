@@ -1551,7 +1551,7 @@ calliphorid 1
 celosia
 calliphoridae
 calliphorine 1
-callipygous
+callipygous 1
 callippic 3
 callirrhoe
 callisaurus 1
@@ -4571,7 +4571,7 @@ carnifies
 colonel
 cnidocell 1
 carniform 1
-consummatory
+consummatory 1
 chukar 1
 carnitine 2
 collie 1
@@ -6610,7 +6610,7 @@ crystallite
 cecidogenous 2
 cebid
 coutel 3
-cebidae 1
+cebidae 2
 chlorophyllan
 contributors 2
 cebil
