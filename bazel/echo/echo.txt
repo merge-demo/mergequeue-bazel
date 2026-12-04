@@ -3660,7 +3660,7 @@ emergency 1
 epiphloedic 2
 embrica 3
 embryectomy 2
-essaylet 1
+essaylet 2
 embryectomies 1
 earlet 1
 endogonidium 2
@@ -11507,7 +11507,7 @@ exoergic 4
 echinopanax 3
 exhibited 3
 expended 1
-electromyogram 3
+electromyogram 4
 emendate 2
 engouled 3
 eunuchize 2
