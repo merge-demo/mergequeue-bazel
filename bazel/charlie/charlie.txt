@@ -10841,7 +10841,7 @@ chiolite
 chionablepsia
 chionaspis 2
 chionodoxa
-candlepower
+candlepower 1
 circumcising
 chiopin
 centropomus 1
