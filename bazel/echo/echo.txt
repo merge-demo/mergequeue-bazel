@@ -9106,7 +9106,7 @@ equinoxes
 evasion 1
 embordered
 erythropsia 3
-electrograving 1
+electrograving 2
 entwist 1
 etruscan 5
 erythropsin 2
@@ -11151,7 +11151,7 @@ episome 3
 executing
 evacuants
 earthdrake 4
-exophagous 3
+exophagous 4
 epaulet 1
 entity 1
 eadi 4
