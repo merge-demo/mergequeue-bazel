@@ -594,7 +594,7 @@ fellon 1
 foreknows 2
 forpet 5
 fossilisation 2
-forints 2
+forints 3
 feasted 2
 fade 2
 featherdom 2
@@ -5497,7 +5497,7 @@ fossed 3
 fretwork 4
 forbarred 3
 fratching 3
-foraged 2
+foraged 3
 fleshy 5
 fillet 2
 ferally 3
@@ -10637,7 +10637,7 @@ frankness 2
 fiddlededee 2
 frogstool 6
 filtrability 2
-facultate 3
+facultate 4
 fegatella 2
 flatulent 1
 fickly 1
