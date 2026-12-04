@@ -1623,7 +1623,7 @@ gleams 5
 gametogenesis 2
 gastralgy 3
 gaunted 5
-giblet
+giblet 1
 gastralgia 2
 gastreas 3
 glaucosuria 4
@@ -8741,7 +8741,7 @@ glucosuric 2
 garrets
 games 1
 governess 3
-goustrous 8
+goustrous 9
 galeus 5
 gobbin 4
 germling 3
