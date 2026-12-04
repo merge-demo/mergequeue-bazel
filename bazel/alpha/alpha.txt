@@ -8134,7 +8134,7 @@ algesiometer
 algidity 1
 autocatharsis 1
 algidities
-algidness 3
+algidness 4
 agriologist 1
 aeronautics
 afft 1
@@ -23771,7 +23771,7 @@ aerohydroplane 2
 amorphozoa 4
 asplenioid 2
 aposporic
-ararauna 1
+ararauna 2
 auspiciousness
 arpenteur 1
 abannition
