@@ -5269,7 +5269,7 @@ clavierists 1
 chromomeric
 cassegrainian
 casseroling 2
-carinule 1
+carinule 2
 cataleptic 1
 conduced 1
 cuculine 1
@@ -31562,7 +31562,7 @@ cheesemongery
 centrals 2
 cariamae
 cowlicks 2
-cauliflower
+cauliflower 1
 cortine
 curtainless
 curtainwise
