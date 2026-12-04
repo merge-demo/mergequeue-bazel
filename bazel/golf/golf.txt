@@ -194,7 +194,7 @@ gager 2
 governessdom 3
 gastronomic 1
 gaggery 3
-greenage 4
+greenage 5
 gambone 1
 gloxinias 2
 goaler
@@ -2366,7 +2366,7 @@ gastrotomies 5
 galatians 4
 germanies 3
 geotectonic
-gravitates 6
+gravitates 7
 goggler 2
 ger 1
 gabon 4
@@ -5122,7 +5122,7 @@ glycocholic 2
 gasless 3
 gascon 2
 glinting 3
-glaucidium 1
+glaucidium 2
 gainyield 1
 generalissima 2
 gandhist 1
@@ -7854,7 +7854,7 @@ grasserie 3
 glumpier 2
 grafship 2
 gingall 2
-gynaeocracy 1
+gynaeocracy 2
 grovy 1
 gudge 4
 grecomaniac 3

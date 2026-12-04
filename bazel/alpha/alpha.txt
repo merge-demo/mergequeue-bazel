@@ -21,7 +21,7 @@ aivr
 archerfish 1
 aardwolves
 aaronite 1
-amphipod 1
+amphipod 2
 antineutrinos 2
 agreges 2
 arrogations
@@ -2546,7 +2546,7 @@ assumingness
 acopyrine 2
 acopon 2
 atrabiliar
-acor
+acor 1
 acorea 1
 atomistic
 aecidia
