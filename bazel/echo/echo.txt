@@ -2472,7 +2472,7 @@ elean 1
 emerges 1
 eches 2
 ethanol 2
-electrogalvanization
+electrogalvanization 1
 equivalence 2
 electrogenic 1
 electrogild
