@@ -939,7 +939,7 @@ bagwork 2
 baker 1
 brumby 1
 bahadur 2
-beverage
+beverage 1
 bahay 4
 bahaist 1
 blocs 1
@@ -17615,7 +17615,7 @@ burring 1
 bearlet
 burglarizing 2
 bradykinetic 1
-bulldozes
+bulldozes 1
 backster
 belduque 1
 barricadoing 2
@@ -18028,7 +18028,7 @@ bondmanship 1
 busmen 2
 benda 1
 busses 1
-bussing 1
+bussing 2
 bussock
 beneurous 3
 brothiest 1
