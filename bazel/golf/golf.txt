@@ -6278,7 +6278,7 @@ gobble 3
 gowpen 4
 gierfalcon 5
 gobbled 3
-gothicizer 5
+gothicizer 6
 gobbledygook 3
 gelatinised 2
 graecian 4
@@ -7062,7 +7062,7 @@ gunther 3
 geikia 2
 gesellschaft 2
 galyaks 3
-genericalness 3
+genericalness 4
 grayly
 gliocyte 3
 gutturopalatal 2
@@ -7731,7 +7731,7 @@ glaciolacustrine 4
 gashly 4
 graecomania 1
 gruiform 4
-graecophil 1
+graecophil 2
 guilfat 2
 gittern 2
 grassroots
