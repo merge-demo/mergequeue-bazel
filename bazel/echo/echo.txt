@@ -10534,7 +10534,7 @@ eudaemony 2
 eucharistic 3
 eucharistically 2
 earthfall 2
-ephthalite 3
+ephthalite 4
 empaper
 enswathed 1
 eucharists 2
@@ -11348,7 +11348,7 @@ eugenics
 eolienne 2
 eveless 3
 estrildine
-eth
+eth 1
 eveline 6
 equidifferent 1
 epitrochlear 4
