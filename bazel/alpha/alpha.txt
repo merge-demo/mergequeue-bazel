@@ -6460,7 +6460,7 @@ axanthopsia
 antignostical 1
 ameliorant
 auxanology
-aphroditic
+aphroditic 1
 adams 2
 acidaemia 2
 agunah 2
@@ -8476,7 +8476,7 @@ alkanethiol 1
 antherine 1
 alkanets 1
 antinomy
-amebocyte 1
+amebocyte 2
 autophyllogeny 4
 acanthosis 2
 alkapton 3
@@ -20177,7 +20177,7 @@ aoli 1
 acidulation 1
 arratel
 asclepieion 1
-apothem 1
+apothem 2
 arrau
 assiduously 2
 arrearage 3
