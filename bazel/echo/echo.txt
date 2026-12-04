@@ -6833,7 +6833,7 @@ elix 1
 enl 1
 equestriennes 2
 ethnogenic 3
-emmenology 3
+emmenology 4
 epicranial 3
 exoticism 2
 entombs 2
@@ -9503,7 +9503,7 @@ epiphanising 3
 escript 1
 everness 2
 excerpta 4
-escritoire 2
+escritoire 3
 eleutherarch 2
 edenic 1
 exorcisers 1
