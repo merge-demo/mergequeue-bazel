@@ -23696,7 +23696,7 @@ coharmoniously
 chakari 1
 contradistinctly 1
 cremated
-contrafacture
+contrafacture 1
 carrosserie
 contrafissura 1
 contrafissure 1
@@ -29949,7 +29949,7 @@ concern 1
 crosspath
 clawk 1
 crosspoint
-crossroad
+crossroad 1
 cokneyfy 1
 cobwebs 3
 cardinals
