@@ -16095,7 +16095,7 @@ broodmare 3
 blackmailers 4
 bleacher 2
 bursera 2
-bertillonage
+bertillonage 1
 ballonets 1
 brook 2
 brooke 1
