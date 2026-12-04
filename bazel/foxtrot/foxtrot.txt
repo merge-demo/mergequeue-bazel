@@ -5866,7 +5866,7 @@ feminology 3
 funebre 1
 farding 4
 fastigia
-fdtype 3
+fdtype 4
 fowlers 2
 flocced
 frustulose 1
@@ -10185,7 +10185,7 @@ furdel 3
 ferryage
 famines 2
 fending 1
-foggages
+foggages 1
 frazing 3
 faros 2
 flaskful 1
