@@ -2639,7 +2639,7 @@ agnates 1
 acrab 3
 anacleticum
 acrania 2
-arius 2
+arius 3
 actresses
 acranial
 alcaaba 3
@@ -9794,7 +9794,7 @@ aircrews
 audacity
 ambery
 accommodationist 1
-amamau
+amamau 1
 ancyloceras 3
 antimale 1
 amande 2
@@ -17413,7 +17413,7 @@ atriensis 1
 antiattrition 2
 autocratically 3
 apotheosised 1
-apotheosized 1
+apotheosized 2
 apothesine 1
 anteportico 1
 amercers
