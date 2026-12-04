@@ -692,7 +692,7 @@ compensable 1
 caffeinic
 caffeins 1
 coctoantigen
-carries 1
+carries 2
 caffeism
 cud 1
 colometry
@@ -3322,7 +3322,7 @@ coughweed
 capocchia 1
 capoche
 chrysomelidae
-cogware 1
+cogware 2
 chelates 1
 caponata 2
 chloroacetic 1
