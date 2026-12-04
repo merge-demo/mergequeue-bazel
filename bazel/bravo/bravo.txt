@@ -1524,7 +1524,7 @@ bdl 3
 bouton 1
 backsword 3
 ballastic 2
-ballata 2
+ballata 3
 brisked 2
 batikulin 1
 ballatoon 1
@@ -14313,7 +14313,7 @@ bourignonism
 bianchite 2
 bragly 2
 broachers 2
-bye
+bye 1
 biznaga 1
 boatowner 1
 blubbing
@@ -14947,7 +14947,7 @@ bulking 1
 blither 2
 business 1
 breasts 1
-blash
+blash 1
 bewrap
 brevi
 blastful 1

@@ -1154,7 +1154,7 @@ airshed 2
 acalephoid 2
 anaclastic 1
 arow
-acalyculate
+acalyculate 1
 apheliotropic 1
 acalyptratae 1
 anonymities 3
