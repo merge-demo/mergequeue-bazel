@@ -18546,7 +18546,7 @@ clypeole 2
 coif
 coiffe 1
 coiffed
-caustics 2
+caustics 3
 clavers 1
 coiffeur
 coiffeurs 1
