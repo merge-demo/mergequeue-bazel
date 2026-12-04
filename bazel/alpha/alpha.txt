@@ -6665,7 +6665,7 @@ albedos
 audible
 allemandes 2
 acarol
-autosign 2
+autosign 3
 ailsyte
 anthropotoxin 2
 asteam 2
