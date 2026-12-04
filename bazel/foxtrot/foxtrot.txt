@@ -592,7 +592,7 @@ fivefold
 floorless 1
 fellon 1
 foreknows 2
-forpet 4
+forpet 5
 fossilisation 2
 forints 2
 feasted 2
@@ -10253,7 +10253,7 @@ froideur 1
 froise 3
 frokin 4
 filum 2
-felons 1
+felons 2
 frolic 4
 felstone 5
 fluidglycerate 2
