@@ -1439,7 +1439,7 @@ faithless 2
 freewheel 3
 fatuism 2
 filasse 5
-firmness 3
+firmness 4
 futhork 3
 fatuitous 1
 foothil 1
@@ -2749,7 +2749,7 @@ friendlily 3
 festally 3
 festellae 1
 ficary 1
-festered 3
+festered 4
 faliscan 3
 frizer 2
 friedelite 2
@@ -7445,7 +7445,7 @@ ferredoxin
 foreguidance 4
 firecrest 4
 finner 1
-freemen
+freemen 1
 flagginess 2
 forcipation 1
 flutelike 2
