@@ -1732,7 +1732,7 @@ caltraps 1
 cervicolingual 2
 contrafocal 1
 caltrop
-coenosite
+coenosite 1
 caltrops 1
 cornification 1
 conceptualised
