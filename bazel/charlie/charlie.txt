@@ -7359,7 +7359,7 @@ cephalocone 1
 cephalodia 1
 cephalodymus
 cephalodiscid 1
-cephalodiscida 2
+cephalodiscida 3
 cephalodiscus 1
 curtains 1
 cephalodium 2
@@ -12217,7 +12217,7 @@ chrysomonadales 2
 copihues 2
 corpuscles
 chrysopa 2
-cassady 1
+cassady 2
 chrysopal
 commonership
 cowcatcher
@@ -18747,7 +18747,7 @@ colchicaceae 1
 coistrels 2
 cinnamal 1
 colchicia 1
-centeredly 2
+centeredly 3
 colchicin 2
 chinones 3
 colchicum
@@ -23420,7 +23420,7 @@ contemplating
 catechetical 3
 contemplation
 cryptomnesia
-contemplations 1
+contemplations 2
 contemplatist 2
 coshered 2
 creatureless

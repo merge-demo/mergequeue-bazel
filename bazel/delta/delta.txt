@@ -2301,7 +2301,7 @@ decentering 1
 discomfortableness 1
 daidled 3
 drips 1
-dirtplate 5
+dirtplate 6
 decenters 3
 disaggregation 1
 digestors 1
@@ -3615,7 +3615,7 @@ diodont 3
 docosane 1
 deprecatorily
 dragonhead 2
-degenerately
+degenerately 1
 degenerateness 2
 degenerescence
 diammonium 2
@@ -5348,7 +5348,7 @@ dysteleology 3
 displant 2
 deadheadism 4
 dentelure
-duftry 2
+duftry 3
 dealable 1
 dorsoventrad 2
 derider 1
@@ -6687,7 +6687,7 @@ dactylis 3
 dodecasyllabic 2
 dioptres 1
 diminutely 1
-defoliation 1
+defoliation 2
 desesperance 1
 desexualized 1
 desexualizing 2
@@ -7369,7 +7369,7 @@ dogtoothing 3
 drumheads 3
 desertedness 1
 detinet
-daising
+daising 1
 decriminalizes 2
 deflagration 2
 detinues 2
@@ -8131,7 +8131,7 @@ denitrificator 2
 detrusive 2
 du 5
 diabolization 1
-dalk 1
+dalk 2
 depilates
 disambiguate
 disventure 2
@@ -8841,7 +8841,7 @@ diabolo 3
 disjuncture 3
 dibenzoyl 1
 depilator 3
-detriments 1
+detriments 2
 dialyzable 3
 deg 1
 dichotomal

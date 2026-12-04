@@ -3377,7 +3377,7 @@ adiathermanous
 adamsites
 appeasableness
 adapt 2
-apeman 2
+apeman 3
 airmarker
 adjustability
 adjugate
@@ -4288,7 +4288,7 @@ adrenitis 1
 archcount 1
 adrenochrome 1
 adrenocortical 2
-adrenosterone 2
+adrenosterone 3
 adrenocorticotrophic
 ammonolysis 1
 afterstain 2
@@ -7262,7 +7262,7 @@ aramu
 alaria
 aqueoglacial 2
 aggravable 1
-albuminose
+albuminose 1
 alarm 3
 assumably 2
 alarmclock 1
@@ -8134,7 +8134,7 @@ algesiometer
 algidity 1
 autocatharsis 1
 algidities
-algidness 3
+algidness 4
 agriologist 1
 aeronautics
 afft 1
@@ -8245,7 +8245,7 @@ anticoagulin
 aposporous
 android
 anonad
-archie
+archie 1
 acquaintedness
 alienability 3
 alienabilities 1
@@ -13876,7 +13876,7 @@ abdomina 1
 automation 1
 apneumatic 1
 acorns 2
-agapemonite 1
+agapemonite 2
 antiemperor 1
 absonant 2
 acronyctous 1
@@ -16400,7 +16400,7 @@ antlophobia 1
 antocular 2
 aeneous 2
 agitationist 1
-aurelius 1
+aurelius 2
 antodontalgic
 aberrated
 antoeci 4
@@ -18945,7 +18945,7 @@ androginous
 archipin 1
 aguada 2
 archiplasm
-absorber
+absorber 1
 alluviums
 alkyds 2
 anisamide 1
@@ -21543,7 +21543,7 @@ auricyanic 1
 assuaged 3
 asialia
 aristarchies 1
-amalgamator 3
+amalgamator 4
 actinula 1
 arthemis 1
 archdean 1
@@ -23771,7 +23771,7 @@ aerohydroplane 2
 amorphozoa 4
 asplenioid 2
 aposporic
-ararauna 1
+ararauna 2
 auspiciousness
 arpenteur 1
 abannition
