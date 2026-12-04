@@ -9835,7 +9835,7 @@ chemigraphic
 caudotibialis 1
 chemiloon 1
 chemiluminescence
-chemiotactic 3
+chemiotactic 4
 chemiotaxic
 carvone
 chemiotaxis
