@@ -4577,7 +4577,7 @@ flattest 2
 frictionize 4
 frutices 4
 flaunted 5
-fossilized 8
+fossilized 9
 fool 3
 feigned 4
 frenchily 5
@@ -7850,7 +7850,7 @@ fellen 3
 findings 2
 foreplay 3
 feudally 2
-fratricides 1
+fratricides 2
 fencible 3
 flits 6
 flagellating 2
@@ -8696,7 +8696,7 @@ frankhearted 4
 favoress 3
 flob 3
 flattens 3
-feteless 5
+feteless 6
 fame 5
 forgive 3
 flotage 4
