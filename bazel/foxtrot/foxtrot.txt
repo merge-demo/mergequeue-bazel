@@ -7005,7 +7005,7 @@ foozled 2
 foreaccustom 5
 fruitwoman 1
 flexions 2
-filla 2
+filla 3
 functor 1
 frison 2
 frittered
@@ -9895,7 +9895,7 @@ foliaceousness 1
 fibrofatty 4
 freckly 2
 ferreters 2
-friendlessness
+friendlessness 1
 fancier 5
 fornices 4
 fritts 2
@@ -11544,7 +11544,7 @@ floeberg 7
 famulary 3
 fledgy 2
 folio 2
-fretfully 2
+fretfully 3
 ferociousness 3
 footlessly 1
 fetting 3
