@@ -173,7 +173,7 @@ echinostome
 echidna 2
 earthmaker 2
 engelmanni 1
-exacts 2
+exacts 3
 ejidal 2
 enchantingness
 eugenetic 1
@@ -2765,7 +2765,7 @@ elegising 3
 egards 3
 esterizing 1
 excuderunt 5
-elegized 3
+elegized 4
 elegizes 4
 eleidin 3
 encrusts 2
@@ -6593,7 +6593,7 @@ emigrates 1
 erysimum 2
 enhuile 3
 enwind 3
-exolemma 3
+exolemma 4
 emove 3
 eligenda 6
 ergothioneine 2
@@ -6792,7 +6792,7 @@ ethologic 2
 evading 4
 echoized 1
 entiris 7
-extinguishing 3
+extinguishing 4
 exasperate 2
 embryoniform 3
 entitatively 4
@@ -9629,7 +9629,7 @@ espadon 1
 effervescible 2
 ewer 4
 endoblast 2
-encense
+encense 1
 entangleable 1
 equipper 2
 entia 1
@@ -12465,7 +12465,7 @@ enthronization 2
 elegiac 2
 enclosure
 exchequer 5
-entreaty 4
+entreaty 5
 emotionalism 2
 ependyme 3
 ext 2
@@ -13166,7 +13166,7 @@ escapisms 1
 espiegleries 2
 earclip 3
 epigynous 2
-enhancive 1
+enhancive 2
 edema 4
 endognathal 1
 edriophthalmic 3
