@@ -5341,7 +5341,7 @@ dribber
 demurrage 2
 despotize 1
 diatomacean 1
-decimalized
+decimalized 1
 demibombard 2
 disguising 2
 dysteleology 3
@@ -10687,7 +10687,7 @@ demorage 1
 disendower 1
 disapprover 2
 drownproofing 3
-doyle 3
+doyle 4
 dromical 2
 dixits 4
 disorganizing 1
