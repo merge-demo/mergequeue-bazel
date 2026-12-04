@@ -4433,7 +4433,7 @@ bulkiness 2
 bludging 1
 beclogs 1
 bretonian
-bilabials
+bilabials 1
 beclothe 1
 banting 1
 bonasus 2
