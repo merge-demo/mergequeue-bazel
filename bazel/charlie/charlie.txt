@@ -1164,7 +1164,7 @@ counterrampant
 calculableness 1
 calculably
 cosing
-confabular
+confabular 1
 calculatedly 2
 contango 1
 calculatedness 2
@@ -17598,7 +17598,7 @@ cephalothoracopagus 2
 coccyx 1
 coccyxes 2
 coccyzus 1
-cocco 1
+cocco 2
 changar 1
 clallam 1
 coccobacilli 1
@@ -19058,7 +19058,7 @@ cuprite
 chariots 1
 colliery
 crises 1
-callable 1
+callable 2
 camb
 colliflower 1
 cruset 1
@@ -26222,7 +26222,7 @@ conform 2
 crustification
 chandeliers
 cyanite 1
-cossaean
+cossaean 1
 cosse 1
 carnivority
 cosset 1
@@ -28269,7 +28269,7 @@ conspiratory
 certioration
 considerance
 choroidoiritis 2
-cryptogrammic 2
+cryptogrammic 3
 crassities 2
 crassly 1
 crassulaceae 1
