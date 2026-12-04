@@ -6773,7 +6773,7 @@ dihedral 1
 depraving 1
 dodecatyl 2
 disally 2
-dirtboard
+dirtboard 1
 datatype 2
 demoralizer
 detestably
