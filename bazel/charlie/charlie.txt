@@ -6807,7 +6807,7 @@ cellaress 1
 chanceable
 caudal 1
 cellarmen 3
-cellars 2
+cellars 3
 chirologies 1
 cellarwoman 2
 cellblock 2
@@ -6962,7 +6962,7 @@ confects 2
 crystallizer
 cenesthetic
 cotyligerous
-cosinusoid 2
+cosinusoid 3
 cenizo
 codable 2
 cosmozoism
