@@ -5459,7 +5459,7 @@ cerebellopontile
 christianness
 casualism 2
 casualist 1
-curvesome 1
+curvesome 2
 casuals
 casuariiformes
 chloramide
@@ -7299,7 +7299,7 @@ ceorl 1
 cep 1
 cholangioitis 1
 crisis
-cepaceous 3
+cepaceous 4
 cepe
 crossroads
 cepes 2
@@ -23696,7 +23696,7 @@ coharmoniously
 chakari 1
 contradistinctly 1
 cremated
-contrafacture
+contrafacture 1
 carrosserie
 contrafissura 1
 contrafissure 1
@@ -29949,7 +29949,7 @@ concern 1
 crosspath
 clawk 1
 crosspoint
-crossroad
+crossroad 1
 cokneyfy 1
 cobwebs 3
 cardinals
