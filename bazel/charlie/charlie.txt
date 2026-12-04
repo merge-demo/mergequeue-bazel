@@ -4802,7 +4802,7 @@ covariables 2
 carpopodite 2
 carpopoditic 3
 coordinating
-carved
+carved 1
 carpoptosia 1
 completion 3
 carbodiimide 1
@@ -7907,7 +7907,7 @@ cestoids 1
 cestraction 1
 colessees 4
 cestrian 2
-cestrum
+cestrum 1
 conned 1
 cesural 1
 cetaceans 1
@@ -9835,7 +9835,7 @@ chemigraphic
 caudotibialis 1
 chemiloon 1
 chemiluminescence
-chemiotactic 3
+chemiotactic 4
 chemiotaxic
 carvone
 chemiotaxis
@@ -17694,7 +17694,7 @@ comoid 1
 charmeuse
 cockaigne 2
 cunjer 2
-cockal 1
+cockal 2
 carboloy
 counternoise
 cockpit
@@ -18546,7 +18546,7 @@ clypeole 2
 coif
 coiffe 1
 coiffed
-caustics 2
+caustics 3
 clavers 1
 coiffeur
 coiffeurs 1
@@ -20180,7 +20180,7 @@ commixtion
 commixture 1
 commo 1
 commendatary
-caramelization 1
+caramelization 2
 chappie 1
 cowlick 2
 commodata
@@ -24171,7 +24171,7 @@ cruddy 1
 crepeiest
 comedial 2
 cleaverwort
-contemplamen 1
+contemplamen 2
 coxwain 2
 cropped 3
 convincingly 3
@@ -27710,7 +27710,7 @@ coordinately
 cowl 1
 cowle
 citrin
-conduits 2
+conduits 3
 credibleness 2
 cowlitz
 caramoussal 1
