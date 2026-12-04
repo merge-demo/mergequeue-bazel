@@ -6122,7 +6122,7 @@ gurniad 3
 genuflections 4
 gliosis 5
 gastroid 5
-geissorhiza 1
+geissorhiza 2
 genep 4
 geitonogamous
 gnomologist 1
@@ -10107,7 +10107,7 @@ gazetteer 2
 gonystylus 2
 goldenfleece 2
 gnomic
-gnotobiologies 5
+gnotobiologies 6
 grouping 3
 gaskets 4
 gabe 1
