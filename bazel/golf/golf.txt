@@ -3426,7 +3426,7 @@ glossolaryngeal 3
 globularia 1
 gourmets
 gerrymander 2
-gorgons
+gorgons 1
 goldwater 3
 gerrymanders 2
 guilts 5
@@ -9784,7 +9784,7 @@ gravemaking 1
 griffin 1
 galactopyra 4
 greatheartedly 4
-gonadectomizing 2
+gonadectomizing 3
 gruntles 2
 granter 3
 galley 1
