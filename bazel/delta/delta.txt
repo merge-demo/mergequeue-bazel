@@ -9500,7 +9500,7 @@ declinature 1
 diastataxic 1
 debenzolize
 desiliconize 3
-discussable 3
+discussable 4
 digestor 1
 digestory
 decide 3
@@ -13318,7 +13318,7 @@ destuffing 2
 daintier 1
 dustpoint 3
 dispurvey 1
-disputability 2
+disputability 3
 dolichocephali 1
 dotters
 decident 2
