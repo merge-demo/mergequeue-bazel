@@ -538,7 +538,7 @@ falculate 2
 fawnery 4
 falcunculus 3
 falderals 4
-fussier 6
+fussier 7
 fibrobronchitis 5
 familiarity 1
 forewarn 3
@@ -4488,7 +4488,7 @@ fermal 5
 fashioned 2
 furthermost 3
 foreloop 2
-fishspear 1
+fishspear 2
 fluffier 2
 fountainwise 2
 faldage 2
@@ -4822,7 +4822,7 @@ faena 1
 fellowshipping 1
 falsen 3
 forties
-footbath 1
+footbath 2
 frostbiter
 fibrinuria
 fumish 4
@@ -5163,7 +5163,7 @@ frankfurter 4
 flavanone 2
 flambes 3
 formicidae 1
-funambulism 2
+funambulism 3
 forz 1
 flatness 1
 fadged 2
@@ -7596,7 +7596,7 @@ fgn 2
 fructuarius
 funiculus
 flintworker 3
-flays 1
+flays 2
 forespeak 4
 fecundative 2
 faradising 2
@@ -10534,7 +10534,7 @@ faiths
 feelies 5
 forehanded
 falltime 3
-forcipiform 2
+forcipiform 3
 frowze 3
 franking 3
 fluky 2
