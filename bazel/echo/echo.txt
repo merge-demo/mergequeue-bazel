@@ -1180,7 +1180,7 @@ educatable 3
 educatedness
 electrolyzable 2
 eudiometric 2
-educates 4
+educates 5
 engrainedly 2
 egrimony 3
 entitule
@@ -13439,7 +13439,7 @@ existentialists 1
 exencephalous 2
 epoch 3
 endocranial 4
-euprepia
+euprepia 1
 embolomerous 3
 echinosphaeritidae 1
 expropriable 3
