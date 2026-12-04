@@ -12478,7 +12478,7 @@ brawniness 1
 bondstone
 burntness 2
 bather
-bagpiped 4
+bagpiped 5
 buphthalmos 1
 bone 2
 bejaundice 1
