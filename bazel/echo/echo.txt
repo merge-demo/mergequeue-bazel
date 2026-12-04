@@ -2792,7 +2792,7 @@ extrathoracic 1
 estrangements 4
 elementalize 2
 ephori 2
-elementaloid 2
+elementaloid 3
 emperil 1
 essang 4
 encoronate 2
@@ -4458,7 +4458,7 @@ exalts 1
 epidermal 3
 embreach 3
 emanates 3
-extremists
+extremists 1
 econometrically 2
 encarnalizing 2
 encarpa 1
@@ -5158,7 +5158,7 @@ engirt 2
 endocrines 2
 endocrinic 2
 existentialistic
-enterocoel 2
+enterocoel 3
 emergencies 3
 entogenous 3
 enteroptotic
@@ -12839,7 +12839,7 @@ eloignment 2
 erythrolysis 8
 eupomatia 4
 ern 3
-ecphorization 2
+ecphorization 3
 echoic 5
 emendated 3
 extinctor 3
