@@ -21918,7 +21918,7 @@ autovaccination 1
 associatedness 2
 andesine
 autolyse
-autocarist
+autocarist 1
 ambagious
 aniselike 1
 alfaquins 4
