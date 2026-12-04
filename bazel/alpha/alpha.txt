@@ -295,7 +295,7 @@ appunctuation 1
 asphyxiates 2
 abdominogenital 1
 aurata
-axiomatic
+axiomatic 1
 affiant 2
 addleplot
 abnormals 2
@@ -24991,7 +24991,7 @@ archicoele
 awhape
 awheft
 aganglionic 3
-antheriferous 1
+antheriferous 2
 amphitheatric 2
 anthroic
 alliterating 2
