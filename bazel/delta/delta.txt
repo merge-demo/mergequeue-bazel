@@ -833,7 +833,7 @@ downpours 2
 danic
 dingthrift 5
 dwell
-dams
+dams 1
 dyscrystalline 1
 danoranja 1
 disembalm 1
