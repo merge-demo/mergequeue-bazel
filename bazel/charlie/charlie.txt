@@ -20595,7 +20595,7 @@ competitor 1
 competitory 1
 conjugal
 cascol
-competitors
+competitors 1
 challengee
 competitrix
 compilable 2
