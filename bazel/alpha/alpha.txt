@@ -6160,7 +6160,7 @@ aus
 aroeira 1
 amphi 3
 agnel
-aerographic 1
+aerographic 2
 anthosiderite 1
 acetobenzoic 1
 agnification
@@ -10966,7 +10966,7 @@ asbestine 1
 amoebobacter 1
 anglomaniac
 apulse 1
-abolitionary 3
+abolitionary 4
 amyridaceae 1
 amoebobacterieae 2
 amoebocyte 2
@@ -19703,7 +19703,7 @@ antistate 1
 autobiographist
 ammoniate 1
 armeniaceous
-anticathexis
+anticathexis 1
 aristology 2
 anamite 1
 anglesmith 1
