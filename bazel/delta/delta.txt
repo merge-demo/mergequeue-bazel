@@ -7201,7 +7201,7 @@ denarcotization 3
 diaphorase 2
 diemaking 3
 dotting 1
-detaches
+detaches 1
 dicast 1
 dynamis 3
 demijohns 4
@@ -17960,7 +17960,7 @@ desamidization 1
 dui 3
 duikerboks
 dantonesque 4
-droskies 2
+droskies 3
 dermatomuscular 1
 dianthera
 duinhewassel 1
