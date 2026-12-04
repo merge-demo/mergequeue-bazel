@@ -6228,7 +6228,7 @@ garrisoned 5
 gastrimargy 5
 guillotinade 3
 gamopetalae 2
-gp
+gp 1
 galactophagist 2
 glucosamine
 goaty 1
