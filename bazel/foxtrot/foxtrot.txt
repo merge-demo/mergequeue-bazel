@@ -542,7 +542,7 @@ fussier 7
 fibrobronchitis 5
 familiarity 1
 forewarn 3
-fluvial 1
+fluvial 2
 fortress 1
 fragmentising 2
 filicites 2
@@ -2996,7 +2996,7 @@ frothing
 fy 3
 fiacres 2
 fetichry 3
-firelit 1
+firelit 2
 fiance
 fleeciness 3
 formaldehyd 3
@@ -10099,7 +10099,7 @@ fluviometer 3
 fiberizing 2
 flyover 3
 flintifying 2
-forefatherly 3
+forefatherly 4
 franion 2
 foretopman 1
 fructuary 1
@@ -10352,7 +10352,7 @@ footgeld 2
 firs
 fleing 2
 feigning 2
-foxgloves 1
+foxgloves 2
 foliation 2
 frontbencher 3
 footlining 3
