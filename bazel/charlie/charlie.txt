@@ -163,7 +163,7 @@ cablet 1
 cabling
 contentiousness
 campmaster
-copellidine 2
+copellidine 3
 carbonizable
 cabob 1
 countervails
@@ -23443,7 +23443,7 @@ contemporize
 contemporized 1
 contemptibility 1
 contemptible 1
-counterruin
+counterruin 1
 circumstantiability
 contemptibleness 3
 contemptibly

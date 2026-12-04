@@ -2537,7 +2537,7 @@ deaminate
 drain 2
 dotted 1
 divulgater 2
-disregarder 1
+disregarder 2
 declare 2
 dimers 2
 dudgen 2
@@ -8633,7 +8633,7 @@ dibbuk 1
 denatured 3
 diarrhea 3
 dows 2
-decarchy 5
+decarchy 6
 diarrhoeal 3
 dephysicalize
 diarrhoetic 2
