@@ -2786,7 +2786,7 @@ acrodrome 2
 acrodromous 1
 amyxorrhoea 1
 acetum
-adequateness 2
+adequateness 3
 acrogamous 1
 acrogen 2
 aspirated
@@ -7304,7 +7304,7 @@ alauda 2
 aphakic 2
 antihidrotic 1
 adai 4
-amphibion 2
+amphibion 3
 alaudine 1
 asters 2
 accessoriusorii 1
@@ -14187,7 +14187,7 @@ aeromechanical
 abasedness 1
 anterethic
 ancor 4
-alismoid 1
+alismoid 2
 alexiterical
 antergic 1
 aspic
