@@ -4599,7 +4599,7 @@ fisheye 1
 fieldstone 5
 fistuca 3
 freezing 2
-freest
+freest 1
 filmist 2
 fistula 1
 fistulina 2
@@ -10934,7 +10934,7 @@ floorage 2
 fadridden 3
 fack 5
 francs 1
-fulminurate 2
+fulminurate 3
 fulness 2
 fess 2
 fulnesses 2
