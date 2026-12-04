@@ -7738,7 +7738,7 @@ grassroots
 gloea 1
 gutturopalatine
 grenelle 4
-gauloiserie 4
+gauloiserie 5
 guld 2
 grenadier 3
 gynecicgynecidal 1
@@ -9879,7 +9879,7 @@ growth 3
 gastrochaena 4
 gladdens 2
 gerygone 3
-garble 1
+garble 2
 gustless 1
 guanin 6
 gagate 3
