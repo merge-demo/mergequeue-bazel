@@ -3728,7 +3728,7 @@ bimestrial
 battlestead 3
 battlewagon 4
 bendays 3
-bronchiectasis 2
+bronchiectasis 3
 bovver
 beautifully 2
 behatted
@@ -12682,7 +12682,7 @@ boogum
 bourd 1
 bolshevism
 blunderheaded 3
-boondoggled 2
+boondoggled 3
 bloatedness 2
 bowedness
 blipping 2
@@ -13875,7 +13875,7 @@ bowlder 3
 bluefishes 1
 bauno 3
 bitbrace 1
-boloball 1
+boloball 2
 bowleg 2
 bowleggedness 1
 beedi 3
