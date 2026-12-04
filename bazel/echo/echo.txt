@@ -3381,7 +3381,7 @@ enregistration
 egal 2
 excursioner 3
 envelopes
-encyclopaedial
+encyclopaedial 1
 embannered 2
 emetine 3
 equivokes 2
@@ -13602,7 +13602,7 @@ extemporisation
 ewing 2
 extraspinal 1
 extemporized 3
-escallonia 3
+escallonia 4
 emendation 1
 epencephal 4
 experientially 3
