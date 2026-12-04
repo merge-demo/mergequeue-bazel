@@ -27112,7 +27112,7 @@ chasms
 clinologic 1
 configurable 2
 countershine 2
-chemosorptive 1
+chemosorptive 2
 copaiye 4
 countershock 1
 counterside 1
