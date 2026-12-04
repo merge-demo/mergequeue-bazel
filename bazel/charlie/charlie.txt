@@ -11585,7 +11585,7 @@ cognisability 2
 colonialization 1
 cholecystogastrostomy 2
 cholecystogram
-cholecystography 1
+cholecystography 2
 cholecystokinin 2
 cholecystolithiasis 1
 cholecystostomy
@@ -23470,7 +23470,7 @@ contentation 1
 contentedly 2
 counterartillery 1
 contenting
-caphs
+caphs 1
 contention 1
 checke 2
 cryptotaenia 3
@@ -29933,7 +29933,7 @@ crosslike 1
 carbosilicate 1
 crossline
 cymas 3
-crosslink 1
+crosslink 2
 crossness
 cladophorales 3
 crossopt 4
