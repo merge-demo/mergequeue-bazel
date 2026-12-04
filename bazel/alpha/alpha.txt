@@ -20758,7 +20758,7 @@ artilleryship 1
 autotherapy 1
 artillerist 3
 aetosaur 1
-aguishness
+aguishness 1
 anthologizes 2
 autopsychic
 artillerists
