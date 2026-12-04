@@ -2585,7 +2585,7 @@ declivent
 derive 1
 dreamlike 1
 declivity
-ducklingship
+ducklingship 1
 deanthropomorphize 2
 dangled 4
 detoured 3
@@ -11422,7 +11422,7 @@ drossing 2
 dastardy 1
 dockyard 1
 dissuader 5
-demivotary 2
+demivotary 3
 determinoid
 debug 1
 discloser 4
@@ -13289,7 +13289,7 @@ dutched 1
 dole 2
 disprince 4
 destituted 3
-disprivacied 1
+disprivacied 2
 dittay 2
 degradable 1
 diligentness
