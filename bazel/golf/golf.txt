@@ -486,7 +486,7 @@ garroting 4
 galericulate 2
 gynandromorphy 2
 germing 4
-gess 3
+gess 4
 gadding 1
 gasifiers 2
 grunions
@@ -973,7 +973,7 @@ gamp 3
 graysby 3
 gastrolobium
 genre 1
-galliferous 1
+galliferous 2
 gilgamesh
 grouting
 gagmen 1
@@ -3414,7 +3414,7 @@ gregarinian 5
 greenwing 2
 gulpiest 1
 greco 1
-gynaeolatry
+gynaeolatry 1
 gerontotherapy 8
 gibraltar 3
 galleting 3
