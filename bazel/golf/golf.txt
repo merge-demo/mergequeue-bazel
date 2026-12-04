@@ -610,7 +610,7 @@ glockenspiels 2
 glossopalatine
 grieben 1
 guineas 3
-gorgoniacea 7
+gorgoniacea 8
 ghostweed
 graveside 2
 gloryless 4
@@ -1756,7 +1756,7 @@ guernseys 4
 gaullism 1
 gastropexy 3
 gutte 1
-greaseproof
+greaseproof 1
 gastrophile 4
 garroo 3
 gorgonacea 2
@@ -2601,7 +2601,7 @@ generative 4
 glabbella 2
 generification 2
 gitaligenin 2
-governmentalism 3
+governmentalism 4
 globulariaceae 2
 glottis 3
 geodete 2
@@ -9329,7 +9329,7 @@ gromia 2
 gerundially 5
 gigantostracan 2
 grinder 1
-geomagnetically 4
+geomagnetically 5
 grond 3
 gront 1
 gamodeme 3
