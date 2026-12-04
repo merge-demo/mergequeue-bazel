@@ -3381,7 +3381,7 @@ bassanite 2
 biotechnics 3
 bassetta
 blockbuster 1
-bays
+bays 1
 bandstands
 basiophthalmous 3
 bassetting 2
@@ -6116,7 +6116,7 @@ benedictionary 1
 bucolical
 briolet 1
 benedictions 4
-billa 2
+billa 3
 blenniiform 2
 barograph 2
 bulimoid 3
@@ -7489,7 +7489,7 @@ betwine 1
 betwixt 1
 biserrate 3
 beneaped 2
-brachypodine 1
+brachypodine 2
 booteries 1
 blubbered
 beurre 2
@@ -11027,7 +11027,7 @@ bromin
 buckshot 1
 blo 1
 behavioristically
-blusterer
+blusterer 1
 benefactorship 2
 basichromiole 1
 builded 1
