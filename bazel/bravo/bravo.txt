@@ -3233,7 +3233,7 @@ basilect 1
 bloodwit 2
 begunk 2
 beautifying 2
-bisalt 1
+bisalt 2
 bote
 blottesquely 3
 babbling 1
@@ -6372,7 +6372,7 @@ bibulous
 benzodiazole 3
 burdener 2
 benzofulvene
-bollen 1
+bollen 2
 benzofuran 2
 benzofuryl 3
 bracted 2
@@ -12782,7 +12782,7 @@ bigaroon 2
 bucolic 2
 bullfice 1
 baskerville 3
-bookward 3
+bookward 4
 bookwards 1
 byronite 1
 bookworm
@@ -14589,7 +14589,7 @@ brandrith 2
 brandyball 1
 belue 2
 balladeers 4
-boletuses 1
+boletuses 2
 broncobuster 1
 bellyband
 betrumpet 2
@@ -17306,7 +17306,7 @@ barberite 3
 bumped 2
 burrowed 2
 blobber
-beechier 2
+beechier 3
 boreholes 3
 bumpers
 baths 1
@@ -18344,7 +18344,7 @@ bipontine 1
 bensail 1
 bibasic 3
 braw 2
-bisectionally 3
+bisectionally 4
 buttwoman 2
 butterscotch 3
 buxaceous 2
