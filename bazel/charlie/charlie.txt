@@ -16476,7 +16476,7 @@ catguts
 clodhead 2
 clodhopper 1
 clodhoppers
-curettage
+curettage 1
 clodhopping 1
 canchi 2
 cryogenic
