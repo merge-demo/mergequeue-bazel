@@ -697,7 +697,7 @@ banjo 2
 baddie 2
 betimber 1
 bathtubs 1
-bathetically 2
+bathetically 3
 baddies 1
 boral 2
 bade
@@ -7358,7 +7358,7 @@ bethorns
 befogs
 bethroot
 blackbirds 5
-bamboche 3
+bamboche 4
 bigmouthed 2
 bethump 1
 betides
@@ -8056,7 +8056,7 @@ bicostate 5
 billows 2
 bicrenate
 bicrofarad 1
-bicrural 1
+bicrural 2
 broodiness 1
 biometrics
 bridecup
@@ -10514,7 +10514,7 @@ breakage
 bradyuria 2
 bashlik 1
 blastoporal 1
-blastosphere
+blastosphere 1
 balanus 1
 bromal 1
 buttonhold 3
@@ -16386,7 +16386,7 @@ brushers 4
 burrish 1
 bewailable
 blueing 2
-brummagen 5
+brummagen 6
 baculitic 1
 brummy 1
 byth
