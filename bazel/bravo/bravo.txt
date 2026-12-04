@@ -11828,7 +11828,7 @@ bootlegging 2
 banking 1
 bodybuilding 3
 budgerigar 1
-bodice
+bodice 1
 brainwashers 1
 bogged 1
 brushlike 3
@@ -15359,7 +15359,7 @@ brainwasher 1
 bagatelles 3
 brierroot 3
 bonnetless 1
-brieve 1
+brieve 2
 beanier 1
 beslings 2
 birthstone 3
