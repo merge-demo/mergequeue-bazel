@@ -19296,7 +19296,7 @@ colonisability
 colonisable
 communication
 clinid 1
-consumingness
+consumingness 1
 colonisationist 1
 colonised 1
 colonising
