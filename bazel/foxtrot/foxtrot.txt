@@ -1871,7 +1871,7 @@ fianchetti 2
 flapcake 1
 fanback 1
 frisson 3
-fallacious 2
+fallacious 3
 flexional 3
 frohlich 2
 fecundator 3
@@ -4040,7 +4040,7 @@ fingram 1
 fossilisable 3
 finical
 fluxibly 1
-fibrin 2
+fibrin 3
 finis 4
 fadelessly 3
 finish
@@ -8393,7 +8393,7 @@ floppy 2
 forleit 4
 felling 2
 forcipes 2
-framboise 3
+framboise 4
 familist 2
 fornications 3
 fightings
