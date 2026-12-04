@@ -8581,7 +8581,7 @@ councilorship 1
 calais 1
 cavalieres 2
 chandlerly
-chandlers 2
+chandlers 3
 contester 1
 chylothorax 2
 carrion 1
@@ -10379,7 +10379,7 @@ chieftainry
 complexify 1
 chieftainries 2
 concludendi 2
-chirring 1
+chirring 2
 chivalric 1
 countertendencies
 chieftains 2
