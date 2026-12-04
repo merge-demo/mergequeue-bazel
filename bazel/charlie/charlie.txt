@@ -1732,7 +1732,7 @@ caltraps 1
 cervicolingual 2
 contrafocal 1
 caltrop
-coenosite
+coenosite 1
 caltrops 1
 cornification 1
 conceptualised
@@ -17289,7 +17289,7 @@ churrigueresque 1
 coapparition
 coappear 1
 calyciflorous 2
-coappearance 1
+coappearance 2
 coappeared
 coappearing 1
 contaminable 2
