@@ -906,7 +906,7 @@ enures 2
 emperies 1
 extrastate 2
 electrostrictive
-episedia 1
+episedia 2
 encomiastic 3
 excommunicators
 endosporous 1
@@ -2658,7 +2658,7 @@ eiry 3
 entad 4
 exemplarity 2
 ethnocentrism 3
-electrosmosis
+electrosmosis 1
 excelling 1
 exegetist 3
 enquiries 1
@@ -3522,7 +3522,7 @@ exsiccative 4
 epilogized 3
 emirates
 eproboscidea 6
-explementary 1
+explementary 2
 endow 1
 encarpi 2
 embodiers
@@ -7168,7 +7168,7 @@ epistemonic
 eucaryote 1
 extraequilibrium 3
 enwallow 4
-excandescence 3
+excandescence 4
 earthshine 4
 endymion 2
 eposes

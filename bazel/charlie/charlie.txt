@@ -2788,7 +2788,7 @@ cannonaded 1
 cohorts 1
 cannonading 2
 cannonarchy
-cannonballed
+cannonballed 1
 commercialistic 1
 conglutination 2
 cannoneer
@@ -20638,7 +20638,7 @@ cascaron 3
 cannabinaceous 2
 cryptographist
 complaint 2
-capibara
+capibara 1
 counteranswer 1
 complaintiveness
 complaints
