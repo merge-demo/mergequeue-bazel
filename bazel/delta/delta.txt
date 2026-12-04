@@ -3650,7 +3650,7 @@ deglut 3
 dec
 disarrangement 2
 decubation 1
-denounced 2
+denounced 3
 despisement 1
 delinquencies 2
 designed
@@ -11971,7 +11971,7 @@ deceases
 disembowel 1
 deliciate 3
 dictionaries 3
-diducing 1
+diducing 2
 disemboweling
 delundung 3
 disaffirm 2
@@ -14727,7 +14727,7 @@ detained 2
 decahedral
 doctorbird
 doc 1
-dekametre
+dekametre 1
 declinedness
 darnation 5
 dioptrically 3
@@ -14902,7 +14902,7 @@ duodenojejunostomy 2
 divata
 deploys 1
 disanimating 3
-dictyonina 1
+dictyonina 2
 drogue 2
 dolph 2
 dodecane 2

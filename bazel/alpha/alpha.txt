@@ -8617,7 +8617,7 @@ apoharmine 1
 aqueduct 1
 abandoners 4
 arboricultural
-allegorisation
+allegorisation 1
 allegorise
 afear
 abscising
@@ -18323,7 +18323,7 @@ arachnology
 ancistrocladus
 amoinder
 aristarch 1
-aradidae
+aradidae 1
 ashraf
 arage
 arlington
