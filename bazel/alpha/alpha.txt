@@ -12811,7 +12811,7 @@ awarder 2
 angiopathy
 agnosis
 aeneolithic
-angioplasty 2
+angioplasty 3
 androgyn
 asseize 2
 angiopressure 2
@@ -14691,7 +14691,7 @@ arteriectasis 1
 alpinisms 2
 antinormal 4
 anthryl
-adelges 1
+adelges 2
 antiaristocratically 2
 agoraphobia
 addis 2
@@ -24970,7 +24970,7 @@ aweek
 acanthology 1
 aweel 1
 anaerobism 1
-acyl
+acyl 1
 arthrophyma 1
 aphidiinae 3
 aerosolize 3
