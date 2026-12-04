@@ -1903,7 +1903,7 @@ extrovert 3
 errata 2
 eximiousness 1
 encashes
-enwisen 1
+enwisen 2
 evanescency 2
 eulogically 2
 expulsion 2
@@ -2450,7 +2450,7 @@ electroencephalographical 3
 essentialize 2
 evoker
 electroendosmosis 1
-encipher 1
+encipher 2
 epoist 3
 enslavements 1
 exquisiteness 5
@@ -11650,7 +11650,7 @@ elephanticide 1
 exacter 3
 equianchorate
 epitaphical 1
-exacting 2
+exacting 3
 electroirrigation 3
 eruca 2
 electivity 3

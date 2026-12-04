@@ -8532,7 +8532,7 @@ bedder 1
 bradycardia 1
 billabong
 billage 2
-brumes 1
+brumes 2
 barricading 3
 bittersweetly 2
 billboards 3
@@ -13013,7 +13013,7 @@ bevomit 2
 borani
 borasca 4
 bemeet 2
-borassus
+borassus 1
 barouchet
 blether 1
 bacilliculture 1
