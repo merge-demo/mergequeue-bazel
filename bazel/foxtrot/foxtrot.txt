@@ -5574,7 +5574,7 @@ forfault 2
 fallaciously
 filamentar 2
 fiendlike 1
-flaxlike
+flaxlike 1
 folkvangr 3
 flockowner 2
 fossicking 5
@@ -7425,7 +7425,7 @@ fawnlike 2
 fans 1
 firefang
 footmen 5
-ferrocerium 4
+ferrocerium 5
 forwarder 1
 filicides 3
 fileable 2
@@ -8848,7 +8848,7 @@ finbone 4
 fossorious 2
 fossulae 4
 faltche 1
-flatfishes 2
+flatfishes 3
 featureless 4
 fostered 1
 fator

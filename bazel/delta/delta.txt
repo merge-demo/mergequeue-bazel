@@ -833,7 +833,7 @@ downpours 2
 danic
 dingthrift 5
 dwell
-dams
+dams 1
 dyscrystalline 1
 danoranja 1
 disembalm 1
@@ -10156,7 +10156,7 @@ diluvian 1
 duckbills 4
 deadly 1
 dingdonged 3
-deltidia 3
+deltidia 4
 dues
 diverticulate 3
 diploblastic
@@ -17729,7 +17729,7 @@ dubiousness 1
 deportees 2
 delegative 4
 dubitable 2
-dichondra 1
+dichondra 2
 dubitably 1
 deflagrates 1
 descried 2
