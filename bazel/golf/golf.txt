@@ -2514,7 +2514,7 @@ giffgaff 4
 ghoulie 6
 graeme 3
 grieflessness 1
-goshawks 3
+goshawks 4
 gloriation 2
 gatha 3
 giggled 3
@@ -4813,7 +4813,7 @@ gravidly 5
 gainfulness 1
 glaciered 2
 gages 4
-gonged 1
+gonged 2
 gifted 2
 gadi 1
 gein 1
@@ -6109,7 +6109,7 @@ gude 2
 gastrogenous 2
 guffy 1
 geogen 2
-guessworker 1
+guessworker 2
 gravities 1
 goodby 4
 gordiacean 5
@@ -6122,7 +6122,7 @@ gurniad 3
 genuflections 4
 gliosis 5
 gastroid 5
-geissorhiza 1
+geissorhiza 2
 genep 4
 geitonogamous
 gnomologist 1
@@ -6389,7 +6389,7 @@ grieve 2
 gigget 6
 gummites 2
 gipsiologist 3
-gamest 4
+gamest 5
 gamgia 1
 garston 3
 gettings 1
@@ -10107,7 +10107,7 @@ gazetteer 2
 gonystylus 2
 goldenfleece 2
 gnomic
-gnotobiologies 5
+gnotobiologies 6
 grouping 3
 gaskets 4
 gabe 1
@@ -10339,7 +10339,7 @@ guland
 grubstaking 1
 gules 4
 gown 2
-gonoph 2
+gonoph 3
 grot 3
 glebal 5
 guarana 2
