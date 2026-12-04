@@ -3841,7 +3841,7 @@ bowdlerizations 2
 bavette 2
 baviaantje 2
 bulldogism 2
-breakbones
+breakbones 1
 bulldoze 4
 billers 1
 bardesanite 3
@@ -14102,7 +14102,7 @@ butsudan 1
 brekkle 5
 bumbaze 3
 brighteyes 1
-birdlore
+birdlore 1
 brachiosaur 2
 brachiosaurus 3
 brachyphyllum 3

@@ -9896,7 +9896,7 @@ cameograph 2
 catalogic 1
 chronobiology
 chemosorption 2
-chemosphere 1
+chemosphere 2
 collateral 1
 cancers 2
 chemosurgery
@@ -23204,7 +23204,7 @@ constrictor 6
 creeler 1
 crevass 1
 constringing
-cardoncillo 1
+cardoncillo 2
 cajon
 construability 2
 clerestory 1
@@ -28651,7 +28651,7 @@ cremorne
 cupids
 cremosin 1
 crena
-cough
+cough 1
 crenae 1
 clival 3
 couveuse
