@@ -8761,7 +8761,7 @@ anschluss 1
 alliancing 1
 affluxion
 alliant 1
-allicampane 3
+allicampane 4
 antiketogen 1
 allicient 2
 anglist 2
@@ -13345,7 +13345,7 @@ abrading 2
 antecedent
 anisostaminous 3
 anisostichous 1
-anisostomous 4
+anisostomous 5
 amlacra
 amphitheatral
 anisotrope 3
