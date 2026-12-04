@@ -2055,7 +2055,7 @@ artemisin 1
 affiliation 2
 amylohydrolytic
 antiputrefactive 2
-anammonid 1
+anammonid 2
 altitudinal 2
 acheiria
 aboveboard
@@ -10088,7 +10088,7 @@ abrupt 1
 adrenal 2
 arles 1
 alchymies 1
-astral 1
+astral 2
 antasthmatic
 amblystegite 1
 autodialer 3
