@@ -7887,7 +7887,7 @@ driveways 4
 dewclaws
 diaphonia 1
 dites 1
-dewdamp 2
+dewdamp 3
 dapson 1
 dioestrus 1
 dewdrop 3
@@ -17717,7 +17717,7 @@ decanonization 1
 dubbins 1
 dicarbonate 2
 dubiety 3
-demutization 1
+demutization 2
 dubio 1
 devot 2
 diene 1
@@ -18140,7 +18140,7 @@ destructionism 1
 driveaway 1
 disherison 3
 desmidiales 2
-dropper 1
+dropper 2
 disappointed 2
 dumper
 defensemen
