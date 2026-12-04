@@ -8689,7 +8689,7 @@ equipotential 1
 externalize 1
 exconjugant
 endostyle 1
-epicoeliac 1
+epicoeliac 2
 epulotic 2
 equiprobably 2
 equiproportional 4
