@@ -715,7 +715,7 @@ gooranut 6
 galvanised 2
 germanistic 1
 gawn 3
-gladdest 2
+gladdest 3
 grissen 1
 gersdorffite 2
 gentianic 3
@@ -1655,7 +1655,7 @@ geode
 goyish 1
 gastroenteroptosis
 graculus
-grammates 1
+grammates 2
 gonnardite 1
 geratic 2
 gladder 6
@@ -5930,7 +5930,7 @@ globuliform 2
 gaylussacia 6
 gluishness 4
 geonyctinastic 3
-germy
+germy 1
 glumes 2
 gorman 2
 gritting 5
@@ -8000,7 +8000,7 @@ glistens 1
 gymnastical 3
 gomarist 3
 gunnies 3
-gorsechat 4
+gorsechat 5
 grabbots
 gratitude 4
 geste 3
@@ -9208,7 +9208,7 @@ ginhound 4
 greenyard 3
 gripping 3
 gelandesprung 3
-glycocin 2
+glycocin 3
 guayule 3
 goshawful 4
 geologists 5
@@ -9337,7 +9337,7 @@ genuflect 4
 gangtide 5
 gradines
 geronomite 2
-glossas 1
+glossas 2
 goldurn 2
 glycuronid 3
 governability 4
