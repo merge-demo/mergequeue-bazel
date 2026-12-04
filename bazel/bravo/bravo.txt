@@ -208,7 +208,7 @@ bestirred
 bemoanable 1
 bloodmobile 4
 begary 2
-bioassays 1
+bioassays 2
 bigwigged 1
 bradyesthesia 4
 banditries
@@ -4592,7 +4592,7 @@ banters 3
 bowsprit 2
 bigaroons 3
 bilker
-baloskionaceae 2
+baloskionaceae 3
 ballbuster 3
 bedazzles 3
 bedazzlingly 2
@@ -17904,7 +17904,7 @@ boopis 3
 busher 3
 bernoo 1
 bushfighting 1
-bushfires 1
+bushfires 2
 backslider 1
 blamed
 blackfellow 1
