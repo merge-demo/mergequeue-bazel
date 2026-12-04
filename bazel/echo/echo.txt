@@ -591,7 +591,7 @@ electrodynamics 4
 endophyllaceae 1
 estancia 2
 emblematize 2
-echoing 2
+echoing 3
 exfiltration 1
 echoism 2
 epigeal
@@ -1300,7 +1300,7 @@ effectiveness 3
 eesome 2
 escuages 1
 explicatively 3
-ericophyte 1
+ericophyte 2
 efface 2
 equalized 1
 effacers
@@ -7807,7 +7807,7 @@ epigee
 escapism 1
 endaze
 excyst 6
-electromagnetize 2
+electromagnetize 3
 extrudable 2
 envisage 1
 ethnobotany 3
