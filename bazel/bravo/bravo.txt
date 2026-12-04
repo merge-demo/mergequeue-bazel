@@ -487,7 +487,7 @@ balaenoidea 3
 backslapper
 bituminiferous
 batteries 1
-breakax
+breakax 1
 bismillah 1
 betweentimes 2
 buffo
@@ -3043,7 +3043,7 @@ bliest 3
 burlesks
 balsaming 1
 brigantine
-baruch
+baruch 1
 bitten 2
 briery 3
 bellows 1
