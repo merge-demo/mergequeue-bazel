@@ -7133,7 +7133,7 @@ centners 2
 centones
 centonism 1
 capitals 1
-centonization
+centonization 1
 centos 1
 cerebropathy 1
 centra
@@ -21610,7 +21610,7 @@ cooba 1
 committeeman
 camphorating
 condensity 1
-condescended 1
+condescended 2
 courtesying
 cariniana 2
 condescender
