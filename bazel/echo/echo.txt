@@ -933,7 +933,7 @@ equipping 4
 endowments 4
 endorsements 2
 electrophoretic 5
-ectropion 1
+ectropion 2
 epilogues 2
 ectropium 1
 eluvia 4
