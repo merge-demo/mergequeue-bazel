@@ -750,7 +750,7 @@ boric
 badinages 1
 beblotch 2
 bearcoot
-bumboatmen 4
+bumboatmen 5
 badiner 1
 birt 1
 badious 3
@@ -12682,7 +12682,7 @@ boogum
 bourd 1
 bolshevism
 blunderheaded 3
-boondoggled 2
+boondoggled 3
 bloatedness 2
 bowedness
 blipping 2
