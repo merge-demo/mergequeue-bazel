@@ -19101,7 +19101,7 @@ archprimate 1
 acroataxia 4
 archregent 2
 archrogue
-archruler
+archruler 1
 apparentness
 antimediaevalism 2
 arachnophagous
