@@ -3502,7 +3502,7 @@ batched 2
 batcher 1
 bargemen 1
 bogging 3
-bitterhearted
+bitterhearted 1
 bateau 5
 bateleur 1
 barbered 1
