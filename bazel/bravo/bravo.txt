@@ -1748,7 +1748,7 @@ biretta 1
 bedraggling 1
 balustrading 1
 bulbed 1
-bivvy 2
+bivvy 3
 bakshis 1
 bam 5
 bufonidae 1
@@ -2147,7 +2147,7 @@ baptising 5
 butterless 2
 barleyhood
 baptismal 1
-bandsaw
+bandsaw 1
 bulling 1
 baptisms 1
 breakless 1
@@ -3121,7 +3121,7 @@ biradiate 2
 bismarck 1
 bustards 3
 boswellize
-basella 4
+basella 5
 basellaceae 1
 bespattering
 brothels 1
@@ -7721,7 +7721,7 @@ buxerry
 bhikshu 1
 bullan 2
 breakover 1
-brocard 1
+brocard 2
 bhindi 2
 bowstave 2
 bhishti 3
@@ -8970,7 +8970,7 @@ besotting 1
 baybush 3
 bronzen 1
 bioinstrument 1
-biolinguistics 3
+biolinguistics 4
 belted 2
 biolyses
 bouleverse

@@ -4657,7 +4657,7 @@ etherealised 4
 enhydrite 3
 extratensive 1
 erythroxyline 1
-endarchies 3
+endarchies 4
 exuberantness 3
 elasticizes 4
 epimerase 2
@@ -7026,7 +7026,7 @@ endocardial
 extractors 5
 embladder 1
 electrotitration 1
-enamourment
+enamourment 1
 explorable 2
 effigiating 2
 estated 3
@@ -11802,7 +11802,7 @@ entrees 1
 electrocatalysis 3
 exasperater 3
 engrid 2
-ewerer 3
+ewerer 4
 experimented 3
 empocket 1
 enteradenography
@@ -13376,7 +13376,7 @@ enteropexia 3
 expositorial 1
 ephererist 3
 ethnopsychological
-enfevers 3
+enfevers 4
 exits 1
 expositorially 4
 expostulating 3
@@ -14136,7 +14136,7 @@ enseraph 2
 enplanement 4
 emulates 2
 enlard 1
-entocuneiform 3
+entocuneiform 4
 excussion
 endearment 2
 entrails 3
