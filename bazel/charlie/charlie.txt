@@ -14882,7 +14882,7 @@ coldturkey 3
 countergabble 2
 coprozoic 2
 cytophil 3
-cytophilic
+cytophilic 1
 cytula 1
 consulting 3
 consignors
@@ -16476,7 +16476,7 @@ catguts
 clodhead 2
 clodhopper 1
 clodhoppers
-curettage
+curettage 1
 clodhopping 1
 canchi 2
 cryogenic
