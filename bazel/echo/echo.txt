@@ -4895,7 +4895,7 @@ exponentiations 1
 elemental 4
 effeminateness 2
 excludible 7
-explete 5
+explete 6
 enjamb 3
 encroachments 2
 epitaxic 3
@@ -5403,7 +5403,7 @@ eosphorite 5
 existant 1
 embroidered 2
 edges 3
-ethylidene 4
+ethylidene 5
 evicted 2
 envolupen 1
 evocatory
@@ -13152,7 +13152,7 @@ emulsify
 efoveolate 3
 enterauxe 3
 experting 1
-ectally 6
+ectally 7
 elderwoman
 epicoelian 2
 epiphonema 1
