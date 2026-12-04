@@ -3572,7 +3572,7 @@ capuched 1
 chortler
 counterbase 1
 conacaste 3
-chiropterygious
+chiropterygious 1
 capucine
 capulet
 capulin 2
@@ -28075,7 +28075,7 @@ crampons 1
 crampoon
 carefree 1
 cran 2
-cranage 2
+cranage 3
 contemplature 1
 compotator 1
 cranberries 1
