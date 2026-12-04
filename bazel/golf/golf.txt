@@ -3295,7 +3295,7 @@ geckos 4
 gunstocks 5
 germanify 4
 graminiferous 3
-germanification 2
+germanification 3
 gadso 1
 gorgonian 4
 grimmia 2
@@ -3874,7 +3874,7 @@ gruffed 3
 gardenwards 2
 gwely 6
 gatekeep 2
-grant 2
+grant 3
 girrock 1
 graining 4
 guls 4
@@ -8090,7 +8090,7 @@ guglets 1
 gymnophobia 2
 glomming 1
 groaning 2
-gamiest 3
+gamiest 4
 garau 4
 gratulating 8
 gads 3
