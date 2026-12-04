@@ -3426,7 +3426,7 @@ glossolaryngeal 3
 globularia 1
 gourmets
 gerrymander 2
-gorgons
+gorgons 1
 goldwater 3
 gerrymanders 2
 guilts 5
@@ -4258,7 +4258,7 @@ gammoned 4
 gynarchic 1
 gazella 3
 geumatophobia 1
-gradometer 2
+gradometer 3
 galravitch 3
 generationism 1
 gypsuming 4
@@ -6845,7 +6845,7 @@ gallican 3
 gamelotte 4
 gymnodontes 2
 gastroenterostomies 6
-gunnings 2
+gunnings 3
 gagwriter 4
 ghostflower 1
 gasmaker 2
@@ -7081,7 +7081,7 @@ glaces 2
 gestalter 2
 gourounut 2
 gaus 3
-gunwales 6
+gunwales 7
 gesnerian 2
 garbell 2
 garnetberry 6
@@ -8544,7 +8544,7 @@ gourmand 3
 grabbling 3
 generates 3
 geranomorph 1
-geodetical 3
+geodetical 4
 gusla 3
 gilo 4
 germaneness 1
@@ -9784,7 +9784,7 @@ gravemaking 1
 griffin 1
 galactopyra 4
 greatheartedly 4
-gonadectomizing 2
+gonadectomizing 3
 gruntles 2
 granter 3
 galley 1

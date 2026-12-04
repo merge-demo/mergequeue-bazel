@@ -2537,7 +2537,7 @@ deaminate
 drain 2
 dotted 1
 divulgater 2
-disregarder 1
+disregarder 2
 declare 2
 dimers 2
 dudgen 2
@@ -3395,7 +3395,7 @@ defleaed 2
 dicotyledons 2
 damnum 2
 ditremidae 1
-defleas 4
+defleas 5
 downlinks 2
 deflect 4
 dichotomic 2
@@ -4278,7 +4278,7 @@ disgustful 1
 dikaryophase 1
 delumbate 1
 donar 3
-decoagulated 3
+decoagulated 4
 dramatize 1
 differentials 2
 delusionary 3
@@ -8633,7 +8633,7 @@ dibbuk 1
 denatured 3
 diarrhea 3
 dows 2
-decarchy 5
+decarchy 6
 diarrhoeal 3
 dephysicalize
 diarrhoetic 2
@@ -15938,7 +15938,7 @@ digammic 1
 discoid 2
 dotchin 3
 dote 2
-dynamitic 4
+dynamitic 5
 distasting 1
 deprivers 3
 doted 1
