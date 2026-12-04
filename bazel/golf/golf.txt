@@ -2241,7 +2241,7 @@ grisled 2
 genette 1
 gekkonid 1
 gristle 4
-gossipmongering 1
+gossipmongering 2
 galactase 2
 gastrotome 2
 grifts 4
@@ -4247,7 +4247,7 @@ grovelling 1
 gumptionless 7
 gloats 2
 gunsling 6
-gasteralgia 4
+gasteralgia 5
 garrisoning 3
 gilty 2
 gluttonise 1
