@@ -4589,7 +4589,7 @@ extraregular 2
 encephalola 2
 esoterism 2
 executionist 1
-enlightened 3
+enlightened 4
 exploited 3
 enchanting 1
 englante
@@ -10334,7 +10334,7 @@ eroticist 3
 eclecticist 4
 extraquiz 2
 epibole 4
-ethnogeographic
+ethnogeographic 1
 extirpator
 embillow 1
 externation 3
