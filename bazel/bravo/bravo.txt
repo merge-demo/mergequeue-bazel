@@ -939,7 +939,7 @@ bagwork 2
 baker 1
 brumby 1
 bahadur 2
-beverage
+beverage 1
 bahay 4
 bahaist 1
 blocs 1
@@ -3728,7 +3728,7 @@ bimestrial
 battlestead 3
 battlewagon 4
 bendays 3
-bronchiectasis 2
+bronchiectasis 3
 bovver
 beautifully 2
 behatted
@@ -6087,7 +6087,7 @@ baronetising 1
 bulbel 1
 bhd 1
 barricader
-bend 2
+bend 3
 bub 2
 bendee 1
 bullwhips 1
@@ -13875,7 +13875,7 @@ bowlder 3
 bluefishes 1
 bauno 3
 bitbrace 1
-boloball 1
+boloball 2
 bowleg 2
 bowleggedness 1
 beedi 3
@@ -16877,7 +16877,7 @@ bichromatic 3
 bathysophic 2
 buffoonish 4
 bungle 2
-baret
+baret 1
 betorn 2
 birostrated 5
 baronages 4
@@ -17615,7 +17615,7 @@ burring 1
 bearlet
 burglarizing 2
 bradykinetic 1
-bulldozes
+bulldozes 1
 backster
 belduque 1
 barricadoing 2
