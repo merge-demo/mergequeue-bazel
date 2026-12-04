@@ -932,7 +932,7 @@ foundry
 ft 2
 fasola 4
 fourchite 2
-fortunateness 4
+fortunateness 5
 forms
 fanfishes 1
 flightless 2
@@ -8643,7 +8643,7 @@ filterability 2
 fourposters 1
 futharks 1
 feet 2
-fuzes 3
+fuzes 4
 finites 3
 forborn 1
 fytte 2
