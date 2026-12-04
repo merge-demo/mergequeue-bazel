@@ -1334,7 +1334,7 @@ barrowcoat 2
 brod 2
 botrylle 4
 backdrops
-borderlands 2
+borderlands 3
 balbusard 2
 beggarliness
 burlap 2
@@ -6733,7 +6733,7 @@ blackstick 1
 bonneter 3
 bondman
 becripple 2
-bernice 2
+bernice 3
 begaze 1
 berninesque 1
 bootprint 3
@@ -7999,7 +7999,7 @@ bluebooks 1
 bisiliac 3
 bickerer 1
 brewages 1
-bailsman 4
+bailsman 5
 bakehouses 2
 breathalyse 2
 blastomere 2
