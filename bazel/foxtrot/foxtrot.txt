@@ -5190,7 +5190,7 @@ footpaddery 4
 francolin 3
 frozenhearted 8
 fruiters 3
-fedifragous
+fedifragous 1
 furmente 4
 frontozygomatic 7
 furial 1
@@ -10777,7 +10777,7 @@ fulgentness 4
 fanaticize 2
 flittermice 3
 films 2
-freehandedness
+freehandedness 1
 flagstaffs 4
 fth 4
 feuars 1
