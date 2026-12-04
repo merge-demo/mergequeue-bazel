@@ -962,7 +962,7 @@ entailments 4
 emanator 2
 euchrone 2
 effronteries 4
-epencephalic
+epencephalic 1
 erythroblastotic 2
 enhearse 5
 eudiagnostic 3
@@ -10205,7 +10205,7 @@ emydian 2
 ethicians 2
 erroneous
 erotica 2
-emptores 2
+emptores 3
 ethicoaesthetic 2
 ethicopolitical 1
 emoter 1
