@@ -933,7 +933,7 @@ equipping 4
 endowments 4
 endorsements 2
 electrophoretic 5
-ectropion 1
+ectropion 2
 epilogues 2
 ectropium 1
 eluvia 4
@@ -7707,7 +7707,7 @@ eriocaulaceous 2
 effluxion
 estrus 2
 esprise 1
-extruder 1
+extruder 2
 ellipticalness 1
 epidemically
 exalt
@@ -13570,7 +13570,7 @@ ectadenia
 egeria 3
 emulation
 epikeia 2
-esoteric 3
+esoteric 4
 exsufflate 1
 exsufflation 1
 epithymetical
