@@ -736,7 +736,7 @@ giantlikeness 1
 gollywog 2
 gonoplasm 1
 galvanoglyph 2
-gerbillinae 3
+gerbillinae 4
 gar 4
 goniometric 3
 gnawer 2
@@ -7062,7 +7062,7 @@ gunther 3
 geikia 2
 gesellschaft 2
 galyaks 3
-genericalness 3
+genericalness 4
 grayly
 gliocyte 3
 gutturopalatal 2

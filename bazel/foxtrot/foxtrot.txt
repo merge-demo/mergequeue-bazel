@@ -2817,7 +2817,7 @@ folacins 1
 finlander 2
 flattops 6
 fumigatories 3
-fcomp 1
+fcomp 2
 fretted 6
 faunae 6
 faveolate 2
@@ -8019,7 +8019,7 @@ fatbirds 2
 fontina
 fellmongered 3
 forestage
-frivolled 4
+frivolled 5
 fae 3
 ferie 1
 froebelian 2
@@ -8641,7 +8641,7 @@ flamberge 3
 freightless 5
 filterability 2
 fourposters 1
-futharks
+futharks 1
 feet 2
 fuzes 3
 finites 3
