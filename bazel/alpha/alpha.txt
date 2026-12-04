@@ -15485,7 +15485,7 @@ argyric
 achage
 alphatoluic 1
 antimilitary 3
-amoralism
+amoralism 1
 astacian
 antiministerial 1
 antiministerially 1
@@ -16688,7 +16688,7 @@ aortoclasia 3
 antichurch
 arefaction 3
 avie 1
-aph
+aph 1
 antilogical
 aggers
 acaridan
@@ -18760,7 +18760,7 @@ aguilarite 1
 ascocarpous 2
 arsenophenol
 aristocratical 2
-acetract 4
+acetract 5
 awesome
 auctioneer 2
 autochthony

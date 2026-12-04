@@ -2472,7 +2472,7 @@ elean 1
 emerges 1
 eches 2
 ethanol 2
-electrogalvanization
+electrogalvanization 1
 equivalence 2
 electrogenic 1
 electrogild
@@ -6767,7 +6767,7 @@ ediface
 enthusiasms 2
 elaborator 2
 entrechat 1
-endoceratitic 2
+endoceratitic 3
 enthusiastically
 eta 1
 enthusiastly
