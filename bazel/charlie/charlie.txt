@@ -12287,7 +12287,7 @@ cumuliform 2
 christianite 1
 clothier 1
 christianizer 2
-christianizes 1
+christianizes 2
 christianizing
 christianly 1
 contraindicative
@@ -26265,7 +26265,7 @@ clutters
 costellate 1
 cravenness 2
 costermonger 2
-cothy
+cothy 1
 costicartilage 3
 costicartilaginous
 costicervical 1
