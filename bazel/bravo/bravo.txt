@@ -630,7 +630,7 @@ bacteriologists 4
 breird 5
 burnoose 2
 bacteriophages 3
-blaffert 1
+blaffert 2
 bacteriophagy 1
 bacteriopsonin 3
 butting
@@ -13948,7 +13948,7 @@ blitzes
 bibulosity 2
 becluster
 boxing 1
-boxmaker 3
+boxmaker 4
 boxman 1
 boxroom 3
 bromatium 2
@@ -16309,7 +16309,7 @@ barely 2
 biolytic 1
 brucia 2
 brucin 1
-brucine 2
+brucine 3
 brucines 2
 bleachman 2
 bruckleness 2
