@@ -5191,7 +5191,7 @@ epicarp 1
 encyclic 4
 eurystheus 3
 erava 2
-essonite 2
+essonite 3
 exceedingness 2
 endothermically 3
 epimeride 4
@@ -7423,7 +7423,7 @@ errant 2
 exotic 2
 eleotrid 2
 experiencing 1
-encolumn 1
+encolumn 2
 etruria 4
 etalon 5
 encheat 2
@@ -7475,7 +7475,7 @@ ephemeroptera
 eigne 2
 extrafocal
 electronographic 2
-eyess 2
+eyess 3
 extracivically 2
 ephetae 2
 effulged 1
@@ -9465,7 +9465,7 @@ evulgate 1
 ethylsulphuric 4
 embanks 4
 estudy 1
-entocoel 6
+entocoel 7
 electives 3
 eliquation
 exsculp
