@@ -2912,7 +2912,7 @@ evicts 1
 excitation 2
 emplaning 4
 elevons 1
-eurydice 1
+eurydice 2
 elf 2
 elfenfolk 5
 endogeny 3
