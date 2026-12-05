@@ -7063,7 +7063,7 @@ cutup
 chumpivilca 2
 centerboard 1
 centerer 1
-centerfold 2
+centerfold 3
 compania 2
 coofs
 chelators 2
@@ -8073,7 +8073,7 @@ chaetura 2
 chafe 1
 concretion 1
 chafed 2
-chafery
+chafery 1
 chiles
 cagayan 2
 capitulum 1
