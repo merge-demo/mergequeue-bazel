@@ -1233,7 +1233,7 @@ fiends 4
 furbishment 2
 flagellosis 2
 fortuning 3
-foredeem
+foredeem 1
 frizzily 4
 filipendula 4
 fluorography 2
@@ -3218,7 +3218,7 @@ flavourer 1
 flotages 2
 fringiness 1
 foods 1
-fogman 1
+fogman 2
 feloness 1
 fluework 4
 floorshift 2
@@ -3992,7 +3992,7 @@ fulmine 2
 figurehead 1
 flanque 3
 feminisation 3
-fictionally
+fictionally 1
 fibres 2
 fraulein 2
 friarling 5
@@ -10431,7 +10431,7 @@ fillagree
 feta 4
 fescue 2
 follied 1
-foreadvice 2
+foreadvice 3
 frontotemporal 3
 forestian 1
 frontsman 2

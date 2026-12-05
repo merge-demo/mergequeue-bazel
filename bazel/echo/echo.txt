@@ -891,7 +891,7 @@ enucleation 2
 endore 1
 evilspeaker 2
 encourager 3
-ectoproctous 3
+ectoproctous 4
 enteroptosis 3
 engineery 2
 eumolpique 3
@@ -5281,7 +5281,7 @@ endoproctous 1
 elutor 4
 endopterygota
 errorist 1
-exudatory 3
+exudatory 4
 endoradiosonde 1
 extract 2
 exfiguration 1
@@ -10223,7 +10223,7 @@ equisized
 eclair 6
 emotionalistic 1
 euphausia
-elzevirian 1
+elzevirian 2
 elaborates 2
 extruders 1
 evansite 5
@@ -11232,7 +11232,7 @@ electropuncture 2
 evangelic 3
 evangelical 3
 endoplastron 1
-evangelically 2
+evangelically 3
 erector 7
 eviler 2
 ethmosphenoidal 1
@@ -13206,7 +13206,7 @@ embale 4
 expires 1
 earthworms 3
 esteemable
-expressivity 4
+expressivity 5
 eastertide
 encephala 1
 echinite 1

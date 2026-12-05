@@ -2663,7 +2663,7 @@ gervas 4
 gardening 3
 gynophagite 8
 gardeviance 1
-gibbles 2
+gibbles 3
 genevan 6
 grabbing 4
 giboia 2
@@ -4049,7 +4049,7 @@ gesan 2
 galantuomo 2
 greasier 1
 gilles 3
-gynostegium 4
+gynostegium 5
 gabendum 5
 genesic 2
 ginorite 3
@@ -5249,7 +5249,7 @@ gleys 3
 gynecopathic 3
 grindery 3
 grissons 1
-gloamings 3
+gloamings 4
 gaited 2
 gemmipara 3
 golgi 4
@@ -6468,7 +6468,7 @@ grapewise 4
 governor 2
 golder 3
 glimpse 1
-grower 3
+grower 4
 goldfinny 3
 gypsoplast 3
 guising
@@ -10567,7 +10567,7 @@ gaun 2
 gerbo 1
 gesneraceae 4
 gyneocracy 3
-gallivanter 2
+gallivanter 3
 grasset 2
 gunmetal 2
 grecoue 2
@@ -10871,6 +10871,6 @@ gyrophora 3
 goggan 3
 goaltending 1
 graperoot 4
-geniculated 3
+geniculated 4
 goonies 3
 gouache 2

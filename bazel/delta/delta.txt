@@ -1640,7 +1640,7 @@ deodate
 datolitic 1
 domify
 devertebrated 1
-daydrudge 2
+daydrudge 3
 dealkylate 4
 daundered 2
 disassembler 1
@@ -9700,7 +9700,7 @@ dilamination 1
 dilaniate 2
 doubled 2
 derelinquish 2
-disconcord 1
+disconcord 2
 disembroilment 2
 diethylamide 1
 dilapidation
@@ -10948,7 +10948,7 @@ disforestation 2
 doublethinking 2
 dorsoradial 2
 digressions 1
-disadvance 3
+disadvance 4
 dreamingful 1
 disadvancing 1
 disbursals 2
@@ -17646,7 +17646,7 @@ dygogram 1
 diversifies 2
 diffusimeter 3
 deedholder 1
-doolies 4
+doolies 5
 dhaw 1
 drawbacks 1
 dilogy 2
