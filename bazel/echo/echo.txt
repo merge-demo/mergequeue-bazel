@@ -1172,7 +1172,7 @@ expectancies
 edriophthalmatous
 extramental 2
 educand 3
-emulsive 4
+emulsive 5
 evanished
 educatability 1
 eident 1
@@ -7253,7 +7253,7 @@ eoith 1
 eoiths 2
 entamebae 2
 eradicably 3
-enterally 1
+enterally 2
 eolian
 eolopiles
 enraptures 2
