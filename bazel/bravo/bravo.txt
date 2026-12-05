@@ -2592,7 +2592,7 @@ bowable 3
 bears
 brittlely 2
 barytophyllite 3
-blawed 2
+blawed 3
 bridgelike
 barkary 1
 bluestocking 2
@@ -2799,7 +2799,7 @@ barites
 bolding
 bell 1
 betulaceous 1
-baroqueness 1
+baroqueness 2
 banded 2
 blonder 2
 brazee 2
