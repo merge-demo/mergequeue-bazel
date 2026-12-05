@@ -901,7 +901,7 @@ grassfire
 gobioid 5
 gusseted 1
 goosebird
-gez 1
+gez 2
 gelatinizability 3
 genome 2
 guahivo 1
@@ -4551,7 +4551,7 @@ gyrated 1
 gosain 4
 grandfatherish 1
 germinable 3
-gummed 1
+gummed 2
 gainpain 1
 glabrousness 2
 genocidal 2
@@ -10230,7 +10230,7 @@ gainsays 5
 glaucous
 gowpin 2
 gweduck 3
-gobbet 2
+gobbet 3
 gunless 1
 guillotinist 2
 glutaraldehyde 5

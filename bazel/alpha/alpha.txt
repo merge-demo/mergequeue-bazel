@@ -4560,7 +4560,7 @@ acetaldol 3
 ampullaria 2
 advertizes 1
 atypicality 2
-advice 3
+advice 4
 advices 2
 atomatic 1
 antas
@@ -6745,7 +6745,7 @@ accepters 2
 armyworm 4
 alliage 1
 abucco 2
-alt 2
+alt 3
 aftermarket 3
 arpeggio 1
 allomerize
