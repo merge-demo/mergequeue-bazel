@@ -27676,7 +27676,7 @@ cowhides
 caravanning
 cancellability 1
 cowhiding
-cowhorn
+cowhorn 1
 chillers 1
 camiscia
 copartnery 2
