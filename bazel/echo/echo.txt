@@ -2352,7 +2352,7 @@ ever 5
 electrocardiographic 3
 euphuistic 1
 explorational 3
-entocele 2
+entocele 3
 explosive 2
 electrochemistry 1
 electromobilism 1
@@ -3596,7 +3596,7 @@ emydes 2
 eventerate
 exhibitable 4
 euclea 2
-egocerus 3
+egocerus 4
 exemplifies 4
 extravehicular 4
 emulable 3
@@ -7812,7 +7812,7 @@ extrudable 2
 envisage 1
 ethnobotany 3
 endearedly 2
-eburnean 2
+eburnean 3
 epigyne 5
 endotoxic 1
 empest 1
