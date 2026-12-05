@@ -157,7 +157,7 @@ favus 1
 falls 5
 fulfillers 1
 fibbery 4
-factionalism 3
+factionalism 4
 factualness 1
 fow 5
 fullbodied 2
@@ -4368,7 +4368,7 @@ foreacquaint 3
 fencer 2
 fuliginously 4
 fise 2
-forb 3
+forb 4
 furosemide 6
 fisetin 4
 focuser
@@ -11577,7 +11577,7 @@ feuage 3
 furzechat 3
 fundatrix 1
 fanleaf 1
-fluence 3
+fluence 4
 fruitlike 3
 foretalking 1
 fthm
