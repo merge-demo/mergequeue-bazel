@@ -2968,7 +2968,7 @@ dolt 2
 deducibility 1
 drawstop 2
 deducted 2
-devolatilized 1
+devolatilized 2
 disseisoress 2
 doxycycline
 debunking 1
@@ -6631,7 +6631,7 @@ dicarboxylate 1
 demembration 4
 demerol 1
 deperming 3
-dreamwhile 1
+dreamwhile 2
 desert 4
 darkroom 2
 deescalated 2
