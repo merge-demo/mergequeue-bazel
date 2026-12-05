@@ -5331,7 +5331,7 @@ gourds 1
 gonidia 1
 glomerulate 2
 galactosemic 3
-galactoma 1
+galactoma 2
 gabionade 1
 glassmen 4
 greener 2
@@ -9289,7 +9289,7 @@ groenendael 4
 gecko 3
 gallstone 6
 graduale
-geoffrey
+geoffrey 1
 groenlandicus 1
 glucuronic 4
 goyana 3

@@ -8919,7 +8919,7 @@ alloyage 1
 alloiogenesis 2
 assizer
 alloiometric 1
-adjustments
+adjustments 1
 acrogenic 1
 alloisomerism 2
 axisymmetric
@@ -15135,7 +15135,7 @@ alterants 1
 allotrope 2
 apsidal
 acrothoracica
-antiemetic 1
+antiemetic 2
 antiempiric 3
 apothecia 3
 aggrandiser 1
@@ -15760,7 +15760,7 @@ algesimeter 1
 antipeduncular 1
 acoemetae
 algebra 1
-atlantica 2
+atlantica 3
 angeleno 1
 astute 1
 accostable 2
