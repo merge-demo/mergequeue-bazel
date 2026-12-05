@@ -174,7 +174,7 @@ adod
 abaue
 annoyment
 arizona
-antepagments 1
+antepagments 2
 abave 2
 anaberoga 1
 allosematic 1
@@ -11469,7 +11469,7 @@ amulas 2
 archexorcist
 acone 1
 armaments 2
-aloemodin 1
+aloemodin 2
 afterturn 3
 accoutring 3
 avengeress
@@ -18775,7 +18775,7 @@ amative 1
 archelenis
 alisier 1
 archelogy
-archelon 4
+archelon 5
 ally
 archemastry
 airdrops 2
@@ -24562,7 +24562,7 @@ abamperes 1
 auxology
 ammonea
 argentarius 2
-auxospore
+auxospore 1
 anachorism 2
 auxotonic 1
 annihilator 2
