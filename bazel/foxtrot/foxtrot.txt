@@ -1749,7 +1749,7 @@ featheredged 3
 fanzines 5
 forejudgment 3
 feldspathoidal 3
-forehent 4
+forehent 5
 fashioning 2
 fusels 3
 fusobacterium 1
@@ -5216,7 +5216,7 @@ flinders 3
 flautino 1
 fisherman 7
 foulmouthedness 1
-focoids 1
+focoids 2
 flautist 1
 fuse 3
 flav 2
