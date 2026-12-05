@@ -11089,7 +11089,7 @@ disapprovals 1
 demagog 2
 disapproves 1
 disillusioned 1
-doppelkummel
+doppelkummel 1
 demonetisation 2
 dirt 2
 denitrified 1
@@ -13414,7 +13414,7 @@ dismarble 2
 deepfreezed 1
 disform 3
 diffusion 1
-dennstaedtia 3
+dennstaedtia 4
 disrated 3
 disrecommendation 2
 digitalis 4
