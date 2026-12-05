@@ -6648,7 +6648,7 @@ aikona 2
 arbitrarily
 asphyctic
 attune 1
-antigorite
+antigorite 1
 ailanthuses
 armstrong
 ailanto 2
@@ -12247,7 +12247,7 @@ altingiaceae 4
 anchormen 1
 asthmatically 1
 anchoveta 2
-anchusa 2
+anchusa 3
 aphroditous 1
 aerogenesis 3
 archididascalian
@@ -19469,7 +19469,7 @@ argillous
 advantage 3
 arkab
 appetible
-argin 1
+argin 2
 argyranthous 1
 acroceridae 3
 appestat

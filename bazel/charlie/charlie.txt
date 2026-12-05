@@ -16078,7 +16078,7 @@ client 1
 clientage 4
 cliental 1
 classer 2
-cycloramas
+cycloramas 1
 condylotomy
 choriocarcinomata
 cornopean 2
@@ -18550,7 +18550,7 @@ caustics 3
 clavers 1
 coiffeur
 coiffeurs 1
-coiffeuses 1
+coiffeuses 2
 coiffured 1
 ceroxylon
 coiffures 1
