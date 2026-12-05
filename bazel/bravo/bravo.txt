@@ -9942,7 +9942,7 @@ brian
 bx 2
 bituminous 1
 bisecting 3
-beryllate 2
+beryllate 3
 bilinguality 2
 bridleman 1
 burbles
