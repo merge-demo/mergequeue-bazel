@@ -7069,7 +7069,7 @@ dothideacea 3
 desterilization 3
 dilucid
 dexterical
-dayak 1
+dayak 2
 dolts
 deposits
 destigmatization 1
@@ -10690,7 +10690,7 @@ drownproofing 3
 doyle 4
 dromical 2
 dixits 4
-disorganizing 1
+disorganizing 2
 deferring
 diiodide 2
 deepen
