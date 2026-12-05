@@ -1524,7 +1524,7 @@ archmediocrity 1
 adenemphraxis 1
 accompliceship 2
 ahuatle 2
-anthroponomy 1
+anthroponomy 2
 airborn
 accomplicity 2
 asturian 1
@@ -11075,7 +11075,7 @@ ariki 1
 amovable 2
 acronarcotic
 abatic 2
-amove
+amove 1
 achakzai 1
 amylolytic 1
 ampangabeite 1
