@@ -5502,7 +5502,7 @@ commorancy
 catabolin 5
 catabolism 3
 catabolite
-catabolized
+catabolized 1
 claim 2
 counterwrite
 congaing
@@ -6821,7 +6821,7 @@ celliform
 cellist 1
 cellite
 currs 1
-continua 1
+continua 2
 cellmates 1
 cello 4
 chambermaid 2
@@ -19378,7 +19378,7 @@ carnivoracity 2
 colorature 3
 celesta
 colorblind
-cartomancies 1
+cartomancies 2
 colorcasting
 calvus 1
 colorcasts
