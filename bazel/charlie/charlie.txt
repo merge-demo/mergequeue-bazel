@@ -4914,7 +4914,7 @@ carrottop
 carstone 1
 cart
 counterpoising
-cartable
+cartable 1
 cartaceous
 commutuality 4
 candlestickward 1
