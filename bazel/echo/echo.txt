@@ -3263,7 +3263,7 @@ effuso 1
 epirotulian 5
 epigon 4
 encamping 3
-eugranitic
+eugranitic 1
 eunice 4
 ecumenicize 1
 eluvies 3
@@ -4350,7 +4350,7 @@ endleaves
 extraordinariness 1
 enamorment 4
 endoute 1
-economize 1
+economize 2
 enterointestinal 3
 exceeders 1
 exothermous
@@ -9912,7 +9912,7 @@ enterritoriality 3
 ephedrin
 executes 5
 eduskunta 1
-ectrodactylous 2
+ectrodactylous 3
 epideictical 1
 extensionist 2
 electromagnetics 1
