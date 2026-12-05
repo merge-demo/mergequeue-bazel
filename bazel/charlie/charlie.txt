@@ -2008,7 +2008,7 @@ coalitioner 1
 condensability 1
 camiknickers
 cosmodrome 1
-camilla 1
+camilla 2
 chariotlike 1
 cacholong
 calycanthemy 2
@@ -11739,7 +11739,7 @@ contestant 2
 chondroblastoma 1
 chondrocyte 1
 coniomycetes 2
-caliphates 1
+caliphates 2
 chondrocoracoid 1
 consonantalizing
 chondrocostal 1
@@ -13587,7 +13587,7 @@ conferted
 cimbric
 cyme
 cymelet
-cimelium
+cimelium 1
 cymenes 1
 coproite 1
 crankest 2

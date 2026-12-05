@@ -16756,7 +16756,7 @@ antikamnia 3
 aphanitic 3
 aphetize 1
 armours
-adiposity 2
+adiposity 3
 aphidivorous 2
 aphidolysin
 autopsychorhythmia 4
@@ -20755,7 +20755,7 @@ aplodontia 1
 amphicrania 3
 austenitic 2
 artilleryship 1
-autotherapy 1
+autotherapy 2
 artillerist 3
 aetosaur 1
 aguishness 1
@@ -23284,7 +23284,7 @@ attracter 2
 attractingly 4
 accommodately 1
 attractiveness
-adipogenous 1
+adipogenous 2
 abactinally 1
 adnumber
 antship
