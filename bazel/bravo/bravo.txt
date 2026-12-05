@@ -2258,7 +2258,7 @@ broadsheet 4
 brier 1
 bianco 3
 bysen 1
-broadbrim 2
+broadbrim 3
 bactericholia 1
 bide 2
 bathochromy
@@ -9231,7 +9231,7 @@ bipinnarias 2
 bipinnated
 bipinnatipartite 3
 butyrals 2
-bow
+bow 1
 bipinnatisect 1
 bobsledding 1
 brighter
@@ -13322,7 +13322,7 @@ benadryl 1
 bridgeman 3
 botcheries
 botcherly 2
-botchy 2
+botchy 3
 botchily 3
 boundlessly 1
 becrimson 3
