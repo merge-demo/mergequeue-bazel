@@ -3035,7 +3035,7 @@ flogster 4
 fioriture 5
 fairyology 3
 firemanship 2
-feoffers 1
+feoffers 2
 footwears 3
 frostflower 7
 frenchen 2
@@ -3677,7 +3677,7 @@ fuzzing 7
 followeth 4
 funnelling 5
 friskers 3
-fertilised 2
+fertilised 3
 foreglow
 finedrawing 1
 fluxweed 2
