@@ -4160,7 +4160,7 @@ eclegm 2
 extracranial 1
 energids 3
 expungement 1
-erythrodermia 4
+erythrodermia 5
 externum 3
 encl 2
 encaustes 2
@@ -12297,7 +12297,7 @@ exemptions 2
 ephemerist 3
 eviternal 2
 excerp 2
-exemptive 1
+exemptive 2
 exendospermous 2
 environal 4
 exenterate 1
