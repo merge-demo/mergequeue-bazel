@@ -698,7 +698,7 @@ dibromid 1
 dashing
 delinquently 1
 dusio 2
-dolefish
+dolefish 1
 drynesses 3
 danaine 3
 danaite 1
@@ -2324,7 +2324,7 @@ dactylioglyphic 1
 danglement
 drat
 diacetyls 3
-delectations 1
+delectations 2
 denizens 2
 didna 4
 disseizin 4
