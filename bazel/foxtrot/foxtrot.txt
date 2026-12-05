@@ -1131,7 +1131,7 @@ foreguts 2
 flog 3
 falseheartedness 3
 fennels 3
-flexures 1
+flexures 2
 flippers 4
 filberts 2
 forefends 2
@@ -2366,7 +2366,7 @@ floatstone
 flytings 1
 fegs 2
 frolicky
-favoritism 3
+favoritism 4
 ferforth 2
 frapped 1
 falconiformes 2
@@ -4825,7 +4825,7 @@ forties
 footbath 2
 frostbiter
 fibrinuria
-fumish 4
+fumish 5
 flume 6
 fracticipita 5
 faunus 2
@@ -6528,7 +6528,7 @@ floggingly 3
 floodboard 5
 fierabras 1
 flytail 6
-finecomb 2
+finecomb 3
 fluting 3
 freakishly 4
 flasque 2
@@ -8318,7 +8318,7 @@ floralia 2
 fod 2
 fraughan 1
 fossilizable 3
-forhow 1
+forhow 2
 fanflower 1
 ficoidaceae 1
 facelift 1
