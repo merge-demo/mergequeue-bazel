@@ -2551,7 +2551,7 @@ candler
 candlerent 2
 concealed 1
 candlers 1
-casework 1
+casework 2
 collaborated
 candleshine
 chaucerism 2
@@ -16423,7 +16423,7 @@ circulable 3
 ceriferous 1
 cloacinal 1
 cordelled 2
-cloacitis 1
+cloacitis 2
 crispature 1
 chervil 2
 corsned
@@ -21009,7 +21009,7 @@ compulsatorily 2
 compulsed 1
 calciphobe 1
 culex
-compulsion 1
+compulsion 2
 cereuses 2
 compulsitor
 coremiumia
