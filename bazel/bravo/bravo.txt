@@ -9942,7 +9942,7 @@ brian
 bx 2
 bituminous 1
 bisecting 3
-beryllate 2
+beryllate 3
 bilinguality 2
 bridleman 1
 burbles
@@ -15693,7 +15693,7 @@ binuclear
 batful 1
 blennogenic 4
 butyric 1
-broadsider 2
+broadsider 3
 burnished
 borrovian 2
 begroaned 2
