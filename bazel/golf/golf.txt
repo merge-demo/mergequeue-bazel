@@ -1998,7 +1998,7 @@ gasting 1
 gaurie 3
 gaurs 5
 glamourous 2
-gaussage 1
+gaussage 2
 gaskings 2
 gageite 3
 gonadotrope 5
@@ -3715,7 +3715,7 @@ glossiphonia 1
 gadgeteer 1
 grifters 3
 goes 4
-ghostland 2
+ghostland 3
 gabbling 1
 gaugership 1
 grumpier 2
@@ -7891,7 +7891,7 @@ grammatite 3
 gumbo 3
 glossotherium 3
 gelatification 1
-gramme
+gramme 1
 ginned 2
 groggiest 3
 gilbertage 6
