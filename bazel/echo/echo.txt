@@ -891,7 +891,7 @@ enucleation 2
 endore 1
 evilspeaker 2
 encourager 3
-ectoproctous 3
+ectoproctous 4
 enteroptosis 3
 engineery 2
 eumolpique 3
@@ -11302,7 +11302,7 @@ endue 1
 eliquated
 empyrean 2
 evaporations 2
-earthian
+earthian 1
 ethicals 3
 emblemology
 englad 3
@@ -13206,7 +13206,7 @@ embale 4
 expires 1
 earthworms 3
 esteemable
-expressivity 4
+expressivity 5
 eastertide
 encephala 1
 echinite 1
