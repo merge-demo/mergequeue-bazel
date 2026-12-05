@@ -838,7 +838,7 @@ eriophorum 2
 eosinophil 6
 ectocommensal 3
 ectocondylar 2
-endophytic 1
+endophytic 2
 efficient 2
 electrolyser
 excrementous 3
@@ -1301,7 +1301,7 @@ eesome 2
 escuages 1
 explicatively 3
 ericophyte 2
-efface 2
+efface 3
 equalized 1
 effacers
 ellipsis 1
