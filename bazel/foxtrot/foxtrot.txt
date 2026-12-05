@@ -424,7 +424,7 @@ fibrotic
 festae 1
 fibroligamentous 3
 fauchards 1
-fur 2
+fur 3
 frockmaker 5
 fairship 2
 feal 5
@@ -542,7 +542,7 @@ fussier 7
 fibrobronchitis 5
 familiarity 1
 forewarn 3
-fluvial 2
+fluvial 3
 fortress 1
 fragmentising 2
 filicites 2
@@ -1381,7 +1381,7 @@ formularistic 8
 foldy 4
 fancical 3
 flecnodal 2
-facto 1
+facto 2
 furmenties
 fiche 1
 fornicates 3
@@ -1402,7 +1402,7 @@ fatshedera 2
 foodlessness 4
 forges 1
 fatsia 2
-formy 3
+formy 4
 fatsoes 5
 fancying 1
 fermiums 2
@@ -1449,13 +1449,13 @@ fringing 1
 fetched 5
 fatuoid 2
 fatuus 5
-frankly 2
+frankly 3
 fairtime 4
 fantasie 5
 filago 6
 fireside
 faubourgs 1
-focussing 2
+focussing 3
 fistulose 1
 featly 2
 faulds
@@ -3047,7 +3047,7 @@ fibbers 3
 fustin 5
 fiber
 fiberizes 2
-fritillary 3
+fritillary 4
 formolite 3
 federalists 1
 franchising 2
@@ -6508,7 +6508,7 @@ faintish 2
 frenzied 4
 flameless 2
 filmlands 1
-frills 4
+frills 5
 falter 2
 facility 4
 filagreeing 3
@@ -7711,7 +7711,7 @@ fossa 3
 fidessa 6
 flinchingly 5
 foreignly
-flory 3
+flory 4
 fishy 1
 foreignness 3
 foreimpressed 3
@@ -9031,7 +9031,7 @@ fustian 2
 fractus 3
 forwork 2
 fiendship 4
-feudaries 1
+feudaries 2
 flirtational 5
 flintified 2
 flux 2
@@ -9852,7 +9852,7 @@ flexibleness 4
 flinger 3
 fabianism 4
 foulage 2
-fucatious 1
+fucatious 2
 fetishmonger 2
 flashbulbs 1
 firebricks 2

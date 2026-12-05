@@ -5289,7 +5289,7 @@ guarea 4
 glister 4
 grenier 1
 glibnesses 4
-glyceria 5
+glyceria 6
 grangerite 3
 genialize 1
 guardsmen 1
@@ -6387,7 +6387,7 @@ galloped
 gamesomeness 3
 grieve 2
 gigget 6
-gummites 2
+gummites 3
 gipsiologist 3
 gamest 5
 gamgia 1
@@ -6824,7 +6824,7 @@ gratuitous 4
 gregarinida 2
 gonococcocci 2
 gonopore 1
-gonocoele 2
+gonocoele 3
 gerontologist 7
 gt 2
 gonof 3
@@ -7414,7 +7414,7 @@ gepeoo 3
 grantsmen 2
 goosefoot 3
 galvanometers 4
-giga
+giga 1
 granduncle 4
 gnatproof 6
 geylies 4
@@ -7999,7 +7999,7 @@ groutnoll 3
 glistens 1
 gymnastical 3
 gomarist 3
-gunnies 3
+gunnies 4
 gorsechat 5
 grabbots
 gratitude 4
@@ -10000,7 +10000,7 @@ geophysically 3
 graveness 5
 gargled 2
 gelatinify 5
-galago 5
+galago 6
 grignet 5
 gaslike 5
 gateau
@@ -10042,7 +10042,7 @@ granitoidal 3
 gisler 1
 guerdoner 6
 gasterozooid 2
-greatheart 4
+greatheart 5
 grandnephew 2
 gospelers 4
 gonidiferous 3
