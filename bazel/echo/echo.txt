@@ -6767,7 +6767,7 @@ ediface
 enthusiasms 2
 elaborator 2
 entrechat 1
-endoceratitic 3
+endoceratitic 4
 enthusiastically
 eta 1
 enthusiastly
@@ -6966,7 +6966,7 @@ embrocado 3
 entraining
 earwig 4
 entrainment 3
-entrains 1
+entrains 2
 emissaryship 2
 entrancedly 3
 entrancement 3
@@ -8779,7 +8779,7 @@ enround 1
 electrodepositable
 elegist
 erections 1
-eviller 3
+eviller 4
 enterobiliary 1
 etcetera 2
 exemplificative 3
