@@ -9690,7 +9690,7 @@ abature 1
 amphiblastic 2
 alurgite 2
 autocephalic 1
-asepalous 1
+asepalous 2
 altiplanicie 1
 aphthonite 2
 antennule 3
@@ -17625,7 +17625,7 @@ airwise 3
 appertained 1
 acrose
 appertainment
-auditory
+auditory 1
 apolaustic 1
 antiagglutination 2
 antediluvial 1
