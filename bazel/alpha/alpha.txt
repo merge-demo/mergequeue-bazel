@@ -17625,7 +17625,7 @@ airwise 3
 appertained 1
 acrose
 appertainment
-auditory
+auditory 1
 apolaustic 1
 antiagglutination 2
 antediluvial 1
