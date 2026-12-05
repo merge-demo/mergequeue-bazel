@@ -2734,7 +2734,7 @@ fyce 3
 fraela 4
 folklore 4
 faunas 3
-framing 4
+framing 5
 feedy 1
 fedity 1
 fascis 1
@@ -8182,7 +8182,7 @@ fluffily 2
 fishpond 1
 ferula 1
 fantastry 4
-feverberries 8
+feverberries 9
 formicinae 1
 faddle 1
 fraught 5
@@ -8581,7 +8581,7 @@ feigner
 fossilize 2
 fornicatrix 1
 fieldman 3
-frameshift 2
+frameshift 3
 fullfil 4
 fissionable 5
 fungating 2
