@@ -2675,7 +2675,7 @@ genghis 2
 geodiferous 3
 gabardines 7
 gravelous 2
-guaican 2
+guaican 3
 glyconean 5
 goggled 3
 gymnodont 3
@@ -4519,7 +4519,7 @@ gypsology 2
 gymnotokous 1
 glib 7
 gulp
-gypsophila 3
+gypsophila 4
 gypsophily 2
 glycolipide 2
 gutters 1
@@ -5596,7 +5596,7 @@ glottogonist 3
 gervais 1
 gurges 4
 garuda 3
-ginks 4
+ginks 5
 gipsyry 1
 gravestone
 governance 2
@@ -9889,7 +9889,7 @@ guanize 3
 gamasid 5
 graticulation 1
 genders 4
-guaracha 3
+guaracha 4
 grenadilla 1
 glaked 5
 genapp 2
