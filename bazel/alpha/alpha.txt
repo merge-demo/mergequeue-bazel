@@ -1510,7 +1510,7 @@ accompanier 3
 australorp 2
 antinomians 2
 antiglyoxalase 1
-accompanies 1
+accompanies 2
 accompanyist 1
 asperggilla
 aminotransferase 1
@@ -16906,7 +16906,7 @@ aciculated 1
 armillated 4
 ameliorative 2
 apioceridae 1
-anthroposomatology
+anthroposomatology 1
 apetalose 5
 apioid 2
 ambagiosity
