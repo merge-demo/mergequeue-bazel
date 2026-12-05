@@ -139,7 +139,7 @@ girth 7
 gigantology 2
 gaelic 1
 gynostegia 3
-gs 5
+gs 6
 gallicole 4
 guy 2
 gratelike 2
@@ -6472,7 +6472,7 @@ grower 4
 goldfinny 4
 gypsoplast 3
 guising
-gardenesque 8
+gardenesque 9
 goldy 1
 glimmerous 3
 galahads 4
@@ -9800,7 +9800,7 @@ gumfield 4
 gitano 2
 glycidic 1
 grylle 4
-gonothecal 1
+gonothecal 2
 gobstick 4
 gewgaw 3
 gunneraceae 1

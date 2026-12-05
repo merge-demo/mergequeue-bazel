@@ -7129,7 +7129,7 @@ ectosphenotic 4
 edicts 1
 engaud
 enemy 1
-exported 4
+exported 5
 entices
 epiplexis
 extrabranchial 4
@@ -8256,7 +8256,7 @@ entoloma 1
 emaceration 1
 ecclesiologic 4
 erucic 4
-enjoying 3
+enjoying 4
 entozoa 1
 epigenist 2
 exulcerate 2
