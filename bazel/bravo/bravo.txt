@@ -13765,7 +13765,7 @@ bovinities 1
 begazes 2
 buffet 3
 blesseder 2
-bedlam
+bedlam 1
 bogs
 boatful 4
 brontide 1
@@ -13930,7 +13930,7 @@ billete 1
 bostonese 2
 bowsie 4
 byerlite 1
-bacteriuria 2
+bacteriuria 3
 boxful 1
 blackboys 2
 bleed 1
