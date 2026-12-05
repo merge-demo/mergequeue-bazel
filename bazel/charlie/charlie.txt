@@ -17472,7 +17472,7 @@ categorematically 1
 crowning 2
 cobdenite
 cobelief 1
-cobeliever 1
+cobeliever 2
 chowderheaded 1
 coracomandibular
 callous
@@ -30770,7 +30770,7 @@ cuittikin 1
 cuittle
 clacket 1
 codictatorship 2
-cuittling
+cuittling 1
 cujam
 cuke 3
 culavamsa
