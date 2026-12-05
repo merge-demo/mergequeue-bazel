@@ -7331,7 +7331,7 @@ gonfalonier 1
 glumpiness 2
 guildhall 4
 gosports 4
-grainless 1
+grainless 2
 gossamered 3
 galega 2
 gossamers 5
