@@ -3424,7 +3424,7 @@ deflocculant 2
 dragsman 1
 dimethylhydrazine
 downrightness 1
-dudgeon
+dudgeon 1
 dissatisfy 2
 debasement
 deflocculate 2
@@ -3720,7 +3720,7 @@ demonstrating
 diam 2
 dehydrochlorinase
 dinumeration 2
-dowlas
+dowlas 1
 dehydrochlorinate 1
 doketism 2
 daytale 1
