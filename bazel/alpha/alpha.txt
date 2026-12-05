@@ -5347,7 +5347,7 @@ afforce 1
 atheisticalness 1
 alkines
 affordable 1
-argoletier
+argoletier 1
 attestation 1
 afforesting 1
 autophotometry 1
@@ -20201,7 +20201,7 @@ aiglette
 anisalcohol 1
 autooxidation 2
 arrestingly
-arrestive
+arrestive 1
 assuagements 1
 autodigestive 2
 anomalistically 1
@@ -25229,7 +25229,7 @@ acast
 alibangbang 2
 aucht 1
 azande
-antediluvially 3
+antediluvially 4
 ammonal 6
 azelaic 1
 antical 2
