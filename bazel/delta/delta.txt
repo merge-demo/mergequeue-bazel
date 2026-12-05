@@ -3772,7 +3772,7 @@ defatigate 1
 dehorting 3
 digitoxin 5
 decompensation
-duckweed 2
+duckweed 3
 dehumanising 2
 dehumanization
 draftswomanship
@@ -3997,7 +3997,7 @@ duplex 3
 devitalise 1
 deputized
 distune 1
-delectating 3
+delectating 4
 damnously 1
 distritbutes 3
 delectus 1
@@ -11089,7 +11089,7 @@ disapprovals 1
 demagog 2
 disapproves 1
 disillusioned 1
-doppelkummel
+doppelkummel 1
 demonetisation 2
 dirt 2
 denitrified 1
@@ -12089,7 +12089,7 @@ didelphine
 disjune 4
 disentitlement
 dudishly 1
-drepanaspis 2
+drepanaspis 3
 disentombment 2
 disclaimers 1
 deplaceable 3
