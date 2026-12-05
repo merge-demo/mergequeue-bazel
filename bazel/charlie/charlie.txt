@@ -18550,7 +18550,7 @@ caustics 3
 clavers 1
 coiffeur
 coiffeurs 1
-coiffeuses 1
+coiffeuses 2
 coiffured 1
 ceroxylon
 coiffures 1
