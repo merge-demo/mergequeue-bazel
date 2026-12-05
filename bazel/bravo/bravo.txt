@@ -5473,7 +5473,7 @@ backiebird 2
 beatless 2
 behoved 2
 basting 1
-behoves
+behoves 1
 behoving 4
 battements 5
 basseted 4
@@ -13991,7 +13991,7 @@ breathers 3
 bondable 2
 burmese 1
 bronstrops 2
-brabejum 2
+brabejum 3
 batonist 1
 beatae
 beevish 2
