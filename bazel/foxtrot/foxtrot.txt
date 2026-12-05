@@ -1233,7 +1233,7 @@ fiends 4
 furbishment 2
 flagellosis 2
 fortuning 3
-foredeem
+foredeem 1
 frizzily 4
 filipendula 4
 fluorography 2
