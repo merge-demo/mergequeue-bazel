@@ -2663,7 +2663,7 @@ gervas 4
 gardening 3
 gynophagite 8
 gardeviance 1
-gibbles 2
+gibbles 3
 genevan 6
 grabbing 4
 giboia 2
@@ -4049,7 +4049,7 @@ gesan 2
 galantuomo 2
 greasier 1
 gilles 3
-gynostegium 4
+gynostegium 5
 gabendum 5
 genesic 2
 ginorite 3
@@ -5249,7 +5249,7 @@ gleys 3
 gynecopathic 3
 grindery 3
 grissons 1
-gloamings 3
+gloamings 4
 gaited 2
 gemmipara 3
 golgi 4
@@ -9549,7 +9549,7 @@ geldability 1
 grouts 4
 grouze 2
 gelatined 2
-glume 2
+glume 3
 gastornithidae 4
 groved 4
 greenskeeper 2
