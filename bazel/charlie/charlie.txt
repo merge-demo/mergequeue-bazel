@@ -2514,7 +2514,7 @@ candies
 candying
 candymaker
 cardiophobe
-candymaking
+candymaking 1
 candite 1
 curryfavel
 candyweed 1
@@ -5677,7 +5677,7 @@ charlie 1
 catarrhous 1
 catarrhs 1
 coburgher 1
-catasarka 2
+catasarka 3
 catasetum 1
 chested 1
 ching 1
