@@ -3769,7 +3769,7 @@ faultlessly 2
 fortressed 6
 frizettes 1
 furoate 2
-failure 1
+failure 2
 fibula 1
 fellmonger 7
 fulls 2
@@ -4825,7 +4825,7 @@ forties
 footbath 2
 frostbiter
 fibrinuria
-fumish 4
+fumish 5
 flume 6
 fracticipita 5
 faunus 2
@@ -5956,7 +5956,7 @@ feretories 3
 floodlight 3
 forthinking 4
 furzes 4
-fearlessly 3
+fearlessly 4
 favonius 2
 frenchification 3
 frailly 2
