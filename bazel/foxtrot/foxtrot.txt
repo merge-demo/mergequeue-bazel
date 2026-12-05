@@ -3992,7 +3992,7 @@ fulmine 2
 figurehead 1
 flanque 3
 feminisation 3
-fictionally
+fictionally 1
 fibres 2
 fraulein 2
 friarling 5
@@ -10431,7 +10431,7 @@ fillagree
 feta 4
 fescue 2
 follied 1
-foreadvice 2
+foreadvice 3
 frontotemporal 3
 forestian 1
 frontsman 2
