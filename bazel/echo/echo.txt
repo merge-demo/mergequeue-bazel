@@ -2089,7 +2089,7 @@ eutectics 1
 edictal 1
 entraps 2
 enchainements 1
-ecphractic 1
+ecphractic 2
 epi 2
 eugene 1
 epopoean 3
@@ -8420,7 +8420,7 @@ epizoon 4
 edemic 3
 emblossom 3
 exulceration 2
-epinasties 2
+epinasties 3
 epulones 3
 exchange 3
 electrizer 1
@@ -9699,7 +9699,7 @@ euselachii 3
 esquisse 1
 exship 2
 eversible 2
-extima 1
+extima 2
 easing 1
 eventuated 4
 entoptoscopic
