@@ -2210,7 +2210,7 @@ elderman 2
 ensorcels 2
 eggwhisk 3
 electrics
-electrographic 1
+electrographic 2
 exedrae 4
 esthesia 3
 epistome 2
@@ -11669,7 +11669,7 @@ enterophthisis 4
 erotics 3
 electrophone 2
 equimomental 4
-elasmobranch 4
+elasmobranch 5
 electromechanics 3
 ethnical 1
 exaestuate 3
