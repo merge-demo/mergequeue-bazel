@@ -790,7 +790,7 @@ folkloric 1
 footworn 2
 fatality 3
 froster 2
-forensicality 5
+forensicality 6
 flipe 1
 flea
 floosy 5
@@ -1212,7 +1212,7 @@ fusilier
 foolishness 1
 fashing 4
 fleeted 5
-fritt 2
+fritt 3
 fiddley 1
 forediscern 1
 fascinate 1
@@ -6556,7 +6556,7 @@ fleetly 3
 funereal 1
 foretack 1
 flamless 1
-furrings 3
+furrings 4
 flibbertigibbets 4
 flysches 9
 flattened 5
@@ -7077,7 +7077,7 @@ footful 1
 foolhardiness 6
 fabulousness 4
 foolhardiship 1
-foredeck 4
+foredeck 5
 flapperdom 1
 fraken 1
 fledge 2
