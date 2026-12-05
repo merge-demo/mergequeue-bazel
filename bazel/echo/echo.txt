@@ -2445,7 +2445,7 @@ epitaxial 3
 earthnut
 exciting 1
 exciple 2
-ebonist 2
+ebonist 3
 electroencephalographical 3
 essentialize 2
 evoker
@@ -2912,7 +2912,7 @@ evicts 1
 excitation 2
 emplaning 4
 elevons 1
-eurydice 1
+eurydice 2
 elf 2
 elfenfolk 5
 endogeny 3
