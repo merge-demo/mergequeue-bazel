@@ -1622,7 +1622,7 @@ creasy 2
 calmant 3
 cytopathology 2
 conveyor
-calmecac
+calmecac 1
 cyathophylloid 2
 courtrooms
 collectibles
@@ -19007,7 +19007,7 @@ collectivum
 cocrucify 1
 collectorate 1
 collectors 2
-circumscissile 1
+circumscissile 2
 crisped
 creedless 2
 collegia 1
@@ -25341,7 +25341,7 @@ cornelia 3
 coner 1
 concessioner
 cornell 1
-corneosclerotic
+corneosclerotic 1
 cirsectomy
 cheer
 cambogias
@@ -27769,7 +27769,7 @@ cupronickel 2
 craw 2
 coxae 1
 coeloscope 1
-coxalgy 1
+coxalgy 2
 crepusculum
 coxalgias 3
 cholents
