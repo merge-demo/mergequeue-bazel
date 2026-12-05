@@ -3057,7 +3057,7 @@ geometriform 7
 graminicolous 4
 gemmipares
 glyptotheca 2
-gametogenous 3
+gametogenous 4
 garnetz 2
 gossipper 4
 giant 2
@@ -4998,7 +4998,7 @@ gauging 6
 gymnospermal 2
 gallantize 2
 gyrenes 2
-gingelis 2
+gingelis 3
 germanization 3
 genom 1
 ganof 6
