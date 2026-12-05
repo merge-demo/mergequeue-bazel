@@ -253,7 +253,7 @@ bacillariaceae 1
 baldric 2
 buried 2
 blotless 2
-balancedness 1
+balancedness 2
 brontosaur 2
 beamily
 bacillariaceous
@@ -4796,7 +4796,7 @@ bougee 3
 bedroll 4
 bedrooms 2
 bruckle 2
-bandicoots 3
+bandicoots 4
 bedrugged 6
 bedrugs 2
 bemeans 2
@@ -7793,7 +7793,7 @@ blessedest
 ballasts
 burrow
 biauricular 1
-backhouse
+backhouse 1
 bedstock 1
 began
 blackshirted 1
@@ -14487,7 +14487,7 @@ beerily
 balanophorin
 beambird 3
 battleful 1
-brame 1
+brame 2
 bolson 2
 biblicist 3
 bridgings 3
