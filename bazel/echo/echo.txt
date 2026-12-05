@@ -10088,7 +10088,7 @@ ethenoid 3
 ethenol
 eyecups 2
 ensorcelize 2
-eschatocol
+eschatocol 1
 ebb 1
 erythrosin 1
 etheostominae 3
@@ -13035,7 +13035,7 @@ engrapple 2
 enhazard 2
 entrusted 2
 epinaoi
-eraser 3
+eraser 4
 escoba 4
 emrode 4
 expatriated 3
