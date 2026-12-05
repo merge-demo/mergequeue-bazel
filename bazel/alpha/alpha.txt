@@ -24562,7 +24562,7 @@ abamperes 1
 auxology
 ammonea
 argentarius 2
-auxospore
+auxospore 1
 anachorism 2
 auxotonic 1
 annihilator 2
