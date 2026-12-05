@@ -622,7 +622,7 @@ bemingle
 bacteriolyze 1
 bacteriology 1
 breadnut 2
-bronchoaspergillosis 1
+bronchoaspergillosis 2
 betterness 3
 biscuitmaking 2
 blinds 3
@@ -6311,7 +6311,7 @@ benzalethylamine 2
 benzalphenylhydrazone 2
 beaconwise 4
 benzamide
-benzoxate 1
+benzoxate 2
 badgerbrush 2
 benzamine 3
 badinerie 3
@@ -15061,7 +15061,7 @@ bregma
 bordel 6
 bregmate 1
 brachypinacoidal 1
-biophyte 1
+biophyte 2
 brokenheartedness
 brehonia
 bovinity 2
