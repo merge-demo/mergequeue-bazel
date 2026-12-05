@@ -4491,7 +4491,7 @@ becroak 1
 bedead 1
 becross 3
 bureaucratism 3
-becrowd 1
+becrowd 2
 becrowded 3
 burstwort 1
 billeting 1
@@ -5468,7 +5468,7 @@ behoovefulness
 barrier 1
 behooves
 behooving 3
-bacterioprotein 3
+bacterioprotein 4
 backiebird 2
 beatless 2
 behoved 2
@@ -5656,7 +5656,7 @@ bacchar 2
 bilify 1
 belderroot 1
 bodgie 1
-beleaguering 3
+beleaguering 4
 bongar 2
 badgeless 3
 beleapt 3
@@ -6971,7 +6971,7 @@ besmile 2
 besmiled
 bobtailing 2
 bathhouse
-bunns
+bunns 1
 betroth 3
 bundling 3
 batrachians
@@ -13765,7 +13765,7 @@ bovinities 1
 begazes 2
 buffet 3
 blesseder 2
-bedlam 1
+bedlam 2
 bogs
 boatful 4
 brontide 1
