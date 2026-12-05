@@ -2989,7 +2989,7 @@ alcyon
 adrenolytic 2
 aegis
 actinoblast
-actinobranch
+actinobranch 1
 aurification 1
 abdication 1
 actinochemistry
@@ -25081,7 +25081,7 @@ axemen
 arsine
 axenic 2
 axenically 1
-abbreviators 2
+abbreviators 3
 annual
 antisolar 3
 ausforms 4
