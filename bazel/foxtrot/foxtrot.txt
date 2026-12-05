@@ -10900,7 +10900,7 @@ flivver 2
 fletched 2
 fullmouthed 4
 firesafeness 4
-fullom
+fullom 1
 flirtations 3
 finagler 3
 foremastmen
