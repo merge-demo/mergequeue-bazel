@@ -4117,7 +4117,7 @@ bonita 2
 balminess
 beslimer
 beards 1
-barbers 1
+barbers 2
 birthroot 1
 bombazette
 bedrenched 1
@@ -15861,7 +15861,7 @@ babiism 2
 bloomsburian 2
 boilermakers
 bodybuild 2
-bratling 1
+bratling 2
 bromeigon 1
 bromeikon 1
 blushet 1
@@ -18146,7 +18146,7 @@ balsamize 2
 biffins
 boundly
 boweling 1
-bullyboy 1
+bullyboy 2
 boschvark 1
 boogie 2
 bunco 1
