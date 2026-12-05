@@ -19480,7 +19480,7 @@ argle 1
 astir 1
 abjure 5
 arglebargle 2
-arglebargled
+arglebargled 1
 allie 2
 arglebargling 1
 argled 2
@@ -23284,7 +23284,7 @@ attracter 2
 attractingly 4
 accommodately 1
 attractiveness
-adipogenous 2
+adipogenous 3
 abactinally 1
 adnumber
 antship
