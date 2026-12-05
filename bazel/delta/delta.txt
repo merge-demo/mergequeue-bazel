@@ -6865,7 +6865,7 @@ danknesses 1
 dryobalanops
 dragnet 1
 deadflat 1
-deltic 1
+deltic 2
 domesticative 2
 derivative
 desmopathology 2
