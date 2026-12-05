@@ -6897,7 +6897,7 @@ clockroom 2
 contingencies
 compaction 1
 caffein 2
-celtization
+celtization 1
 cardiorrhexis 1
 consol
 camis 2
