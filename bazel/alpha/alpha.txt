@@ -4503,7 +4503,7 @@ acidimetrically 1
 alternation 1
 angiostegnosis 2
 asellus
-aristodemocratical 2
+aristodemocratical 3
 adventurism 3
 aquotization 2
 acheirus 1
@@ -19838,7 +19838,7 @@ agoroth 1
 aethon 1
 animalization 2
 aginner
-archthief
+archthief 1
 araguato 3
 armhole 1
 agnomen 1
