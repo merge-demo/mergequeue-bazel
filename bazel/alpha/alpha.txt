@@ -8919,7 +8919,7 @@ alloyage 1
 alloiogenesis 2
 assizer
 alloiometric 1
-adjustments
+adjustments 1
 acrogenic 1
 alloisomerism 2
 axisymmetric
