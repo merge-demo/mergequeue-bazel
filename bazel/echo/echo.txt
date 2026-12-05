@@ -676,7 +676,7 @@ eubasidii 1
 elmiest 1
 enhance 4
 envier 5
-excide 2
+excide 3
 eclogic 1
 extraocular 1
 eclogite 3
@@ -2203,7 +2203,7 @@ expect 2
 enchurch 4
 eliminating 1
 epimyocardial 2
-eths 1
+eths 2
 electrovalently 2
 emphasising 3
 elderman 2
@@ -10055,7 +10055,7 @@ epopoeist 5
 etceteras 1
 ethanediol
 erianthus 1
-ethanedithiol
+ethanedithiol 1
 enthalpy 2
 epicoeloma
 erythrophyllin 3

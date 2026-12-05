@@ -841,7 +841,7 @@ albright 2
 allergy 3
 assertors 1
 aerosols 2
-acesodyne
+acesodyne 1
 anam
 abscission 2
 absconce 1
@@ -1576,7 +1576,7 @@ abduction 1
 alexandrite
 anthrop
 amatorian 5
-accouche 3
+accouche 4
 accoucheur 3
 accoucheuses 1
 arclength 1
