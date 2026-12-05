@@ -9690,7 +9690,7 @@ abature 1
 amphiblastic 2
 alurgite 2
 autocephalic 1
-asepalous 1
+asepalous 2
 altiplanicie 1
 aphthonite 2
 antennule 3
@@ -11272,7 +11272,7 @@ avidious 2
 amphiprostylar
 anaglyptographic 1
 antiusurious
-aquocellolitis 1
+aquocellolitis 2
 amdahl
 aminoformic 1
 amphirhinal 1
@@ -17625,7 +17625,7 @@ airwise 3
 appertained 1
 acrose
 appertainment
-auditory
+auditory 1
 apolaustic 1
 antiagglutination 2
 antediluvial 1
@@ -19507,7 +19507,7 @@ argonautid 1
 argonne
 argons 1
 argosy 1
-archaizes 1
+archaizes 2
 acanthuses 1
 antimediaeval 2
 argots
