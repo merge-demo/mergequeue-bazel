@@ -4449,7 +4449,7 @@ floppiest 4
 fishman 1
 float 1
 frowzly 1
-feelable 3
+feelable 4
 flossy 2
 fraternizer 7
 fishmouth 6
