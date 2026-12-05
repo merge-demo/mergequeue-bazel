@@ -1432,7 +1432,7 @@ diapering 2
 dioptrate 1
 dogly 1
 dehydrogenates 1
-disassimilated 4
+disassimilated 5
 dicarbonic
 deflationist 3
 dawkin
@@ -4135,7 +4135,7 @@ deliquiate 1
 deliquium 3
 demisolde
 demagnetised 2
-dianthuses 1
+dianthuses 2
 debye 1
 deguelin 2
 deliration 3
@@ -10534,7 +10534,7 @@ depectible
 diplacuses
 diple
 dacryocystotome 3
-dipleural 3
+dipleural 4
 docetically 2
 defected 2
 dionysian 2

@@ -5365,7 +5365,7 @@ feedbin 3
 fettles 4
 flanken 2
 feebleness 3
-fascia 2
+fascia 3
 fruiteries 3
 ferulaic 1
 foldboater 2

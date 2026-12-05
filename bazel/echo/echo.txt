@@ -5113,7 +5113,7 @@ eccentrically 4
 enslavers 1
 eremitic 1
 endochorion 1
-endochorionic
+endochorionic 1
 engrains 4
 elatha 2
 endocyst 1
@@ -7867,7 +7867,7 @@ epigrammatically 2
 epigamic 2
 ecca 1
 ephod 3
-enterolith 2
+enterolith 3
 elbowed 3
 elbower 2
 epigrammatizing 5
@@ -9498,7 +9498,7 @@ escry 2
 escribientes 2
 escrime 2
 eschatologically 2
-embryoferous 4
+embryoferous 5
 epiphanising 3
 escript 1
 everness 2
