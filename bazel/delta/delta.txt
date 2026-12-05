@@ -13468,7 +13468,7 @@ danseur
 dunnites 2
 debi 1
 disrobes
-decrassify
+decrassify 1
 destroys 2
 disrobing
 disroost 1
