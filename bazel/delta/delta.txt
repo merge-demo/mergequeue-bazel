@@ -6676,7 +6676,7 @@ drawarm 2
 dipneedle 1
 danders 1
 deregulates
-deserving
+deserving 1
 diabetics 3
 diorite 1
 despisedness 1
@@ -15057,7 +15057,7 @@ demulsify 2
 diskery 1
 desmic 5
 delightable 2
-dimply 1
+dimply 2
 doggish 5
 doggishness 3
 doggle

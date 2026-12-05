@@ -4810,7 +4810,7 @@ ergasterion 1
 enbusshe 3
 epicrisis 1
 edwardsia 4
-enneahedra 2
+enneahedra 3
 electroionic 3
 etymologize 2
 executioners 2
@@ -5191,7 +5191,7 @@ epicarp 1
 encyclic 4
 eurystheus 3
 erava 2
-essonite 2
+essonite 3
 exceedingness 2
 endothermically 3
 epimeride 4
@@ -7423,7 +7423,7 @@ errant 2
 exotic 2
 eleotrid 2
 experiencing 1
-encolumn 1
+encolumn 2
 etruria 4
 etalon 5
 encheat 2
@@ -7475,7 +7475,7 @@ ephemeroptera
 eigne 2
 extrafocal
 electronographic 2
-eyess 2
+eyess 3
 extracivically 2
 ephetae 2
 effulged 1
@@ -11040,7 +11040,7 @@ enrollments 2
 episcopacies 2
 eliminator 6
 eurythmics
-epiphenomena 1
+epiphenomena 2
 endotrophic
 epigonichthys 4
 enterrologist
@@ -12118,7 +12118,7 @@ edrioasteroid 8
 excerpter 1
 eubacterium
 ency 1
-excruciating 3
+excruciating 4
 enascent 3
 excruciator 2
 ennomic
@@ -12872,7 +12872,7 @@ erotopathic 3
 erethisms 2
 exsert 2
 endamoeba 2
-expandedly 3
+expandedly 4
 engrace 2
 endsheet 3
 excommunicating 3
