@@ -13468,7 +13468,7 @@ danseur
 dunnites 2
 debi 1
 disrobes
-decrassify
+decrassify 1
 destroys 2
 disrobing
 disroost 1
@@ -13813,7 +13813,7 @@ decapod 1
 diamondizing
 digram
 dindle 2
-distain 2
+distain 3
 distaining 1
 denumeration 2
 diatomic 3
@@ -16863,7 +16863,7 @@ diminutival 3
 drawtongs 2
 dehumanizes
 deaired 1
-ddt 1
+ddt 2
 dicyclic
 diiambus 1
 descamisado 2

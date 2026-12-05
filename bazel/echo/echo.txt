@@ -2240,7 +2240,7 @@ electant 4
 elect 1
 epitheliulia 1
 electary 2
-engrailing 3
+engrailing 4
 enthraldom 2
 emotionist 5
 elysee 3
@@ -7424,7 +7424,7 @@ exotic 2
 eleotrid 2
 experiencing 1
 encolumn 2
-etruria 4
+etruria 5
 etalon 5
 encheat 2
 escarpment 1
@@ -7694,7 +7694,7 @@ effumability 3
 ellipsometry 2
 epideictic 3
 endomesoderm 4
-eightieths 3
+eightieths 4
 endotheliomata 4
 eboulement 2
 endlichite
@@ -7831,7 +7831,7 @@ embolismic 1
 ebulliency 3
 eccentrate 3
 enterography 1
-epiglottitis 3
+epiglottitis 4
 exsiccator 1
 elegiambic
 epicarps 5

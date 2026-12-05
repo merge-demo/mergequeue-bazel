@@ -1788,7 +1788,7 @@ feathertop 2
 frogmen 3
 flabra 2
 flutina 1
-flaunts 2
+flaunts 3
 foredoes 4
 flannelet 3
 featherwing 1
@@ -8770,7 +8770,7 @@ forwarded
 faceless 1
 fungo 4
 facelifts 5
-foreplace 3
+foreplace 4
 fraud 6
 fated 4
 frugality 3
