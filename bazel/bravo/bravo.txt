@@ -5473,7 +5473,7 @@ backiebird 2
 beatless 2
 behoved 2
 basting 1
-behoves
+behoves 1
 behoving 4
 battements 5
 basseted 4
