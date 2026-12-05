@@ -22125,7 +22125,7 @@ chiule 2
 confraction
 craftsmanly 1
 corrading
-calix
+calix 1
 clams
 cepter 2
 catalysts
@@ -24176,7 +24176,7 @@ coxwain 2
 cropped 3
 convincingly 3
 centai 1
-competitively 1
+competitively 2
 convincingness 1
 convite 1
 coccolobis 1
@@ -31839,7 +31839,7 @@ centillion
 cutises
 cutiterebra 1
 controverse 1
-coloss 1
+coloss 2
 cutlasses 1
 congealed
 cutlassfishes 2
