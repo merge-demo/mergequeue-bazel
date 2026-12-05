@@ -336,7 +336,7 @@ fayles 2
 fimbricated 2
 furcal 1
 fayumic 1
-fricandelle 3
+fricandelle 4
 francisc 5
 fearsomely 2
 forkful 2
@@ -5350,7 +5350,7 @@ fireclay
 fluorites 4
 feoffee 4
 fleadock 4
-fleahopper
+fleahopper 1
 fructuously
 familyish 2
 fimbrilla
