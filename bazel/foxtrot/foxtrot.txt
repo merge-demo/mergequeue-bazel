@@ -1665,7 +1665,7 @@ folksong 3
 flemer 1
 forgrow 1
 fearedly 1
-fadeaways 4
+fadeaways 5
 frisker 1
 fearedness 5
 fluidizes
@@ -8011,7 +8011,7 @@ fissipedia 2
 foredeep 3
 forespecified 4
 fll 3
-forespencer 2
+forespencer 3
 fiz 1
 feist 3
 finicality
