@@ -17573,7 +17573,7 @@ drums 1
 decalcifier 2
 drumstick
 drumwood 2
-drunk 3
+drunk 4
 drunkards 2
 desuperheater 4
 dogbite 1
