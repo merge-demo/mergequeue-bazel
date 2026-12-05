@@ -10011,7 +10011,7 @@ albacore
 ambidexterity 3
 anthocephalous
 ambidexterities
-andorite 2
+andorite 3
 anthracemia 1
 ambidextral 1
 accusation
@@ -19027,7 +19027,7 @@ adhering 2
 airmailed 3
 archon 3
 archonship 2
-arosaguntacook
+arosaguntacook 1
 archonships 1
 archontia 1
 archoplasmic 2
