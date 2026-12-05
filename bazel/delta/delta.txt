@@ -7168,7 +7168,7 @@ decompose 3
 dispersement 2
 diductor 1
 drawboring 1
-deerkill 2
+deerkill 3
 desulphurize 1
 depauperate
 depullulation 3
@@ -10037,7 +10037,7 @@ disordain 2
 decemfoliolate 1
 dynactinometer 2
 deratize 1
-dazedly 2
+dazedly 3
 dissipater 1
 depair
 daughterling 1
@@ -18047,7 +18047,7 @@ dambrod 2
 dulling 2
 dermestoid 2
 derail 2
-divisionist 1
+divisionist 2
 disturbing 2
 desiccates
 dullity 2
