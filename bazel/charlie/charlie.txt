@@ -8939,7 +8939,7 @@ chareter 2
 charette 2
 censers
 chemisms
-chargable 2
+chargable 3
 combmaker 1
 charge 1
 chargeable 2
