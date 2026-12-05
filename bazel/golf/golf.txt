@@ -924,9 +924,9 @@ glycaemia 3
 grumousness 1
 glucosemia 1
 gawkishness 1
-gatewise
+gatewise 1
 gashed 1
-gibboseness 2
+gibboseness 3
 guelphism
 greedy 4
 germal 2
@@ -10787,7 +10787,7 @@ gaincall 4
 guttated 1
 gorki 3
 gazelles 4
-gawky 1
+gawky 2
 gesellschaften 2
 glycocoll 3
 gutterspout 3
