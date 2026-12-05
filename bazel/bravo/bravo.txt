@@ -3293,7 +3293,7 @@ baccalaureat 3
 basiotripsy
 branchway 1
 boobyism
-bookwork 4
+bookwork 5
 basipetal 1
 basipodite
 blank
@@ -12636,7 +12636,7 @@ bewrite 3
 beaklike 1
 bloodlessly 5
 bewrayed 3
-birdied 3
+birdied 4
 babacoote 1
 boobily
 boobish 4
