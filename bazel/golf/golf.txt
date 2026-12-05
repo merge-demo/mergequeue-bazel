@@ -4292,7 +4292,7 @@ gesturing 1
 grumpiness 2
 graveclothes 2
 goatlike 2
-gregos 3
+gregos 4
 gigantesque 3
 grousing 3
 gumlike 2
@@ -5474,7 +5474,7 @@ grid 2
 goodwillies 1
 gliridae 3
 gasoline 5
-glirine 2
+glirine 3
 germiculture 1
 gandhism 3
 grazings 2
