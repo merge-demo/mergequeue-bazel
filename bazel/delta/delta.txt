@@ -2317,7 +2317,7 @@ daphne
 defensory 1
 dishwash
 dismounted 2
-diagraphs 3
+diagraphs 4
 dekaparsec 1
 dermatropic 1
 dactylioglyphic 1
@@ -15760,7 +15760,7 @@ dormilona 5
 dormitive
 dormitories 1
 dissenting 2
-dimwits
+dimwits 1
 dormouse 2
 digallic 1
 dornic 1
