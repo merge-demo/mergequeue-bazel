@@ -252,7 +252,7 @@ floozy
 freeload 3
 forspend 3
 fidgets 2
-fluviation 3
+fluviation 4
 forwhy 1
 florigenic 1
 founder 3
@@ -4570,7 +4570,7 @@ fort 3
 fouldre 1
 familiarness 2
 fratricide 4
-fainaigued
+fainaigued 1
 fisting 1
 faithfulness
 flattest 2
@@ -9594,7 +9594,7 @@ fishpound 4
 fivestones 2
 ferrotyper 3
 forhooy 4
-fothering 5
+fothering 6
 flanger 5
 flagellant 4
 finalism 1
