@@ -10500,7 +10500,7 @@ bodywood 1
 burin 1
 blastomyces
 bainie 3
-blastomycete
+blastomycete 1
 benignities 2
 beadsmen 2
 blastoneuropore 2
@@ -15885,7 +15885,7 @@ besprinkling 1
 bromid 4
 bourignianist 1
 brinie 1
-bromidically 3
+bromidically 4
 bibliographer 2
 baulea 2
 brominate 3

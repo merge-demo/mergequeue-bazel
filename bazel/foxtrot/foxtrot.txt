@@ -4449,7 +4449,7 @@ floppiest 4
 fishman 1
 float 1
 frowzly 1
-feelable 3
+feelable 4
 flossy 2
 fraternizer 7
 fishmouth 6
@@ -5190,7 +5190,7 @@ footpaddery 4
 francolin 3
 frozenhearted 8
 fruiters 3
-fedifragous 1
+fedifragous 2
 furmente 4
 frontozygomatic 8
 furial 1
