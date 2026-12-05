@@ -11598,7 +11598,7 @@ fontinal 2
 fideicommissary 5
 forced
 fraternal
-febrifugal
+febrifugal 1
 forlornly 1
 for 4
 fetch 3
