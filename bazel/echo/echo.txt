@@ -1458,7 +1458,7 @@ electrophoresis 1
 eelpout
 effort 3
 ethmovomer 3
-environic 2
+environic 3
 emmenic
 emeline 1
 ergonomic 3
@@ -4404,7 +4404,7 @@ enations 2
 euripos 3
 enbrave 1
 eggheadedness 3
-embar 2
+embar 3
 egotize
 eruptively 2
 electromechanical 1
@@ -8081,7 +8081,7 @@ emerize 2
 epiphytic 1
 extensum 2
 eaglehawk 2
-expositor 3
+expositor 4
 epiglottidean 1
 epiphloeum 4
 etherize 1
