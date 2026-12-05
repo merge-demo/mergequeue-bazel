@@ -20201,7 +20201,7 @@ aiglette
 anisalcohol 1
 autooxidation 2
 arrestingly
-arrestive
+arrestive 1
 assuagements 1
 autodigestive 2
 anomalistically 1
@@ -25229,7 +25229,7 @@ acast
 alibangbang 2
 aucht 1
 azande
-antediluvially 3
+antediluvially 4
 ammonal 6
 azelaic 1
 antical 2
@@ -25294,7 +25294,7 @@ aftereye 1
 asymmetrical 1
 atmospheric
 anesthetist
-alfonso
+alfonso 1
 agrarians 2
 acetylrosaniline 1
 acholuria 3
