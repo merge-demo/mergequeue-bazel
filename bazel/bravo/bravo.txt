@@ -4268,7 +4268,7 @@ beaverskin 3
 bishophood
 branded 2
 beaverteen
-braidings
+braidings 1
 bebay
 bogotana 1
 bestialism 2
