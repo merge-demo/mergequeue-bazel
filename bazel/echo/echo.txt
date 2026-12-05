@@ -3241,7 +3241,7 @@ extroversively 1
 exaltedly 3
 eludible 2
 enswathes 4
-enfollow 3
+enfollow 4
 eluents 1
 elul 1
 epidemic 3
@@ -6930,7 +6930,7 @@ erythrocytic
 entopic 1
 endiablee 3
 elling 4
-evocations 4
+evocations 5
 entoplasm 4
 euxenites 1
 extravaganzas 5
@@ -9419,7 +9419,7 @@ endodontologist 2
 excitabilities 2
 escarole 5
 enantobiosis 1
-excuseful 3
+excuseful 4
 elutriated 1
 exostosed 6
 epipodium 2
