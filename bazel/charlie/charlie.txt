@@ -11706,7 +11706,7 @@ contabescent
 cuffle 1
 commissionary
 chondral 1
-chondrarsenite
+chondrarsenite 1
 cholesteric
 chondre
 chondrenchyma 1
@@ -21616,7 +21616,7 @@ cariniana 2
 condescender
 condescending
 capot 2
-condescendingly 1
+condescendingly 2
 carminophilous 1
 clinoprism 3
 carideer
