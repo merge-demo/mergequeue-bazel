@@ -3902,7 +3902,7 @@ diduce 3
 daphnite 3
 desilicated
 deja 4
-dejection
+dejection 1
 devested 1
 derivation 6
 dejects 2
@@ -6865,7 +6865,7 @@ danknesses 1
 dryobalanops
 dragnet 1
 deadflat 1
-deltic 1
+deltic 2
 domesticative 2
 derivative
 desmopathology 2
