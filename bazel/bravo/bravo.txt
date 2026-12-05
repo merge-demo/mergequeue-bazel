@@ -4269,7 +4269,7 @@ bishophood
 branded 2
 beaverteen
 braidings 1
-bebay
+bebay 1
 bogotana 1
 bestialism 2
 beballed 1
@@ -10338,7 +10338,7 @@ blame 2
 blamefully 4
 bicyclical
 betise 2
-blamefulness 1
+blamefulness 2
 boston 2
 battlefield
 bespirit
@@ -13739,7 +13739,7 @@ blossomtime 1
 boatyard 1
 bromocyanogen 3
 besmudging 2
-boutonnieres
+boutonnieres 1
 boutons 2
 barrelful 3
 bouvardia 1
