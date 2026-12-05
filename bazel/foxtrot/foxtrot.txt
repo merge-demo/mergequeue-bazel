@@ -6435,7 +6435,7 @@ frogeye 6
 fluoaluminate 4
 fainted 3
 frictionable 1
-flatcap 1
+flatcap 2
 fairs 1
 fibrinolysis
 fungi 3
