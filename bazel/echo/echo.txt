@@ -3423,7 +3423,7 @@ emetophobia 3
 ephoral 3
 erinize 3
 embassadress 2
-exumbral
+exumbral 1
 elaine 1
 embassy 2
 eustomatous 1
@@ -4688,7 +4688,7 @@ electrophonically 1
 encyclics 2
 extroversive 1
 eisodic 2
-eucrites
+eucrites 1
 elbowing 3
 eyeopener 2
 eryhtrism 2
