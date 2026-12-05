@@ -2551,7 +2551,7 @@ candler
 candlerent 2
 concealed 1
 candlers 1
-casework 1
+casework 2
 collaborated
 candleshine
 chaucerism 2
@@ -2751,7 +2751,7 @@ cannellate
 congruences
 counterembowed
 cannelle 1
-candyfloss 1
+candyfloss 2
 chintzes
 castrametation
 cannelons 1
@@ -11124,7 +11124,7 @@ curatolatry
 chivaree 1
 compear 1
 chivareing
-chivareeing 3
+chivareeing 4
 chivarees
 chivari
 chivaris 2
@@ -15063,7 +15063,7 @@ cixo
 cize
 cyclographer
 congenially 1
-combine 1
+combine 2
 carposperm 1
 cl
 clabber 2
@@ -16423,7 +16423,7 @@ circulable 3
 ceriferous 1
 cloacinal 1
 cordelled 2
-cloacitis 1
+cloacitis 2
 crispature 1
 chervil 2
 corsned
@@ -18564,7 +18564,7 @@ coigne
 cader
 cutted 1
 coigny 1
-coequalize
+coequalize 1
 callitrichidae 1
 coigue
 coyish 2
@@ -21009,7 +21009,7 @@ compulsatorily 2
 compulsed 1
 calciphobe 1
 culex
-compulsion 1
+compulsion 2
 cereuses 2
 compulsitor
 coremiumia
@@ -30746,7 +30746,7 @@ commonplacely 2
 conusor
 calycophora
 cuishes
-chaps
+chaps 1
 catheterizing
 cumberers
 cuisine
@@ -31199,7 +31199,7 @@ cuprites 1
 cuproammonium
 cunningly 2
 coccygeus
-cuprobismutite
+cuprobismutite 1
 cryolite
 corrosive
 cuproiodargyrite 1
