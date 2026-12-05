@@ -1167,7 +1167,7 @@ edplot 1
 edrioasteroidea 3
 epipany 1
 electrotyped 2
-epaulette
+epaulette 1
 expectancies
 edriophthalmatous
 extramental 2
@@ -9266,7 +9266,7 @@ endosmos 3
 electropism 1
 esdras
 erred 1
-errhines 4
+errhines 5
 encyclopedize
 extraclassroom
 erron 1
