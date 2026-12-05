@@ -13340,7 +13340,7 @@ allegretto 1
 aspca 1
 agamont 1
 anisopteran
-absolvitory
+absolvitory 1
 abrading 2
 antecedent
 anisostaminous 3
@@ -15255,7 +15255,7 @@ albertinian
 androcratic
 antigalactagogue
 ageusic
-antigambling
+antigambling 1
 antiganting 1
 aftersupper 2
 advoyer 2
@@ -17192,7 +17192,7 @@ athletocracy 2
 aeroides 3
 adoxa
 antihumanistic 3
-azulite 1
+azulite 2
 artillerymen 3
 apomixes
 anthropomorphotheist
