@@ -1479,7 +1479,7 @@ dories
 dispulp
 dazement 1
 deckhouses 1
-dazes 1
+dazes 2
 dazzle 4
 dawnstreak 5
 discriminative 2
@@ -10600,7 +10600,7 @@ dunderbolt 3
 dominus 1
 diploidize 2
 doorman 1
-diploma 3
+diploma 4
 decasyllabon 3
 dolorogenic 1
 domitable 3
@@ -15928,7 +15928,7 @@ daydream 1
 dotages
 doubleword
 darned 1
-duddle
+duddle 1
 drawlingly 2
 dotarie 1
 drybeard
