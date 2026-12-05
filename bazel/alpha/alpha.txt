@@ -8662,7 +8662,7 @@ australoid 1
 alleys 4
 alephzero
 afrasian
-automatonlike 3
+automatonlike 4
 alleyway 1
 alchitran
 abled 2
