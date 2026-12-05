@@ -5502,7 +5502,7 @@ commorancy
 catabolin 5
 catabolism 3
 catabolite
-catabolized
+catabolized 1
 claim 2
 counterwrite
 congaing
