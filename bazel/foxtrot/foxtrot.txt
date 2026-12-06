@@ -1283,7 +1283,7 @@ fastnesses 4
 fhrer 4
 fancywork 3
 florinda 1
-frigs 5
+frigs 6
 factitiously 3
 foins
 footlocker 3
@@ -3605,7 +3605,7 @@ fructification 5
 felinity 3
 floorway 4
 files 1
-fiddle 2
+fiddle 3
 filesniff 1
 freijo 7
 fazing 2
@@ -5244,7 +5244,7 @@ fidfad 1
 factum 4
 fortemente 2
 fratcher 1
-flavoriness 3
+flavoriness 4
 falangist 2
 faveoli 2
 fitful
@@ -8909,7 +8909,7 @@ falciparum 2
 forayer 2
 fartherance 1
 filthify 4
-filister 3
+filister 4
 founded 2
 foutra 1
 freewoman 2
