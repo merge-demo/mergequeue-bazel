@@ -9798,7 +9798,7 @@ begin 2
 bonapartean 5
 bongo 1
 bawd 2
-burgherhood 2
+burgherhood 3
 biteche 3
 barbicans 1
 bowdlerization 1
@@ -17099,7 +17099,7 @@ bulleted
 byepath 1
 bequeather
 bulletheadedness 1
-baptornis
+baptornis 1
 bayard
 bromian 1
 bulletining
