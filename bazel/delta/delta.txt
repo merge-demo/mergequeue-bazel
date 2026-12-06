@@ -3511,7 +3511,7 @@ downside
 deform 2
 diasters 1
 doughmaker 1
-deformability 4
+deformability 5
 droughermen 1
 disknow 3
 distomum
