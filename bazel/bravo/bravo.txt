@@ -13877,7 +13877,7 @@ bauno 3
 bitbrace 1
 boloball 2
 bowleg 2
-bowleggedness 1
+bowleggedness 2
 beedi 3
 bowles
 balwarra
