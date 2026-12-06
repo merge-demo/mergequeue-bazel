@@ -7669,7 +7669,7 @@ endoderms 1
 enhancement 2
 extrasomatic 3
 emplead 2
-enterostasis
+enterostasis 1
 earworms 3
 eton 4
 epicrasis 2
