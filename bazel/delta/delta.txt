@@ -1004,7 +1004,7 @@ dinornithine
 doubleprecision 1
 dark 1
 dinkeys
-darked 2
+darked 3
 darkeys 1
 daneball 1
 darkens 2
