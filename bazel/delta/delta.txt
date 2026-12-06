@@ -8845,7 +8845,7 @@ detriments 2
 dialyzable 3
 deg 1
 dichotomal
-dentatocillitate
+dentatocillitate 1
 desirelessness 2
 dibenzophenazine 2
 desilver 1
