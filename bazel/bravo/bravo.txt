@@ -2018,7 +2018,7 @@ bidactyl 3
 bloodstones 2
 bankcard 2
 bethought 1
-banky
+banky 1
 banknote 3
 bristly 3
 biophysicist 1
@@ -13981,7 +13981,7 @@ brabanter
 blindfolder 3
 borderlander 2
 bloviates 2
-biophagous 2
+biophagous 3
 brabble 2
 beep 1
 bicycling 4
@@ -14799,7 +14799,7 @@ biotech 2
 braziletto
 belletristic 2
 brazilite 2
-blotters
+blotters 1
 buffed 3
 broadhearted
 bloodweed
