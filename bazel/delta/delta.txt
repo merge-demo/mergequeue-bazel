@@ -1482,7 +1482,7 @@ deckhouses 1
 dazes 2
 dazzle 4
 dawnstreak 5
-discriminative 2
+discriminative 3
 diffusor 1
 dasypaedal 1
 discolorated 3
