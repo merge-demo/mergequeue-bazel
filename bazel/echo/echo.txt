@@ -1282,7 +1282,7 @@ extraditable 2
 ecorche 5
 eblis 2
 eucairite 4
-eleonorite
+eleonorite 1
 eoghanacht
 epinephrin 2
 eq 4
