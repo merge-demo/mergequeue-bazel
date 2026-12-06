@@ -1023,7 +1023,7 @@ guttle 2
 glanduliferous 2
 gully 3
 geognostic 4
-geodetician 4
+geodetician 5
 ganger 2
 guesten 3
 genthite 2
@@ -9825,7 +9825,7 @@ garpikes 4
 greasewood 1
 generous 1
 gesticulatively 3
-gibbets 5
+gibbets 6
 guayabi 4
 guaiac 2
 goitcho 3
@@ -10125,7 +10125,7 @@ gamy 5
 grassers 5
 galavanting 2
 glia 1
-gipsyhead 4
+gipsyhead 5
 guffer 2
 glaziers 1
 guggle 4
