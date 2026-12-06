@@ -13615,7 +13615,7 @@ elinvar 5
 epsilon 2
 epiphytically 4
 eremurus
-enfeeble 1
+enfeeble 2
 emamelware 4
 epitaph 4
 extending 1
