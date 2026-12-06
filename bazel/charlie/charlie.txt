@@ -13817,7 +13817,7 @@ cineplasty
 cineplastics
 cineradiography
 chelingo 1
-credence
+credence 1
 clons
 carmele 1
 caeca 1
@@ -18927,7 +18927,7 @@ creepered 2
 cauterant 2
 coquinas 1
 confiscable
-conceding
+conceding 1
 collaret
 counterbracing
 collarette
@@ -18954,7 +18954,7 @@ collaterally 2
 chalta
 collateralness 2
 collaterals 2
-canzone 2
+canzone 3
 cohobating
 corved 1
 cham 1
@@ -19767,7 +19767,7 @@ combustive
 combusts 1
 captained 3
 combwise 2
-catapulting
+catapulting 1
 centurion 3
 castlewards 1
 ceraunics 2
@@ -29776,7 +29776,7 @@ causticize 1
 criminatory
 crooknosed
 crookshouldered 1
-crooksided
+crooksided 1
 cunjevoi 1
 crooksterned 1
 crool 1

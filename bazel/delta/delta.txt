@@ -1834,7 +1834,7 @@ debby 3
 dislocatedness 1
 disengages 1
 disharmonious
-debarbarize 1
+debarbarize 2
 daylilies 3
 debeige 3
 douzepers 1
@@ -8220,7 +8220,7 @@ decouples 2
 dyadics 3
 diadkokinesia 2
 diadochi 2
-ductible
+ductible 1
 depigment 2
 deossify 1
 dados 2
@@ -14119,7 +14119,7 @@ diplotaxis 3
 discontinuation
 disturbingly 2
 diplomatical 4
-discharacter 1
+discharacter 2
 diffuser 2
 deployment 1
 darter
