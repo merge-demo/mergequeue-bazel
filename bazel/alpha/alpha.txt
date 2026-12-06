@@ -5905,7 +5905,7 @@ agglomerative
 abscissions
 arachnologist 1
 apical 2
-agglutinate
+agglutinate 1
 arenaceous
 arri
 agglutinative 2
@@ -15673,7 +15673,7 @@ afrite 2
 alcedininae
 albify 2
 armpits 1
-antioptionist 3
+antioptionist 4
 abysm
 antiorthodoxy
 antioxidants 3
@@ -25352,7 +25352,7 @@ antinucleons 1
 azosulphonic 2
 acker 2
 azotemia 1
-arbiter 1
+arbiter 2
 azotemias 3
 ankylosis 2
 acinaceous 2
