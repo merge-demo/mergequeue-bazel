@@ -6425,7 +6425,7 @@ ensiling
 ensilist 2
 exceptions 3
 ensilver 2
-ensisternum 1
+ensisternum 2
 equilibrating 4
 esquiring 1
 eye 3
