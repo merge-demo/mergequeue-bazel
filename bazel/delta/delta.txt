@@ -1505,7 +1505,7 @@ drawbolt 5
 dingbats 2
 draughts 2
 definiendum 1
-deformers 3
+deformers 4
 diazines 1
 downlinked 3
 deacetylate 2
@@ -12014,7 +12014,7 @@ doctrix 1
 disenclose
 daint
 diammine
-decimus 1
+decimus 2
 domicella 2
 distichous
 disendow 2
@@ -15461,7 +15461,7 @@ ductule 2
 domnei 2
 deoxyribonucleic 1
 duffing 2
-dopehead 2
+dopehead 3
 demonstratory 2
 dope 3
 divinities 1
