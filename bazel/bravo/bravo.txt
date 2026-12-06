@@ -526,7 +526,7 @@ backtracks 3
 babies 3
 betrayment 2
 backveld
-beech 2
+beech 3
 bayok 3
 blasthole 1
 bafflingness 3
