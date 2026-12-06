@@ -1452,7 +1452,7 @@ bints
 belliferous 3
 biddulphia 1
 balkans 3
-blanchingly 3
+blanchingly 4
 banig
 breathtaking 2
 beryllonite 2
@@ -2895,7 +2895,7 @@ barramundies
 bilocation 5
 bottleful 2
 broadcasts 2
-broadthroat
+broadthroat 1
 biverbal 2
 beclatter 5
 bestride 1
@@ -16306,7 +16306,7 @@ bleared 1
 boussingaultia
 brucellosis 2
 barely 2
-biolytic 1
+biolytic 2
 brucia 2
 brucin 1
 brucine 3
