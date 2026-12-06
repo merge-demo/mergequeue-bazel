@@ -3487,7 +3487,7 @@ emblazers 1
 erke 1
 emblazes 1
 envies 1
-evelight 1
+evelight 2
 emblazoned
 emblazoner 5
 emblazonments 1
@@ -5350,7 +5350,7 @@ ethenyl 3
 emendicate 2
 endosmoses 2
 explicit 2
-enjewel
+enjewel 1
 emim 4
 everglades 1
 exsertion 2
@@ -11464,7 +11464,7 @@ empyreumatize 2
 electrolytes 2
 eductions 3
 englishness 1
-extrasyllogistic 2
+extrasyllogistic 3
 erythraeidae 3
 evictions 2
 explanatory 1
