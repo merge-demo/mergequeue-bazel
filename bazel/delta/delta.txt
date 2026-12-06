@@ -9421,7 +9421,7 @@ dredge 3
 dismountable 2
 dejunkerize 1
 diffusions
-diffusive 2
+diffusive 3
 diffusors 4
 diabolus 1
 diner 2

@@ -10068,7 +10068,7 @@ flammability 7
 fellowed 1
 friskin 6
 friskiness 2
-frisking 7
+frisking 8
 frisch 3
 friskingly 4
 frisks 3
@@ -11245,7 +11245,7 @@ frontispieces 2
 fucivorous 3
 funmaking 3
 flit 1
-flakeless 5
+flakeless 6
 famble 2
 faciest 2
 featherwork
