@@ -10872,7 +10872,7 @@ chippy
 cobishop 1
 cometic 3
 chloralose
-canzoni 2
+canzoni 3
 chippie 1
 chippier 2
 chippies
@@ -27180,7 +27180,7 @@ counterterrorist 4
 countertheme
 counterthought
 counterthreat
-countertime 1
+countertime 2
 cellulipetal 1
 candidating
 calcines
