@@ -18287,7 +18287,7 @@ convexes
 coffret
 chiming 1
 coffrets
-clarifiable 2
+clarifiable 3
 coffs
 cofighter 2
 cellmate
@@ -22272,7 +22272,7 @@ cordy 1
 conglomeration 1
 conglomerations 1
 conglomeritic
-conglutinant 1
+conglutinant 2
 crossopodia 1
 codlings
 congoes 1
