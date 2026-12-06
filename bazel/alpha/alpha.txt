@@ -8075,7 +8075,7 @@ alrune 3
 airworthy 2
 acidotic 3
 antihistamines
-arithmetically
+arithmetically 1
 amphide 1
 alforja
 alfreda
