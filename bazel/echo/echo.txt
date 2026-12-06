@@ -712,7 +712,7 @@ eidently
 enode 2
 eyefuls 2
 enterozoa 5
-equalable
+equalable 1
 expressionable 3
 epiglottic 3
 embraciveg 2
@@ -3288,7 +3288,7 @@ enrages 2
 equitist 1
 etymologising 3
 expectations 2
-esophagismus 3
+esophagismus 4
 endoproct 2
 eugenols
 eperlan 1
@@ -3717,7 +3717,7 @@ etherialise 2
 embryotegae 5
 eweries 3
 embryotome 3
-exhalatory 5
+exhalatory 6
 eeten
 exculpated 3
 ephemerons 3
