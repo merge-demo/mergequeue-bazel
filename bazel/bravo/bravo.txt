@@ -4824,7 +4824,7 @@ beshrouded 1
 bolometer 1
 bedstraw 4
 bedstraws 2
-bedstring 3
+bedstring 4
 boundedly 2
 beautiless 3
 broadwise 2
@@ -16739,7 +16739,7 @@ babehood 3
 buckwagon
 boodie
 buckwheatlike 2
-balaic 1
+balaic 2
 buckwheats 1
 brazilin
 bugsha
