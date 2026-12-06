@@ -2167,7 +2167,7 @@ felony
 foreignership 2
 fractioned 5
 friskest 3
-frontiers 3
+frontiers 4
 folkmoot 1
 falsities 2
 felonwort 3
@@ -10970,7 +10970,7 @@ flappier 5
 forerunning 6
 faipule 1
 foreadapt 2
-forthright 2
+forthright 3
 focaloid 3
 foremilk 2
 firstborn 1
@@ -11554,7 +11554,7 @@ frictionized 3
 fowage 5
 figurations 4
 feedback 2
-friskful 1
+friskful 2
 fusile 2
 flytier 1
 fulgurator 1

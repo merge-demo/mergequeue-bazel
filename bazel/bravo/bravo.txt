@@ -1052,7 +1052,7 @@ becost
 blousier 1
 buzzards 1
 burghal
-bailors
+bailors 1
 birdlimed 2
 borosalicylate 2
 bailey 2
@@ -15865,7 +15865,7 @@ bratling 2
 bromeigon 1
 bromeikon 1
 blushet 1
-boliche 1
+boliche 2
 bromelins 1
 bearings
 batler 4
