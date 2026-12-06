@@ -1669,7 +1669,7 @@ ethylenes 3
 epiphloedal 3
 electromerism 4
 electrotaxis 4
-emigr 4
+emigr 5
 ejusdem 2
 eyeish 3
 eisteddfodic 1
@@ -12700,7 +12700,7 @@ esotericist 3
 erie 3
 emparadise 2
 electromyographical 3
-exodontics 1
+exodontics 2
 endorsor 2
 estrogenically 2
 ejaculative 1

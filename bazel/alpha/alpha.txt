@@ -11619,7 +11619,7 @@ atomise
 androgametophore 2
 ailette 1
 atonal 2
-anaclastics 1
+anaclastics 2
 asteriated 1
 andromede
 agglutinationist
@@ -13128,7 +13128,7 @@ animadverted 1
 animadverter 2
 analgene 2
 accretes 1
-allect 1
+allect 2
 aplostemonous 2
 antiphilosophic
 alemannish 1
@@ -25249,7 +25249,7 @@ azide 1
 asclepiadeous 1
 aphasiology
 azygobranchiate 2
-allemontite 2
+allemontite 3
 adjudicate
 azygote 1
 armfuls

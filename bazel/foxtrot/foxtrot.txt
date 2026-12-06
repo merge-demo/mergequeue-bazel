@@ -790,7 +790,7 @@ folkloric 1
 footworn 2
 fatality 3
 froster 2
-forensicality 6
+forensicality 7
 flipe 1
 flea
 floosy 5
@@ -10616,7 +10616,7 @@ forswearing 4
 flumped 1
 forwaste 3
 fleeting 2
-flatnesses 2
+flatnesses 3
 frugalities 2
 farrandly 4
 frugalness 3
