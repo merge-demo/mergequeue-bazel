@@ -275,7 +275,7 @@ dolichopodous 2
 dhotee
 degermed 3
 doradilla 4
-daguerreotyped
+daguerreotyped 1
 daguerreotyping 1
 digitonin
 dreadnaught 1
@@ -9149,7 +9149,7 @@ disinfectant
 discoglossidae
 didynamic 3
 desmopathy
-dramatising 3
+dramatising 4
 didynamous 3
 diffractometer
 diffund 2
@@ -11878,7 +11878,7 @@ delicat 4
 disdained 1
 disdainer 1
 dongon 2
-distrouble
+distrouble 1
 dihelium 1
 diallagoid 3
 disdainfulness 2
