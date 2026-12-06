@@ -5849,7 +5849,7 @@ flustrum 1
 fulcrums 7
 flidge
 fitz 2
-farine 3
+farine 4
 fertilisable 1
 fowling 4
 factorially 2
@@ -7979,7 +7979,7 @@ familiarised 3
 forepleasure 3
 fubbing 2
 faussebrayed 1
-floorthrough 1
+floorthrough 2
 fosteringly 2
 foggish 3
 floroun 3
@@ -9411,7 +9411,7 @@ freeloading 1
 fluoridate 5
 floristics 2
 freewheeling 2
-flagpoles 5
+flagpoles 6
 furacana 3
 flammed 4
 faciendum 2
