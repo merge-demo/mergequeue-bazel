@@ -3511,7 +3511,7 @@ downside
 deform 2
 diasters 1
 doughmaker 1
-deformability 4
+deformability 5
 droughermen 1
 disknow 3
 distomum
@@ -6720,7 +6720,7 @@ deoxidant 2
 desiderative 3
 drunkard 3
 disorderliness 2
-darnex 2
+darnex 3
 diatribes
 desiderta 3
 diptycas 3
