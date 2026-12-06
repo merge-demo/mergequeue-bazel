@@ -2228,7 +2228,7 @@ equiprobable 2
 encrisp 1
 eldest
 effigiated 2
-eventuate 2
+eventuate 3
 engulfment 2
 eldrich 5
 eldritch 4
@@ -14160,7 +14160,7 @@ extubation 2
 engouee 1
 encinctured 3
 eriobotrya 2
-emersonian 2
+emersonian 3
 eidoptometry 4
 extensive 3
 epiloia 3
