@@ -24321,7 +24321,7 @@ coarrange 1
 cookeite 2
 cooker 3
 cookeries 1
-cookhouse
+cookhouse 1
 currawang 1
 cookhouses
 cooky 2
