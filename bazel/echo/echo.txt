@@ -5225,7 +5225,7 @@ endointoxication 5
 euryalida 1
 endorser 3
 empathizing 2
-endolymphatic
+endolymphatic 1
 ectobatic 4
 eskers 2
 electromagnetic 1
@@ -5575,7 +5575,7 @@ edwardeanism
 enzootic
 epicardial 1
 enfilade 1
-experimentations 1
+experimentations 2
 excriminate 5
 extraovular 3
 enfilades 4
