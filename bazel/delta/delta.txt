@@ -1546,7 +1546,7 @@ dallies 3
 dicacodyl 1
 dartman 1
 deactivates 6
-delphinium
+delphinium 1
 disciplinarity 1
 dextrously 1
 dicranoid 1
@@ -2275,7 +2275,7 @@ dominiums 4
 decemplex 2
 dissocialize 1
 decempunctate 1
-doused 2
+doused 3
 decemstriate 1
 dowsers 1
 disceptator 2
