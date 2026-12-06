@@ -2784,7 +2784,7 @@ eutropic 1
 equipartition 2
 epidiplosis 3
 eighteenmo 3
-economicalness
+economicalness 1
 encroach
 empalement
 elementalistic 3
