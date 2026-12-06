@@ -2797,7 +2797,7 @@ emperil 1
 essang 4
 encoronate 2
 eluded 3
-embelic 4
+embelic 5
 evasive
 exclamations 2
 enjeopard 1
@@ -8116,7 +8116,7 @@ epipubis 3
 expostulations 2
 erminois 3
 esterifying 1
-electrophotomicrography 2
+electrophotomicrography 3
 epicoelia 1
 encephalothlipsis 3
 electrovection
