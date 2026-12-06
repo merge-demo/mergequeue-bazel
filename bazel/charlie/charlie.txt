@@ -12339,7 +12339,7 @@ conjunction
 chromates 3
 cantred 1
 chrysomonadine 1
-chromatically
+chromatically 1
 carcinogen 1
 chromatician 2
 chromaticness 1
@@ -17678,7 +17678,7 @@ cocircular
 cultrirostres 1
 catodont
 cocitizen
-cocitizenship 2
+cocitizenship 3
 cockade
 colour 1
 colonisation

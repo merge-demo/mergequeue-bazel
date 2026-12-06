@@ -1865,7 +1865,7 @@ acervulus 3
 abiezer
 anadyomene 4
 anacoluthia 1
-athlothete
+athlothete 1
 acestes
 acceleration 1
 adstrict 1
@@ -5614,7 +5614,7 @@ absorptivity 2
 aphototaxis 1
 aftervision 1
 actinomycoma 1
-afterwale 1
+afterwale 2
 amnesics 1
 afterward 3
 afterwise
