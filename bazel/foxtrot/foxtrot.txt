@@ -3257,7 +3257,7 @@ forcene 1
 fireballs 1
 fictitiousness 4
 fistularioid 4
-fable
+fable 1
 fortieths 1
 ftnerr 2
 frizziest 2
@@ -4551,7 +4551,7 @@ foreglance
 fisheress 1
 fairyfolk 1
 filibranchia 3
-fishgigs 2
+fishgigs 3
 fatiguing 3
 fissuring 1
 flagellation 3
