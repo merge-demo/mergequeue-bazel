@@ -2368,7 +2368,7 @@ dechemicalize 1
 doctorfish 5
 dechloridation 1
 dechloridize 1
-dendrites 1
+dendrites 2
 dechlorinate 3
 dillweed 1
 dysgenesis
@@ -18088,7 +18088,7 @@ denominating 1
 discontinuer 2
 dandriffs 3
 dumbest 1
-draftage 2
+draftage 3
 dumbfounderment 3
 dumbfounding
 denatures
