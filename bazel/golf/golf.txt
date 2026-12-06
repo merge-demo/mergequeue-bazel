@@ -2097,7 +2097,7 @@ guerillaism 2
 geobotanist 3
 galvanizer 1
 gerontes 1
-ginglmi 1
+ginglmi 2
 gnomist 4
 gelndesprung 2
 gawkhammer 1
@@ -8784,7 +8784,7 @@ greensickness
 greenstone
 gimballing 4
 gange 3
-golems 4
+golems 5
 greenswarded 2
 greenware 3
 giveth 5
