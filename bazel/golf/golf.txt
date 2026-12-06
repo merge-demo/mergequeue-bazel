@@ -1489,7 +1489,7 @@ galaginae 3
 glumly 2
 gunmaker 2
 gymnarchus 3
-gluconate 2
+gluconate 3
 galosh 1
 guacamole 2
 gastrulae 1
@@ -5007,7 +5007,7 @@ gastrelcosis 4
 ginger 6
 grisliest 1
 glamoured 2
-germanic 3
+germanic 4
 greatmouthed 2
 grolier 3
 glebeless 3
@@ -7800,7 +7800,7 @@ greeny 6
 grubworm 1
 gulleys 2
 gillstoup 1
-gingerwork 5
+gingerwork 6
 glycolipine 1
 gargoylish
 gisant 1

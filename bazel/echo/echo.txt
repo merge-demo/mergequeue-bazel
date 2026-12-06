@@ -1342,7 +1342,7 @@ effeminise 1
 especial 4
 elemin 1
 explosives
-eelspear 4
+eelspear 5
 effeminising 1
 effeminize 2
 effeminizing 3
@@ -7490,7 +7490,7 @@ excusal
 ebenaceae 1
 equisurface 4
 enif 3
-exorbitantly 4
+exorbitantly 5
 ephippia 4
 enfortune 5
 earthmover 5
