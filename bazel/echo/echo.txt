@@ -2955,7 +2955,7 @@ enricher 5
 exploiters 1
 epagomenal 3
 endoplast 1
-etrogim 3
+etrogim 4
 encamped 1
 eliminant 1
 ennoblers 6
@@ -11795,7 +11795,7 @@ epirot 2
 elusion 3
 ensignship 1
 eurymus 3
-endorsingly 2
+endorsingly 3
 exasperatedly 3
 eversion 3
 entrees 1
