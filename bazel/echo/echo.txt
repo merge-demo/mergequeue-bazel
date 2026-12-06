@@ -6234,7 +6234,7 @@ execs 2
 ellipsoid
 erasure
 exodist 1
-enophthalmus 2
+enophthalmus 3
 enorm 2
 explorement 1
 exhalations 5
@@ -10806,7 +10806,7 @@ eleanor 2
 expurgatory 2
 ethide 3
 estivates 2
-euphemizer 1
+euphemizer 2
 emanation 1
 ethicalism 1
 exequatur 1
@@ -13281,7 +13281,7 @@ empierce
 endophragm 1
 estranger 3
 englishable 3
-evict 1
+evict 2
 eponymize 3
 epignathous
 egregious 1
