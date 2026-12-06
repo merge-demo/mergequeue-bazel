@@ -16820,7 +16820,7 @@ dissuited
 drawgate 4
 dividers 3
 deuteride
-dishonorary 4
+dishonorary 5
 drawings 3
 duplicando 1
 deliquescent 1
