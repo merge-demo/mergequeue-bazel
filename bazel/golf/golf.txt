@@ -9341,7 +9341,7 @@ glossas 2
 goldurn 2
 glycuronid 3
 governability 4
-griffs
+griffs 1
 gruf 1
 geophila 1
 graduate 4
