@@ -1505,7 +1505,7 @@ drawbolt 5
 dingbats 2
 draughts 2
 definiendum 1
-deformers 3
+deformers 4
 diazines 1
 downlinked 3
 deacetylate 2
