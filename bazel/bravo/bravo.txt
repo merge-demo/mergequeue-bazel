@@ -8730,7 +8730,7 @@ behests 3
 behinder 4
 barycentre 4
 brontozoum 1
-birchen 1
+birchen 2
 binal 1
 bedrown
 bungo 1
@@ -15751,7 +15751,7 @@ blockier 4
 brocolis
 basicities 2
 bentlet
-brionine
+brionine 1
 batholiths 4
 broderer 1
 brodiaea
@@ -17426,7 +17426,7 @@ blindest 2
 bestriding 1
 bassoon 1
 berserker 3
-bluebird
+bluebird 1
 bunkerage 1
 bedtimes 2
 bandbox 1
