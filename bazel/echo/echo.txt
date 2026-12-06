@@ -4345,7 +4345,7 @@ edibles 5
 enami 1
 estranging 3
 enamorado 2
-enamorato 1
+enamorato 2
 endleaves
 extraordinariness 1
 enamorment 4
@@ -7080,7 +7080,7 @@ experiencer 1
 enumeration 3
 elsholtzia 1
 eggroll 3
-euphone 6
+euphone 7
 efficiency 4
 enlinked 2
 enshell 2
