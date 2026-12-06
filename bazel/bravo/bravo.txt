@@ -3995,7 +3995,7 @@ beader
 bellmaker 4
 barnhardtite 2
 beerothite 3
-beadings 1
+beadings 2
 binges
 brookside 2
 beshamed 2
@@ -6789,7 +6789,7 @@ berhyme 4
 banjore 2
 bert 2
 blowhole 5
-berteroa
+berteroa 1
 berthas 2
 bulkages 4
 bibliotaphic 2
@@ -15462,7 +15462,7 @@ breaststroker 1
 breadberry
 bodoni
 banding 3
-babyish
+babyish 1
 brannerite 2
 bereaved 5
 batonnier 3
