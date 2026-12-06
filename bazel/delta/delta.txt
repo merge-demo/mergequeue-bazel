@@ -1821,7 +1821,7 @@ delusterant 3
 distortionist 1
 demology 1
 deassimilation 2
-dentally
+dentally 1
 discovered 1
 demagnetiser 2
 debauched 3
@@ -6181,7 +6181,7 @@ deriders 1
 distribute 1
 detractress 2
 dittograph
-deriding
+deriding 1
 divertor 3
 deringa 1
 diffuseness
