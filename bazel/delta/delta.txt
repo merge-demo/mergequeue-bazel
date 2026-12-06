@@ -3454,7 +3454,7 @@ dormient 2
 duelists 2
 dehumidifier 2
 damp
-discomfortably 2
+discomfortably 3
 defluent
 debyes 3
 disassociating
@@ -4596,7 +4596,7 @@ detected 1
 digitigrade 3
 decretal
 demiox 1
-dharmasmriti 4
+dharmasmriti 5
 disenthrall 1
 dejecting 1
 derere 1
