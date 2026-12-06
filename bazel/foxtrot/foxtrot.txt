@@ -2138,7 +2138,7 @@ flagstone
 fluer 4
 fidepromissor 3
 filtered 4
-fuligulinae
+fuligulinae 1
 flaws 5
 finfoots 2
 fumette 4
@@ -3840,7 +3840,7 @@ fazendeiro 2
 freewheeler 4
 flutes 2
 formulised 1
-familiarizations 2
+familiarizations 3
 frogland
 filtermen 1
 forcefully 1
