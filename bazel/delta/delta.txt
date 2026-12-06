@@ -2484,7 +2484,7 @@ dixy 5
 decisively 1
 darkened 2
 decitizenize 1
-decivilize
+decivilize 1
 dateline 2
 deckel
 deporte
