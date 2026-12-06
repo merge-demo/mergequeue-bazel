@@ -8746,7 +8746,7 @@ duetted
 downright 3
 dinting 1
 defocusses
-deescalations
+deescalations 1
 diatomist
 dover 3
 dot 1
