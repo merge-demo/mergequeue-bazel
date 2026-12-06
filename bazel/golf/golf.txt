@@ -1712,7 +1712,7 @@ gamebag 1
 gazetteerish 7
 gordioidea 6
 glories 2
-gane 5
+gane 6
 grassquit 1
 gastrojejunostomy 3
 glaciation 3
@@ -9506,7 +9506,7 @@ groutier 5
 gaes 3
 gins
 gyving 2
-gyroscope 9
+gyroscope 10
 groupwise 4
 garvey 5
 glenn 1
