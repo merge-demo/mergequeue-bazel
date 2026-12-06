@@ -5114,7 +5114,7 @@ enslavers 1
 eremitic 1
 endochorion 1
 endochorionic 1
-engrains 4
+engrains 5
 elatha 2
 endocyst 1
 epodic 4
@@ -6885,7 +6885,7 @@ engle 1
 entomophila 1
 entomophobia
 earwaxes 3
-esthesiography 2
+esthesiography 3
 eucryptite 1
 epic 1
 electrochemical
