@@ -14777,7 +14777,7 @@ cis
 copremia 1
 cytoarchitectural 2
 cytoblast 2
-confidences 2
+confidences 3
 cytoblastema 1
 cytoblastemal 1
 caseless
@@ -16721,7 +16721,7 @@ clotures
 confixed
 coachee
 cloturing 1
-candidate 1
+candidate 2
 clotweed
 clou
 cloudage 1
@@ -27667,7 +27667,7 @@ cowherb 1
 cowherds 2
 cerium 1
 cytoarchitecturally 2
-clavicornate 3
+clavicornate 4
 capeworks 1
 caliver 2
 cowhided 4
@@ -31626,7 +31626,7 @@ curvy
 chinwag 1
 curvicaudate 2
 curvifoliate 1
-courtiers 1
+courtiers 2
 colling 1
 chlorohydrocarbon 1
 curvilinead
