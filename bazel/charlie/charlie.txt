@@ -1937,7 +1937,7 @@ carcinus 1
 cinnamomum
 chiliarchy 1
 camelopards 1
-cotterite
+cotterite 1
 constant
 camelopardus 1
 cloghad
@@ -12614,7 +12614,7 @@ cheesier
 catechisation 1
 columnize 1
 cyperaceous 2
-chronothermal
+chronothermal 1
 chronotropic
 countable 3
 collocution 2
