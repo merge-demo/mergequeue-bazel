@@ -6961,7 +6961,7 @@ bearherd 3
 bedsite 2
 bestrid 2
 beslimes 2
-backsheesh 1
+backsheesh 2
 breme 1
 bepaid 1
 beslobber 3
@@ -7501,7 +7501,7 @@ bardism 1
 belayer 1
 beveller
 bookbinder 2
-bardelle 2
+bardelle 3
 biathlon 2
 bedgery 3
 bevenom 1
@@ -9352,7 +9352,7 @@ birded
 bisectrix 1
 birdfarm 2
 bahawder
-bimah 1
+bimah 2
 brachiotomy 1
 bituminise 2
 bromopikrin 1
