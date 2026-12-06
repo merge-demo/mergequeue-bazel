@@ -2697,7 +2697,7 @@ cankerbird 1
 chaperone 4
 carriable 3
 cankereat
-cankered 1
+cankered 2
 codders 3
 cephalosporium 1
 cording
@@ -7387,7 +7387,7 @@ cephalopharyngeal
 cephalophyma 1
 cephalophine 1
 cryostats
-cervisia 2
+cervisia 3
 consorted 1
 cryoprobe
 cephalopoda
