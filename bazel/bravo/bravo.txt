@@ -378,7 +378,7 @@ borings 6
 backhoe 2
 bake 2
 backhooker 4
-bemoans 4
+bemoans 5
 backhouses
 baseballdom 1
 brachyurus 2
@@ -3906,7 +3906,7 @@ bint 5
 brockage 3
 bazooka 1
 blunge 1
-buckishly 1
+buckishly 2
 bamboos 1
 bbs
 bassly
@@ -11341,7 +11341,7 @@ bludgeon 3
 bludgeons 2
 bludger
 besoothe 3
-bambusa 3
+bambusa 4
 bescatter 3
 bewitchedness 3
 benmost 5
