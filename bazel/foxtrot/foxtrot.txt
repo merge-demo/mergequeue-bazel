@@ -3433,7 +3433,7 @@ forset 1
 furcation
 favellilidia 3
 frankforter 5
-flatbed 2
+flatbed 3
 fraternalist 2
 fender 2
 featliest 4
@@ -5296,7 +5296,7 @@ floppily 1
 frangulinic 2
 fleshlily 6
 farmsteads 1
-fetishistic 1
+fetishistic 2
 frightless 1
 fogbound 1
 flukes 2
@@ -8777,7 +8777,7 @@ frugality 3
 floroon 3
 fashionative 5
 fumbler 2
-forhooie 4
+forhooie 5
 face 1
 forwearied 5
 fitchy
