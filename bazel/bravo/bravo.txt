@@ -17684,7 +17684,7 @@ bordage 1
 blackfin 3
 blueings
 bonuses 4
-boomlets 1
+boomlets 2
 burleycue
 blisterous 1
 burlesquer 3
