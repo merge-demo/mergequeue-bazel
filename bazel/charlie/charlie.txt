@@ -25626,7 +25626,7 @@ corpse
 corpses 1
 creeshy
 cecity
-corpsy 1
+corpsy 2
 cleverness
 corpsman 2
 corpulences
