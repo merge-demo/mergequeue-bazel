@@ -14141,7 +14141,7 @@ anteoccupation 3
 anteocular
 anteorbital 2
 augustinian 2
-animalize
+animalize 1
 antibodies
 amphivorous 2
 auriga 1
