@@ -14777,7 +14777,7 @@ cis
 copremia 1
 cytoarchitectural 2
 cytoblast 2
-confidences 2
+confidences 3
 cytoblastema 1
 cytoblastemal 1
 caseless
