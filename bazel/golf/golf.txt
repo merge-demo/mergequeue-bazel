@@ -562,7 +562,7 @@ goolah 6
 gazometer 2
 galempong 3
 getfd 2
-growls 1
+growls 2
 gableended 3
 gravamem 3
 gadinine 4
@@ -5318,7 +5318,7 @@ gothicness 4
 gangmaster 2
 gasify
 glycyrrhizin 1
-gimps 4
+gimps 5
 glycogenolytic 4
 gangsters 1
 gammaroid 1
