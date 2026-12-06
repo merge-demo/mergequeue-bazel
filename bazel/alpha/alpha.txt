@@ -21998,7 +21998,7 @@ antiperiodic 2
 act 1
 assuming 2
 assumingly
-assummon 2
+assummon 3
 assumptious 3
 assumptiousness 1
 achondroplastic 2
@@ -24380,7 +24380,7 @@ autoscope 3
 autoscopic
 antivivisection
 apparentation 1
-antagonise 1
+antagonise 2
 autosight 1
 albuminuric
 autosymbolic 2
