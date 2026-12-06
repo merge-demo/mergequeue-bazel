@@ -5659,7 +5659,7 @@ bodgie 1
 beleaguering 4
 bongar 2
 badgeless 3
-beleapt 3
+beleapt 4
 belection 1
 brining
 belecture
@@ -14477,7 +14477,7 @@ boatyards 3
 bakunda 1
 betray 1
 brakie 2
-blastophitic 3
+blastophitic 4
 bramble 2
 brambleberry 6
 brambles 2
