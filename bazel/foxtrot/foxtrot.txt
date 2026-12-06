@@ -8595,7 +8595,7 @@ fanegada 5
 forspent
 flocculus 1
 feower 3
-freehold 2
+freehold 3
 fainters 5
 floodmark 5
 foam 2
@@ -9239,7 +9239,7 @@ floccus 2
 ficin 2
 feminate 3
 fissioning 3
-flopped 5
+flopped 6
 flagellum 2
 furzetop 1
 fenagling 1
