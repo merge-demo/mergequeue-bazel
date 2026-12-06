@@ -4531,7 +4531,7 @@ dendrite 2
 decern 3
 dorsilumbar 1
 distraughted 2
-devocation 1
+devocation 2
 drabbled 3
 demigroat 1
 dogmatician 1
@@ -8838,7 +8838,7 @@ defied 2
 donzella 3
 dybbuks 1
 diabolo 3
-disjuncture 3
+disjuncture 4
 dibenzoyl 1
 depilator 3
 detriments 2
