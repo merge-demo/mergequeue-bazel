@@ -8232,7 +8232,7 @@ bifurcated 1
 bifurcately 2
 bifurcating
 bergschrund 3
-bekilted 1
+bekilted 2
 bifurcation 3
 benzophenone 2
 bourgeoise 2
@@ -12755,7 +12755,7 @@ becloaked 3
 bioelectric
 bullneck 1
 bitstocks 2
-biparous
+biparous 1
 boce 2
 bimbil 2
 bontequagga 1
