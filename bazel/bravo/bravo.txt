@@ -2415,7 +2415,7 @@ bareback
 butterwort
 bummalo 5
 benzpinacone 5
-bareca
+bareca 1
 barefaced 2
 bombacaceous 1
 baulk 3
@@ -6616,7 +6616,7 @@ berewick
 biunity 2
 banquettes 1
 bergall 3
-bergamasche 2
+bergamasche 3
 bergamask
 blastoma 1
 bobcat
