@@ -5906,7 +5906,7 @@ catfacing 2
 catfall 2
 catfalls 2
 catfight
-creeled 1
+creeled 2
 catfish 1
 catfoot 1
 catfooted
