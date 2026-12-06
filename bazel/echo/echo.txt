@@ -1724,7 +1724,7 @@ epornitically 4
 encephaloid 3
 endangium 2
 exsanguination 3
-enginery 1
+enginery 2
 engrammatic 4
 exasper 3
 exclaimers 2
@@ -2346,7 +2346,7 @@ epically 4
 effulge 5
 enchants 2
 epistroma 4
-electrocardiogram 1
+electrocardiogram 2
 enclear 3
 ever 5
 electrocardiographic 3
@@ -12781,7 +12781,7 @@ engold 2
 exotism 1
 earlike 1
 elsewise 2
-exortion 2
+exortion 3
 endodontia 1
 exosmose 2
 exosmotic 1
@@ -13029,7 +13029,7 @@ entocornea 3
 ergotic 3
 estafette 1
 electrocauteries 3
-ethos 2
+ethos 3
 elites 1
 engrapple 2
 enhazard 2
