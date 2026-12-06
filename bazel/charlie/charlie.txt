@@ -6172,7 +6172,7 @@ correlativeness
 crosstied 1
 circumjacencies 1
 ceraunoscope 1
-cupolas 1
+cupolas 2
 catwalk 1
 conqueringly
 chancier
@@ -13807,7 +13807,7 @@ calamite 1
 cardshark 2
 chequinn
 croighle 1
-cinephone
+cinephone 1
 cellarer
 crawfish 1
 cinephotomicrography 2
@@ -23476,7 +23476,7 @@ checke 2
 cryptotaenia 3
 contentional 1
 contentions
-catoism 2
+catoism 3
 campephagidae 1
 contently 1
 contentment
