@@ -1940,7 +1940,7 @@ greeve 3
 guttiness 4
 galopades
 glorifiers 2
-galliards 2
+galliards 3
 gauffered 1
 grayfishes 1
 groundwave 1
@@ -2111,7 +2111,7 @@ gardenia 2
 gastrostege 1
 geison 5
 gawking 5
-glucinic 3
+glucinic 4
 gastrins 1
 gawkish 2
 grecomania 1
@@ -10234,7 +10234,7 @@ gobbet 3
 gunless 1
 guillotinist 2
 glutaraldehyde 5
-ginzo 3
+ginzo 4
 gonophorous 5
 gastroptosis 2
 grape 6

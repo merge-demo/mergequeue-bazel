@@ -923,7 +923,7 @@ faradisation 3
 fluosilicic 5
 fimbrilliferous 2
 faradised 1
-flether 1
+flether 2
 furfural 1
 fardo 3
 ferneries 4
@@ -8481,7 +8481,7 @@ fuzztail 3
 formularizing 3
 frontierman 3
 fumado 2
-frow 2
+frow 3
 figment 3
 forked 4
 formica
