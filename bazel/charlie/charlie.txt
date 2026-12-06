@@ -6084,7 +6084,7 @@ catnip 3
 comical
 coroado
 catoblepas 1
-catocarthartic 1
+catocarthartic 2
 catoctin 1
 catogenic 1
 categorizing
@@ -8272,7 +8272,7 @@ chalcosine
 calyptrogyne
 crocodilite 2
 coween 1
-cronyism
+cronyism 1
 canadianisms 1
 chalcus
 chaldean
@@ -21439,7 +21439,7 @@ concoagulate 2
 congestions 3
 cannibality
 concoct 1
-caravan 1
+caravan 2
 crackable
 concocted 1
 caseweed
@@ -26857,7 +26857,7 @@ cosmopolitanizing 4
 carrom 2
 chugs
 chondroxiphoid 3
-counterfort 1
+counterfort 2
 cwm 1
 countergabion 1
 coccagee 2
