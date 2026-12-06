@@ -2784,7 +2784,7 @@ eutropic 1
 equipartition 2
 epidiplosis 3
 eighteenmo 3
-economicalness
+economicalness 1
 encroach
 empalement
 elementalistic 3
@@ -6352,7 +6352,7 @@ esophoric 2
 extrovertish 2
 epuloid 4
 enseated 1
-exgorgitation 3
+exgorgitation 4
 endodynamomorphic 4
 enseating 5
 emulgence 2
@@ -8631,7 +8631,7 @@ equilibriate 2
 ergasia
 equilibrious
 extraliminal 1
-eighteens 1
+eighteens 2
 erectly 1
 equilibriums 1
 etherialization 1
@@ -12931,7 +12931,7 @@ expatiates
 expatiating 2
 electable 3
 esses 4
-embracery 3
+embracery 4
 erigible 5
 expatriate 1
 expatriating 4
