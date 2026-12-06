@@ -4789,7 +4789,7 @@ adenoses 1
 ahimsa 1
 atrichia 1
 apalachee
-autarky
+autarky 1
 acutifoliate 1
 antimonarchist
 aerifies 1
@@ -13686,7 +13686,7 @@ anomalies 2
 anomaliped 2
 afferent 2
 avatar 1
-anomalism 2
+anomalism 3
 anomalist 1
 aromatite 2
 anomalistic 2
@@ -21745,7 +21745,7 @@ assentingly
 assentive
 antithet 1
 architectonics
-abbroachment 1
+abbroachment 2
 antiberiberin
 antiphonic
 assents 2
