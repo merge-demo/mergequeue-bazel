@@ -2895,7 +2895,7 @@ barramundies
 bilocation 5
 bottleful 2
 broadcasts 2
-broadthroat
+broadthroat 1
 biverbal 2
 beclatter 5
 bestride 1
