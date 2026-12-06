@@ -1809,7 +1809,7 @@ gestalten 2
 granodioritic 1
 gangwaymen 3
 gastrostenosis 3
-gatehouses 3
+gatehouses 4
 grueler 3
 gastrotomic
 gulsach 2
@@ -3330,7 +3330,7 @@ geostrophically 7
 gobio 3
 gullion 3
 genethliacism 1
-gutterlike 1
+gutterlike 2
 gang 3
 grooverhead 3
 glossologies 3
@@ -5055,7 +5055,7 @@ gastrohypertonic 1
 grizzlers 6
 gandering 1
 gisarmes 5
-gassy 1
+gassy 2
 gapped 2
 groused 3
 goalkeeper 2
@@ -7537,7 +7537,7 @@ gymnast 3
 governmental 4
 garageman 3
 gangman 2
-goldsmithing 7
+goldsmithing 8
 gunyah 2
 geodesies 2
 greenths 5
@@ -8999,7 +8999,7 @@ gigant 4
 glenlike 2
 greenbelt 2
 guiltier 2
-griffaun 3
+griffaun 4
 glamorization 2
 glumaceae 2
 geosynchronous 3
