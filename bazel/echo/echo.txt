@@ -1342,7 +1342,7 @@ effeminise 1
 especial 4
 elemin 1
 explosives
-eelspear 4
+eelspear 5
 effeminising 1
 effeminize 2
 effeminizing 3
@@ -1462,7 +1462,7 @@ environic 3
 emmenic
 emeline 1
 ergonomic 3
-ethiopian 5
+ethiopian 6
 epanorthotic 2
 emunct 2
 exenteritis 6
@@ -5886,7 +5886,7 @@ ethiops 2
 episyntheton 1
 estamp
 endophytous 2
-erasures 3
+erasures 4
 erg 1
 engreaten 4
 evirtuate 1

@@ -2284,7 +2284,7 @@ geissoloma 1
 geissolomataceae 5
 geissospermine 6
 genecologic 2
-glimpses 3
+glimpses 4
 granulocytopoiesis 1
 geitonogamy 1
 gonostyle 1
@@ -3382,7 +3382,7 @@ ghostcraft 3
 germs 4
 glaucescence 3
 griseous 2
-garment 2
+garment 3
 gigartinaceae 5
 gypseous 3
 gaertnerian 3
@@ -4685,7 +4685,7 @@ geta 2
 glossarian 1
 golliwogg 3
 gerbilles 2
-gena 1
+gena 2
 gossoon 3
 glassin 3
 guisard 6
