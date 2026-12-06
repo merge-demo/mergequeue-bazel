@@ -1335,7 +1335,7 @@ brod 2
 botrylle 4
 backdrops
 borderlands 3
-balbusard 2
+balbusard 3
 beggarliness
 burlap 2
 brayed 3
@@ -4633,7 +4633,7 @@ broadenings 3
 byrewards 4
 bullrushes
 bedehouses 4
-bedemen 2
+bedemen 3
 bens 1
 barry 2
 buxus 3
