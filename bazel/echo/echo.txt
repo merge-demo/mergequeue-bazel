@@ -712,7 +712,7 @@ eidently
 enode 2
 eyefuls 2
 enterozoa 5
-equalable
+equalable 1
 expressionable 3
 epiglottic 3
 embraciveg 2
@@ -2003,7 +2003,7 @@ exophoric 2
 ekphorias
 empetrum 1
 experienceless 2
-eryngo 6
+eryngo 7
 ekron 1
 encephalocele 4
 educement
@@ -2228,7 +2228,7 @@ equiprobable 2
 encrisp 1
 eldest
 effigiated 2
-eventuate 2
+eventuate 3
 engulfment 2
 eldrich 5
 eldritch 4
@@ -3013,7 +3013,7 @@ evocative 2
 extern
 encorpore 2
 externa 5
-eliot 2
+eliot 3
 eliphalet
 elbowroom
 excrementize 1
@@ -3288,7 +3288,7 @@ enrages 2
 equitist 1
 etymologising 3
 expectations 2
-esophagismus 3
+esophagismus 4
 endoproct 2
 eugenols
 eperlan 1
@@ -3717,7 +3717,7 @@ etherialise 2
 embryotegae 5
 eweries 3
 embryotome 3
-exhalatory 5
+exhalatory 6
 eeten
 exculpated 3
 ephemerons 3
@@ -12932,7 +12932,7 @@ expatiating 2
 electable 3
 esses 4
 embracery 3
-erigible 4
+erigible 5
 expatriate 1
 expatriating 4
 enthusiastic 3
@@ -14160,7 +14160,7 @@ extubation 2
 engouee 1
 encinctured 3
 eriobotrya 2
-emersonian 2
+emersonian 3
 eidoptometry 4
 extensive 3
 epiloia 3
