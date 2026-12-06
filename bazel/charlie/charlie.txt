@@ -2697,7 +2697,7 @@ cankerbird 1
 chaperone 4
 carriable 3
 cankereat
-cankered 1
+cankered 2
 codders 3
 cephalosporium 1
 cording
