@@ -5903,7 +5903,7 @@ agglomerates 5
 agglomeration 1
 agglomerative
 abscissions
-arachnologist 1
+arachnologist 2
 apical 2
 agglutinate 1
 arenaceous
@@ -16129,7 +16129,7 @@ archine
 advection
 anearing 4
 antiseptize 1
-allision
+allision 1
 aerospace
 acerb 1
 abets 1
