@@ -9814,7 +9814,7 @@ chemicoastrological 2
 chokra 3
 chemicobiologic
 collocates 2
-chemicodynamic
+chemicodynamic 1
 caliches 1
 chemicoluminescent
 cyclostome 1
