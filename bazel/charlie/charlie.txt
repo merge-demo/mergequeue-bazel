@@ -6399,7 +6399,7 @@ cauteries 1
 cauterisation 1
 couche 2
 cauterise 1
-collision
+collision 1
 cauterising
 cloudland 1
 cauterism 1
