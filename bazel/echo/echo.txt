@@ -5766,7 +5766,7 @@ extemporised 1
 endofaradism 2
 enolases 3
 exition 3
-ethicize 4
+ethicize 5
 enteroanastomosis
 engiscope 1
 enigmatization
@@ -11947,7 +11947,7 @@ esthesis
 endemic 4
 electrooptical 1
 ensampler 1
-ecoid 2
+ecoid 3
 extracostal 4
 endotheliolysin
 epicedial 3
