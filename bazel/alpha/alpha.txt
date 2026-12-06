@@ -617,7 +617,7 @@ aahed
 assumedly
 allegories 1
 accommodation 6
-accountment 1
+accountment 2
 abolish 1
 autovaccine
 abolished 1
@@ -3990,7 +3990,7 @@ antiquatedness 3
 atheticize
 admeasurer 2
 adumbrant 1
-admeasuring
+admeasuring 1
 adulterant
 allosterically 3
 apostolize
@@ -16648,7 +16648,7 @@ archelaus 2
 apraxic 3
 aigremore
 asyndeta 1
-alternipinnate
+alternipinnate 1
 assizement 1
 araby 1
 apertness 1
