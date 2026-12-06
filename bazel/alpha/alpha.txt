@@ -9238,7 +9238,7 @@ alodialism
 aerophagist 1
 alodialist 2
 archdeaconry 2
-alodialty 1
+alodialty 2
 adenogenous 2
 atomics 1
 antiparliamentarian 1
@@ -22269,7 +22269,7 @@ ateuchus
 astragali
 aridge
 anathem 1
-astragalocalcaneal
+astragalocalcaneal 1
 algums 1
 alkalinuria 2
 astragalocentral 1
