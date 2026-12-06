@@ -6898,7 +6898,7 @@ gitterns 3
 guttiferae 4
 gombay 2
 guglio 4
-gangliomata 6
+gangliomata 7
 graftonite 2
 groundspeed 2
 greillade 5
@@ -8178,7 +8178,7 @@ geloscopy 1
 geotaxy 2
 groomsmen
 grapeflower 2
-grapefruit
+grapefruit 1
 goos 4
 gazers 4
 grapelike 4
@@ -9720,7 +9720,7 @@ gorfly 3
 gascromh 7
 gundygut 5
 gastrogenic 2
-grievant 4
+grievant 5
 goldeneyes 2
 goodwills 2
 gargantuan 3
