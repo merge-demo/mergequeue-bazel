@@ -1004,7 +1004,7 @@ dinornithine
 doubleprecision 1
 dark 1
 dinkeys
-darked 2
+darked 3
 darkeys 1
 daneball 1
 darkens 2
@@ -1799,7 +1799,7 @@ dishpanful 1
 discede 3
 dwelled 1
 debarkment 1
-doohickeys 2
+doohickeys 3
 debarment
 debarrance 3
 duryl 1
@@ -7211,7 +7211,7 @@ decadactylous 4
 detainal
 destructionist 3
 dattos 1
-disafforest 1
+disafforest 2
 desulfurised 1
 doomsdays 2
 dehiscence 1
