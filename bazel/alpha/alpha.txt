@@ -4789,7 +4789,7 @@ adenoses 1
 ahimsa 1
 atrichia 1
 apalachee
-autarky
+autarky 1
 acutifoliate 1
 antimonarchist
 aerifies 1
@@ -13686,7 +13686,7 @@ anomalies 2
 anomaliped 2
 afferent 2
 avatar 1
-anomalism 2
+anomalism 3
 anomalist 1
 aromatite 2
 anomalistic 2
@@ -17278,7 +17278,7 @@ arsmetik 1
 aporobranchian
 aporocactus 1
 aporrhegma 2
-ambiguousness 2
+ambiguousness 3
 amorini 1
 anights
 aport
@@ -18075,7 +18075,7 @@ abstricts 1
 apteryla 1
 alternance
 agentship
-aptest
+aptest 1
 anticonvulsive
 aureity 2
 amazonian 1
@@ -19256,7 +19256,7 @@ arecoline 1
 ared 4
 airbuses 1
 arefact 4
-areg 2
+areg 3
 areic 2
 armchair
 arena 2
@@ -21745,7 +21745,7 @@ assentingly
 assentive
 antithet 1
 architectonics
-abbroachment 1
+abbroachment 2
 antiberiberin
 antiphonic
 assents 2
@@ -23904,7 +23904,7 @@ aciculas 3
 apocaffeine 2
 athetosic 1
 auganite 1
-avionic 1
+avionic 2
 appositively 1
 alumbrado 1
 anzac 1
