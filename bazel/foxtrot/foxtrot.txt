@@ -854,7 +854,7 @@ flexing 1
 fellness 4
 farenheit 4
 fantasmal 4
-fundus 1
+fundus 2
 fantasms 1
 forsloth 5
 fractable 2
@@ -1478,7 +1478,7 @@ frawn
 flaillike 2
 fissidentaceous 2
 fibry 4
-frizzes 3
+frizzes 4
 flunkyhood 3
 floatability 4
 fungillus 1
@@ -10950,7 +10950,7 @@ fulzie 5
 favositidae 2
 flagellar
 fourball 1
-floodless 2
+floodless 3
 flubdub
 fedayee
 fructifying 2
