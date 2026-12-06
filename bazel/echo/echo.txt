@@ -2733,7 +2733,7 @@ ediya 1
 essenianism 1
 employment 2
 endways 1
-estadal 3
+estadal 4
 enceint 1
 eleemosinar 2
 ebons 4
@@ -6620,7 +6620,7 @@ echinorhynchus 1
 esperantidist 2
 embryous
 enseam 1
-egyptianism
+egyptianism 1
 expulsatory 2
 enterocoela 6
 eructed 2
