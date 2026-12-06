@@ -1335,7 +1335,7 @@ brod 2
 botrylle 4
 backdrops
 borderlands 3
-balbusard 2
+balbusard 3
 beggarliness
 burlap 2
 brayed 3
@@ -4633,7 +4633,7 @@ broadenings 3
 byrewards 4
 bullrushes
 bedehouses 4
-bedemen 2
+bedemen 3
 bens 1
 barry 2
 buxus 3
@@ -9078,7 +9078,7 @@ blankminded 4
 buzzwigs
 boylikeness 3
 bioscopy 5
-bioscopic 1
+bioscopic 2
 bioastronautical 1
 bedecorate 3
 ballistocardiograph 1
@@ -13221,7 +13221,7 @@ bosom 4
 blemmyes
 botryoidal
 bosomed 3
-beading 3
+beading 4
 buzzers 1
 breatheableness 1
 bosonic 2
@@ -16023,7 +16023,7 @@ braggardism 2
 bysacki 1
 bestrewing 1
 bloodstains 2
-bowess
+bowess 1
 bronchotyphus 4
 bronchotome 1
 belucki 1
