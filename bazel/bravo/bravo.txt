@@ -8730,7 +8730,7 @@ behests 3
 behinder 4
 barycentre 4
 brontozoum 1
-birchen 1
+birchen 2
 binal 1
 bedrown
 bungo 1
@@ -12195,7 +12195,7 @@ broomcorn 2
 brimstone 4
 blamable
 bollock 2
-bema 1
+bema 2
 brachiate
 beginner 2
 bolloxes 1
