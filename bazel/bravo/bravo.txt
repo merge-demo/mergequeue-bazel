@@ -6373,7 +6373,7 @@ benzodiazole 3
 burdener 2
 benzofulvene
 bollen 2
-benzofuran 2
+benzofuran 3
 benzofuryl 3
 bracted 2
 biozone 1
@@ -13221,7 +13221,7 @@ bosom 4
 blemmyes
 botryoidal
 bosomed 3
-beading 4
+beading 5
 buzzers 1
 breatheableness 1
 bosonic 2
@@ -17879,7 +17879,7 @@ bearbush 3
 begowk
 bacilluria 2
 bairnishness 1
-beholders 7
+beholders 8
 bolides
 bepaints 1
 bothroi
