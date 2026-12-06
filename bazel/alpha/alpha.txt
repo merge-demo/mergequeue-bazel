@@ -17278,7 +17278,7 @@ arsmetik 1
 aporobranchian
 aporocactus 1
 aporrhegma 2
-ambiguousness 2
+ambiguousness 3
 amorini 1
 anights
 aport
@@ -19256,7 +19256,7 @@ arecoline 1
 ared 4
 airbuses 1
 arefact 4
-areg 2
+areg 3
 areic 2
 armchair
 arena 2
@@ -23904,7 +23904,7 @@ aciculas 3
 apocaffeine 2
 athetosic 1
 auganite 1
-avionic 1
+avionic 2
 appositively 1
 alumbrado 1
 anzac 1
