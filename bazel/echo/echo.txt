@@ -79,7 +79,7 @@ earmuff 3
 earnable 1
 essayer 4
 ecclesiology
-earnest 1
+earnest 2
 extendable 1
 elelments 5
 eusporangiate 3
@@ -3321,7 +3321,7 @@ euphorias 4
 explanatoriness
 equipaga 2
 embassade 5
-emanatist
+emanatist 1
 epical 1
 emanativ 1
 erupt 3

@@ -4377,7 +4377,7 @@ gumbotil 4
 ginglymostoma 1
 gnathion 2
 graphicalness 3
-grylli 4
+grylli 5
 gunky 6
 guz 4
 glottochronology 5
@@ -7107,7 +7107,7 @@ goosier 1
 germinational 2
 gestates 2
 goosiest 4
-gasterotrichan 3
+gasterotrichan 4
 granger 1
 gambrels 2
 gopherberry 3
