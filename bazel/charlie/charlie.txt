@@ -4137,7 +4137,7 @@ cardings 1
 cardioarterial 1
 cardiocarpum 2
 cardiocele
-chevronelly
+chevronelly 1
 cardiocirrhosis
 cacuminate 2
 consubsistency
@@ -17502,7 +17502,7 @@ cleamer
 coboundless
 cobourg 1
 cueca 1
-coinitial
+coinitial 1
 cobridgehead 1
 chrysostomic 1
 chimneyhead 1
@@ -24117,7 +24117,7 @@ comfortless
 convertive 3
 choriocapillary 2
 caterership 1
-convertoplane
+convertoplane 1
 chave
 crimples 2
 convertor 1
