@@ -8615,7 +8615,7 @@ flappiest 1
 farmyard
 forescript 1
 floury 2
-foredid 4
+foredid 5
 fir 2
 fittings 1
 ferretto 6
@@ -10161,7 +10161,7 @@ frizzante 5
 fishyback 3
 finch 2
 fantad 1
-fragmentise 3
+fragmentise 4
 fractionalism
 frisked 2
 forebears 3
