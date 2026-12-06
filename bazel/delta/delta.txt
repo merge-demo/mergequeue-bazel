@@ -7157,7 +7157,7 @@ dynamometric 1
 depictor
 deambulate 1
 desulfurs 1
-daphnetin
+daphnetin 1
 desulphur 1
 desulphurate 2
 delatorian 1
@@ -7316,7 +7316,7 @@ dipneumona 1
 demifarthing 3
 decarbonating 4
 deckings 3
-dishevely 4
+dishevely 5
 durene 1
 depilate 3
 dairies 3
@@ -7799,7 +7799,7 @@ devolved 1
 decaspermal
 desensitizing 1
 duopod 2
-dishelmed 2
+dishelmed 3
 discographies 3
 devolves 2
 dactyloid 3
