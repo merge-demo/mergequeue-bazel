@@ -4212,7 +4212,7 @@ fetus 1
 fructose 5
 fadding 2
 fibrospongiae 3
-fruitlessness 2
+fruitlessness 3
 finialed 3
 fragmentally 1
 flagrant 1
@@ -10002,7 +10002,7 @@ frillily 2
 falderal 1
 felid 3
 frilliness 6
-fen
+fen 1
 florid 2
 frilling 6
 flee 3
