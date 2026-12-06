@@ -1953,7 +1953,7 @@ dobla 1
 deckload 1
 doze 1
 dungy
-dicrotism 1
+dicrotism 2
 debunkers 2
 dispergated 1
 debunks
@@ -5281,7 +5281,7 @@ darr 2
 dissemblers 3
 densifying 4
 disharmonism 3
-dilatometry 2
+dilatometry 3
 danaro 1
 diglottic 1
 disscepter
@@ -14788,7 +14788,7 @@ dockhand 4
 dockhouse 3
 dilambdodont 2
 deringers 1
-dockyards 1
+dockyards 2
 docking 3
 dockization
 dockland 2
