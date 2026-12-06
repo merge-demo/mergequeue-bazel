@@ -13320,7 +13320,7 @@ bichord
 bukat 4
 benadryl 1
 bridgeman 3
-botcheries
+botcheries 1
 botcherly 2
 botchy 3
 botchily 3
@@ -15765,7 +15765,7 @@ bilirubin
 brodyagi 1
 brodie 3
 broeboe 1
-basiparachromatin 2
+basiparachromatin 3
 broguer 3
 biotin 1
 brogueries 1
