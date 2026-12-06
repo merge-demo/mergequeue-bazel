@@ -6607,7 +6607,7 @@ galeass 1
 grenadiers 4
 gigolos 1
 graphalloy 2
-good 1
+good 2
 gurglets 1
 galipidine 2
 ghats 2
@@ -6922,7 +6922,7 @@ goodishness 3
 grallatores 3
 gastight 2
 groupthink 3
-gynecomorphous 2
+gynecomorphous 3
 glyoxyl 1
 goodlier 1
 germany 3
