@@ -13564,7 +13564,7 @@ epochs 1
 exposedness 1
 energies 2
 ebeneous 4
-exsudate 2
+exsudate 3
 extumescence 2
 ectadenia
 egeria 3
