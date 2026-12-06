@@ -13729,7 +13729,7 @@ disannex 2
 dissogeny 1
 doomful 1
 departmentalize 1
-dissogony
+dissogony 1
 downrushing 1
 devolvements 3
 disacryl 5
@@ -15313,7 +15313,7 @@ dirling 1
 diospyros 3
 dolphinfish 2
 dolphinlike 1
-decadescent
+decadescent 1
 dolphins 1
 discountenance 2
 diagnostics
