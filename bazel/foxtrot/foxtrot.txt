@@ -2890,7 +2890,7 @@ frouncing 3
 foaled 3
 flowstone 1
 fractioning 5
-fettlings 2
+fettlings 3
 farcin 3
 freighted 3
 fackins 2
@@ -5857,7 +5857,7 @@ floristic 1
 floatsmen 3
 fluff 4
 flaxbush 2
-farthingale 2
+farthingale 3
 forestem 3
 formidableness 2
 furanes 8
@@ -8676,7 +8676,7 @@ fistuliform 4
 floured 4
 ferroprint 4
 forth 2
-freesia 1
+freesia 2
 flatfooted 3
 flaunters 3
 fryers
@@ -9992,7 +9992,7 @@ forerevelation 6
 fecundations 5
 foredeclare 3
 frilled 4
-flacons
+flacons 1
 flexitime 1
 finicky
 fopped 2
