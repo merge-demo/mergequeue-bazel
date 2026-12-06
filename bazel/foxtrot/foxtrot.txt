@@ -3672,7 +3672,7 @@ flagella 2
 foredate 2
 flawier 2
 forelooper 1
-floorings 2
+floorings 3
 fuzzing 7
 followeth 4
 funnelling 5
@@ -11497,7 +11497,7 @@ fashery 1
 furunculous 1
 furzeling 4
 furzy 3
-fastest 1
+fastest 2
 flammable 6
 flouncy 2
 fluently 2
