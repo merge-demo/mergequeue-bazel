@@ -19256,7 +19256,7 @@ arecoline 1
 ared 4
 airbuses 1
 arefact 4
-areg 2
+areg 3
 areic 2
 armchair
 arena 2
