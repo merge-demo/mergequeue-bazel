@@ -976,7 +976,7 @@ foxhound 3
 fusion 1
 fardelet 5
 futtah 2
-fleshhood 2
+fleshhood 3
 famelic 2
 friarbird 3
 fares 4
@@ -2743,7 +2743,7 @@ fiercer 3
 fragmentarily 2
 fellinic 3
 fesses 2
-flaunche 5
+flaunche 6
 facetiation 3
 friendlily 3
 festally 3
@@ -6786,7 +6786,7 @@ frosteds 5
 fledgeless 1
 foldage 2
 foredevised 5
-floridean 1
+floridean 2
 fallaciousness 4
 foldaway 3
 feretory 7

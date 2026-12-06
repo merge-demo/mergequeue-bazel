@@ -9557,7 +9557,7 @@ annul 1
 angariation 2
 altiplano
 altissimo 1
-agnuses 1
+agnuses 2
 alkalized 1
 altitudinarian 1
 antiriot
@@ -13318,7 +13318,7 @@ anisomyodous
 aetosaurus 1
 aeipathy
 anematized 2
-abassin
+abassin 1
 anisophylly 3
 anisophyllous 2
 afterchurch 1
@@ -22173,7 +22173,7 @@ aeromantic
 asthmatoid
 arthrotomies
 asthmogenic
-asthore
+asthore 1
 anticapitalism 2
 archidiskodon 2
 arthrotomy 3
