@@ -308,7 +308,7 @@ dayanim 3
 daybeacon 2
 dealbate 2
 daybed 3
-devchar
+devchar 1
 disembowelment 2
 disgruntling 1
 dissuasiveness 2
