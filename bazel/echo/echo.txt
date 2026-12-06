@@ -5114,7 +5114,7 @@ enslavers 1
 eremitic 1
 endochorion 1
 endochorionic 1
-engrains 4
+engrains 5
 elatha 2
 endocyst 1
 epodic 4
@@ -7750,7 +7750,7 @@ endrins 1
 exterritorially 1
 emergents 4
 englify 2
-ensure 1
+ensure 2
 emendable 4
 estopping
 equips 1
@@ -10335,7 +10335,7 @@ eclecticist 4
 extraquiz 2
 epibole 4
 ethnogeographic 1
-extirpator
+extirpator 1
 embillow 1
 externation 3
 electroplaque 2
@@ -12703,7 +12703,7 @@ electromyographical 3
 exodontics 2
 endorsor 2
 estrogenically 2
-ejaculative 1
+ejaculative 2
 etoffe
 exonian 1
 exonerator 3
