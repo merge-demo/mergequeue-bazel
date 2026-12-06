@@ -874,7 +874,7 @@ beseechingly 1
 beamsmen 1
 baggie
 bountifulness 4
-baggier 2
+baggier 3
 baggings 1
 businesslike 4
 battlegrounds 2
@@ -7176,7 +7176,7 @@ besteads
 besteal 1
 bioresearch 4
 bedcover 1
-bested
+bested 1
 bristles 1
 bromometrical 1
 berylliosis 1
@@ -12440,7 +12440,7 @@ bogum 2
 bowyang 4
 bedriddenness 3
 bonfire 2
-biphenyl 4
+biphenyl 5
 buller 1
 bondholders 2
 barrettes 1
