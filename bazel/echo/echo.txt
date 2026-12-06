@@ -10703,7 +10703,7 @@ egosyntonic 3
 etiquet 1
 endfile 4
 excusable
-eugonic 3
+eugonic 4
 eggheaded 3
 epithecicia 1
 embrangled 4
@@ -12179,7 +12179,7 @@ endpoint 4
 exposure 4
 ellipse
 econometrical 1
-ethmoturbinate 2
+ethmoturbinate 3
 excussed 1
 estranges 2
 eusol 3
