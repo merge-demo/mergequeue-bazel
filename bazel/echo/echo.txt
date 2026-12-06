@@ -1725,7 +1725,7 @@ encephaloid 3
 endangium 2
 exsanguination 3
 enginery 2
-engrammatic 4
+engrammatic 5
 exasper 3
 exclaimers 2
 exonerated
@@ -10361,7 +10361,7 @@ excitability 1
 edgestone 4
 embezzlements 4
 exhibitive 4
-equibiradiate 3
+equibiradiate 4
 ellagic 1
 eloign 5
 ethylamime 1
