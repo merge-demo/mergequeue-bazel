@@ -2006,7 +2006,7 @@ autecy 2
 anticipatory 3
 arterial 3
 acetosoluble 3
-acetostearin 2
+acetostearin 3
 acetothienone 1
 acetotoluid 1
 accessible 1
@@ -2704,7 +2704,7 @@ appalachian 1
 acryl 2
 alco 3
 acrylates 1
-adjument 1
+adjument 2
 anthodia
 autotoxicosis 1
 acrylics
@@ -13128,7 +13128,7 @@ animadverted 1
 animadverter 2
 analgene 2
 accretes 1
-allect 2
+allect 3
 aplostemonous 2
 antiphilosophic
 alemannish 1
