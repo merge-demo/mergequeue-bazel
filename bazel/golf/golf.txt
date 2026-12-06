@@ -186,7 +186,7 @@ groschen 1
 gavage 3
 gelled 2
 garred 1
-going 3
+going 4
 glaky 4
 glede 1
 garbage 4
@@ -514,7 +514,7 @@ galivants 5
 geneticism
 gleamiest 5
 glissandos
-gustily 2
+gustily 3
 guruship 2
 gallbladders 4
 guaranteers 8
@@ -8707,7 +8707,7 @@ gleave 3
 gulravage 2
 gavelling 5
 grammars 2
-gearing 3
+gearing 4
 gastraeal 7
 gates 6
 gnathonical 2
