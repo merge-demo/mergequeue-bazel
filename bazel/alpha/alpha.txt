@@ -1214,7 +1214,7 @@ aqueously
 acanthopteran
 ataunt 1
 airlike 1
-acanthopterygian 2
+acanthopterygian 3
 adversed 2
 acromia 3
 acanthopterygii
@@ -20348,7 +20348,7 @@ arsenization
 acrologically 1
 amphimacer
 acanthodidae 1
-arsenobenzol 1
+arsenobenzol 2
 ankylocheilia
 ascogonial 1
 arsenobismite 1
