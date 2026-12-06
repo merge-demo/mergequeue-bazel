@@ -3406,7 +3406,7 @@ eavedropper 4
 embark 1
 epichorial 2
 embarkations 3
-epitomize
+epitomize 1
 embarkment 1
 embarks
 equipage 1
