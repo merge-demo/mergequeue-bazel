@@ -3719,7 +3719,7 @@ bringall 1
 brucella 3
 barnstorms
 battler 2
-battleships 1
+battleships 2
 barrace 2
 blushiness
 battlesome
