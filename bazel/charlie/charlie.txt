@@ -5335,7 +5335,7 @@ commonty 1
 cassumunar
 cellarers
 cast 1
-castable 1
+castable 2
 castagnole
 castalian 1
 castalides 1
@@ -24760,7 +24760,7 @@ coproprietorship 1
 coprose 1
 coprostasophobia 1
 crenature 3
-civilises 1
+civilises 2
 cueman
 candlewick
 cops 1
@@ -31327,7 +31327,7 @@ cureless 3
 corypha
 curelessness 2
 coadjument 2
-curers
+curers 1
 clubber 2
 cures
 compotation 4
