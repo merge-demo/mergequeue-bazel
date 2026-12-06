@@ -4137,7 +4137,7 @@ cardings 1
 cardioarterial 1
 cardiocarpum 2
 cardiocele
-chevronelly
+chevronelly 1
 cardiocirrhosis
 cacuminate 2
 consubsistency
