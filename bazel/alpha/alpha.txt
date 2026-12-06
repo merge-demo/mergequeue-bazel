@@ -2969,7 +2969,7 @@ actinias
 actinic 2
 akene 3
 antitropical 1
-archenteron
+archenteron 1
 axtree 1
 aulostomi 1
 actiniomorpha 1
@@ -12660,7 +12660,7 @@ autophonoscope 1
 appetizement 3
 angarep 2
 anticryptically 2
-ajivika 2
+ajivika 3
 angarias 1
 abanet 1
 aeronomist
@@ -20184,7 +20184,7 @@ arrearage 3
 aromaticity 1
 arterious
 alphabetise
-aphanesite 1
+aphanesite 2
 argentometric 1
 arrenotoky 4
 arrentation 1
