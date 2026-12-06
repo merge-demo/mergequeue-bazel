@@ -5223,7 +5223,7 @@ embossment 2
 epigastrial 4
 endointoxication 5
 euryalida 1
-endorser 2
+endorser 3
 empathizing 2
 endolymphatic
 ectobatic 4
@@ -10397,7 +10397,7 @@ eruct 4
 edmond 2
 embrase 3
 exhance 1
-earwigging 4
+earwigging 5
 epiphanize 2
 electropositive 1
 enfranchisable 2
@@ -10468,7 +10468,7 @@ effluviums
 ericius
 etypically 3
 emblemed 1
-enteroviral 1
+enteroviral 2
 etherin 2
 epochist 2
 exalate 2
@@ -12406,7 +12406,7 @@ encephalopathy 4
 epistyles 4
 enameled 2
 echeloned 2
-exauguration 3
+exauguration 4
 elaphoglossum 2
 exhibitionist 2
 electroengraving 2
