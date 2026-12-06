@@ -3214,7 +3214,7 @@ axopetal 1
 adderbolt 2
 acoumetry 2
 alstonine
-assident 1
+assident 2
 antennary 2
 abstersion 1
 aphis 1
@@ -5531,7 +5531,7 @@ aluco 2
 acetonylidene 1
 afterguard
 anaerobious 1
-afterheat
+afterheat 1
 acalycal 1
 anatifae 1
 afterhope 1
@@ -18868,7 +18868,7 @@ abouts
 aghastness 2
 archicerebrum
 archichlamydeae
-archidamus
+archidamus 1
 amninia 3
 adherer
 anatropia 2
