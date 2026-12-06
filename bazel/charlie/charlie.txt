@@ -3669,7 +3669,7 @@ caramelisation 1
 coillen
 caramelise
 conveyorize
-caramelize
+caramelize 1
 caramelized 2
 clangoring
 counterpointe 3
