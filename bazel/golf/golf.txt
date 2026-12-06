@@ -5057,7 +5057,7 @@ gandering 1
 gisarmes 5
 gassy 1
 gapped 2
-groused 2
+groused 3
 goalkeeper 2
 golconda 1
 gecarcinus 1
@@ -7919,7 +7919,7 @@ generalist 2
 gouged 3
 geochemistry 3
 graphitoidal 2
-granary
+granary 1
 greases 4
 glecoma
 gorst 2
