@@ -1813,7 +1813,7 @@ gatehouses 4
 grueler 3
 gastrotomic
 gulsach 2
-glycine 4
+glycine 5
 gastrocolostomy 3
 geodesia 4
 gastrovascular 2
@@ -4187,7 +4187,7 @@ geographical 3
 gaggles 3
 gundogs 3
 gauds 1
-gnathites 1
+gnathites 2
 gastroplication 1
 glaswegian 4
 gibbeted 3
