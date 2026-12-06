@@ -11871,7 +11871,7 @@ bodrage 4
 boysenberries 1
 bodiliness 1
 baalite 3
-bortzes 4
+bortzes 5
 battleplane 2
 bouillons 2
 boedromion 4
@@ -12719,7 +12719,7 @@ bookishness 2
 boxty
 breviate 3
 barrenwort 4
-beaux 1
+beaux 2
 barging
 ballant
 booklear 2
@@ -14895,7 +14895,7 @@ bostonians 1
 breakoff 1
 byssolite
 breakout
-breakpoint
+breakpoint 1
 breaks
 benzdifuran 1
 besteaded 1
