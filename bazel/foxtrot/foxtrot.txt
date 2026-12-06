@@ -3550,7 +3550,7 @@ featherhead 1
 formant 1
 frightful 2
 foulsome 5
-filamentary 5
+filamentary 6
 filament 4
 flannelleaves 1
 fishfall 1
@@ -4047,7 +4047,7 @@ finish
 flatling
 fletchings 3
 fungoid
-finishable 3
+finishable 4
 firker 3
 fabrication 3
 femininely 1
