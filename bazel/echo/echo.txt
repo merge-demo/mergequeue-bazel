@@ -6850,7 +6850,7 @@ entomical 3
 empoisoning 2
 electroimpulse
 entomol 3
-eyepopper
+eyepopper 1
 exocentric
 eupolyzoan 4
 ensky 3
@@ -9774,7 +9774,7 @@ embitterment 2
 embracive
 explaining 2
 essoined 3
-embolemia 2
+embolemia 3
 eachwhere 1
 exfoliated
 equalisation
