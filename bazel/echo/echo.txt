@@ -5180,7 +5180,7 @@ exundancy
 enoch 2
 electroosmotic
 euphorbiaceae 1
-extrapolate 1
+extrapolate 2
 electromedical 3
 endoenzyme 5
 epitrochoid 2
@@ -12538,7 +12538,7 @@ esne 3
 enumerably
 excoecaria 3
 existentialist 6
-effluvious
+effluvious 1
 existentialistically 1
 eupione 1
 enzymology 4
