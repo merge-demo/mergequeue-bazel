@@ -894,7 +894,7 @@ alachah
 akroterion 2
 anabong 3
 audiometric 1
-apogeotropic 1
+apogeotropic 2
 archband 2
 aures 1
 absyrtus 2
@@ -3544,7 +3544,7 @@ addrest 1
 astricts
 adduced 2
 aragonese
-adducer 1
+adducer 2
 adduces 1
 auricles
 adducible
