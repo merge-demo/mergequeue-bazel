@@ -14141,7 +14141,7 @@ disulfiram
 doyst
 disulfonic
 dispread 2
-disulfoxid
+disulfoxid 1
 dhobi 3
 defective 1
 demandingness 1
