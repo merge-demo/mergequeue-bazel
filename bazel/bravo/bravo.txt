@@ -2306,7 +2306,7 @@ benzoles 1
 bubaline
 bullrings 2
 braggers 1
-bagger 1
+bagger 2
 bartholomite 4
 blameably 2
 baobab 2
@@ -3715,7 +3715,7 @@ baldly 3
 barotraumata 2
 bronteon 1
 battlefronts 1
-bringall 1
+bringall 2
 brucella 3
 barnstorms
 battler 2
