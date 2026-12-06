@@ -2368,7 +2368,7 @@ dechemicalize 1
 doctorfish 5
 dechloridation 1
 dechloridize 1
-dendrites 1
+dendrites 2
 dechlorinate 3
 dillweed 1
 dysgenesis
