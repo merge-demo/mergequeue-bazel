@@ -20830,7 +20830,7 @@ capacitors
 conspissate 1
 contentedness 1
 compos 1
-crotalus
+crotalus 1
 cloverleaf
 caudodorsal 2
 corpulence 1
@@ -26258,7 +26258,7 @@ costectomies 1
 costed 1
 coinmaker
 consultatory
-condylopod 1
+condylopod 2
 cokeney
 coxopodite 3
 clutters
