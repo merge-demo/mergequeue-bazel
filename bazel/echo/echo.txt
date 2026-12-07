@@ -2685,7 +2685,7 @@ earhead 4
 emborder 5
 electrotechnician 4
 exports
-eogaean 1
+eogaean 2
 enfant 4
 extendibility
 eudaemonics 3
