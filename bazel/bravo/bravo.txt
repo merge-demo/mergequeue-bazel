@@ -339,7 +339,7 @@ backdrop 2
 bonassus 1
 beemaster
 backen
-backer 2
+backer 3
 backet 1
 bangala 1
 bigha 1
@@ -9816,7 +9816,7 @@ billed
 brennschluss 1
 bullyable 4
 barbing
-brands 2
+brands 3
 begums 3
 bites 2
 birefringent 2
