@@ -534,7 +534,7 @@ guzzles 4
 galleins 2
 gomphocarpus 3
 getters 6
-gnetaceous 6
+gnetaceous 7
 gamodemes 4
 galler 2
 grandmammy 5
@@ -9577,7 +9577,7 @@ gazed 4
 gynecologist 3
 galactoscope 4
 grind 2
-gnus 4
+gnus 5
 gingersnap 4
 grovellingly 1
 geishas 2

@@ -5869,7 +5869,7 @@ esox 1
 engrandize 1
 ebrillade 3
 ectogeneous 4
-ecesis 2
+ecesis 3
 engrandizement 1
 epidermatous
 enodate 2
@@ -8158,7 +8158,7 @@ episcopate 2
 expulsions 3
 entosphere 2
 elaidinic 1
-estacade 5
+estacade 6
 episcopature 2
 eczemas
 emarcid 3
