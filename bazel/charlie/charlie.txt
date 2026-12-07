@@ -3471,7 +3471,7 @@ chullpa
 capsicums
 capsid
 coumarous 2
-chylosis
+chylosis 1
 ciceronianists
 copesman 1
 competencies 2
@@ -8542,7 +8542,7 @@ chancellorships
 capillaire 2
 calathidium
 chancels 3
-chancemen 3
+chancemen 4
 corance
 conoscente
 chainbreak 1
@@ -15073,7 +15073,7 @@ cyclazocine
 clabbering 1
 clabbers 2
 calography 1
-cumbent 1
+cumbent 2
 clabularium 1
 clach 1
 chlorogenine 2
@@ -16747,7 +16747,7 @@ cloudology 1
 comptrollership 1
 clouds 1
 chanteuses
-cloudship
+cloudship 1
 cursedest
 chalcophile 1
 cloudward
@@ -17416,7 +17416,7 @@ coazervation
 coeloblastic
 cryophilic 1
 cupbearer 2
-cobaea 3
+cobaea 4
 corbeil
 cotters 2
 cobalamin
@@ -19739,7 +19739,7 @@ combiners 1
 combines
 cappie
 combining
-combless
+combless 1
 chairmen 1
 comboy
 carpentering
@@ -30507,7 +30507,7 @@ corozos 1
 cubane 1
 cubangle 1
 cubanite
-cubatory
+cubatory 1
 contraclockwise 1
 counterweighed 1
 cubby 1
