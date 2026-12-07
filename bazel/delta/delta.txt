@@ -17398,7 +17398,7 @@ didascaly 1
 direction 4
 disjoinable
 decream 3
-dropsies
+dropsies 1
 distomatidae
 dropwise 2
 despairer 2
