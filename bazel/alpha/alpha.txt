@@ -2563,7 +2563,7 @@ antisubmarine 1
 antagonisms 1
 accoutering 1
 allylene 1
-alumins 2
+alumins 3
 autogeneal 3
 aljamiah
 ancestrial
@@ -4633,7 +4633,7 @@ assistless 1
 agitates
 ayegreen
 alahee 2
-avikom 2
+avikom 3
 aecidial 3
 archical 4
 adducts 2
@@ -8582,7 +8582,7 @@ anthropoclimatology
 actinouranium
 allegorised
 anisogenous 1
-ademption 2
+ademption 3
 allasch
 anticus 1
 ammanite 1
@@ -9488,7 +9488,7 @@ apritif 2
 acadian
 alternater
 alternatingly
-aphrodite 1
+aphrodite 2
 animals
 acinarious 1
 attemperate 3
@@ -22176,7 +22176,7 @@ asthmogenic
 asthore 1
 anticapitalism 2
 archidiskodon 2
-arthrotomy 3
+arthrotomy 4
 astian 3
 antipestilential 1
 astyanax 1
@@ -24431,7 +24431,7 @@ autosuggestion 2
 agnoiology 1
 antilegalist
 autosuggestionist
-adversarious 1
+adversarious 2
 argentol 1
 autosuppression
 autotelegraph
