@@ -2812,7 +2812,7 @@ acquirer 1
 acromegaly 3
 analogs 4
 antiscience
-acromelalgia 1
+acromelalgia 2
 airworthier 1
 armorproof 3
 atonics
@@ -14247,7 +14247,7 @@ asepticize 2
 argilliferous
 acephal 3
 aptitudinal 1
-anterosuperior 3
+anterosuperior 4
 antesternal 1
 antesuperior 1
 arboretums
