@@ -3679,7 +3679,7 @@ degradement 1
 dozing 1
 depsid 2
 disrupt
-decimalisation
+decimalisation 1
 discalced 3
 denigrate 1
 dropworts 3
