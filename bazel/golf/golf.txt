@@ -1334,7 +1334,7 @@ gristbite 2
 gignate 1
 gra 4
 ganoine
-goanese 2
+goanese 3
 guslee 1
 greenhouse 3
 goldsmiths 1
@@ -2322,7 +2322,7 @@ gerocomy 1
 gerard 2
 galvanography
 graviton 2
-gravamina 5
+gravamina 6
 gamine 4
 gelatinizer 3
 gradates 3
@@ -2532,7 +2532,7 @@ grattoir 2
 genecology 2
 guanidopropionic 2
 gothically 1
-gadaba 2
+gadaba 3
 gibed 2
 griever 2
 grooveless 2
@@ -2655,7 +2655,7 @@ gathering 4
 greatest 3
 guaraguao 1
 gospodipoda 5
-grangerisation 4
+grangerisation 5
 gloriosity 3
 gangliectomy 2
 gourde 2
@@ -6166,7 +6166,7 @@ gauche
 goadsman 1
 grihastha 4
 genovino 5
-gazetteers 1
+gazetteers 2
 groveling 6
 goal 6
 griffithite 2
@@ -9854,7 +9854,7 @@ gips 1
 grousy 2
 gametophagia 3
 guajiras 2
-guama 3
+guama 4
 garcinia 3
 garrick 1
 glaniostomi 5
