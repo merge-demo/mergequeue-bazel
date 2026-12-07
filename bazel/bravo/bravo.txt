@@ -11718,7 +11718,7 @@ befop 1
 bolsterwork 1
 bosselated 1
 bobfloat
-bobierrite 3
+bobierrite 4
 balaenid 1
 bobjerom 2
 bioelectricity 2
@@ -17161,7 +17161,7 @@ bullyrag 2
 butcherly 2
 bullyragger 2
 booklice 2
-benzoylformic 2
+benzoylformic 3
 balantidial 1
 brachiopod 3
 bearship 1
