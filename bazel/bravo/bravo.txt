@@ -5173,7 +5173,7 @@ blellum 4
 buoyage 2
 befriended 2
 bellbind 4
-beardfish 3
+beardfish 4
 befriender 2
 benignly 3
 blasphemously 2
@@ -15092,7 +15092,7 @@ bretschneideraceae 1
 bebops 1
 bibber 2
 brett
-brachymetropic 2
+brachymetropic 3
 brettice 2
 betty 2
 brickwork 5
@@ -17864,7 +17864,7 @@ bicultural 1
 bused 2
 burling
 brisks
-bestselling 3
+bestselling 4
 brawns 2
 bobotie 3
 blowfly 1
