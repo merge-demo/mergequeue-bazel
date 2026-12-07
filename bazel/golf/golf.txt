@@ -18,7 +18,7 @@ gledy 4
 genetous 2
 granitize 7
 goter 3
-gastroadynamic 2
+gastroadynamic 3
 gashouse 4
 geotropic 4
 gabbro 2
@@ -826,7 +826,7 @@ gombroons 4
 grangerise 3
 genistin 3
 granulater 2
-groutiest 4
+groutiest 5
 geonegative 4
 gamboled 1
 gillar 1
@@ -3049,7 +3049,7 @@ gromet 3
 genii 1
 giraffidae 2
 gorra 3
-globulins
+globulins 1
 gastromyces 10
 geometridae 6
 gangshag 3
@@ -8869,7 +8869,7 @@ gynaecomastia 2
 great 3
 giantisms 2
 garboard 3
-grieved 3
+grieved 4
 gateless 2
 gyroceracone 1
 genappe 1
@@ -9467,7 +9467,7 @@ gluish 2
 guaharibo 5
 gabriella 3
 glaciate 2
-grumbling 4
+grumbling 5
 gaseously 3
 griffonne 3
 gabled
@@ -9721,7 +9721,7 @@ gascromh 7
 gundygut 5
 gastrogenic 2
 grievant 5
-goldeneyes 2
+goldeneyes 3
 goodwills 2
 gargantuan 3
 guidonian 3
