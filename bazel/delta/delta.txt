@@ -4521,7 +4521,7 @@ dosimetric 2
 demifigure 1
 decentres 2
 disinflated 4
-downdraught
+downdraught 1
 detroiter
 demigauntlet 2
 doting 3
