@@ -6339,7 +6339,7 @@ gemots 3
 gametal 1
 gearings 6
 giglio 1
-genarchaship 6
+genarchaship 7
 graptoloidea 2
 goatsucker 1
 graplines 3
@@ -6708,7 +6708,7 @@ gymnosperm 2
 grattage 1
 gewgawed 2
 growse 1
-grittle 4
+grittle 5
 gardenize 3
 goosey 4
 goup 4
