@@ -7252,7 +7252,7 @@ dicotyl 1
 dimetric
 detenue 3
 decussorium 3
-desulfurize
+desulfurize 1
 detenues 1
 dephlegmator 2
 deter 2
