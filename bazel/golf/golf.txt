@@ -3551,7 +3551,7 @@ gottlieb 2
 guytrash 4
 gynecolatry 1
 grenadin 1
-goth 1
+goth 2
 geums 6
 gangues 3
 garmentworker 1
@@ -7705,7 +7705,7 @@ gest 3
 graduands 2
 geopolitic 2
 girning 1
-galvanized 2
+galvanized 3
 gunpowderous 7
 globus 2
 geomyid 6

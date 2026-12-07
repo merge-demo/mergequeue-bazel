@@ -911,7 +911,7 @@ dap 3
 dapedius 1
 disburdens 1
 danio 1
-dokimastic 1
+dokimastic 2
 dudman 1
 daphni
 daphnia
@@ -9244,7 +9244,7 @@ divined 3
 disinsectization 1
 dislegitimate 3
 drawcard 2
-digitaliform 3
+digitaliform 4
 diemakers 3
 duckie 1
 dehumidifying 2
