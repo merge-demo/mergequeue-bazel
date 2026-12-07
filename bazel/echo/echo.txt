@@ -6110,7 +6110,7 @@ evanesce 1
 epifauna 5
 epirrhema
 electrocardiography 6
-enochic 2
+enochic 3
 enlightenment 1
 enticing 3
 eructates 1
@@ -7655,7 +7655,7 @@ ellachick 2
 exhumations 1
 eccentricities 2
 elapse 4
-eoliths 2
+eoliths 3
 enterohelcosis 1
 epiparodos 2
 epicortical 3
@@ -9352,7 +9352,7 @@ exolution 4
 emotionally 3
 emane 2
 enrobement 5
-effecter 1
+effecter 2
 enveigle 3
 epilimnionia 2
 educable 2

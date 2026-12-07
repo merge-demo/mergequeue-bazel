@@ -3086,7 +3086,7 @@ glowworms 3
 gucki 3
 geocline 3
 grits 1
-gipping 3
+gipping 4
 geophagism 3
 gemels 2
 grubhood 3
@@ -5121,7 +5121,7 @@ gourmander 5
 glycocholic 2
 gasless 3
 gascon 2
-glinting 3
+glinting 4
 glaucidium 2
 gainyield 1
 generalissima 2
@@ -6786,7 +6786,7 @@ gud 2
 glossospasm 3
 gaffsail 4
 galiot 3
-gavyuti 1
+gavyuti 2
 ganglioside 1
 gossiping 3
 geront 6
