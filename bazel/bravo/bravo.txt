@@ -3516,7 +3516,7 @@ broadax 3
 batete 1
 brabbling 1
 balotade
-blue
+blue 1
 batfishes 2
 biri
 batfowl 2
