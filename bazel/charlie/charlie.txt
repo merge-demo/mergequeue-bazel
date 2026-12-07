@@ -11344,7 +11344,7 @@ capman
 chloromycetin
 curbed
 chiasmatype 1
-chloronitrate 1
+chloronitrate 2
 cruche
 colonizer
 chloropalladates 1
@@ -12486,7 +12486,7 @@ chromonematal
 cataphracti 1
 chromoparous 1
 chromophage 1
-chromophane
+chromophane 1
 coopee 1
 chromophil 1
 chromeplating 1
