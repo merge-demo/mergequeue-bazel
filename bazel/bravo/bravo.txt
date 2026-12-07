@@ -12038,7 +12038,7 @@ balisaurs 2
 boilable 1
 bromocresol 1
 befrounce 1
-blindage 1
+blindage 2
 boilerful
 boilerplate 1
 boilersmith 3
