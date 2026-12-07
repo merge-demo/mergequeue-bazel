@@ -5944,7 +5944,7 @@ bedroom 2
 bangalay 2
 bude
 benumbing
-battiness
+battiness 1
 beltless 1
 benchmarks 2
 biauriculate 2
