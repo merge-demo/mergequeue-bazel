@@ -4561,7 +4561,7 @@ biddable 2
 baldrib 3
 bedamned
 beweep 1
-buttwomen
+buttwomen 1
 benzylpenicillin 2
 bemingles 1
 betrunk
@@ -14096,7 +14096,7 @@ beltene 1
 bistipular 3
 blot
 babbage 2
-blasters 2
+blasters 3
 bugged 2
 butsudan 1
 brekkle 5
