@@ -3679,7 +3679,7 @@ degradement 1
 dozing 1
 depsid 2
 disrupt
-decimalisation
+decimalisation 1
 discalced 3
 denigrate 1
 dropworts 3
@@ -4509,7 +4509,7 @@ drinkableness 1
 destruction
 demiculverin 1
 dodgiest 1
-divulsed 1
+divulsed 2
 demidistance 1
 diaphane 2
 diabetogenic 4
@@ -4769,7 +4769,7 @@ demodectic
 disarticulate
 detachably 1
 deaved 2
-diadochokinetic 3
+diadochokinetic 4
 dromophobia 2
 dejected 2
 diabolatry 1
@@ -10135,7 +10135,7 @@ dirts 1
 dip 1
 discurrent 3
 displease
-dismember
+dismember 1
 daniele 2
 decertification
 dawson
@@ -11086,7 +11086,7 @@ diabolisation 1
 drakonite 1
 determinateness
 disapprovals 1
-demagog 2
+demagog 3
 disapproves 1
 disillusioned 1
 doppelkummel 1
@@ -11429,7 +11429,7 @@ discloser 4
 disclosive 1
 disclosure
 diplomaed
-duplicitous 3
+duplicitous 4
 discloud 1
 didache 2
 dingus 3
@@ -13244,7 +13244,7 @@ dangerfully
 decohesion 2
 disposedness 1
 disposement
-disposers 2
+disposers 3
 dislocator 2
 dicrotic 1
 dispositional 2
