@@ -14784,7 +14784,7 @@ brazier 3
 bern
 barres 1
 ballooner 4
-bombable
+bombable 1
 burgheress 2
 baru 2
 brava 1
