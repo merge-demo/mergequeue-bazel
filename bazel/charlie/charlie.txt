@@ -14154,7 +14154,7 @@ coxalgies
 concentricity 1
 catatonia
 circulators
-circulus
+circulus 1
 cavaedium
 circumambiency 1
 circumambient 2
