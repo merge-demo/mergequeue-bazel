@@ -6250,7 +6250,7 @@ diabolize
 dermatic 4
 dermatitises 1
 drupe 2
-dermatoconiosis 2
+dermatoconiosis 3
 dermatodynia 3
 demisability 2
 disown 2
@@ -16831,7 +16831,7 @@ diaphanoscopy 1
 deprecatingly 3
 drumbeat 4
 drillbit 2
-darbukka
+darbukka 1
 drawliest
 donnishly 1
 dilettante 1
