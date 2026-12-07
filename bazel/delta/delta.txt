@@ -10654,7 +10654,7 @@ dolomize 2
 doon 1
 discoveries 2
 diplopod 2
-diplopoda 1
+diplopoda 2
 discorrespondent
 delocalization 3
 dissociates 3
@@ -12026,7 +12026,7 @@ devanagari 5
 demonkind 2
 disenfranchises 1
 disintertwine 5
-divinest 1
+divinest 2
 diapsid 1
 driest 2
 duckfoot 4
@@ -15461,7 +15461,7 @@ ductule 2
 domnei 2
 deoxyribonucleic 1
 duffing 2
-dopehead 3
+dopehead 4
 demonstratory 2
 dope 3
 divinities 1
