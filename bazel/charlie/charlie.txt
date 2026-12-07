@@ -9306,7 +9306,7 @@ chauffer 2
 chauffeured
 calothrix
 crankplate 1
-chauffeurship 2
+chauffeurship 3
 chauffeuse 1
 civy
 carcoon 3
