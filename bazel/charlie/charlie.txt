@@ -3658,7 +3658,7 @@ caraipi 2
 carlish
 cucumiform
 caraja 1
-carajas 1
+carajas 2
 carambole 1
 coextensively
 caviler 3
@@ -7251,7 +7251,7 @@ clarified 1
 concurrent 3
 countians 2
 centrosymmetrical 1
-centrosoyus 1
+centrosoyus 2
 centrosphere
 crevassed
 cylinderer 2
@@ -27428,7 +27428,7 @@ creamed 2
 casserole 2
 cousinage
 corral
-coffeehoused
+coffeehoused 1
 clake 1
 chivalrousness
 cousiness
