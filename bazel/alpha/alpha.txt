@@ -8665,7 +8665,7 @@ afrasian
 automatonlike 4
 alleyway 1
 alchitran
-abled 2
+abled 3
 attractancy 2
 anarchs 1
 andrite 1
