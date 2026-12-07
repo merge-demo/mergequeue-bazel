@@ -9149,7 +9149,7 @@ biotins 2
 basics 1
 beefhead 2
 biogeographer 2
-biotypes
+biotypes 1
 browbeats 6
 brickred 1
 biotypic 1
