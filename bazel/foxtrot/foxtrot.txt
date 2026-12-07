@@ -9256,7 +9256,7 @@ futilely 1
 fraises 4
 fretwise 2
 fascinery 2
-faradomuscular
+faradomuscular 1
 frontispieced 2
 fraktur 6
 fasciolet 1
@@ -9416,7 +9416,7 @@ furacana 3
 flammed 4
 faciendum 2
 franz
-felidae 2
+felidae 3
 foliiferous 2
 flamines 4
 fliers 1

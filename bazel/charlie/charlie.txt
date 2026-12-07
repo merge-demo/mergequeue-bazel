@@ -17454,7 +17454,7 @@ cobbled
 commixes 2
 cobblerfish
 cobblerism 2
-cobblers
+cobblers 1
 cobblership 1
 cobbles 2
 cobblestone 1
@@ -28370,7 +28370,7 @@ crawlerize 1
 crawlers
 creamometer
 crawlier 2
-crawliest 2
+crawliest 3
 crawlspace 1
 cliented
 cannibalistically
