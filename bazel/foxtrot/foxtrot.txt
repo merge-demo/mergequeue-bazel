@@ -1517,7 +1517,7 @@ flauntiness 6
 forepiece 1
 faunish 5
 fleecing 2
-foamers 2
+foamers 3
 franklinite 3
 fattenable 1
 fauntleroy 1
@@ -1959,7 +1959,7 @@ festshrifts 1
 francia 2
 fainaiguing 5
 forbite 4
-formalistically 3
+formalistically 4
 forecaster
 fothergilla 7
 fancy 1
@@ -2807,7 +2807,7 @@ forgoing 7
 florists 1
 festucine 4
 flaxiest 2
-frightfully 1
+frightfully 2
 funli 1
 fumigation 2
 forehood 1
@@ -10804,7 +10804,7 @@ fucinita 4
 freesilverite 3
 featliness 2
 forclose 2
-fricasseed 3
+fricasseed 4
 ferntickled 1
 fluxure 2
 fanegas 3

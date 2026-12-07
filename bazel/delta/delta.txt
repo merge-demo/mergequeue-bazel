@@ -4169,7 +4169,7 @@ dentirostrate 1
 dunkers 2
 damner 2
 desipience 1
-durneder 2
+durneder 3
 dunstable 3
 discolorization 1
 dicyanogen 3
@@ -16871,7 +16871,7 @@ dataria
 drona 2
 dumbs 2
 dreadable 1
-directorial
+directorial 1
 daftnesses
 dreaded 3
 disadventurous 1
