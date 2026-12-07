@@ -3679,7 +3679,7 @@ degradement 1
 dozing 1
 depsid 2
 disrupt
-decimalisation
+decimalisation 1
 discalced 3
 denigrate 1
 dropworts 3
@@ -10135,7 +10135,7 @@ dirts 1
 dip 1
 discurrent 3
 displease
-dismember
+dismember 1
 daniele 2
 decertification
 dawson
@@ -11086,7 +11086,7 @@ diabolisation 1
 drakonite 1
 determinateness
 disapprovals 1
-demagog 2
+demagog 3
 disapproves 1
 disillusioned 1
 doppelkummel 1
@@ -12356,7 +12356,7 @@ debitable 1
 discomedusoid 2
 discredited 2
 dutchess 1
-detracted 1
+detracted 2
 dactyl 1
 dromaeognathous 3
 dielectrics
@@ -12374,7 +12374,7 @@ deepening 1
 decempartite 2
 didymiums 2
 decoagulation
-dishaunt 2
+dishaunt 3
 deflationary 2
 dichromaticism 2
 deathweed 3
