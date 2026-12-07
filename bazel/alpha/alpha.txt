@@ -6598,7 +6598,7 @@ aigialosaurus
 apothecaries 1
 archpriest
 antasthenic 1
-amber
+amber 1
 antiparliament
 aiglet 2
 altitudinous 2
