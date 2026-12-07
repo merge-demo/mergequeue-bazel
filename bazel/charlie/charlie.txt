@@ -27560,7 +27560,7 @@ cower
 coverlets 1
 circumambiently 1
 consumation 2
-coverlids
+coverlids 1
 clairce 3
 coverslip 1
 covertly 1
