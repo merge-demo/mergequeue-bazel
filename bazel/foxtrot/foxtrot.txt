@@ -635,7 +635,7 @@ flagmen 1
 falsity 3
 faltboat 2
 flugelmen 2
-faltere 2
+faltere 3
 flavored 3
 frequenter 1
 frithsoken 2
@@ -4234,7 +4234,7 @@ firelight
 flab 3
 feistier 1
 felicide 3
-footsies 1
+footsies 2
 fowls 4
 farinosely 2
 formed 2
