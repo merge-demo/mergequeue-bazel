@@ -9615,7 +9615,7 @@ baskonize 4
 bientt
 backbeats 4
 brince 2
-bishopdom 2
+bishopdom 3
 baptists 2
 bilateral 3
 bishopling 1
@@ -14960,7 +14960,7 @@ breastwork 2
 beterschap 3
 bearwood 4
 breathability 1
-bilateralism
+bilateralism 1
 browbeat 3
 begun 2
 brigous 2
