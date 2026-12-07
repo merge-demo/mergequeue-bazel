@@ -6134,7 +6134,7 @@ formalities 4
 flours 4
 fetterers 1
 flagilate
-fangled
+fangled 1
 farthingless 5
 fishlines 4
 fabrique 1
@@ -10266,7 +10266,7 @@ fasher 3
 frolicker 4
 frolicking 1
 frillies 1
-flagitiousness 4
+flagitiousness 5
 ferricyanhydric 6
 frolicsome 1
 fishful 2

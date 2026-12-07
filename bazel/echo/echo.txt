@@ -1056,7 +1056,7 @@ expatiatory 3
 edgeboned 4
 eringos
 eagerly 2
-exsheath 3
+exsheath 4
 edged 2
 eidolon 3
 edger 2
@@ -2936,7 +2936,7 @@ elian 4
 enervated 1
 exacinate 2
 equicostate
-encystation 1
+encystation 2
 elias 4
 epitomiser 1
 epistomal
@@ -5281,7 +5281,7 @@ endoproctous 1
 elutor 4
 endopterygota
 errorist 1
-exudatory 4
+exudatory 5
 endoradiosonde 1
 extract 2
 exfiguration 1
@@ -6548,7 +6548,7 @@ endurant 3
 ended 1
 entangled 1
 entangledness 1
-endotrachelitis 3
+endotrachelitis 4
 ehlite 2
 exhauster 1
 enwrapt 1
