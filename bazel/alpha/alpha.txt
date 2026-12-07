@@ -15989,7 +15989,7 @@ acubens 2
 arecolidine 3
 albumenise
 asterwort
-autophonous
+autophonous 1
 aromatiser 2
 advisable 2
 arariba
