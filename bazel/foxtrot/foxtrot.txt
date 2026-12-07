@@ -1062,7 +1062,7 @@ floter 4
 foredestining 4
 furriery 2
 farolito 3
-flustration 3
+flustration 4
 fiberboard 3
 ferriages 1
 frontons 2
@@ -2793,7 +2793,7 @@ flatly 3
 fluorimeter 2
 forgift 3
 fistulized 2
-forbearer 3
+forbearer 4
 ftncmd
 foxtailed 2
 fotch 2
@@ -2997,7 +2997,7 @@ fy 3
 fiacres 2
 fetichry 3
 firelit 2
-fiance
+fiance 1
 fleeciness 3
 formaldehyd 3
 fistmele 3
@@ -3116,7 +3116,7 @@ finned 1
 fapesmo 2
 florences 1
 frankfurt 1
-freres 3
+freres 4
 foursomes 3
 fogbank 2
 fairylike 5
@@ -4292,7 +4292,7 @@ fastuous 2
 firk 5
 febrifuges 1
 filacer 6
-facsimilist
+facsimilist 1
 fleers 3
 fibroma 3
 fiancee 1
@@ -4309,7 +4309,7 @@ farhand 4
 farragos 5
 flutemouth 2
 forebodement 2
-forbearantly 3
+forbearantly 4
 fumaryl 5
 fennig 1
 fanner 4
@@ -5714,7 +5714,7 @@ flavins
 flirt 2
 fixatif 5
 footed 3
-flirtatiously 5
+flirtatiously 6
 flosculariidae 2
 flirtatiousness 4
 fundament 6
@@ -6702,7 +6702,7 @@ flaughtbred 5
 frequent
 finableness 5
 forecontrive 3
-fenner 4
+fenner 5
 flingers 7
 flaggily 3
 faubourg
