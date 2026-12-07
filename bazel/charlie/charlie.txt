@@ -2453,7 +2453,7 @@ cancionero
 canciones 1
 cancri 1
 charivaried 1
-coacervation
+coacervation 1
 cancrid 1
 cruzeiro 3
 capelline 1
@@ -13207,7 +13207,7 @@ cannonproof 1
 caryota 1
 cyclic 1
 cyclical 2
-cyclizing 1
+cyclizing 2
 cyclically 1
 cyclicalness
 cyclide 2
