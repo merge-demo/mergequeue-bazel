@@ -9708,7 +9708,7 @@ dilatably 2
 deters 1
 desiderate
 dilatants 2
-dilatate
+dilatate 1
 decremented
 discutient
 dilatative 1
@@ -12059,7 +12059,7 @@ discontinuity 2
 doorlike 3
 ditheist 5
 delirant 1
-demantoid 1
+demantoid 2
 dijudicated 1
 disensure 1
 disentail 1
