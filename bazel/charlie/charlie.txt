@@ -19849,7 +19849,7 @@ comfort 2
 cryptoglaux
 comfortableness 1
 comfortation 2
-churchly
+churchly 1
 comfortative
 comforters
 comfortingly 1
@@ -25617,7 +25617,7 @@ contracts
 chapterful
 corporification 3
 corporosity 2
-corps
+corps 1
 countersuggestion
 chondriocont
 crusting 1
