@@ -28900,7 +28900,7 @@ cutwal 1
 calendarer 1
 cradlefellow
 canular 1
-crewman 1
+crewman 2
 crewmanship 2
 crewmen 2
 crewneck
