@@ -7736,7 +7736,7 @@ dexiocardia 3
 dissociation 2
 diastataxy
 deformative
-devirginate
+devirginate 1
 diapered
 deils
 disembarrass 1

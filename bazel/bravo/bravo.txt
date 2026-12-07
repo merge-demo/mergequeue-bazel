@@ -12110,7 +12110,7 @@ beclip 4
 beg
 bultey 3
 beloid 1
-burbler 1
+burbler 2
 backstop 4
 boldly 1
 brahminic 2
