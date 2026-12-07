@@ -7027,7 +7027,7 @@ despondentness
 desponder
 despondingly 1
 desponds 1
-diaster
+diaster 1
 districts
 divinisation 1
 donkeys
@@ -13514,7 +13514,7 @@ deticks 1
 demonomy 2
 dissavs 1
 drumbeater 6
-dissceptered 3
+dissceptered 4
 dislike 1
 dissceptre 3
 deceivance 1
