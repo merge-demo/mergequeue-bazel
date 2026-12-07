@@ -2685,7 +2685,7 @@ earhead 4
 emborder 5
 electrotechnician 4
 exports
-eogaean 1
+eogaean 2
 enfant 4
 extendibility
 eudaemonics 3
@@ -4333,7 +4333,7 @@ expulsive 4
 expansibleness 2
 enactor 5
 epigrammatize 1
-entoproct 1
+entoproct 2
 echoed 3
 eloquence 2
 exclaustration 4
@@ -11629,7 +11629,7 @@ exclosure
 emollition 5
 eyedroppers 4
 exacerbates 3
-empaneled 4
+empaneled 5
 enhances 2
 enforcibility 3
 embordering
