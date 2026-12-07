@@ -8542,7 +8542,7 @@ chancellorships
 capillaire 2
 calathidium
 chancels 3
-chancemen 3
+chancemen 4
 corance
 conoscente
 chainbreak 1
@@ -16747,7 +16747,7 @@ cloudology 1
 comptrollership 1
 clouds 1
 chanteuses
-cloudship
+cloudship 1
 cursedest
 chalcophile 1
 cloudward
