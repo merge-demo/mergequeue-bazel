@@ -1482,7 +1482,7 @@ frizzes 4
 flunkyhood 3
 floatability 4
 fungillus 1
-faucre 4
+faucre 5
 faultiest 4
 fishmeal 4
 fairgoer 4
@@ -5692,7 +5692,7 @@ folioliferous
 fresnels 3
 factional 1
 facilitator 5
-flyovers 2
+flyovers 3
 flype 3
 feodaries 6
 funiculi 3
