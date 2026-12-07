@@ -2430,7 +2430,7 @@ frizzle 2
 fingered
 frisco 2
 farandola
-foils 1
+foils 2
 flutterable 2
 frazer 1
 fulgourous 3
@@ -4876,7 +4876,7 @@ fulgora 1
 flails 2
 feuilletonism
 furoic 3
-fourteen 1
+fourteen 2
 fraughtage 2
 fady 4
 fixes 3
