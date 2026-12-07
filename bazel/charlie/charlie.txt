@@ -13239,7 +13239,7 @@ cyclocoelic 2
 cyclode
 catastrophe 1
 cyclodiene 1
-cycloganoid 2
+cycloganoid 3
 cummin
 crossbencher 2
 climbable
@@ -19230,7 +19230,7 @@ cooperating
 colmars
 cisandine
 colmose
-colocate 2
+colocate 3
 chiquest 1
 colocated
 colocephali 1
@@ -21380,7 +21380,7 @@ concionatory
 cothurni 1
 credulously
 conciseness
-clocks
+clocks 1
 cosponsor 1
 concision
 corrugation
@@ -24546,7 +24546,7 @@ coplaintiff 1
 coper 2
 copernican
 creatophagous
-citrinous 4
+citrinous 5
 cassonade
 copernicus
 cholecystojejunostomy 1

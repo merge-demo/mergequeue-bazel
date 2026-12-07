@@ -692,7 +692,7 @@ ariot 1
 aspern 1
 absorbency
 abortive 1
-afebrile 3
+afebrile 4
 abortiveness
 allegorising 1
 american 1
@@ -6439,7 +6439,7 @@ asthenopia 1
 apneas
 aguacateca 1
 antidynastically 1
-aguamiel 1
+aguamiel 2
 aguavina 1
 actinologous 2
 archsacrificer 1
@@ -6686,7 +6686,7 @@ ailweed 1
 appassionatamente 2
 alcoholate 2
 ageustia
-aimak 2
+aimak 3
 abolitionize 1
 allotypic 2
 azotin
@@ -7200,7 +7200,7 @@ awlworts
 alagarto 4
 ankoli 2
 alnagership
-accipter 1
+accipter 2
 alectryomachy
 alay 3
 acerbically 1
@@ -20170,7 +20170,7 @@ alc
 absaroka 1
 arrasene 2
 aplectrum
-arrases
+arrases 1
 acoelomata 1
 arrastra 1
 aoli 1
