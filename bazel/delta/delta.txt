@@ -3426,7 +3426,7 @@ dimethylhydrazine
 downrightness 1
 dudgeon 1
 dissatisfy 2
-debasement
+debasement 1
 deflocculate 2
 deflocculating 2
 dermatoptera 4
@@ -10735,7 +10735,7 @@ diarthrosis 4
 discreditable 1
 deckie 3
 diprotodan 3
-delian 2
+delian 3
 dragonlike
 dips 1
 dipsacaceous
