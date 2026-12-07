@@ -4292,7 +4292,7 @@ fastuous 2
 firk 5
 febrifuges 1
 filacer 6
-facsimilist
+facsimilist 1
 fleers 3
 fibroma 3
 fiancee 1
@@ -6702,7 +6702,7 @@ flaughtbred 5
 frequent
 finableness 5
 forecontrive 3
-fenner 4
+fenner 5
 flingers 7
 flaggily 3
 faubourg
@@ -9023,7 +9023,7 @@ fragile 1
 frotting 4
 fregatidae
 fooder 3
-fidded
+fidded 1
 fluffed 5
 filmier 6
 flaxwort
@@ -9796,7 +9796,7 @@ forisfamiliate 3
 fyrdung 2
 fatals 1
 farrows 3
-feldspathic 3
+feldspathic 4
 fodge 2
 floweret
 fuds 2

@@ -8489,7 +8489,7 @@ bijoux
 brushet 1
 bebouldered 1
 braillist 2
-bronchotomist 4
+bronchotomist 5
 bilipurpurin
 behale
 backboned 1
@@ -9279,7 +9279,7 @@ burgaudine 3
 blackguardism 3
 biprong 2
 baseball 2
-begloomed 2
+begloomed 3
 befit
 bleezy 1
 bobsled
@@ -12038,7 +12038,7 @@ balisaurs 2
 boilable 1
 bromocresol 1
 befrounce 1
-blindage 1
+blindage 2
 boilerful
 boilerplate 1
 boilersmith 3
@@ -12110,7 +12110,7 @@ beclip 4
 beg
 bultey 3
 beloid 1
-burbler 1
+burbler 2
 backstop 4
 boldly 1
 brahminic 2
@@ -13317,7 +13317,7 @@ beetlestone 1
 badmen 2
 botchedly
 bichord
-bukat 4
+bukat 5
 benadryl 1
 bridgeman 3
 botcheries 1
@@ -17829,7 +17829,7 @@ bestialise 4
 benzbitriazole 2
 beuncled
 booze
-banjara 3
+banjara 4
 bursitos
 burst 1
 booksellers

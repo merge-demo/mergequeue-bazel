@@ -3197,7 +3197,7 @@ clerkage 2
 capias 1
 capilaceous 2
 cushaw
-capillarectasia 1
+capillarectasia 2
 cyrtograph
 cawquaw 3
 carmetta 1
@@ -9306,7 +9306,7 @@ chauffer 2
 chauffeured
 calothrix
 crankplate 1
-chauffeurship 2
+chauffeurship 3
 chauffeuse 1
 civy
 carcoon 3
@@ -17203,7 +17203,7 @@ coalbagger
 cineangiographic 1
 coalbins 1
 circumambulations 1
-clowned
+clowned 1
 creatorship 2
 coalbox 1
 craterous 1
@@ -19739,7 +19739,7 @@ combiners 1
 combines
 cappie
 combining
-combless
+combless 1
 chairmen 1
 comboy
 carpentering
@@ -30507,7 +30507,7 @@ corozos 1
 cubane 1
 cubangle 1
 cubanite
-cubatory
+cubatory 1
 contraclockwise 1
 counterweighed 1
 cubby 1
