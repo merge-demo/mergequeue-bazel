@@ -10913,7 +10913,7 @@ encephalocoele 7
 epibaterium 3
 euktolite 1
 euphory 2
-enchondrosis
+enchondrosis 1
 euphoriant 2
 eaglewood 1
 euploidies 2
@@ -13469,7 +13469,7 @@ ethionine
 equivocated 5
 embraceorr 3
 enallachrome 2
-eyeservice
+eyeservice 1
 eutopian 1
 eucrasite 4
 ethan 2
