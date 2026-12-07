@@ -3866,7 +3866,7 @@ eggcupful 2
 emersonianism 4
 emesa 2
 emeses
-effigiate 4
+effigiate 5
 epalpate
 ethnobotanical 1
 emesis 2
@@ -7913,7 +7913,7 @@ epeirid 1
 extrabuccal
 exquisitive 4
 experimentation 1
-epileny 1
+epileny 2
 endopeptidase
 extensible 3
 exotospore
@@ -8491,7 +8491,7 @@ externally 2
 endball 4
 exculpation 3
 eleemosynariness 4
-evolutive
+evolutive 1
 eupyrene 4
 empties 2
 enneatical 4
@@ -9898,7 +9898,7 @@ endothrix 1
 estimate 6
 eerily 4
 exponents 4
-eluders
+eluders 1
 exilian 2
 elongative 4
 earmarks 2
