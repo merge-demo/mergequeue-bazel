@@ -11811,7 +11811,7 @@ discriminativeness 1
 discriminator 3
 dirigibility 1
 diegueno 3
-disembrangle 3
+disembrangle 4
 deferrals 2
 dislodges 5
 discriminoid
@@ -14232,7 +14232,7 @@ daggerbush 3
 deme 1
 dene 2
 drygoodsman 2
-dumbly 2
+dumbly 3
 disburses 1
 disembargo 2
 ditchers 2

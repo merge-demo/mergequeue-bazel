@@ -6348,7 +6348,7 @@ astarboard 1
 agrestial 3
 archduchess 2
 agrestic
-agrestical 1
+agrestical 2
 awapuhi 1
 agricere 2
 alliteratively
@@ -6979,7 +6979,7 @@ airts 1
 aquila 3
 aitutakian
 algerine
-ayu 3
+ayu 4
 activize 5
 aminoplast
 avocationally 3
@@ -7166,7 +7166,7 @@ armillaria 4
 alkalinizes
 alabarch
 aidmanmen
-alabaster
+alabaster 1
 atellan 2
 aphizog
 alabastrian
@@ -7983,7 +7983,7 @@ aldehydrol
 aspirators
 askapart 2
 alawi
-amaranths 3
+amaranths 4
 altarpiece 1
 apprizer 1
 argasid
@@ -11823,7 +11823,7 @@ anticynicism 2
 ajari 1
 analyze 1
 analyzed
-ailurophobe 1
+ailurophobe 2
 acetyliodide 2
 antiaristocratic
 alypin
@@ -14154,7 +14154,7 @@ assonantly
 acinetarian
 aphtha 1
 artocarpaceae 1
-amani 1
+amani 2
 antepectus
 anthropopsychic
 aquintocubital 2
@@ -16613,7 +16613,7 @@ abstractions 2
 archeunuch
 acalculia
 apeek
-adipocyte 1
+adipocyte 2
 apelles 2
 acuminate 1
 athirst 3
@@ -22480,7 +22480,7 @@ aprendiz 1
 astutious 1
 apsis 2
 achime
-asudden 3
+asudden 4
 acetotoluide 1
 aswarm 2
 aisling 2
