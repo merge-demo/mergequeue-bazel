@@ -6981,7 +6981,7 @@ electrophototherapy 3
 epipodiale 7
 excipular 1
 eying 2
-epistolar 2
+epistolar 3
 endostylic 5
 ephectic 5
 erian 4
@@ -7413,7 +7413,7 @@ epenetic 1
 everglade 4
 explosion 1
 ensculpture 2
-entasia 5
+entasia 6
 exsanguineous
 exacted 3
 epenla
@@ -9918,7 +9918,7 @@ extensionist 2
 electromagnetics 1
 exude 4
 exoculated 2
-enskies 4
+enskies 5
 extravertive 2
 effemination 3
 epidermatic 1
