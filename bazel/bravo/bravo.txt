@@ -9682,7 +9682,7 @@ busking
 balanoglossus 1
 barway 1
 beringed
-bismutosphaerite
+bismutosphaerite 1
 bisnaga 2
 bispinose 2
 bispinous 2
@@ -11566,7 +11566,7 @@ banga 1
 bandannas 4
 blushfully 2
 borophenol 1
-blushy 2
+blushy 3
 biddy 4
 brierwood
 beth
@@ -11960,7 +11960,7 @@ bogymen 1
 bogland 2
 budgerigah 2
 bytalk 2
-bogled 2
+bogled 3
 boglet 2
 beckelite
 bolts 2
@@ -14784,7 +14784,7 @@ brazier 3
 bern
 barres 1
 ballooner 4
-bombable
+bombable 1
 burgheress 2
 baru 2
 brava 1
