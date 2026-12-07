@@ -7661,7 +7661,7 @@ gnathometer 6
 guachamaca 3
 germane 3
 geira 2
-grounding 3
+grounding 4
 geodynamics 3
 gyppery 3
 greenlet 3
@@ -7674,7 +7674,7 @@ gradient 2
 galey
 gobblers 2
 greybeard 2
-goatishly 3
+goatishly 4
 gastrophilist 3
 grading 1
 grease 3
