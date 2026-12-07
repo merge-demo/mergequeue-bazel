@@ -3471,7 +3471,7 @@ chullpa
 capsicums
 capsid
 coumarous 2
-chylosis
+chylosis 1
 ciceronianists
 copesman 1
 competencies 2
@@ -15073,7 +15073,7 @@ cyclazocine
 clabbering 1
 clabbers 2
 calography 1
-cumbent 1
+cumbent 2
 clabularium 1
 clach 1
 chlorogenine 2
@@ -17416,7 +17416,7 @@ coazervation
 coeloblastic
 cryophilic 1
 cupbearer 2
-cobaea 3
+cobaea 4
 corbeil
 cotters 2
 cobalamin
