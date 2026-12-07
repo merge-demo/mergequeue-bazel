@@ -542,7 +542,7 @@ grandsirs 1
 germanium
 gastraea 1
 gallera 1
-gesneriaceae 4
+gesneriaceae 5
 gogo 2
 gonadotrophin 2
 gritten 4
@@ -1753,7 +1753,7 @@ glass
 guesses 2
 gamesman 1
 guernseys 4
-gaullism 1
+gaullism 2
 gastropexy 3
 gutte 1
 greaseproof 1
@@ -4338,7 +4338,7 @@ guilds 1
 garrulity 1
 gingerline 3
 glomerular 2
-gingerness 1
+gingerness 2
 guestimated 3
 greing 5
 griping 3
@@ -5056,7 +5056,7 @@ grizzlers 6
 gandering 1
 gisarmes 5
 gassy 2
-gapped 2
+gapped 3
 groused 3
 goalkeeper 2
 golconda 1
@@ -9344,7 +9344,7 @@ governability 4
 griffs 1
 gruf 1
 geophila 1
-graduate 4
+graduate 5
 galleasses 4
 goliad 8
 gunnysacks 3
@@ -10641,7 +10641,7 @@ giganticness 3
 gargets 6
 gorrel 4
 genera 4
-guppies 4
+guppies 5
 galee 2
 gnomed 1
 gastroperiodynia 2
@@ -10703,7 +10703,7 @@ gucked 4
 germanophobic 2
 garbanzo 4
 gu 3
-grams
+grams 1
 gumma 2
 gunship 2
 gismondine 3
