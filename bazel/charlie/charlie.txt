@@ -8038,7 +8038,7 @@ chador
 chadors 1
 chaenolobus 1
 chaetae
-chemin 1
+chemin 2
 chaetal 1
 carromata 1
 chanidae
@@ -8267,7 +8267,7 @@ cappae
 coadunation 1
 chalcomenite 1
 chalcone
-chalcopyrite
+chalcopyrite 1
 chalcosine
 calyptrogyne
 crocodilite 2
@@ -11552,7 +11552,7 @@ cubism 1
 caschielawis 1
 conveniens 1
 cholate 1
-chamberer 2
+chamberer 3
 cholates
 crafting 3
 calciphile
@@ -15473,7 +15473,7 @@ censorate
 correption
 clarist 1
 clarities 1
-coasts
+coasts 1
 calyculi 2
 cayapa 1
 clarke
@@ -24263,7 +24263,7 @@ cerebritis 2
 crescendi
 chirographer
 confessing 1
-chaka 2
+chaka 3
 cubla 1
 craniostenosis 1
 convulsions 2
