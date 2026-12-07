@@ -3222,7 +3222,7 @@ electioneers
 epaule 2
 elseways 2
 extuberance 4
-ecliptical 2
+ecliptical 3
 elaiosome 1
 elt 3
 elaters 3
@@ -4322,7 +4322,7 @@ embryocardia 5
 enacture 1
 exfodiation 2
 egranulose 1
-empowering 4
+empowering 5
 extraterritoriality 1
 enterable
 endothelioid 1
@@ -10929,7 +10929,7 @@ entomologising 2
 epipteric
 eulogies 2
 echinops 1
-euphuize 1
+euphuize 2
 eupyrion 2
 eupittone 3
 enteritis 2
@@ -14196,7 +14196,7 @@ esthetics 1
 epulation 1
 endlong 2
 equidistance 1
-exurge
+exurge 1
 exuscitate 6
 enlists 3
 effecters 4
