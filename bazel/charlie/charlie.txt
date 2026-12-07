@@ -25350,7 +25350,7 @@ corneosiliceous
 corner 2
 cornerback
 cornerer
-cornering
+cornering 1
 crang 1
 cornerstone 1
 cornet
@@ -26158,7 +26158,7 @@ countdowns
 cosmonautically
 creekside
 cervelat 2
-cosmonauts
+cosmonauts 1
 cosmoplastic 3
 cosmopoietic
 cosmopolises 2
