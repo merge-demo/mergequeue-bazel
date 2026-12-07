@@ -3938,7 +3938,7 @@ fined 1
 faulty 2
 farmy 1
 formature 5
-fischerite
+fischerite 1
 forebrain 4
 firmamental 6
 fraple 1
@@ -6311,7 +6311,7 @@ funori 2
 fettling 2
 fusionism 2
 futurable 1
-flumping 3
+flumping 4
 filate 4
 fitting
 ferriprussiate 4
@@ -6384,7 +6384,7 @@ fluoresceine
 factionism 3
 fragrantness 8
 floreal 2
-funiliform 5
+funiliform 6
 finick 1
 fetichic 4
 ferinely 4
