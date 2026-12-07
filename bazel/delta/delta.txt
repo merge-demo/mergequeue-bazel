@@ -1235,7 +1235,7 @@ daystars 2
 datebook 2
 dilacerated
 doucine
-dibstones 2
+dibstones 3
 drivehead 3
 disembarkation 2
 defecating
@@ -12356,7 +12356,7 @@ debitable 1
 discomedusoid 2
 discredited 2
 dutchess 1
-detracted 1
+detracted 2
 dactyl 1
 dromaeognathous 3
 dielectrics
