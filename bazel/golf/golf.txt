@@ -2616,7 +2616,7 @@ gowf 4
 glossolabial 1
 geiger 3
 goutte 4
-garabato 5
+garabato 6
 galluot 2
 glisters 2
 genesial 2
@@ -4110,7 +4110,7 @@ gudget 1
 glorification 1
 goneoclinic 2
 gipsywort 2
-gulgul 3
+gulgul 4
 gratifiedly 3
 gilder 4
 glycerogelatin 2
@@ -4318,7 +4318,7 @@ gippy 4
 grads 1
 gluttonous 1
 garganeys 3
-gentisein 2
+gentisein 3
 gustativeness 3
 gnocchetti 3
 gyrostabilizer 3
@@ -7325,7 +7325,7 @@ gospels 4
 greatcoats 3
 gustative 1
 gossard 2
-greyflies 1
+greyflies 2
 grievedly 5
 gonfalonier 1
 glumpiness 2
