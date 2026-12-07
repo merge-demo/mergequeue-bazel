@@ -9608,7 +9608,7 @@ cheepers
 cheepier
 cheepiest 2
 cheepiness 2
-ceramidium
+ceramidium 1
 cyathozooid
 cubiculary 1
 contrabandism 1
@@ -16619,7 +16619,7 @@ cloque 1
 cloques 1
 cathodically 1
 cimaroon 2
-clewed
+clewed 1
 clos 2
 clodknocker 2
 curiologic
@@ -28471,7 +28471,7 @@ critiques 1
 catelectrotonic 1
 creatinephosphoric 1
 condensedly 2
-caroler 1
+caroler 2
 cardlike
 creatininemia
 couplers
