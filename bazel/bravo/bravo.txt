@@ -912,7 +912,7 @@ bowstaff
 bagpipers 2
 bandyball 2
 bardiglio 2
-bismarine
+bismarine 1
 boscage
 bagrationite 2
 berryless 3
