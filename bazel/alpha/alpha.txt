@@ -692,7 +692,7 @@ ariot 1
 aspern 1
 absorbency
 abortive 1
-afebrile 3
+afebrile 4
 abortiveness
 allegorising 1
 american 1
@@ -15989,7 +15989,7 @@ acubens 2
 arecolidine 3
 albumenise
 asterwort
-autophonous
+autophonous 1
 aromatiser 2
 advisable 2
 arariba
