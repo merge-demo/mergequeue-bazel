@@ -899,7 +899,7 @@ dimatis 2
 dacryopyorrhea 1
 dolorific 1
 dantology 2
-dashpots 2
+dashpots 3
 dextrin 3
 dewitt 1
 decolourised 3
@@ -4857,7 +4857,7 @@ dognapers
 durableness 1
 demonise 3
 dactyliotheca 1
-dodlet
+dodlet 1
 deaneries
 ductile 1
 declive 2
