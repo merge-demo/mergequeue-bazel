@@ -4372,7 +4372,7 @@ clammer
 constructs
 canichana
 culvertage 1
-cyclase
+cyclase 1
 confidentiality 1
 cobwebbed
 carillonneur
@@ -18717,7 +18717,7 @@ carbethoxy 1
 cubbyyew 1
 colacobiosis 1
 colacobiotic 1
-convertors 2
+convertors 3
 consists 1
 colane 1
 clinching
@@ -28605,7 +28605,7 @@ chiefship 3
 camphines 1
 corkite
 coapt 3
-cedule 1
+cedule 2
 confectiones 1
 colemanite 2
 civilizes

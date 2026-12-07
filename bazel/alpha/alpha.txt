@@ -6979,7 +6979,7 @@ airts 1
 aquila 3
 aitutakian
 algerine
-ayu 3
+ayu 4
 activize 5
 aminoplast
 avocationally 3
@@ -7166,7 +7166,7 @@ armillaria 4
 alkalinizes
 alabarch
 aidmanmen
-alabaster
+alabaster 1
 atellan 2
 aphizog
 alabastrian
@@ -11823,7 +11823,7 @@ anticynicism 2
 ajari 1
 analyze 1
 analyzed
-ailurophobe 1
+ailurophobe 2
 acetyliodide 2
 antiaristocratic
 alypin
