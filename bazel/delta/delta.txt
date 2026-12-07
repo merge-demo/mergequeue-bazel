@@ -5971,7 +5971,7 @@ deprogrammings
 deprograms 3
 dropforged 2
 deprome 1
-demisphere 3
+demisphere 4
 drawling 2
 disaffectedly 1
 deprostrate
