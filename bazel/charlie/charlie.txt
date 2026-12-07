@@ -10377,7 +10377,7 @@ chieftaincy
 chieftainess 1
 chieftainry
 complexify 1
-chieftainries 2
+chieftainries 3
 concludendi 2
 chirring 2
 chivalric 1
@@ -28561,7 +28561,7 @@ cellipetal 2
 continuances 2
 cavallies 2
 crustaceans
-curliness
+curliness 1
 coelelminthic 2
 credulity 1
 cardiosclerosis
