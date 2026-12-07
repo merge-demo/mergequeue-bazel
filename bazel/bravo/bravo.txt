@@ -9448,7 +9448,7 @@ byrlawman 5
 boatbill 1
 bioinstrumentation 1
 bronchodilatation 2
-bathymeter
+bathymeter 1
 basaltine 1
 bemedaled 2
 bashes 4
