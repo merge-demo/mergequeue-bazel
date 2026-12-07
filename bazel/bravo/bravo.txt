@@ -3792,7 +3792,7 @@ bantay 1
 bandwagons 1
 baublery 2
 baubo 2
-bauch 2
+bauch 3
 bondoc 2
 baboon 2
 bazzite 4
@@ -10620,7 +10620,7 @@ bouquet 1
 bladders
 bowllike
 beyliks 1
-bleach 1
+bleach 2
 branchiosaurus 1
 bullheadedly 3
 bluebutton 1
@@ -14331,7 +14331,7 @@ brahmanistic 1
 brahmanize 1
 benched 2
 bracers 3
-brahmapootra 2
+brahmapootra 3
 borehole 3
 bumf
 baits 1
