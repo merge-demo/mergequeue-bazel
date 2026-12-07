@@ -7786,7 +7786,7 @@ flickery 5
 faint 1
 fraenum 3
 forgathering 3
-finning
+finning 1
 fluorescein
 ferrotyped 3
 frostbite 3
