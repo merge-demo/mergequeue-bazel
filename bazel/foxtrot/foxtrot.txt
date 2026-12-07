@@ -2943,7 +2943,7 @@ flyoff 3
 filialness 2
 facier 2
 fooleries 3
-flukiness 1
+flukiness 2
 freezed 7
 foxberries 8
 fac 5
@@ -7793,7 +7793,7 @@ frostbite 3
 fluoridated 4
 fatelike 4
 footrail 4
-fleshier 4
+fleshier 5
 flung 3
 facingly 2
 forjudges 3
@@ -8702,7 +8702,7 @@ forgive 3
 flotage 4
 fizzing 4
 filii 2
-fourness 8
+fourness 9
 frightsome 2
 fogydom 5
 fortieth 1
