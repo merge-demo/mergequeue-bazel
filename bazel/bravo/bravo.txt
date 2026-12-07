@@ -619,7 +619,7 @@ brin 1
 bletherskate 5
 bisellia 1
 bemingle
-bacteriolyze 1
+bacteriolyze 2
 bacteriology 1
 breadnut 2
 bronchoaspergillosis 2
@@ -12755,7 +12755,7 @@ becloaked 3
 bioelectric
 bullneck 1
 bitstocks 2
-biparous 1
+biparous 2
 boce 2
 bimbil 2
 bontequagga 1
