@@ -8348,7 +8348,7 @@ dargue 1
 daemonies 2
 disruptable
 dioestrum 4
-disincline 1
+disincline 2
 duchies 1
 dialed
 depredation 2
