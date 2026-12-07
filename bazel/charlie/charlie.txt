@@ -30507,7 +30507,7 @@ corozos 1
 cubane 1
 cubangle 1
 cubanite
-cubatory
+cubatory 1
 contraclockwise 1
 counterweighed 1
 cubby 1
