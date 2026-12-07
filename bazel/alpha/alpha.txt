@@ -692,7 +692,7 @@ ariot 1
 aspern 1
 absorbency
 abortive 1
-afebrile 3
+afebrile 4
 abortiveness
 allegorising 1
 american 1
@@ -20170,7 +20170,7 @@ alc
 absaroka 1
 arrasene 2
 aplectrum
-arrases
+arrases 1
 acoelomata 1
 arrastra 1
 aoli 1
