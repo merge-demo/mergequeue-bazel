@@ -1441,7 +1441,7 @@ governless 2
 glumpiest 2
 gnosticity 3
 gadget 4
-germinate 1
+germinate 2
 guild 1
 garbages 1
 gulfy 1
@@ -5686,7 +5686,7 @@ gnomonia 2
 gastrophrenic 4
 glossal 2
 glycerize 1
-gumboil 7
+gumboil 8
 gilbertianism 2
 glossalgy 2
 glossarize 3
@@ -9884,7 +9884,7 @@ gustless 1
 guanin 6
 gagate 3
 ghoom 2
-glycerose 4
+glycerose 5
 guanize 3
 gamasid 5
 graticulation 1
