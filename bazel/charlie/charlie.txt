@@ -13209,7 +13209,7 @@ cyclic 1
 cyclical 2
 cyclizing 2
 cyclically 1
-cyclicalness
+cyclicalness 1
 cyclide 2
 cubeb 1
 cyclindroid 1
