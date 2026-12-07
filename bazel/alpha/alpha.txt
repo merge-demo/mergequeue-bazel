@@ -10790,7 +10790,7 @@ ammeter
 ammeters 2
 amplexuses 1
 alboin 1
-aminogen
+aminogen 1
 anticonstitutionalist 1
 ammiaceous 2
 acidosis
