@@ -11613,7 +11613,7 @@ burns 2
 bevels 3
 bacauan 1
 blacks
-bizant
+bizant 1
 boarwood 2
 boas
 boaster 2
