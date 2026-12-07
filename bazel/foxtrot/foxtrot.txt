@@ -6597,7 +6597,7 @@ forthcomer 4
 frocks
 floriculturally 1
 fullness 1
-fettled 3
+fettled 4
 fidgetation 1
 fertilized 5
 freemanship 1
@@ -7388,7 +7388,7 @@ fewnes 2
 flatworms 4
 floatplane 8
 frost 6
-fattened 3
+fattened 4
 fierding 4
 flywire 3
 flirtigig 3
@@ -10399,7 +10399,7 @@ flow 1
 fictility
 flyspecked
 firstling 1
-forcaria 4
+forcaria 5
 fertilizer 3
 filesmith 3
 feudalistic 1
@@ -10635,7 +10635,7 @@ foremark 2
 fusc 5
 frankness 2
 fiddlededee 2
-frogstool 6
+frogstool 7
 filtrability 2
 facultate 4
 fegatella 2
@@ -11340,7 +11340,7 @@ furlan 1
 foreglimpsed 2
 forswat 4
 foldure
-fellic 1
+fellic 2
 footsores 4
 fluoroid 2
 ferfel 1
