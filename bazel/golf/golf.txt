@@ -9348,7 +9348,7 @@ graduate 4
 galleasses 4
 goliad 8
 gunnysacks 3
-ghaznevid 2
+ghaznevid 3
 ghaist 1
 gasparillo 5
 gyrostat 4
