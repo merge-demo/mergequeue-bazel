@@ -13207,7 +13207,7 @@ cannonproof 1
 caryota 1
 cyclic 1
 cyclical 2
-cyclizing 1
+cyclizing 2
 cyclically 1
 cyclicalness
 cyclide 2
