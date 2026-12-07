@@ -35,7 +35,7 @@ fibrocyst 1
 fabricates 5
 fabricator 3
 formularize 3
-flintless 2
+flintless 3
 furies 2
 farmscape 2
 flick 2
@@ -2789,7 +2789,7 @@ fraze
 festivity 1
 forker 2
 feston
-flatly 3
+flatly 4
 fluorimeter 2
 forgift 3
 fistulized 2
@@ -8288,7 +8288,7 @@ flump 2
 forehoof 4
 frontlets 5
 forgiving 1
-flintify 1
+flintify 2
 forgoer 6
 fidges 3
 forgoers 2

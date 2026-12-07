@@ -21380,7 +21380,7 @@ concionatory
 cothurni 1
 credulously
 conciseness
-clocks
+clocks 1
 cosponsor 1
 concision
 corrugation
