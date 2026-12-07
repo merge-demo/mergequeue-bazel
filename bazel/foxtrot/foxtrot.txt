@@ -6548,7 +6548,7 @@ flagrate 4
 fluttering
 forswears 4
 feedboard 3
-flensing 1
+flensing 2
 flutterment 3
 flimflammed 2
 fluviolacustrine 4
