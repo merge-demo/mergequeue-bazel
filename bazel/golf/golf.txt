@@ -5957,7 +5957,7 @@ governante
 germlike 4
 gastrohydrorrhea 2
 grangerize 4
-glanduligerous 3
+glanduligerous 4
 gensengs 3
 graylag 1
 geodesics 4
@@ -6134,7 +6134,7 @@ gustoes 4
 gnathostome 6
 gjetosts 4
 gallivants 2
-gammarus 2
+gammarus 3
 gnosis 2
 galenist 1
 glaserian 2
@@ -6480,7 +6480,7 @@ guileless
 grandisonianism 1
 glossopodium 4
 garrupa 4
-gannister 3
+gannister 4
 gastraead 1
 guarded 4
 gie 2
@@ -6887,7 +6887,7 @@ garfish
 gregarina 2
 gelatinoid
 graticulate 4
-glis 2
+glis 3
 gannet 7
 glibly 2
 goodenia 3
@@ -8817,7 +8817,7 @@ gablock 1
 glaiket 3
 gasterophilus 8
 glycins 1
-gonogenesis 3
+gonogenesis 4
 gregariously
 glaciologic 1
 grazed 2
