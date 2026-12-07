@@ -496,7 +496,7 @@ gravimetrical 1
 gelatin 3
 gye 4
 gluteus 2
-grama 4
+grama 5
 gullably 3
 ghostism 5
 geminations 4
@@ -1330,7 +1330,7 @@ gazaboes 4
 garroter 3
 gary 1
 groundling 6
-gristbite 1
+gristbite 2
 gignate 1
 gra 4
 ganoine
