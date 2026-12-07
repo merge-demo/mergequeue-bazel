@@ -16571,7 +16571,7 @@ clomps 2
 clonal 2
 cloned 2
 cloner
-clanning
+clanning 1
 caps 1
 collateralize
 contraparallelogram
