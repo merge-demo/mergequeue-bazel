@@ -3045,7 +3045,7 @@ castigated 1
 canula 1
 canulae 1
 canulas 1
-chthonophagy 1
+chthonophagy 2
 coistrel 1
 canulates 1
 comatic 2
@@ -7578,7 +7578,7 @@ cerebellorubral
 cerebellum
 creator
 cleidarthritis 3
-covariation
+covariation 1
 cerebral 1
 cerebralism 1
 coneighboring
@@ -10414,7 +10414,7 @@ commissionership
 comitadji
 cop 3
 clear 1
-crackskull 1
+crackskull 2
 cored
 chondrotome 1
 chiffre 1
@@ -11795,7 +11795,7 @@ chondrosternal 1
 chondrotomy 1
 chonk 1
 collaborate 1
-calfhood
+calfhood 1
 chontaquiro
 coasted 1
 choora
@@ -17270,7 +17270,7 @@ compounding 1
 cinnamoned
 chronist 1
 coamings 2
-caryophyllous 1
+caryophyllous 2
 couter 1
 comprehensives 3
 conflux
@@ -29449,7 +29449,7 @@ chaetetidae
 chylaqueous
 crisscrossed 1
 crisscrosses 1
-crisset
+crisset 1
 cryst 1
 crystaling
 commentatorially 1
@@ -31835,7 +31835,7 @@ cutinize
 cutireaction
 corymb
 cutisector
-centillion
+centillion 1
 cutises
 cutiterebra 1
 controverse 1
