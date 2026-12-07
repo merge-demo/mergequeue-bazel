@@ -6735,7 +6735,7 @@ gyrostats 6
 glomerate 4
 globulimeter 4
 geyseral 3
-gurdfish 4
+gurdfish 5
 gruine 2
 glenoid 1
 guiltlessness 3
