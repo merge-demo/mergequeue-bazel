@@ -2555,7 +2555,7 @@ gaudier 4
 glen 7
 gumption 6
 gingle 3
-grue 2
+grue 3
 generations 8
 gastrula
 gobangs 1
@@ -9163,7 +9163,7 @@ gouldian 3
 glauconitization 2
 gripgrass 4
 grouchily 8
-gora 1
+gora 2
 gridding 3
 geographically 5
 granulates 4
