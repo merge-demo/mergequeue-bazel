@@ -3560,7 +3560,7 @@ extortionary 2
 eponyms 2
 extreme
 epigonus 2
-entrefer 6
+entrefer 7
 embolize 3
 eupeptic 1
 epididymal 2
@@ -6602,7 +6602,7 @@ eruditional
 eurygnathous 1
 elocution 3
 enwrapment 4
-enlinking 2
+enlinking 3
 ectocarpaceous 2
 emm 2
 epodes 4
@@ -8742,7 +8742,7 @@ extempore 1
 effs 1
 ektexines 2
 emmergoose 1
-entombing
+entombing 1
 embryotrophic
 equivelocity 1
 encrotchet 1
