@@ -9473,7 +9473,7 @@ alternamente 1
 aframerican 2
 antilocapridae 1
 ambilateral 2
-annotatory
+annotatory 1
 arabia 2
 allochetite 2
 alternate
@@ -24283,7 +24283,7 @@ abnormalising
 autopelagic 1
 abulomania 1
 autopepsia
-astrophysical 1
+astrophysical 2
 autophagous 1
 autophyte 1
 autophytic
