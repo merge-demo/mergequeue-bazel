@@ -2204,7 +2204,7 @@ enchurch 4
 eliminating 1
 epimyocardial 2
 eths 2
-electrovalently 2
+electrovalently 3
 emphasising 3
 elderman 2
 ensorcels 2
@@ -3830,7 +3830,7 @@ emended 5
 ecu 4
 emending 2
 escribano 7
-emerald 1
+emerald 2
 elasticities 2
 emerge 1
 ecart 1
@@ -6136,7 +6136,7 @@ elvis 2
 encina 6
 erminites 4
 extremum 1
-elaterometer 1
+elaterometer 2
 elephantiases 3
 embelia
 ereptic 1
