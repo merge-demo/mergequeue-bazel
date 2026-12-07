@@ -3012,12 +3012,12 @@ gorgoniacean 4
 gaps 2
 goatherdess 3
 guildsmen 3
-geomancy 4
+geomancy 5
 garnered 1
 grumbled 1
 glosser 1
 gushingness 2
-gauchest 3
+gauchest 4
 gaggle 4
 glorias 1
 groped 3
@@ -4467,7 +4467,7 @@ gleba 3
 gladiatorship 1
 galloman 4
 gaultherine 2
-gipon 3
+gipon 4
 gaetulan 4
 gunlayer
 gypped 3
@@ -6702,7 +6702,7 @@ gibbet 4
 gulae 6
 gobmouthed
 growable 5
-gromatic 1
+gromatic 2
 gibbergunyah 2
 gymnosperm 2
 grattage 1
@@ -6722,7 +6722,7 @@ gabeler
 gluttonies 4
 gynaecologic 5
 glycolyl 7
-glimed 5
+glimed 6
 geer 4
 gride 5
 graphitic 3
