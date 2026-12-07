@@ -3124,7 +3124,7 @@ fibrocement 5
 federalness 2
 fieulamort 2
 formulas 3
-frottages 2
+frottages 3
 filoplume 2
 fibroelastic 3
 fountaineer 2
