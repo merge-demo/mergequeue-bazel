@@ -31470,7 +31470,7 @@ colorimetry
 currently 1
 camerieri 1
 cardicentesis 1
-currentness 1
+currentness 2
 currentwise
 calalu
 curry 4
