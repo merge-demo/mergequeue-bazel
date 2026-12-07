@@ -2197,7 +2197,7 @@ campimeter
 conches 1
 configuring 1
 camping 1
-campions 1
+campions 2
 contemporaneously
 calcaneus 2
 cample
@@ -19856,7 +19856,7 @@ comfortingly 1
 comfortlessly
 comfortlessness 3
 cytologists 1
-comfortress
+comfortress 1
 cuminyl
 chalcophyllite
 cusso
@@ -23910,7 +23910,7 @@ choirwise 1
 contusioned
 contusions 3
 contusive
-conns 2
+conns 3
 cicadellidae 1
 conf
 chaffing
