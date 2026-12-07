@@ -2877,7 +2877,7 @@ faeries 3
 forepreparation 5
 ferlies 4
 fetterlock 2
-flatfish 4
+flatfish 5
 forewing 3
 foxship 3
 frisettes 2
@@ -10631,7 +10631,7 @@ femininity 5
 freezingly 5
 friandise 5
 fruitbearing 2
-foremark 1
+foremark 2
 fusc 5
 frankness 2
 fiddlededee 2
