@@ -635,7 +635,7 @@ flagmen 1
 falsity 3
 faltboat 2
 flugelmen 2
-faltere 1
+faltere 2
 flavored 3
 frequenter 1
 frithsoken 2
@@ -5583,7 +5583,7 @@ forgette 3
 fader 2
 fibrinocellular 4
 flycatchers 4
-flicflac 2
+flicflac 3
 flintiness 4
 flicker 3
 fixity 1
