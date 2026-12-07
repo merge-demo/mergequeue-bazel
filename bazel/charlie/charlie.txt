@@ -3045,7 +3045,7 @@ castigated 1
 canula 1
 canulae 1
 canulas 1
-chthonophagy 1
+chthonophagy 2
 coistrel 1
 canulates 1
 comatic 2
@@ -27280,7 +27280,7 @@ coadjust 1
 cassine 2
 convolvuluses
 cloggiest
-cyanoacrylate 2
+cyanoacrylate 3
 countryseat
 coalboxes
 countryside 1
@@ -27434,7 +27434,7 @@ chivalrousness
 cousiness
 cacesthesis 1
 cozier 1
-capillament
+capillament 1
 colauxe
 cousinhood
 centesimation 2
@@ -29449,7 +29449,7 @@ chaetetidae
 chylaqueous
 crisscrossed 1
 crisscrosses 1
-crisset
+crisset 1
 cryst 1
 crystaling
 commentatorially 1
