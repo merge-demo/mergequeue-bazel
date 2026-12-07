@@ -7470,7 +7470,7 @@ dodgery 5
 detrusion 3
 detumescence 6
 dynasticism 2
-deposal
+deposal 1
 detune 3
 detuning 1
 diastrophic 1
