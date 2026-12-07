@@ -4464,7 +4464,7 @@ carlylean
 carlyleian
 chiromantical 2
 catwood
-carlylian
+carlylian 1
 consignation 2
 chagrins 1
 carlings
@@ -23766,7 +23766,7 @@ contrarily 1
 chancellory
 contrariness
 contrarious
-contrariously
+contrariously 1
 cellae 1
 contrariousness 1
 cacesthesia
