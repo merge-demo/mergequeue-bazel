@@ -583,7 +583,7 @@ caducecei 2
 caducei
 caduceus 1
 coinhabitant
-caduciary
+caduciary 1
 caducibranch
 copiously 1
 compunctions
@@ -3828,7 +3828,7 @@ centricity 1
 carbolising
 carbolize 1
 carbolized 1
-carbolizes
+carbolizes 1
 carbolizing
 carmelite
 caladium 1
@@ -6600,7 +6600,7 @@ chatoyancy
 ceaselessness 1
 cryogenically
 ceases 2
-ceasing 1
+ceasing 2
 conferment
 calamariaceae
 cebalrai
@@ -11046,7 +11046,7 @@ chiselly 1
 chisellike
 chiselling 2
 coevolvedcoevolves
-collectable 1
+collectable 2
 chiselmouth 2
 chisels 1
 chisled 1
@@ -15647,7 +15647,7 @@ craniotympanic 3
 cartilaginification 1
 clausthalite 1
 claustral 1
-claustration 1
+claustration 2
 characinoid 5
 concludence
 coenoecium
@@ -18463,7 +18463,7 @@ coharmonious 1
 coharmonize
 cohead
 celiorrhea 2
-coheading 1
+coheading 2
 claviature
 cassate 2
 cessations 1
@@ -19669,7 +19669,7 @@ camarilla
 copintank 2
 catogene
 claptrap 2
-chemisorption
+chemisorption 1
 clefts 4
 comatiks 1
 comatosely
@@ -22172,7 +22172,7 @@ chickee 1
 confusion 1
 confusions
 confusticate 1
-clapmatch
+clapmatch 1
 confustication 3
 confutability
 confutator
@@ -23072,7 +23072,7 @@ colias
 conspectuses
 consperse
 conspersion 2
-conspicuity
+conspicuity 1
 crescentia 2
 caecocolic 1
 cottoneer
@@ -23085,7 +23085,7 @@ conspiration
 confocal
 conspirative 1
 conspirators 2
-carotid 2
+carotid 3
 carraways
 conspiratress 1
 conspire
@@ -23183,7 +23183,7 @@ choiak 2
 coiffure
 constrainingly
 cubbyhole
-constraints
+constraints 1
 confervaceous 1
 cardioscope 2
 constrict 1
@@ -24222,7 +24222,7 @@ crinital
 contumaciously 1
 clippings
 callistemon
-contakia
+contakia 1
 candled 3
 caponised 2
 craped 3
@@ -30981,7 +30981,7 @@ cumber
 consumptiveness 2
 congeries 3
 cumberer
-cumbering 1
+cumbering 2
 cumberland 1
 codefendants 1
 cumberless
