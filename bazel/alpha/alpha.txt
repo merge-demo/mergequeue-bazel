@@ -1934,7 +1934,7 @@ anacardiaceous
 attentional
 aotus 2
 acetylid 1
-acetylizable 4
+acetylizable 5
 aversive 1
 anamirtin
 acetylization 2
@@ -3457,7 +3457,7 @@ addicting
 adaptedness
 aix 1
 antirealistically 3
-addictions
+addictions 1
 aids 1
 ampassy 1
 abodah
@@ -4222,7 +4222,7 @@ acquisita
 adorers
 adoringly 3
 abomas 1
-australianism
+australianism 1
 adorn 1
 adornation 1
 amphibalus 1
@@ -4667,7 +4667,7 @@ aedilic
 aphrizite 1
 aliveness 1
 annex 1
-aefald 1
+aefald 2
 aefaldy 1
 armatured
 aljoba
@@ -4726,7 +4726,7 @@ aenach 1
 aphrodistic 4
 addaxes 1
 affricate
-adawe
+adawe 1
 antiradicalism
 aenigmatite
 ated 2
@@ -6846,7 +6846,7 @@ airlessly 1
 airlessness 1
 anchistopoda
 airlift
-airlifting 1
+airlifting 2
 airlifts 2
 antiparliamentary 1
 adjectival
@@ -6897,7 +6897,7 @@ anatinacea
 arachin
 attestive 1
 asphyctous 3
-addie 2
+addie 3
 anorthoclase 1
 ambagiously
 archlexicographer 2
@@ -8353,7 +8353,7 @@ amacrine 2
 autoelectronic 2
 anaxial 2
 anaerophyte
-alinement
+alinement 1
 arthroendoscopy 1
 amphigaea 2
 anthypophoretic 2
@@ -8469,7 +8469,7 @@ alkalosis
 alkalurops 1
 alkamine 3
 alkanet 1
-alkalifies 1
+alkalifies 2
 actionist
 allicholly 1
 alkanethiol 1
@@ -9578,7 +9578,7 @@ autoionization
 antepileptic 2
 amuse 1
 aspersors 1
-altruists
+altruists 1
 altun 1
 anisomeles 1
 alimentary 1
@@ -10578,7 +10578,7 @@ assisted 3
 ambulatoriums
 alcuinian 1
 archduchy 2
-aequian 1
+aequian 2
 anophele 2
 amygdalin 1
 antepenuit
@@ -13761,7 +13761,7 @@ anophelinae 3
 anophoria 1
 anaptyctic 1
 anophthalmos
-acoumeter 1
+acoumeter 2
 allobroges 2
 approved 1
 amusable 2
