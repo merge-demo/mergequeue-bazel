@@ -832,7 +832,7 @@ daddy
 downpours 2
 danic
 dingthrift 5
-dwell
+dwell 1
 dams 1
 dyscrystalline 1
 danoranja 1
@@ -7386,7 +7386,7 @@ discount 2
 demoniacally
 demiadult 3
 detonating 2
-decenyl 1
+decenyl 2
 detonation 3
 disowned 2
 detonations 1
@@ -8610,7 +8610,7 @@ decigramme 3
 dibatis 2
 dystaxia 2
 diapsida
-dyskinetic 2
+dyskinetic 3
 deathin 2
 douanier 1
 dyarchy 5
@@ -13418,7 +13418,7 @@ dennstaedtia 4
 disrated 3
 disrecommendation 2
 digitalis 4
-disregard 3
+disregard 4
 demiglace
 dought 2
 dumbheaded 2
@@ -17847,7 +17847,7 @@ denervate 2
 dabb
 desubstantialize 4
 dunst 1
-dezincing 1
+dezincing 2
 dudism
 diaconicum 2
 defilement 1
