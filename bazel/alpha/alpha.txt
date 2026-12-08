@@ -1677,7 +1677,7 @@ arank 3
 ambiguously
 aphidid 1
 acculturation
-acculturize
+acculturize 1
 anarchoindividualist 1
 ancienty 2
 acrologism 3
