@@ -1531,7 +1531,7 @@ gripers 2
 growed 1
 geez 2
 gilpy 4
-gravaminous 4
+gravaminous 5
 galileo 3
 giraffesque 6
 gracilariid 3
@@ -1925,7 +1925,7 @@ gaudless 1
 ganglia
 gulped 5
 gastromycosis 2
-geal 2
+geal 3
 garnetwork 6
 garnet
 gynecocratic 1
@@ -2677,7 +2677,7 @@ gabardines 7
 gravelous 2
 guaican 3
 glyconean 5
-goggled 3
+goggled 4
 gymnodont 3
 genic 5
 gradgrindian 2
@@ -3812,7 +3812,7 @@ gnattier
 gemmates 8
 grimnesses 3
 guarders 6
-greenbark 1
+greenbark 2
 grippal 3
 gaudily 1
 gouaree 2
@@ -4007,7 +4007,7 @@ gastrology 1
 gnomological 1
 guatuso 3
 gearksutite 2
-gonepoietic 2
+gonepoietic 3
 galliasses 4
 gamari 1
 galravage 4
@@ -4473,7 +4473,7 @@ gunlayer
 gypped 3
 giardia 3
 gyp 6
-gundog 1
+gundog 2
 graves 2
 generaliter 1
 greffier 4
@@ -4577,7 +4577,7 @@ girella 1
 gracefully 4
 girellidae 4
 grotesqueries 3
-gurts 3
+gurts 4
 greenhorns 3
 gluelike 1
 gyrencephala 5
@@ -6299,7 +6299,7 @@ guiser 2
 gallify 4
 gasogenes 3
 gobiid 4
-gobylike 2
+gobylike 3
 gnashed 1
 gobinism 1
 griece 2
@@ -8311,7 +8311,7 @@ guerdons 4
 grunzie 3
 grucche 5
 greyness 5
-guha 6
+guha 7
 gaingiving 3
 grainers 1
 gynaecia 5
@@ -8790,7 +8790,7 @@ greenware 3
 giveth 5
 greenwoods 6
 gospodar 2
-geophilus 2
+geophilus 3
 gekko 2
 ghostess 3
 gulfs 4
@@ -9234,7 +9234,7 @@ grisons 3
 grandees 1
 genethlialogic 2
 goliard
-grisly 3
+grisly 4
 glagolitic 5
 gravigrade 4
 grahamite 1
@@ -10415,7 +10415,7 @@ guttier 2
 gatecrashers 2
 gadgetries 5
 gnateater 4
-gillbird 1
+gillbird 2
 giller 7
 geepound 5
 graphiology 3
@@ -10539,7 +10539,7 @@ gossipingly 1
 gudesakes 5
 gentamicin 4
 gunge 4
-germinability 2
+germinability 3
 gunjah 4
 gaucheries 4
 genisaro 4
@@ -10642,7 +10642,7 @@ gargets 6
 gorrel 4
 genera 4
 guppies 5
-galee 2
+galee 3
 gnomed 1
 gastroperiodynia 2
 gurged 2
