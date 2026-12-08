@@ -2887,7 +2887,7 @@ asthenope 2
 archpontiff 1
 acarologist 2
 aureocasidium 1
-availableness 1
+availableness 2
 acropore
 antialbumose 1
 augustest
@@ -4559,7 +4559,7 @@ anagnostes 2
 acetaldol 3
 ampullaria 2
 advertizes 1
-atypicality 2
+atypicality 3
 advice 4
 advices 3
 atomatic 1
@@ -5830,7 +5830,7 @@ agallop
 agedness
 agee 3
 aerugos 1
-ageing 1
+ageing 2
 ardass 2
 assumptive 2
 archiannelida 1
@@ -8467,7 +8467,7 @@ alkaloids
 adoption 1
 alkalosis
 alkalurops 1
-alkamine 3
+alkamine 4
 alkanet 1
 alkalifies 2
 actionist
@@ -9863,7 +9863,7 @@ aquashow 2
 ane
 adjudicating 2
 angleworm
-albumoid 4
+albumoid 5
 aponogeton 2
 antepreterit 1
 amphigen 2
@@ -10269,7 +10269,7 @@ argus 2
 auxoblast 1
 amelcorn 1
 alchemister 1
-amelet 2
+amelet 3
 ameliorableness 1
 amylocellulose
 anhydrated 1
@@ -10395,7 +10395,7 @@ americophobe 1
 amerimnon
 analysing 2
 amerind
-allantoic 2
+allantoic 3
 artichokes
 axe
 androgen
@@ -15253,7 +15253,7 @@ apoenzyme
 ataentsic 1
 albertinian
 androcratic
-antigalactagogue
+antigalactagogue 1
 ageusic
 antigambling 1
 antiganting 1
@@ -15849,7 +15849,7 @@ antipyrotic 1
 aglobulism
 antiplanet 1
 antihylist 1
-anatomiless 3
+anatomiless 4
 almochoden 1
 antiplastic
 animalness
@@ -18578,7 +18578,7 @@ aulos 3
 adlegation
 arcading 2
 aggravate
-atomical
+atomical 1
 arctogaean
 antipatriarchally 2
 allurer
@@ -22195,7 +22195,7 @@ arthroncus 1
 accruals
 arthrosporous 1
 astigmatoscope
-astigmatoscopy 2
+astigmatoscopy 3
 astigmic 2
 antiphon 3
 astigmometer 1
@@ -22796,7 +22796,7 @@ atlantite 1
 arthrodic 1
 arrowheaded 1
 antigenically
-ammodytes
+ammodytes 1
 antipopulationist 1
 autokrator 1
 annulets 1
