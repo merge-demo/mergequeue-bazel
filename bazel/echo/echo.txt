@@ -461,7 +461,7 @@ eveners 1
 enanthesis 2
 expediteness
 evector 2
-ecclesia 3
+ecclesia 4
 enumerable 3
 eucommia 1
 ecclesiarchy 3
@@ -2879,7 +2879,7 @@ elder 6
 epitympa
 effable 2
 estoppels 4
-eleutherophobia 3
+eleutherophobia 4
 elaphomycetaceae
 easygoingness 1
 encephalalgia
@@ -6060,7 +6060,7 @@ enkindles 3
 edginess 2
 epiphytotic
 entrepreneuses 2
-epistolical 3
+epistolical 4
 epistles 2
 edgemaker 1
 ecumenopolis 4
@@ -7388,7 +7388,7 @@ epiphanic
 ennobler 1
 eelblennies 2
 epeirogenically 1
-erythrina 1
+erythrina 2
 electrolytical 2
 ensue 2
 exuviate 6
@@ -7731,7 +7731,7 @@ equidensity 2
 ephebic 3
 enforcer 4
 execrably 1
-epipleurae 2
+epipleurae 3
 etiological 2
 ephapse 2
 everyness 2
@@ -9217,7 +9217,7 @@ educatedly 3
 excerption 2
 erotogenetic 6
 eyesome 5
-erotogenicity 3
+erotogenicity 4
 ergonomist 1
 erotographomania 3
 episarcine 2
@@ -9620,7 +9620,7 @@ esotropia 4
 esp 3
 eparchial 1
 eventless 2
-eternalise 2
+eternalise 3
 espada
 ethanethial 1
 esurine 1
@@ -10916,7 +10916,7 @@ euphory 2
 enchondrosis 1
 euphoriant 2
 eaglewood 1
-euploidies 2
+euploidies 3
 euphorically 2
 euphotide 3
 excommunicate 1
@@ -10926,7 +10926,7 @@ epipedometry 3
 epilogizing 2
 evenwise 1
 entomologising 2
-epipteric
+epipteric 1
 eulogies 2
 echinops 1
 euphuize 2
@@ -11736,7 +11736,7 @@ examinable
 eglateres 2
 examinant 3
 eschewer 5
-enscrolled 5
+enscrolled 6
 examinatory 1
 estrepe 1
 endochrome 4
@@ -13448,7 +13448,7 @@ expropriate 3
 egalitarian
 excecation
 elem 3
-evaluable 3
+evaluable 4
 epitomization 1
 enzymolysis 2
 extrusile 4
