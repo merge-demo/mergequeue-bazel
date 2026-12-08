@@ -5532,7 +5532,7 @@ directionality 1
 drought 5
 dyvour 2
 disilicate 1
-disattire 2
+disattire 3
 debunked 2
 deutomala 1
 department 2
@@ -7851,7 +7851,7 @@ divesting 2
 diprotodon
 divertise 4
 donnered 3
-duomos 2
+duomos 3
 dukery 2
 disproving 1
 devove 3
@@ -11884,7 +11884,7 @@ diallagoid 3
 disdainfulness 2
 delations 3
 deflagrating
-drawknives 1
+drawknives 2
 dentel
 dispermic 1
 daying 1
