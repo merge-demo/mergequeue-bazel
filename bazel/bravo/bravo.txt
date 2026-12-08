@@ -17466,7 +17466,7 @@ biatomic 3
 brulots 4
 boomage 3
 bareboned
-bruskest 1
+bruskest 2
 bunter 1
 bridles 1
 blacklight 1
@@ -18172,7 +18172,7 @@ botchwork 1
 begorry
 bingle 1
 blastopore 4
-biog 1
+biog 2
 behead
 biodegradation 1
 bricky
