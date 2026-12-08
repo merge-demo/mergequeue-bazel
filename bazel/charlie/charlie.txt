@@ -3455,7 +3455,7 @@ chiastolite 3
 capris
 convoking 2
 caprizant
-caldron 1
+caldron 2
 caproin 3
 camptodrome 1
 causeuse
@@ -4845,7 +4845,7 @@ charitably 1
 coelomesoblast
 chairladies 1
 carretera
-carreton 1
+carreton 2
 carri 4
 cetaceous 1
 carry 2
@@ -8457,7 +8457,7 @@ cribbage 3
 chamotte 1
 coarbiter 3
 cauligenous
-champagneless 2
+champagneless 3
 champagning 1
 chockman 1
 champagnize 1
@@ -11758,7 +11758,7 @@ chondrogenesis
 chondroglossal 2
 chondrography
 cytomegalic 1
-conduplication
+conduplication 1
 chondroitic
 chondroitin
 cucurbitaceae 2
@@ -16205,7 +16205,7 @@ caudexes 1
 clinger 1
 crankness
 crossbeak 1
-clingfishes
+clingfishes 1
 contravenes
 clingy 3
 clinginess 1
@@ -17060,7 +17060,7 @@ coaching
 coachmaker 3
 coachmaster 2
 canceling 2
-cultureless
+cultureless 1
 coachmen
 contestably 1
 cormoid
@@ -17709,7 +17709,7 @@ cockscombs 1
 coco 3
 cocoach
 cte 1
-campuses
+campuses 1
 cashier
 cocoanut 2
 chasing 1
@@ -26816,7 +26816,7 @@ counterenthusiasm 1
 counterentry 1
 counterequivalent 2
 credited 2
-counterermine
+counterermine 1
 coninidia 3
 counterespionage 1
 contumelies 1
@@ -29317,7 +29317,7 @@ cryptogamic
 cryptogamical
 cryptogamist 2
 cryptogenic 2
-cryptoglioma 3
+cryptoglioma 4
 caried
 custody
 cryptogram
