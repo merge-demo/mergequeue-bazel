@@ -2467,7 +2467,7 @@ bereason
 bibliophilism 2
 binotic 3
 bigram 2
-baresthesia 1
+baresthesia 2
 bottom 1
 busies 1
 bifunctional
@@ -5658,7 +5658,7 @@ belderroot 1
 bodgie 1
 beleaguering 4
 bongar 2
-badgeless 3
+badgeless 4
 beleapt 4
 belection 1
 brining
