@@ -2066,7 +2066,7 @@ daikered 2
 devotion 1
 dimedon 3
 downgate
-debilities
+debilities 1
 decaying
 diopsimeter 2
 diety 2
@@ -7519,7 +7519,7 @@ deuteration 1
 denucleate 4
 demarcator 2
 desulfurized 3
-digitalizing
+digitalizing 1
 disenchain 2
 dittos 1
 dearnesses
@@ -12865,7 +12865,7 @@ diacoele 1
 darklier 2
 decalcify 4
 dubhe 1
-drywalls 2
+drywalls 3
 diodia 1
 descensory 2
 disminion
@@ -13181,7 +13181,7 @@ displayable 2
 dumaist 2
 depositive 2
 dhava 1
-dongolas 1
+dongolas 2
 diazole 3
 dovetailed 3
 demoralize 2
@@ -15346,7 +15346,7 @@ daimioate 2
 donationes 2
 deserver 1
 dome 2
-dyssnite 1
+dyssnite 2
 dysaesthetic
 digitipinnate 2
 dilemmas
@@ -18171,7 +18171,7 @@ dumpoke 2
 deltohedra 1
 dumps 2
 dissective 1
-dumsola
+dumsola 1
 disdiaclastic 1
 distrust 1
 dunbird
