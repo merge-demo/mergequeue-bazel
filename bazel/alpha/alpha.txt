@@ -1677,7 +1677,7 @@ arank 3
 ambiguously
 aphidid 1
 acculturation
-acculturize
+acculturize 1
 anarchoindividualist 1
 ancienty 2
 acrologism 3
@@ -4053,7 +4053,7 @@ application
 analysed
 acetophenin 2
 acidogenic 1
-admiring
+admiring 1
 anality 2
 antislip 2
 agentival 1
@@ -18384,7 +18384,7 @@ azorian 2
 adversant 1
 awaiter 4
 anticensoriously
-autoecious 2
+autoecious 3
 araponga 1
 anthurium 4
 araracanga
@@ -20899,7 +20899,7 @@ asb
 agoniatites 1
 asbest 2
 absenter 1
-anilopyrin 3
+anilopyrin 4
 avowe
 alexandrianism 2
 associative
@@ -23204,7 +23204,7 @@ azotous
 accommodativeness 4
 accomplice 1
 architecturesque 1
-attestator 4
+attestator 5
 antiseption 2
 attested 1
 apyrexy
@@ -25023,7 +25023,7 @@ awless 1
 awlwort 1
 aweary
 awmous 2
-awned
+awned 1
 angelhood 1
 awner 2
 acquires 3
