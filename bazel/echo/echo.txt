@@ -4223,7 +4223,7 @@ enwound 2
 extratheistic 1
 emptiers 2
 emptiness 1
-emptio 4
+emptio 5
 externship 1
 emptor 3
 eccyclema 4
@@ -10267,7 +10267,7 @@ everblooming 5
 ethiodide 1
 excides 2
 excluded 1
-epilogist
+epilogist 1
 enspangle 4
 effodientia 2
 elasticizer 2
@@ -11986,7 +11986,7 @@ eurylaimidae
 excited 3
 epicure 3
 excitedly 2
-eulytin 3
+eulytin 4
 empeine 4
 ententes 5
 emergence 1
@@ -13203,7 +13203,7 @@ elicited 1
 elapinae 2
 emphatically 4
 embale 4
-expires 1
+expires 2
 earthworms 3
 esteemable
 expressivity 5
