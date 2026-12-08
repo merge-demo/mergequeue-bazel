@@ -123,7 +123,7 @@ denticule
 determinableness 3
 diddered 2
 detonated 2
-dialectologically
+dialectologically 1
 diazeuctic 3
 dioecism 2
 debilitations 3
@@ -1655,7 +1655,7 @@ deallocations 2
 deprival 1
 decapsulation
 dishrag
-dealt 1
+dealt 2
 dissects 2
 democratizes 2
 dozening 4
@@ -2026,7 +2026,7 @@ dogwoods 2
 decagynous 1
 dinornis 1
 dearling 1
-denationalized 3
+denationalized 4
 diplococcal
 daucus 1
 decagonally 1
@@ -3827,7 +3827,7 @@ duplexed 2
 dropped 3
 despatched 1
 discommender 3
-deimos 2
+deimos 3
 daffs 1
 dallan 3
 decharm 1
@@ -3903,7 +3903,7 @@ daphnite 3
 desilicated
 deja 4
 dejection 1
-devested 1
+devested 2
 derivation 6
 dejects 2
 drake 2
@@ -4375,7 +4375,7 @@ dentately 1
 divorceable 5
 decentralizations
 demasculinisation 1
-demasculinization 1
+demasculinization 2
 deflagrate 1
 druggeting 3
 demigriffin 3
@@ -4663,7 +4663,7 @@ demivolt 1
 disprobative 1
 demissory
 demystify 1
-deus 3
+deus 4
 demystification 3
 demurring
 dismantle 2
@@ -4903,7 +4903,7 @@ diminuendo 1
 dialogist 1
 demonologer 1
 demonology
-demonologically
+demonologically 1
 disluster 4
 densitometers 1
 demonomist 3
@@ -6552,7 +6552,7 @@ dagbamba 3
 dodgers 1
 descript 1
 descriptionist 2
-dogsled 1
+dogsled 2
 descriptionless 1
 dangleberry 1
 distensile 2
@@ -9160,7 +9160,7 @@ dilettanteship 1
 divorceuse
 dy 3
 dido 2
-diaglyptic 2
+diaglyptic 3
 didodecahedron 3
 didoes 2
 didonia 2
@@ -10086,7 +10086,7 @@ dynamometamorphic
 disseverance 2
 dynamometrical 4
 dodipole 1
-dirls 2
+dirls 3
 dogfight 1
 dilatable 1
 dynamomorphic 3
@@ -10097,7 +10097,7 @@ dynamos 1
 dadoing 3
 dynamostatic 1
 decreing 1
-dynamotor 1
+dynamotor 2
 dinanderie 2
 disfrocks 2
 dissembles
@@ -10347,7 +10347,7 @@ demove 3
 dioptric 2
 dioptrical
 duhr 4
-diorama 1
+diorama 2
 daroo 1
 diophantine 1
 driftpiece 3
@@ -12200,7 +12200,7 @@ duply
 disambiguates 2
 demideify 2
 dichocarpism 3
-dribblement 2
+dribblement 3
 dysphonic 3
 disflesh
 disfoliage 2
@@ -12209,7 +12209,7 @@ disfoliaged
 distich 2
 descendibility
 disherent 3
-disfortune 3
+disfortune 4
 dramatism 2
 diomedea 1
 disbandment 1
@@ -12707,7 +12707,7 @@ drawshave 1
 dislikeness 1
 disdar 3
 dikage 1
-disliker
+disliker 1
 dioicously
 drizzle 3
 dacryoadenitis 1
@@ -13588,7 +13588,7 @@ dissentive 2
 diavolo 4
 datakit
 doggereler 1
-drawlers 2
+drawlers 3
 dosadh 3
 distingue 1
 diseurs 2
@@ -14255,7 +14255,7 @@ dooms 1
 dithecal 1
 dither 1
 deductibles 3
-dyspnoeic 1
+dyspnoeic 2
 diffiding 1
 deporter 2
 depravers 1
@@ -14837,7 +14837,7 @@ disorderly 2
 doctress 2
 due 3
 discombobulation 2
-drafted
+drafted 1
 duologs 2
 dynametric
 doctrinality 1
@@ -14927,7 +14927,7 @@ digammas 1
 dominates 3
 descrying 3
 dracontine 4
-dumbbells 2
+dumbbells 3
 defendants 1
 deridingly
 dispensible 3
@@ -18447,7 +18447,7 @@ disodic 1
 debordment
 downsman 3
 dints 1
-demerge 2
+demerge 3
 distrusts 1
 diddler 2
 duplicious
