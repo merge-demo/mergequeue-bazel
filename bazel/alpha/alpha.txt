@@ -6668,7 +6668,7 @@ acarol
 autosign 3
 ailsyte
 anthropotoxin 2
-asteam 2
+asteam 3
 ailuridae 2
 aneurilemmic 3
 archvillain
@@ -13494,7 +13494,7 @@ arrobas 2
 airproofs
 aerophilatelist
 annihilationistical
-apophony 1
+apophony 2
 autocremation 2
 annihilative
 anaspalin 2
@@ -25104,7 +25104,7 @@ amphicondyla 3
 axiferous 2
 antimonarchists 5
 argumentation
-apothegms 2
+apothegms 3
 abaptistum
 annealed 1
 axilemmas
