@@ -328,7 +328,7 @@ backcross 1
 bewept 1
 backdates
 beplaster
-boiloffs 2
+boiloffs 3
 bistetrazole
 bradoons 2
 bourree 1
@@ -854,7 +854,7 @@ backband 1
 bagdad 1
 bloody 2
 bunters 1
-begoniaceae 3
+begoniaceae 4
 bauxites 3
 bicolour 4
 bagful 3
@@ -1217,7 +1217,7 @@ bruchus 2
 backslid 1
 beds 2
 bittersweetness 1
-buxbaumia 1
+buxbaumia 2
 becreep 3
 baldachined
 beeswaxes
@@ -3629,7 +3629,7 @@ batlet 1
 batlike 2
 bifanged 2
 buyides 1
-biosterol 2
+biosterol 3
 baculiform
 bedighting 1
 bipinnately 1
@@ -4767,7 +4767,7 @@ bedrabbling 1
 bauds
 bedrails 1
 binnacle 2
-bedral 3
+bedral 4
 bedraping
 bedread 1
 bedrench 2
@@ -5400,7 +5400,7 @@ babelic 2
 begulf 5
 blastomycotic 2
 bakshish 2
-begummed 2
+begummed 3
 biolite 1
 barbacoa 2
 behallow 2
@@ -12548,7 +12548,7 @@ bellwind 3
 brant 2
 brooklike 4
 boning
-bakemeat
+bakemeat 1
 bonitary
 bistroic 1
 bonitarian 4
@@ -14504,7 +14504,7 @@ bahan 3
 branchiomeric 2
 branchellion
 blattoidea
-babroot 2
+babroot 3
 beadle 4
 branchiae 2
 bradyglossia 2
@@ -14617,7 +14617,7 @@ branning 2
 bromoiodism 1
 broadleaves 3
 bewrayment 1
-bitterns 3
+bitterns 4
 brantails 1
 barricado 1
 bedcord 1
@@ -16528,7 +16528,7 @@ brutally
 babbittism 1
 brute 4
 buddling 3
-bangtailed 2
+bangtailed 3
 bequeathal 3
 birr
 bishops 1
@@ -17869,7 +17869,7 @@ brawns 2
 bobotie 3
 blowfly 1
 bush 1
-bloviate 3
+bloviate 4
 bushbody 3
 bushbuck
 blotchier 2
