@@ -23322,7 +23322,7 @@ consummative 1
 checklists 5
 consumo
 cynosarges 3
-consumpted 2
+consumpted 3
 corrasive 1
 consumptional 1
 consumptions 1
