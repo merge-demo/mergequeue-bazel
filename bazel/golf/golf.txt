@@ -2120,7 +2120,7 @@ geranials 4
 greensward
 gawm 4
 gaining 3
-gazabo
+gazabo 1
 guarantors 4
 galidia 3
 ganodus
@@ -3382,7 +3382,7 @@ ghostcraft 3
 germs 4
 glaucescence 3
 griseous 2
-garment 3
+garment 4
 gigartinaceae 5
 gypseous 3
 gaertnerian 3
@@ -3559,7 +3559,7 @@ ganglions 1
 gymnorhina 3
 geomagnetist 1
 gluconeogenesis 1
-grugru 3
+grugru 4
 gunslinging 3
 grinded 2
 geo 4
@@ -5040,7 +5040,7 @@ glowed 1
 gelt 5
 geosynclinal 2
 glaum 3
-gilliflirt 6
+gilliflirt 7
 gamekeepers
 glariness 3
 gregarinae 2
