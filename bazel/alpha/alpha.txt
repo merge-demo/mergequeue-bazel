@@ -2887,7 +2887,7 @@ asthenope 2
 archpontiff 1
 acarologist 2
 aureocasidium 1
-availableness 1
+availableness 2
 acropore
 antialbumose 1
 augustest
@@ -5830,7 +5830,7 @@ agallop
 agedness
 agee 3
 aerugos 1
-ageing 1
+ageing 2
 ardass 2
 assumptive 2
 archiannelida 1
@@ -10269,7 +10269,7 @@ argus 2
 auxoblast 1
 amelcorn 1
 alchemister 1
-amelet 2
+amelet 3
 ameliorableness 1
 amylocellulose
 anhydrated 1
@@ -22195,7 +22195,7 @@ arthroncus 1
 accruals
 arthrosporous 1
 astigmatoscope
-astigmatoscopy 2
+astigmatoscopy 3
 astigmic 2
 antiphon 3
 astigmometer 1
