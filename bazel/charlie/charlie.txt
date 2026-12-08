@@ -16716,7 +16716,7 @@ clotty
 clotting 1
 characterful
 cloture
-clotured 1
+clotured 2
 clotures
 confixed
 coachee
@@ -25631,7 +25631,7 @@ cleverness
 corpsman 2
 corpulences
 coprah 2
-corpulencies
+corpulencies 1
 consolamentum 1
 clankum 1
 corsair 1
