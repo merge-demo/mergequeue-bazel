@@ -4291,7 +4291,7 @@ carfare
 carfares
 carfloat
 coater
-carfuffle
+carfuffle 1
 capiteaux 1
 camauros 1
 centroidal 1
