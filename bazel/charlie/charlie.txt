@@ -240,7 +240,7 @@ cacatuinae
 coactions
 currency
 cacciatora 1
-capeador 1
+capeador 2
 cacei 2
 cachaemic
 cyphellae
@@ -4195,7 +4195,7 @@ cardiosphygmogram
 cardiosphygmograph
 catmalison 2
 citternhead 2
-cardiotrophotherapy
+cardiotrophotherapy 1
 cardiovascular 1
 coalhole 1
 chamomile
@@ -8751,7 +8751,7 @@ colonises 2
 chapelry 1
 combflower 2
 chapelries
-cinerins 1
+cinerins 2
 chapels
 chapelward 1
 chaperno 1
@@ -9052,7 +9052,7 @@ curlily
 cymblings
 cervantist 1
 charmingest
-chepster 1
+chepster 2
 charmingness 3
 charmless 3
 charmlessly 4
@@ -9827,7 +9827,7 @@ crucifige 1
 ciliary 1
 curtaining 1
 computist
-couldnt
+couldnt 1
 chemiculture 1
 crampet
 chemigraphy
@@ -20285,7 +20285,7 @@ communicability 1
 communicable 1
 chansons 1
 communicant
-communicate 2
+communicate 3
 czarinian 1
 convertibles
 cousinly 1
@@ -23322,7 +23322,7 @@ consummative 1
 checklists 5
 consumo
 cynosarges 3
-consumpted 2
+consumpted 3
 corrasive 1
 consumptional 1
 consumptions 1
@@ -26640,7 +26640,7 @@ curtlax
 ciliolum 2
 countably 4
 coccyges
-cicatrizant
+cicatrizant 1
 clads
 countdom 1
 chargeableness 2
@@ -30654,7 +30654,7 @@ chlorids
 cucurb 1
 compole 1
 cucurbita
-cucurbitaceous
+cucurbitaceous 1
 cucurbite 3
 clinicist
 compromis
@@ -31767,7 +31767,7 @@ customizer
 customizers 1
 complotted
 customizes 1
-customizing
+customizing 1
 customly
 ctelette
 chargeman 2
