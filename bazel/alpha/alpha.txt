@@ -1055,7 +1055,7 @@ abulia 1
 atticizing
 acustom 2
 axhammered 1
-averager 1
+averager 2
 accolent 1
 apt 3
 aggression
@@ -13312,7 +13312,7 @@ anorexic 2
 aquilawood 3
 albatross
 artery
-aproning 2
+aproning 3
 anisomyarian 3
 anisomyodous
 aetosaurus 1
