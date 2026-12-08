@@ -2297,7 +2297,7 @@ egest
 ester 1
 equality 1
 enleagued 1
-electrifiers 3
+electrifiers 4
 europasian
 enaliornis 1
 echoingly 4
@@ -3073,7 +3073,7 @@ exsuccous 1
 equipoises 1
 estriche 2
 enjoy 2
-expurgational 1
+expurgational 2
 ellenyard 5
 escribed 1
 enshrine 2
@@ -3804,7 +3804,7 @@ estonia 4
 entrusts 3
 emeers 2
 emeership
-emend 2
+emend 3
 exscribe 3
 epistolizing 1
 eglandulose 2
@@ -4379,7 +4379,7 @@ esoenteritis 1
 exotically 2
 embrasure 2
 enantiomorph 2
-encratic 4
+encratic 5
 equinovarus 2
 electrolyzer 3
 encephalosclerosis 3
@@ -4421,7 +4421,7 @@ enfacing 1
 ensigncies 3
 endosmometric 1
 eubacteria 2
-ecumenist 4
+ecumenist 5
 elaeis
 ebriously 4
 encapsulation 1
@@ -5734,7 +5734,7 @@ empirism 3
 euphuistical 3
 exceptionality
 exophthalmic 1
-engined 2
+engined 3
 ending 3
 excusability 2
 engage 1
@@ -7113,7 +7113,7 @@ envaye 1
 explainability 6
 episcenia 1
 excerpting 1
-envelope 4
+envelope 5
 exurbanites 3
 envelopments 1
 endpaper 2
@@ -7764,7 +7764,7 @@ engraff 4
 ecce 3
 epichilia
 egoism 3
-embrocating 4
+embrocating 5
 embosom 3
 exchanger 2
 epidymides 1
@@ -9203,7 +9203,7 @@ erbiums 2
 empleomania 2
 edam 3
 eroticomania 1
-endarterectomy 1
+endarterectomy 2
 embound 2
 episcopes
 epikleses 2
@@ -9303,7 +9303,7 @@ ekistic 1
 enkennel 4
 erthly 1
 estriate 3
-ericaceous
+ericaceous 1
 enticeful 3
 espieglerie
 erubescent
@@ -9888,7 +9888,7 @@ editorial
 eugenicist 2
 esthiomene 3
 extenuatingly 1
-exiles 1
+exiles 2
 ectophloic 2
 estimable 1
 empiricists 1
@@ -10159,7 +10159,7 @@ emmove 7
 earlyish 2
 exhausts 2
 encroaching 3
-embroideress 5
+embroideress 6
 emeraldine 2
 etherially
 extravagances 1
@@ -13395,7 +13395,7 @@ epanaphoral 3
 exter 1
 expounder 3
 eulogised 2
-ems 2
+ems 3
 enthrong 2
 evaluative 1
 express 3
@@ -13783,7 +13783,7 @@ endopterygotism
 earthliness
 euchite 7
 emirship 2
-embargoing 1
+embargoing 2
 extortioners 2
 entomogenous 1
 elachista 1
@@ -13893,7 +13893,7 @@ elizabethan 6
 empressment 2
 epilimnial 1
 empanada 2
-extirpates 2
+extirpates 3
 extramatrical 4
 exculpating 2
 elations 2
@@ -14062,7 +14062,7 @@ exteroceptist 2
 exorcists 1
 echelonment 3
 exclude 1
-enquarter
+enquarter 1
 extracurriculum 1
 entablature
 encephalomata 2
