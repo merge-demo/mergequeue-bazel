@@ -1991,7 +1991,7 @@ forerake 1
 fitched 1
 flossflower 3
 fortunel 2
-floative 4
+floative 5
 fayed 3
 futiley 1
 fissipeds 2
@@ -7239,7 +7239,7 @@ flanderkin
 fb 5
 fecial 3
 flashback 3
-famishing
+famishing 1
 fiorded 2
 flumed 5
 footsy 2
@@ -10733,7 +10733,7 @@ frustrative 1
 fohn 2
 feminized 4
 furfuramid 2
-frustratory 6
+frustratory 7
 focuses 1
 flat 4
 felup
