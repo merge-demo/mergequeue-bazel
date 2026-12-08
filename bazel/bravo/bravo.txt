@@ -2342,7 +2342,7 @@ bubbletops 2
 bagging 2
 boxboards 2
 barbotine 4
-bones 4
+bones 5
 bastinade 1
 biolysis
 belligerency 1
@@ -7895,7 +7895,7 @@ beetleheadedness 3
 bongoists
 bluntishness 3
 blockhouse 3
-byron 2
+byron 3
 bibliophil 4
 benward
 barff 2
@@ -11924,7 +11924,7 @@ boosies 3
 bogbeans
 bordels
 bogberry 1
-baluchi
+baluchi 1
 bogeyman 1
 broommaker
 bloomiest
@@ -11985,7 +11985,7 @@ bottled
 bohemian 5
 bohemianism 2
 bohemium 2
-bidders 4
+bidders 5
 butchered 1
 belladonna 1
 becker 5

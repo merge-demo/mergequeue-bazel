@@ -4379,7 +4379,7 @@ esoenteritis 1
 exotically 2
 embrasure 2
 enantiomorph 2
-encratic 4
+encratic 5
 equinovarus 2
 electrolyzer 3
 encephalosclerosis 3
@@ -5734,7 +5734,7 @@ empirism 3
 euphuistical 3
 exceptionality
 exophthalmic 1
-engined 2
+engined 3
 ending 3
 excusability 2
 engage 1
@@ -9203,7 +9203,7 @@ erbiums 2
 empleomania 2
 edam 3
 eroticomania 1
-endarterectomy 1
+endarterectomy 2
 embound 2
 episcopes
 epikleses 2
@@ -10159,7 +10159,7 @@ emmove 7
 earlyish 2
 exhausts 2
 encroaching 3
-embroideress 5
+embroideress 6
 emeraldine 2
 etherially
 extravagances 1
@@ -13893,7 +13893,7 @@ elizabethan 6
 empressment 2
 epilimnial 1
 empanada 2
-extirpates 2
+extirpates 3
 extramatrical 4
 exculpating 2
 elations 2
