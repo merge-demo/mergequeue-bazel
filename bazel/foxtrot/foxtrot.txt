@@ -724,7 +724,7 @@ florigens 1
 featherlet 4
 famp 2
 famuli 2
-frustrater 3
+frustrater 4
 fana 1
 feoffment 3
 fluxion 8
@@ -1296,7 +1296,7 @@ falconoid 5
 fatalists 3
 fop 2
 fleeced 2
-former 3
+former 4
 foxtails 1
 fructivorous 3
 fatbird 1
@@ -3373,7 +3373,7 @@ fieldish 1
 funereality 3
 fattener 4
 furriners 3
-fibromatous 3
+fibromatous 4
 fossores 2
 foveolate 2
 fascili 5
@@ -3664,7 +3664,7 @@ furlana 2
 frangula 2
 franchisee 5
 fannier 5
-foregoneness 4
+foregoneness 5
 fanes 2
 frayn 3
 fulfilment 1
@@ -4526,7 +4526,7 @@ farmlands 3
 feer 2
 forheed 2
 foreigner 3
-forslake 2
+forslake 3
 flooded 3
 fountainhead 3
 fructify 1
@@ -4561,7 +4561,7 @@ foolable
 faciolingual 2
 fourth 2
 feudists 1
-frit 4
+frit 5
 futtocks 3
 forespoken 4
 feuder 2
@@ -4903,7 +4903,7 @@ farina 4
 federationist 5
 flakage 3
 floggings 2
-flotsen 2
+flotsen 3
 flamboyantism 3
 funiculi 3
 fascial 3
@@ -5763,7 +5763,7 @@ fenmen 1
 flited 2
 frontate 3
 foge 3
-freckliness 3
+freckliness 4
 foehns 3
 finebent 2
 finings 4
@@ -6471,7 +6471,7 @@ flightful 1
 foulness 2
 fictor 2
 fruitages 2
-fissilingual 2
+fissilingual 3
 farriery 2
 flatboat 3
 fording 4
@@ -6548,7 +6548,7 @@ flagrate 4
 fluttering
 forswears 4
 feedboard 3
-flensing 1
+flensing 2
 flutterment 3
 flimflammed 2
 fluviolacustrine 4
@@ -8894,7 +8894,7 @@ fidation 2
 feazed 2
 firmer 1
 forepast
-falsificator
+falsificator 1
 fretfulness 2
 flown 4
 funambulic
@@ -9033,7 +9033,7 @@ forwork 2
 fiendship 4
 feudaries 2
 flirtational 5
-flintified 2
+flintified 3
 flux 2
 fowlfoot 1
 fared 3
@@ -9114,7 +9114,7 @@ follows 3
 formalins
 furtum 4
 fortresses 1
-fribblish 2
+fribblish 3
 filters 4
 fantasias 1
 fortifies 5
@@ -10096,7 +10096,7 @@ frithy 3
 firstly 5
 fenetre 1
 fluviometer 3
-fiberizing 2
+fiberizing 3
 flyover 3
 flintifying 2
 forefatherly 4
@@ -10381,7 +10381,7 @@ frontignan 4
 fucate 1
 fronting
 fizzle 2
-focus 1
+focus 2
 furoid 2
 feedable
 feared 3
@@ -10888,7 +10888,7 @@ fractural 2
 ferris 5
 fulled 5
 feeing 2
-fieldwort 1
+fieldwort 2
 fliskier 6
 forsworn
 falloffs 4
@@ -11014,7 +11014,7 @@ farmery 1
 fumet 3
 forcipate 2
 falafel 2
-fumets 4
+fumets 5
 fumiest 2
 fluoroscope
 frivolist 2
@@ -11109,7 +11109,7 @@ formality 2
 firecrackers
 fins 3
 factionate 4
-fundatrices 3
+fundatrices 4
 forhoo 4
 frizzed 7
 frostbit 3
@@ -11424,7 +11424,7 @@ furcated 2
 fishings 7
 furfuraceously 4
 fingerlike 2
-furred 3
+furred 4
 frieze 2
 frowstiest 3
 fettering 2
@@ -11645,7 +11645,7 @@ fibroses
 fibropapilloma 2
 fust 6
 federational
-furbishing 4
+furbishing 5
 filamented 2
 funerealness 1
 forded 1
