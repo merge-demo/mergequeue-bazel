@@ -6085,7 +6085,7 @@ beans 1
 balneologic 2
 baronetising 1
 bulbel 1
-bhd 1
+bhd 2
 barricader
 bend 3
 bub 2
@@ -8184,7 +8184,7 @@ binds
 baryes
 baccar 2
 beswarming 2
-burls 1
+burls 2
 besqueeze 4
 bifaces 1
 bootlicked
@@ -9149,7 +9149,7 @@ biotins 2
 basics 1
 beefhead 2
 biogeographer 2
-biotypes
+biotypes 1
 browbeats 6
 brickred 1
 biotypic 1
@@ -10816,7 +10816,7 @@ blere 2
 behooved 1
 blesboks
 blessedness 2
-blesser 1
+blesser 2
 bowered 2
 blurb 2
 befriz 2
@@ -12707,7 +12707,7 @@ bailsmen 2
 bookfold 2
 biometric 2
 bookhood 1
-bloodhounds
+bloodhounds 1
 bookings 2
 belamcanda 1
 blah 2
@@ -15363,7 +15363,7 @@ brieve 2
 beanier 1
 beslings 2
 birthstone 3
-briza 2
+briza 3
 brigaded 3
 beblooded 5
 barkometer 2
@@ -16010,7 +16010,7 @@ bronchos 2
 bronchoscopic 3
 benempted 2
 breastsummer 1
-bronchoscopist 1
+bronchoscopist 2
 backbear 3
 bronchospasm 1
 buttle 1
@@ -18202,7 +18202,7 @@ bremely 1
 busycon 3
 butsu 4
 binately 3
-brushiest 2
+brushiest 3
 brigbote
 boredness 1
 blissless 2
