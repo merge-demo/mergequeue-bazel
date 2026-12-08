@@ -14504,7 +14504,7 @@ bahan 3
 branchiomeric 2
 branchellion
 blattoidea
-babroot 2
+babroot 3
 beadle 4
 branchiae 2
 bradyglossia 2
