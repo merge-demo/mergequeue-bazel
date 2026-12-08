@@ -5122,7 +5122,7 @@ bebed 3
 bookless 4
 bradytelic 4
 broncobusting 1
-busier 2
+busier 3
 bhangs 2
 bombshells 4
 beflour 2
@@ -7335,7 +7335,7 @@ bethink 1
 boatswain 3
 bootstrapping 3
 bunglers 2
-bacteririum
+bacteririum 1
 balaenoptera 2
 bocklogged 3
 bullidae 2
@@ -16823,7 +16823,7 @@ bicolligate
 buffable
 buffalo
 buffalofish 2
-burglarised 1
+burglarised 2
 buffaloing 3
 biarcuated 3
 biflagellate 2

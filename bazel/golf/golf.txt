@@ -2069,7 +2069,7 @@ gunbuilder 2
 gutlessness 1
 glutted 2
 gherkins 2
-gavots 1
+gavots 2
 glycerophosphoric 2
 gomari 3
 giftless 3
@@ -4192,7 +4192,7 @@ gastroplication 1
 glaswegian 4
 gibbeted 3
 gelofre 2
-genealogy 4
+genealogy 5
 gollar 4
 gymnorhinal 1
 gaspergou 3
@@ -5726,7 +5726,7 @@ ghillies 1
 glamberry 4
 glendale 1
 glossocele 3
-graian 2
+graian 3
 gaduin 3
 gummoses 1
 grandmother 4
@@ -6423,7 +6423,7 @@ galuth 3
 gaine 5
 glucocorticord 2
 grotto
-grasswidowhood
+grasswidowhood 1
 goitrogenic 3
 galibi 6
 garbing 5
@@ -6438,7 +6438,7 @@ gentlemanliness 5
 gocart 2
 giddypate 3
 girnie 3
-goburra 5
+goburra 6
 glucidic 5
 graduates 3
 gregorian 3
@@ -8093,7 +8093,7 @@ groaning 2
 gamiest 4
 garau 4
 gratulating 8
-gads 3
+gads 4
 gasteromycetes 1
 grievingly 3
 grantees
@@ -10372,7 +10372,7 @@ gapingstock
 gullets 4
 generators 3
 giddied 3
-gargoyled 2
+gargoyled 3
 gallflower 3
 garbanzos 2
 giambeux 2
