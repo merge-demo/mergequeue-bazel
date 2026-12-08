@@ -5971,7 +5971,7 @@ deprogrammings
 deprograms 3
 dropforged 2
 deprome 1
-demisphere 3
+demisphere 4
 drawling 2
 disaffectedly 1
 deprostrate
@@ -11828,7 +11828,7 @@ daydreamed 4
 devitalised 2
 dogma 2
 defiler
-discruciate
+discruciate 1
 dived
 dislimning 1
 damascenine 2
