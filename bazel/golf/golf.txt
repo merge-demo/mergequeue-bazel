@@ -320,7 +320,7 @@ greekism
 gamogenetically 1
 galactagogue 6
 gesneria 2
-garlic 1
+garlic 2
 gastrea 1
 gynophore 2
 goujons 7
@@ -1131,7 +1131,7 @@ gaillardia 4
 geonyctitropic 3
 gutsiest 6
 geotactically 5
-grammatolatry 3
+grammatolatry 4
 glycerophosphate 2
 gemmiferous 3
 gestura 2
@@ -2242,7 +2242,7 @@ genette 1
 gekkonid 1
 gristle 5
 gossipmongering 2
-galactase 2
+galactase 3
 gastrotome 2
 grifts 4
 glottology 1
@@ -2807,7 +2807,7 @@ guemul 4
 garblings 3
 grandisonous 3
 gathers 2
-gazettal 2
+gazettal 3
 grigris 1
 gormless 3
 glottalite 1
@@ -3675,7 +3675,7 @@ gangwa 2
 georgie 3
 gillnets 2
 gigantine 3
-ghizite 2
+ghizite 3
 glops
 gurgly
 governorships 4
@@ -4703,7 +4703,7 @@ guaranteeship 1
 glutin 2
 germicidal 1
 girts 4
-gazelline 3
+gazelline 4
 gettered 2
 gynomonecious 2
 gise 5
@@ -5042,7 +5042,7 @@ geosynclinal 2
 glaum 3
 gilliflirt 7
 gamekeepers
-glariness 3
+glariness 4
 gregarinae 2
 gatch 3
 grutched 2
@@ -5399,7 +5399,7 @@ giusto 3
 girdle 1
 gynandromorphic 1
 goodtemperedness 4
-glimmer 5
+glimmer 6
 graphometry 4
 groundswell 1
 generall 1
@@ -6108,7 +6108,7 @@ gnetales 4
 gude 2
 gastrogenous 2
 guffy 1
-geogen 2
+geogen 3
 guessworker 2
 gravities 1
 goodby 4
@@ -6189,7 +6189,7 @@ grooves 4
 gobiesociform 1
 greenkeeping 1
 graphoanalytical 2
-gonococcus 4
+gonococcus 5
 gargarize 3
 glamorousness 2
 gladdening 1
@@ -6408,7 +6408,7 @@ glommed 2
 gastroduodenoscopy 1
 gemmules 2
 gematria 1
-gymnoblastea 2
+gymnoblastea 3
 gymnodiniidae 2
 gongorist 5
 geostationary 1
@@ -7139,7 +7139,7 @@ gremio 3
 gagtooth 3
 gorble 4
 gorblin 1
-gorcocks 4
+gorcocks 5
 gypsylike 4
 grasscut 3
 guayaba
@@ -7875,7 +7875,7 @@ galvanometrical 3
 groom 2
 grammarless 1
 grammaticaster 3
-goff 3
+goff 4
 garlandlike 5
 gabbais 5
 gurdle 4
@@ -8138,7 +8138,7 @@ gaspergous 2
 gynaeolater 4
 gulfed 3
 gloat 2
-glowflies 2
+glowflies 3
 granulators
 gripper 1
 gynaecocracy 1
@@ -8298,7 +8298,7 @@ germanish 4
 graptolitha 1
 gheraoed 2
 gibers 4
-gambits 3
+gambits 4
 graspingly 3
 gutturalise 2
 gleets 3
@@ -10399,7 +10399,7 @@ greypate 3
 generalisable 1
 graciousness 6
 glyptological 2
-greenstuff 1
+greenstuff 2
 gyracanthus 1
 gourdhead 4
 gambreled 1
@@ -10616,7 +10616,7 @@ goy 3
 guildite 4
 gunpoints 5
 gloomiest 3
-ghoul 2
+ghoul 3
 gunpower 2
 gasping 6
 gentled 4
@@ -10669,7 +10669,7 @@ granitization
 gelatinobromide 4
 gurl 2
 geocentricism
-glyceryl 1
+glyceryl 2
 grove 3
 glyphographic 3
 generalty 5
