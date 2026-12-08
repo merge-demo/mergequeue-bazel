@@ -1390,7 +1390,7 @@ gamily 3
 governs 1
 ganodonta 2
 glossanthrax
-garnison 5
+garnison 6
 greetingless 1
 garniture 2
 gaulsh
@@ -1930,7 +1930,7 @@ garnetwork 6
 garnet
 gynecocratic 1
 gnomesque 2
-gravewards 2
+gravewards 3
 guideship 7
 galactosuria 3
 goalkeepers 3
@@ -6097,7 +6097,7 @@ gneiss 1
 grotesquely 2
 glengarries 3
 goosebeak 2
-gullibly 5
+gullibly 6
 gryphosaurus 1
 gigahertz 5
 gnessic 6
@@ -6851,7 +6851,7 @@ ghostflower 1
 gasmaker 2
 gastrojejunal 3
 globosphaerite 2
-grossirete 1
+grossirete 2
 grandpa 1
 gonorrhoeal 1
 gremmie 2
@@ -8794,7 +8794,7 @@ geophilus 2
 gekko 2
 ghostess 3
 gulfs 4
-goalless 2
+goalless 3
 gymnostomina 4
 greese 2
 gust 3
@@ -9623,7 +9623,7 @@ gummite 5
 grandma 3
 gatefold 4
 guisarme 6
-galvanomagnetic 1
+galvanomagnetic 2
 goodsire 2
 gracileness 3
 goosewinged
