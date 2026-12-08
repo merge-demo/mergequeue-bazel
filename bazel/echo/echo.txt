@@ -608,7 +608,7 @@ excommenge 2
 exostoses 6
 eciliate 2
 emporia 2
-emetics 1
+emetics 2
 eurypharynx 1
 euro 2
 eciton 1
@@ -647,7 +647,7 @@ ehrman 4
 etatism 1
 excretitious 1
 establishment 3
-equisufficiency 4
+equisufficiency 5
 esophagocele 3
 estonians 2
 engravings 1
@@ -1072,7 +1072,7 @@ enormous 2
 ead 6
 ensanguining 2
 edhs
-esculic 4
+esculic 5
 envergure 4
 exostotic 1
 edible 2
@@ -3319,7 +3319,7 @@ enthraller
 emanatism
 euphorias 4
 explanatoriness
-equipaga 2
+equipaga 3
 embassade 5
 emanatist 1
 epical 1
@@ -3894,7 +3894,7 @@ eclipsis 1
 eyeletting 1
 executers
 endodontic 1
-emigration 2
+emigration 3
 egressive 3
 equivote 3
 echeneis 3
@@ -4731,7 +4731,7 @@ engerminate 2
 executonis
 epigean 4
 estre 3
-emplaced 3
+emplaced 4
 exponentiating 4
 encircle 2
 embrowned 5
@@ -6730,7 +6730,7 @@ espaliers 1
 epithecal 2
 evaginable 2
 emunge
-enuresis 3
+enuresis 4
 entertake 2
 exstimulate 3
 exhumed 4
@@ -7285,7 +7285,7 @@ eosinic 3
 ergatogynous 1
 eclats 1
 endothorax 1
-eosinoblast 1
+eosinoblast 2
 ennage 5
 equulei 3
 eosinophile 2
@@ -7584,7 +7584,7 @@ electrocoating 4
 extemporal 2
 epichondrosis 6
 epichordal 1
-etiologically
+etiologically 1
 erosely
 enterocoelous 1
 ensnarled 2
@@ -7599,7 +7599,7 @@ epicycle 1
 epicyemate 4
 eeyuch 5
 experiments 2
-esogastritis 1
+esogastritis 2
 excurvate 2
 eolithic 1
 euglena
@@ -8398,7 +8398,7 @@ englory 1
 earplug 1
 espontoon 5
 enwreathe
-entertain 1
+entertain 2
 ethylenation 1
 elroquite 1
 exindusiate 1
@@ -9367,7 +9367,7 @@ excommunicable 4
 ergonomics 2
 eupepsia 1
 escalated 1
-exilition 2
+exilition 3
 eucti 4
 eulogistic 4
 esseda 4
@@ -11537,7 +11537,7 @@ evite 1
 estrone 3
 emissi
 epidotiferous 3
-epiphytical 2
+epiphytical 3
 eviting 2
 evangeline 3
 emprize 3
@@ -12031,7 +12031,7 @@ enamelled 4
 epidialogue
 exclusivistic 3
 exclusivity 3
-effluents 1
+effluents 2
 excogitated 3
 emigrator 3
 excogitator 1
@@ -12761,7 +12761,7 @@ euhemeristically 1
 eucarpous 2
 eremochaetous 2
 emperess 3
-entertissue 4
+entertissue 5
 exorcism 1
 elacolite 4
 exorcistic 2
