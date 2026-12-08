@@ -1296,7 +1296,7 @@ falconoid 5
 fatalists 3
 fop 2
 fleeced 2
-former 3
+former 4
 foxtails 1
 fructivorous 3
 fatbird 1
@@ -4561,7 +4561,7 @@ foolable
 faciolingual 2
 fourth 2
 feudists 1
-frit 4
+frit 5
 futtocks 3
 forespoken 4
 feuder 2
@@ -5763,7 +5763,7 @@ fenmen 1
 flited 2
 frontate 3
 foge 3
-freckliness 3
+freckliness 4
 foehns 3
 finebent 2
 finings 4
@@ -10381,7 +10381,7 @@ frontignan 4
 fucate 1
 fronting
 fizzle 2
-focus 1
+focus 2
 furoid 2
 feedable
 feared 3
@@ -10888,7 +10888,7 @@ fractural 2
 ferris 5
 fulled 5
 feeing 2
-fieldwort 1
+fieldwort 2
 fliskier 6
 forsworn
 falloffs 4
@@ -11424,7 +11424,7 @@ furcated 2
 fishings 7
 furfuraceously 4
 fingerlike 2
-furred 3
+furred 4
 frieze 2
 frowstiest 3
 fettering 2
