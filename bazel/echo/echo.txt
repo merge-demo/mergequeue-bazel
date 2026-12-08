@@ -2306,7 +2306,7 @@ espressos
 exurbias 3
 endocrania
 edana 3
-expert 2
+expert 3
 essene 2
 entheal 2
 euphuism 2
@@ -4299,7 +4299,7 @@ ectogenous 3
 engs 4
 enhydra 1
 ethnobiological 1
-equiponderate 4
+equiponderate 5
 excerpts 3
 effectible 2
 edifyingly 1
@@ -7247,7 +7247,7 @@ evolutionally 1
 epicurize 4
 excrescences 2
 eohippus 2
-eohippuses
+eohippuses 1
 electronegativity
 eoith 1
 eoiths 2
@@ -8872,7 +8872,7 @@ eelworms 2
 enteron 2
 erewhile 1
 erewhiles 2
-ergane 3
+ergane 4
 ethnohistorically 4
 extenuating 3
 embowel 4
@@ -8992,7 +8992,7 @@ elicitable 2
 elfin 2
 eristically 1
 employer 2
-exophthalmos 3
+exophthalmos 4
 erythema 1
 evene 1
 erythemal
@@ -9559,7 +9559,7 @@ elevations 1
 eslisor 1
 eatberry 3
 evection 1
-esmeralda
+esmeralda 1
 epithecia 2
 einsteinium 2
 esnecy 2
@@ -10588,7 +10588,7 @@ elixation 5
 earthiness 1
 expectance 1
 euchrome 2
-euclideanism 1
+euclideanism 2
 euclidian 5
 exhalant 1
 eucone 2
@@ -13630,7 +13630,7 @@ extends 1
 eponychium 1
 extensibility 1
 euphemization 4
-epilemma 3
+epilemma 4
 extensions 2
 eggcup
 expansometer 3
