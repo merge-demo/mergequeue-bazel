@@ -2590,7 +2590,7 @@ guigne 3
 gargling 4
 gametogeny 3
 generant 4
-generate 1
+generate 2
 guitars 3
 gypsiferous 2
 generated 2
@@ -3017,7 +3017,7 @@ garnered 1
 grumbled 1
 glosser 1
 gushingness 2
-gauchest 3
+gauchest 4
 gaggle 4
 glorias 1
 groped 3
@@ -4467,7 +4467,7 @@ gleba 3
 gladiatorship 1
 galloman 4
 gaultherine 2
-gipon 3
+gipon 4
 gaetulan 4
 gunlayer
 gypped 3
