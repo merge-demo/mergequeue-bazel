@@ -5566,7 +5566,7 @@ auburns 2
 antifreezing 1
 afterpast
 afflux 1
-afterplanting 2
+afterplanting 3
 absinthium 1
 acknew 1
 afterreckoning
@@ -7502,7 +7502,7 @@ albumens 2
 albumimeter 1
 aftership
 appraisers 2
-ask 2
+ask 3
 abbasid 1
 anthranilate 1
 albuminate
@@ -8868,7 +8868,7 @@ alcoves 1
 allochlorophyll 1
 antigropelos 1
 allochroic 1
-anticosmetic 3
+anticosmetic 4
 aeolodicon 1
 allochthon 1
 antlike
@@ -19839,7 +19839,7 @@ aethon 1
 animalization 2
 aginner
 archthief 1
-araguato 3
+araguato 4
 armhole 1
 agnomen 1
 allotropes 2
@@ -21700,7 +21700,7 @@ acaudal
 algogenic
 anconad 1
 assegaiing 1
-americanized
+americanized 1
 assegaing 1
 arcubos 1
 autofermentation 1
