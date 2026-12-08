@@ -1332,7 +1332,7 @@ bioplastic 2
 balboas 1
 barrowcoat 2
 brod 2
-botrylle 4
+botrylle 5
 backdrops
 borderlands 3
 balbusard 3
@@ -1400,7 +1400,7 @@ balefires
 bewreak 2
 barmbrack 1
 branned 1
-baleys 2
+baleys 3
 baleise 1
 bougainvillaea 3
 beslave 1
@@ -1936,7 +1936,7 @@ baahling 1
 beeway 2
 beworms 1
 bacteriophage
-bandwidth 2
+bandwidth 3
 bandworm 2
 blunderers
 boogiewoogie 1
@@ -3188,7 +3188,7 @@ basically 2
 befriends 2
 basicerite
 basicity 1
-baloneys 2
+baloneys 3
 benzins 5
 balancers
 booklores 1
@@ -3199,7 +3199,7 @@ blastozooid
 bromelia 1
 beadily
 basidia 3
-bangash 1
+bangash 2
 basidigital
 bouteselle
 bangwaketsi 1
@@ -3350,7 +3350,7 @@ basoid 1
 baraithas 4
 beltine 1
 banus 1
-bayberries 2
+bayberries 3
 breast 4
 blowfish 2
 bellote 1
@@ -5206,7 +5206,7 @@ befuddled 2
 befuddler
 boxberries
 beleaguers 1
-befuddling 1
+befuddling 2
 beautyship 2
 ballistophobia 2
 bumpkinet 1
@@ -7335,7 +7335,7 @@ bethink 1
 boatswain 3
 bootstrapping 3
 bunglers 2
-bacteririum
+bacteririum 1
 balaenoptera 2
 bocklogged 3
 bullidae 2
@@ -8576,7 +8576,7 @@ bronchial 3
 bailout 1
 belatedly 3
 beeswinged 3
-becowards
+becowards 1
 billiards
 billyboy 2
 bivalved 4
@@ -9080,7 +9080,7 @@ boylikeness 3
 bioscopy 5
 bioscopic 2
 bioastronautical 1
-bedecorate 3
+bedecorate 4
 ballistocardiograph 1
 biosensor 4
 bearishness 4
@@ -9661,7 +9661,7 @@ buoyages
 bristleless
 bipartisanism 1
 bourette 2
-bismite 3
+bismite 4
 bankrupcy 1
 bismuthal 1
 bumblefoot 3
@@ -11386,7 +11386,7 @@ badinaged 3
 bouncily
 bitterworm 3
 babi 4
-build 1
+build 2
 beside
 bibbed 1
 bibio 2
@@ -14655,7 +14655,7 @@ blackballing 2
 backbites 1
 blackishness 2
 bigmouth 1
-betusked 1
+betusked 2
 brasiletto 1
 brasilin 4
 bibliomancy 1
@@ -16823,7 +16823,7 @@ bicolligate
 buffable
 buffalo
 buffalofish 2
-burglarised 1
+burglarised 2
 buffaloing 3
 biarcuated 3
 biflagellate 2
@@ -17799,7 +17799,7 @@ burrows 3
 benevolent 1
 burrstone 1
 bambini
-bundobust 1
+bundobust 2
 bursae 2
 bursary 2
 bassine 4
