@@ -11046,7 +11046,7 @@ chiselly 1
 chisellike
 chiselling 2
 coevolvedcoevolves
-collectable 1
+collectable 2
 chiselmouth 2
 chisels 1
 chisled 1
@@ -15647,7 +15647,7 @@ craniotympanic 3
 cartilaginification 1
 clausthalite 1
 claustral 1
-claustration 1
+claustration 2
 characinoid 5
 concludence
 coenoecium
@@ -23085,7 +23085,7 @@ conspiration
 confocal
 conspirative 1
 conspirators 2
-carotid 2
+carotid 3
 carraways
 conspiratress 1
 conspire
@@ -24222,7 +24222,7 @@ crinital
 contumaciously 1
 clippings
 callistemon
-contakia
+contakia 1
 candled 3
 caponised 2
 craped 3
