@@ -7686,7 +7686,7 @@ foreturn 1
 flotter 8
 furriness 2
 forspeak 3
-favourers 4
+favourers 5
 forehoofs 1
 forehooves 3
 forpit 1
