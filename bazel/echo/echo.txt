@@ -2297,7 +2297,7 @@ egest
 ester 1
 equality 1
 enleagued 1
-electrifiers 3
+electrifiers 4
 europasian
 enaliornis 1
 echoingly 4
@@ -3804,7 +3804,7 @@ estonia 4
 entrusts 3
 emeers 2
 emeership
-emend 2
+emend 3
 exscribe 3
 epistolizing 1
 eglandulose 2
@@ -4421,7 +4421,7 @@ enfacing 1
 ensigncies 3
 endosmometric 1
 eubacteria 2
-ecumenist 4
+ecumenist 5
 elaeis
 ebriously 4
 encapsulation 1
@@ -7113,7 +7113,7 @@ envaye 1
 explainability 6
 episcenia 1
 excerpting 1
-envelope 4
+envelope 5
 exurbanites 3
 envelopments 1
 endpaper 2
@@ -7388,7 +7388,7 @@ epiphanic
 ennobler 1
 eelblennies 2
 epeirogenically 1
-erythrina 1
+erythrina 2
 electrolytical 2
 ensue 2
 exuviate 6
@@ -7764,7 +7764,7 @@ engraff 4
 ecce 3
 epichilia
 egoism 3
-embrocating 4
+embrocating 5
 embosom 3
 exchanger 2
 epidymides 1
@@ -8084,7 +8084,7 @@ eaglehawk 2
 expositor 4
 epiglottidean 1
 epiphloeum 4
-etherize 1
+etherize 2
 essoign 2
 emotional 3
 exceptive 2
@@ -8182,7 +8182,7 @@ evelong 2
 eyl 5
 essayette 3
 eurythmies 1
-estadio 5
+estadio 6
 elegances 1
 excorticate 2
 endopleura
@@ -9217,7 +9217,7 @@ educatedly 3
 excerption 2
 erotogenetic 6
 eyesome 5
-erotogenicity 3
+erotogenicity 4
 ergonomist 1
 erotographomania 3
 episarcine 2
@@ -9303,7 +9303,7 @@ ekistic 1
 enkennel 4
 erthly 1
 estriate 3
-ericaceous
+ericaceous 1
 enticeful 3
 espieglerie
 erubescent
@@ -11729,7 +11729,7 @@ examen 1
 elementals 2
 enregistry
 exurban 1
-elasticizing 1
+elasticizing 2
 exobiology 2
 entreat 3
 examinable
@@ -13395,7 +13395,7 @@ epanaphoral 3
 exter 1
 expounder 3
 eulogised 2
-ems 2
+ems 3
 enthrong 2
 evaluative 1
 express 3
@@ -13783,7 +13783,7 @@ endopterygotism
 earthliness
 euchite 7
 emirship 2
-embargoing 1
+embargoing 2
 extortioners 2
 entomogenous 1
 elachista 1
