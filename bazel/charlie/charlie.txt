@@ -1682,7 +1682,7 @@ caloriduct 1
 calorie 1
 claytonia 1
 cele 1
-curlicuing 1
+curlicuing 2
 circ 1
 cestoi
 counterdiscipline
@@ -2744,7 +2744,7 @@ cannalling 1
 clubhauling 1
 comedietta 1
 cannat
-canned 2
+canned 3
 cannel 1
 coeno 2
 cannellate
@@ -12169,7 +12169,7 @@ chryselectrum
 calumny 2
 cuadrillas 2
 chevying
-chrysemys
+chrysemys 1
 cynodon
 calescent 1
 chrysippus 2
@@ -12801,7 +12801,7 @@ confronted 1
 crooknecks 2
 chunk 3
 chunked
-circumumbilical 1
+circumumbilical 2
 crucifers
 chunkiest 3
 crumpy 2
