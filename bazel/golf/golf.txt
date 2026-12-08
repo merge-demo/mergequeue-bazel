@@ -3482,7 +3482,7 @@ gallophobia 1
 graptomancy 4
 gourdlike 1
 gallous 3
-gentling 3
+gentling 4
 griefful 1
 glathsheim 2
 gimper 4
@@ -10520,7 +10520,7 @@ goblinry 1
 gundie 3
 graspingness 4
 galipots 1
-goladar 2
+goladar 3
 girl 1
 geometrina 2
 geodesical 1
