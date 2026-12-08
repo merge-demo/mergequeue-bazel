@@ -4333,7 +4333,7 @@ geodesist 5
 galeopsis 1
 gingered 1
 gaugeable 3
-guss 3
+guss 4
 guilds 1
 garrulity 1
 gingerline 3
@@ -5800,7 +5800,7 @@ garblers 2
 gosling 2
 gratters 3
 gigamaree
-gauchos 4
+gauchos 5
 grieveship 6
 gast 4
 gussy 5
@@ -6078,7 +6078,7 @@ guly 4
 gonzo 1
 gallature 3
 grinding 2
-gnathostomata 2
+gnathostomata 3
 gastrocnemial 4
 gypsography 3
 gph 3
@@ -8440,7 +8440,7 @@ grocerdom 4
 gawsie 3
 gandul 2
 gyring 2
-grapestone 3
+grapestone 4
 gigas 2
 gravelroot 3
 gallstones 2
@@ -10001,7 +10001,7 @@ graveness 5
 gargled 2
 gelatinify 5
 galago 6
-grignet 5
+grignet 6
 gaslike 6
 gateau
 gudame 3

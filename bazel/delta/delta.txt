@@ -630,7 +630,7 @@ decantate 5
 damnably
 dryadic 1
 dollier 2
-dacryopyosis 4
+dacryopyosis 5
 declassed 2
 damnedest 1
 derbukka 1
@@ -2187,7 +2187,7 @@ decarboxylization 2
 decandently 1
 difda 2
 disinvestment 1
-doiled
+doiled 1
 diphyozooid 2
 decoloration 5
 decarburise
@@ -4208,7 +4208,7 @@ disincorporated 3
 dogcart
 depasturing 2
 dyslogy
-debtors 1
+debtors 2
 delphically 2
 diversifiable 1
 disparpling 1
@@ -17663,7 +17663,7 @@ disaffiliates 2
 decare 1
 desulphurating 3
 disapprovingly 1
-dystopia
+dystopia 1
 demonomancy 2
 disanimal 3
 dimerisms 2
@@ -18157,7 +18157,7 @@ disavowable 1
 digress
 dump
 disreputably
-dyaster 1
+dyaster 2
 duplexing 2
 dineuric 2
 dotriacontane 3
