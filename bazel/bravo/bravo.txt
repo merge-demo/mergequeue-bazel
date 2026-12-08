@@ -5011,7 +5011,7 @@ bhowani 1
 beslubber
 beetiest 1
 bombernickel 2
-beetled 2
+beetled 3
 boite 2
 banqueteer 3
 braunschweiger
@@ -8786,7 +8786,7 @@ binh 2
 bounden
 besets 2
 bini 1
-beraking 2
+beraking 3
 bettering
 berakoth 4
 biniou
@@ -14514,7 +14514,7 @@ bravados
 branchicolous 1
 besoothing
 branchiest
-blizz
+blizz 1
 branchiferous 1
 birthrates 1
 broma 1
@@ -14789,7 +14789,7 @@ burgheress 2
 baru 2
 brava 1
 brazil 1
-bylines 1
+bylines 2
 backropes 2
 bestraddle 3
 bedraggled 2
@@ -17057,7 +17057,7 @@ bushbeck 2
 boiette
 brachiocephalic 1
 burrawang 2
-barosinusitis 2
+barosinusitis 3
 bullamacow 2
 bleakly
 brodekin 2
