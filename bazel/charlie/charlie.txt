@@ -8751,7 +8751,7 @@ colonises 2
 chapelry 1
 combflower 2
 chapelries
-cinerins 1
+cinerins 2
 chapels
 chapelward 1
 chaperno 1
