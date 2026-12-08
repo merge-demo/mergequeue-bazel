@@ -17060,7 +17060,7 @@ coaching
 coachmaker 3
 coachmaster 2
 canceling 2
-cultureless
+cultureless 1
 coachmen
 contestably 1
 cormoid
