@@ -739,7 +739,7 @@ fluorination 1
 fenrir 3
 forepart 1
 frankalmoigne 5
-frostiness 7
+frostiness 8
 fruitful 3
 fanaticizing 1
 finickier
@@ -4371,7 +4371,7 @@ fise 2
 forb 4
 furosemide 6
 fisetin 4
-focuser
+focuser 1
 forfeitable 1
 frate 2
 fibroplastic 1
@@ -6004,7 +6004,7 @@ feldsher 1
 fez 2
 floorwise
 featishness 3
-fusty 4
+fusty 5
 foolscaps 5
 felspars 1
 flacon 3
@@ -6780,7 +6780,7 @@ fitcher 2
 fold 1
 fantasy 3
 fleechment 3
-fluoroscopic 3
+fluoroscopic 4
 frosts 4
 frosteds 5
 fledgeless 1
@@ -6964,7 +6964,7 @@ foisting 2
 feloniously 1
 firecracker
 frizzler 4
-flindosy 3
+flindosy 4
 flexographically 2
 faintling 1
 faineance 1
@@ -7892,7 +7892,7 @@ firmaments 1
 flourishingly
 fatter 2
 fendillate 7
-factualist 4
+factualist 5
 florent
 fusillades 2
 froeman 1
@@ -9145,7 +9145,7 @@ fruitarian 1
 fractionalized 3
 forjudging 6
 ferriprussic 3
-fodient
+fodient 1
 faired 3
 florulae
 feoffees 2
@@ -9756,7 +9756,7 @@ frapp 3
 fallacies 1
 falchion
 fessways 5
-foolhardiest 2
+foolhardiest 3
 fascet 2
 fatigability 3
 fishworm 3
@@ -11672,7 +11672,7 @@ fluorochrome 1
 faade 3
 flames 3
 futurama 4
-floodometer 2
+floodometer 3
 frowsty 2
 flibustier 2
 furcates 1
