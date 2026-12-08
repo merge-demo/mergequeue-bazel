@@ -171,7 +171,7 @@ diestocks
 dressage 1
 delicates
 doweral 1
-dirtier 3
+dirtier 4
 daedalea
 daedaleous 2
 didromies 1
@@ -1655,7 +1655,7 @@ deallocations 2
 deprival 1
 decapsulation
 dishrag
-dealt 1
+dealt 2
 dissects 2
 democratizes 2
 dozening 4
@@ -2564,7 +2564,7 @@ disequality 3
 dematerialize 4
 discus
 dorsocephalic 3
-distiller 1
+distiller 2
 declensionally
 declensions 2
 decretist 2
@@ -3903,7 +3903,7 @@ daphnite 3
 desilicated
 deja 4
 dejection 1
-devested 1
+devested 2
 derivation 6
 dejects 2
 drake 2
@@ -4335,7 +4335,7 @@ demagoguery
 demagogues 1
 demal 1
 diode
-dysacousia
+dysacousia 1
 demanded 2
 dissyllabized 1
 dilos
@@ -5985,7 +5985,7 @@ deckswabber 2
 debord
 decuples
 dragons 1
-diopside
+diopside 1
 delictus 3
 deed 1
 durezza 3
@@ -6251,7 +6251,7 @@ dermatic 4
 dermatitises 1
 drupe 2
 dermatoconiosis 3
-dermatodynia 3
+dermatodynia 4
 demisability 2
 disown 2
 distrainer
@@ -6760,7 +6760,7 @@ desucration 1
 desilicify 1
 desilicified
 desiliconization 2
-dribbed
+dribbed 1
 doubly 1
 disuniters 2
 decollating 2
@@ -6967,7 +6967,7 @@ dysuric 1
 despisable 1
 draggles 1
 dorcas 4
-dispatcher
+dispatcher 1
 despisableness 1
 downfalls 1
 despiser
@@ -7482,7 +7482,7 @@ dovish 5
 dignosce
 discoverably 3
 demobbing 1
-detur 1
+detur 2
 deturpate
 decomposability 2
 demurity 2
@@ -7922,7 +7922,7 @@ deeps 1
 deworming 2
 deworms 1
 disponer 5
-dexiotropous 2
+dexiotropous 3
 dewrot 3
 durban 1
 dramaticule
@@ -10097,7 +10097,7 @@ dynamos 1
 dadoing 3
 dynamostatic 1
 decreing 1
-dynamotor 1
+dynamotor 2
 dinanderie 2
 disfrocks 2
 dissembles
@@ -10254,7 +10254,7 @@ dinted 3
 dintless 3
 ducal 3
 degradedly 3
-dinus 1
+dinus 2
 dermoskeleton 7
 distaste 1
 doura 2
@@ -11200,7 +11200,7 @@ doughfeet 1
 dendropogon 1
 deprives 2
 disconduce 5
-dispersoidology 1
+dispersoidology 2
 dogmatized 1
 disbenched 1
 dispauperize
@@ -11815,7 +11815,7 @@ disembrangle 4
 deferrals 2
 dislodges 5
 discriminoid
-decemberly
+decemberly 1
 diacodion 1
 disgregate 4
 dyscrinism 3
@@ -14380,7 +14380,7 @@ drillmaster 2
 divagationally 3
 divan 1
 dipolsphene 5
-doley 1
+doley 2
 divans 2
 debatably 2
 distributivity
@@ -15519,7 +15519,7 @@ dismalness
 diabolism 1
 despicability 2
 dendral
-dobbie 1
+dobbie 2
 dualists
 desensitize 2
 dongola 1
@@ -15725,7 +15725,7 @@ disgig 3
 dacryocystocele 2
 doricism 1
 dorylinae
-dyemaker 3
+dyemaker 4
 deflectometer 1
 dakota 2
 dendrochronologist 2
@@ -16406,7 +16406,7 @@ dulc
 drawcansir 2
 draggletailedness 1
 doxa
-doxastic 2
+doxastic 3
 doxasticon
 dghaisa 3
 doxie 1
@@ -16817,7 +16817,7 @@ daniglacial 3
 disallowances
 decapitable 1
 dissuited
-drawgate 4
+drawgate 5
 dividers 3
 deuteride
 dishonorary 5
@@ -16890,7 +16890,7 @@ dreamful 1
 demobilizations 2
 dossman
 dreamhole
-dreamy 1
+dreamy 2
 dipladenia 2
 discriminations 3
 decilitre 3
@@ -18517,7 +18517,7 @@ demisavage 3
 dissilition 1
 durbars 4
 dissonate 2
-diau 2
+diau 3
 dured 3
 decollated 2
 disparting

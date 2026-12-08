@@ -1526,7 +1526,7 @@ flagellaria 6
 freely 3
 faurd 2
 foreseat 1
-feedbox 3
+feedbox 4
 flippant 1
 foodless 3
 fanfaron
@@ -2732,7 +2732,7 @@ fraternization 1
 forelimbs 2
 fyce 3
 fraela 4
-folklore 4
+folklore 5
 faunas 3
 framing 5
 feedy 1
@@ -3953,10 +3953,10 @@ foresummon 1
 fendered 5
 fullest 1
 foeniculum 3
-flitted 2
+flitted 3
 fictionmonger 3
 furcating 1
-fogyism 5
+fogyism 6
 foxtongue 4
 foal 3
 feedbacks 1
@@ -4817,7 +4817,7 @@ fasciolaria 3
 fancifulness 2
 flinching 3
 floatiest 4
-fullwords 3
+fullwords 4
 faena 1
 fellowshipping 1
 falsen 3
@@ -4931,7 +4931,7 @@ fusee 5
 flidder 2
 frogflower 2
 facetiously 3
-flatteringly 2
+flatteringly 3
 fergusite 3
 frenetic 2
 formly 3
@@ -5741,7 +5741,7 @@ fungistatic 1
 frequentation 1
 fractuosity 3
 fels 5
-figureheadless 3
+figureheadless 4
 fisher 3
 foredeserved 5
 farth 3
@@ -6139,7 +6139,7 @@ farthingless 5
 fishlines 4
 fabrique 1
 footblower 3
-feely 2
+feely 3
 fecials 1
 flouted 6
 fulminations 1
@@ -7152,7 +7152,7 @@ foosterer 3
 footfarer 3
 falsework 3
 footfault
-fricassees 4
+fricassees 5
 flimflammery 2
 footfolk 4
 ficklewise 4
@@ -7253,7 +7253,7 @@ foregoing 1
 fissuration 4
 fledglings 2
 fetisheer 5
-fratricidal 4
+fratricidal 5
 foeffment 1
 flares 5
 forecasts 5
@@ -7576,7 +7576,7 @@ felicitous 4
 folliful 4
 flubs 7
 fogram 2
-flambeaus 2
+flambeaus 3
 filtrate 3
 felicities 3
 factual 1
@@ -8075,7 +8075,7 @@ fessing 3
 falbala 3
 forestral 6
 forestries 3
-firebrats 3
+firebrats 4
 furnitures
 fondness 3
 fumigating 4
@@ -8397,7 +8397,7 @@ framboise 4
 familist 2
 fornications 3
 fightings
-followed 1
+followed 2
 fikh 1
 filiate 3
 fiberfill 3
@@ -8876,7 +8876,7 @@ forum 2
 furbelow 4
 flambage 4
 froghopper 2
-faulter 3
+faulter 4
 foujdarry 5
 fibrousness 2
 foul 4
@@ -9604,7 +9604,7 @@ filipinize 1
 fleeceable 5
 fdub 1
 frailest 1
-fragmentitious 3
+fragmentitious 4
 forcipated 5
 fleabugs 2
 fabula 4
@@ -9926,7 +9926,7 @@ fittable 4
 friezer 4
 fiercely
 frig 2
-fossilated 1
+fossilated 2
 fantoms 6
 fumatorium 1
 freckled 3
@@ -10578,7 +10578,7 @@ fluorimetry 3
 fustier 1
 fragmental 3
 forks 3
-furfurals 2
+furfurals 3
 filiation
 francophobe 3
 feeblebrained 2
