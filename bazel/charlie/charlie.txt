@@ -9052,7 +9052,7 @@ curlily
 cymblings
 cervantist 1
 charmingest
-chepster 1
+chepster 2
 charmingness 3
 charmless 3
 charmlessly 4
@@ -9827,7 +9827,7 @@ crucifige 1
 ciliary 1
 curtaining 1
 computist
-couldnt
+couldnt 1
 chemiculture 1
 crampet
 chemigraphy
@@ -20285,7 +20285,7 @@ communicability 1
 communicable 1
 chansons 1
 communicant
-communicate 2
+communicate 3
 czarinian 1
 convertibles
 cousinly 1
