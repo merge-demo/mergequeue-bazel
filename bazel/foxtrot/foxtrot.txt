@@ -1873,7 +1873,7 @@ fanback 1
 frisson 3
 fallacious 3
 flexional 3
-frohlich 2
+frohlich 3
 fecundator 4
 fuligula 2
 feedwater 6
@@ -2701,7 +2701,7 @@ flamant 3
 frenzies 4
 flambe 2
 faithing 1
-fungused 2
+fungused 3
 firebird 2
 feigher 4
 flaggella 2
@@ -4909,7 +4909,7 @@ funiculi 3
 fascial 3
 fruitfulness
 fireworkless 6
-fulgural 6
+fulgural 7
 flourescent 1
 fino 1
 fourscore 3
@@ -5941,7 +5941,7 @@ flooder 4
 fowlpoxes
 freakiness 1
 fichtean 6
-foggers 3
+foggers 4
 falstaffian 6
 flatwash 2
 foreworld 2
@@ -7808,7 +7808,7 @@ frondivorous 5
 fleshiest 4
 feedboxes 1
 feronia 2
-fossilizing 6
+fossilizing 7
 forenoons 1
 fibrilla 1
 fluxed 3
@@ -8683,7 +8683,7 @@ fryers
 funiculate 1
 furicane 3
 flapless 2
-fathomable 1
+fathomable 2
 forthgaze 2
 forthgo 3
 ferreling
@@ -8776,7 +8776,7 @@ fated 4
 frugality 3
 floroon 3
 fashionative 5
-fumbler 2
+fumbler 3
 forhooie 5
 face 1
 forwearied 5
@@ -10156,7 +10156,7 @@ foreannouncement 3
 forbit 3
 forepredicament 2
 feued 1
-frizing 3
+frizing 4
 frizzante 5
 fishyback 3
 finch 2
@@ -10215,7 +10215,7 @@ flaming 4
 frogman 1
 fluoroscopically 6
 fatherlands 2
-fasciodesis 3
+fasciodesis 4
 frat 5
 freakily 3
 flunkers 2
@@ -10257,7 +10257,7 @@ felons 2
 frolic 4
 felstone 5
 fluidglycerate 2
-franklinism 2
+franklinism 3
 forensics 5
 fostership 1
 fistulatome 2
@@ -10390,7 +10390,7 @@ fatalist 3
 friller 2
 forecatching 2
 fusoid 4
-flags 5
+flags 6
 fitche 3
 footer 3
 fraggings 2
@@ -10648,7 +10648,7 @@ forblack 2
 flocculency 4
 fruitester 3
 fargood 2
-fivepence 2
+fivepence 3
 fitments 4
 forenamed 3
 florican 5
@@ -11353,7 +11353,7 @@ fiasco
 fannies 3
 furloughed 5
 ferlied 2
-flustrine 2
+flustrine 3
 fuchsin 1
 forfended 3
 furmenty 1
@@ -11573,7 +11573,7 @@ feuing 1
 fusilladed 2
 fluctigerous 4
 fusillading 1
-feuage 4
+feuage 5
 furzechat 3
 fundatrix 1
 fanleaf 1
