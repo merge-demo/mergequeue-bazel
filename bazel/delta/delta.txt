@@ -10347,7 +10347,7 @@ demove 3
 dioptric 2
 dioptrical
 duhr 4
-diorama 1
+diorama 2
 daroo 1
 diophantine 1
 driftpiece 3
