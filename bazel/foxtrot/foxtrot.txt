@@ -4185,7 +4185,7 @@ filaria 1
 fucaceae 4
 fanos 1
 fingent 3
-floodtime
+floodtime 1
 firebrick 2
 foulmouthed 4
 foretokening 5
@@ -10757,7 +10757,7 @@ fulmars 4
 foredated 5
 fouth 3
 formlessly 3
-fruticose 1
+fruticose 2
 folles 3
 forweep 2
 farreation 4
