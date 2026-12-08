@@ -1711,7 +1711,7 @@ enamel 5
 electrolyses 1
 earpieces 1
 echolocate 1
-endogenicity 1
+endogenicity 2
 ejaculating 3
 enterosyphilis 2
 embolon 1
@@ -10885,7 +10885,7 @@ esclandre 3
 exsolve 1
 exrupeal 3
 emmetropia 2
-eutectic 1
+eutectic 2
 extensor 3
 embryoplastic 3
 esthetic 2
