@@ -138,7 +138,7 @@ gadwalls 3
 girth 7
 gigantology 2
 gaelic 1
-gynostegia 3
+gynostegia 4
 gs 6
 gallicole 4
 guy 2
@@ -199,7 +199,7 @@ gambone 2
 gloxinias 2
 goaler
 genuinely 3
-grummer 2
+grummer 3
 gerrymandering 1
 goslings 4
 gomashta
@@ -2299,7 +2299,7 @@ grosse 2
 gripmen
 geological 3
 grallatorial 2
-gelable 4
+gelable 5
 gymnodiniaceae 1
 galidictis 4
 ganofs 9
@@ -2677,7 +2677,7 @@ gabardines 7
 gravelous 2
 guaican 3
 glyconean 5
-goggled 3
+goggled 4
 gymnodont 3
 genic 5
 gradgrindian 2
@@ -3111,7 +3111,7 @@ galvanoscopic 2
 granula 4
 gymnasisia 3
 groined 1
-glucosine 4
+glucosine 5
 gelatinity 3
 grassie 3
 gumdrops 4
@@ -3546,7 +3546,7 @@ gantangs 3
 gigtree 3
 griffe 1
 gents 1
-ghastily 6
+ghastily 7
 gottlieb 2
 guytrash 4
 gynecolatry 1
@@ -3602,7 +3602,7 @@ gyrochrome 3
 gynostegigia 1
 gnathobdellae 2
 gargil 4
-gaelicize 3
+gaelicize 4
 galany 3
 guttiform 2
 gnathic 3
@@ -4192,7 +4192,7 @@ gastroplication 1
 glaswegian 4
 gibbeted 3
 gelofre 2
-genealogy 4
+genealogy 5
 gollar 4
 gymnorhinal 1
 gaspergou 3
@@ -4768,7 +4768,7 @@ gentilitian 5
 gasometer 3
 gomarian 6
 giuseppe 1
-gamboised 1
+gamboised 2
 groundwork 4
 grouseless 1
 gosther 3
@@ -6423,7 +6423,7 @@ galuth 3
 gaine 5
 glucocorticord 2
 grotto
-grasswidowhood
+grasswidowhood 1
 goitrogenic 3
 galibi 6
 garbing 5
@@ -8093,7 +8093,7 @@ groaning 2
 gamiest 4
 garau 4
 gratulating 8
-gads 3
+gads 4
 gasteromycetes 1
 grievingly 3
 grantees
@@ -8311,7 +8311,7 @@ guerdons 4
 grunzie 3
 grucche 5
 greyness 5
-guha 6
+guha 7
 gaingiving 3
 grainers 1
 gynaecia 5
@@ -9234,7 +9234,7 @@ grisons 3
 grandees 1
 genethlialogic 2
 goliard
-grisly 3
+grisly 4
 glagolitic 5
 gravigrade 4
 grahamite 1
@@ -10372,7 +10372,7 @@ gapingstock
 gullets 4
 generators 3
 giddied 3
-gargoyled 2
+gargoyled 3
 gallflower 3
 garbanzos 2
 giambeux 2
