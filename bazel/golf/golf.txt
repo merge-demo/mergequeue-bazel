@@ -608,7 +608,7 @@ galbulinae 2
 guaranian 1
 glockenspiels 2
 glossopalatine
-grieben 1
+grieben 2
 guineas 3
 gorgoniacea 9
 ghostweed
@@ -2739,7 +2739,7 @@ gorlois 3
 geniture 1
 grenades 4
 geodesists 2
-gristmiller 3
+gristmiller 4
 gliadins 3
 guillotine 1
 gader 4
@@ -4333,7 +4333,7 @@ geodesist 5
 galeopsis 1
 gingered 1
 gaugeable 3
-guss 3
+guss 4
 guilds 1
 garrulity 1
 gingerline 3
@@ -5800,7 +5800,7 @@ garblers 2
 gosling 2
 gratters 3
 gigamaree
-gauchos 4
+gauchos 5
 grieveship 6
 gast 4
 gussy 5
@@ -6070,7 +6070,7 @@ grinningly 1
 grane 3
 gnathopodite 2
 gneissic 4
-gasifying 6
+gasifying 7
 gruffiness 2
 gemuetlich 2
 grizelin 2
@@ -6078,7 +6078,7 @@ guly 4
 gonzo 1
 gallature 3
 grinding 2
-gnathostomata 2
+gnathostomata 3
 gastrocnemial 4
 gypsography 3
 gph 3
@@ -6600,7 +6600,7 @@ gluconeogenetic 2
 genty 1
 gallinula 4
 guesswork 3
-gonycampsis 1
+gonycampsis 2
 gastrohyperneuria 2
 guerillas 2
 galeass 1
@@ -8440,7 +8440,7 @@ grocerdom 4
 gawsie 3
 gandul 2
 gyring 2
-grapestone 3
+grapestone 4
 gigas 2
 gravelroot 3
 gallstones 2
@@ -8834,7 +8834,7 @@ gallus 2
 globate 3
 griege 4
 gm 3
-gunne 2
+gunne 3
 gadabout 2
 greegrees 1
 geoprumnon 4
@@ -8910,7 +8910,7 @@ goniopholidae 4
 gentman 2
 gobang 1
 grete 2
-grainage 1
+grainage 2
 ganglier 5
 giros 1
 geoducks
@@ -9245,7 +9245,7 @@ glucagon 5
 gyroceran 2
 gemeled 4
 gristlier 3
-grazingly 1
+grazingly 2
 grene 1
 grasper 2
 gueridon 3
@@ -10001,7 +10001,7 @@ graveness 5
 gargled 2
 gelatinify 5
 galago 6
-grignet 5
+grignet 6
 gaslike 6
 gateau
 gudame 3

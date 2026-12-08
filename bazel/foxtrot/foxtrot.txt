@@ -5770,7 +5770,7 @@ finings 4
 fulth 2
 ferrochrome 5
 flitfold 3
-flytiers 4
+flytiers 5
 fulhams 3
 fpsps 1
 fictile 1
@@ -9850,7 +9850,7 @@ fibrosarcoma 1
 flexanimous 5
 flexibleness 4
 flinger 3
-fabianism 4
+fabianism 5
 foulage 2
 fucatious 2
 fetishmonger 2
@@ -11550,7 +11550,7 @@ footlessly 1
 fetting 3
 fusiform 3
 fusil 5
-frictionized 3
+frictionized 4
 fowage 5
 figurations 4
 feedback 2

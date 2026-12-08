@@ -630,7 +630,7 @@ decantate 5
 damnably
 dryadic 1
 dollier 2
-dacryopyosis 4
+dacryopyosis 5
 declassed 2
 damnedest 1
 derbukka 1
@@ -2187,7 +2187,7 @@ decarboxylization 2
 decandently 1
 difda 2
 disinvestment 1
-doiled
+doiled 1
 diphyozooid 2
 decoloration 5
 decarburise
@@ -3326,7 +3326,7 @@ disputably 1
 defines 8
 dispensatively 6
 deionizes 1
-donated 3
+donated 4
 definiens 4
 derencephalocele 2
 dolabre 2
@@ -4208,7 +4208,7 @@ disincorporated 3
 dogcart
 depasturing 2
 dyslogy
-debtors 1
+debtors 2
 delphically 2
 diversifiable 1
 disparpling 1
@@ -9165,7 +9165,7 @@ didodecahedron 3
 didoes 2
 didonia 2
 duodenas 2
-dihexahedron 2
+dihexahedron 3
 daubry
 dipsaceae 1
 decapods 1
@@ -9194,7 +9194,7 @@ dusterman
 delaine 2
 diebacks 3
 donk 1
-dehydrogenation 2
+dehydrogenation 3
 diecious 1
 diectasis 1
 dead 2
@@ -16630,13 +16630,13 @@ dragrope 3
 decades
 dexterousness 3
 debiteuse 2
-deathbeds 2
+deathbeds 3
 dragstaff 3
 drone 3
 designation 2
 dilettantes 1
 dragsters 5
-demisovereign 1
+demisovereign 2
 doctoress 3
 drayage 2
 drayhorse 3
@@ -16724,7 +16724,7 @@ disadvised 3
 dewily 1
 drammocks 1
 descriptively 1
-dicey
+dicey 1
 desalt 3
 disauthorize 3
 disentomb 1
@@ -17663,7 +17663,7 @@ disaffiliates 2
 decare 1
 desulphurating 3
 disapprovingly 1
-dystopia
+dystopia 1
 demonomancy 2
 disanimal 3
 dimerisms 2
@@ -18157,7 +18157,7 @@ disavowable 1
 digress
 dump
 disreputably
-dyaster 1
+dyaster 2
 duplexing 2
 dineuric 2
 dotriacontane 3
