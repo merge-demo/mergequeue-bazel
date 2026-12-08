@@ -9661,7 +9661,7 @@ buoyages
 bristleless
 bipartisanism 1
 bourette 2
-bismite 3
+bismite 4
 bankrupcy 1
 bismuthal 1
 bumblefoot 3
@@ -17799,7 +17799,7 @@ burrows 3
 benevolent 1
 burrstone 1
 bambini
-bundobust 1
+bundobust 2
 bursae 2
 bursary 2
 bassine 4
