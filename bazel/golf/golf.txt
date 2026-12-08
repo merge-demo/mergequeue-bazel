@@ -779,7 +779,7 @@ ggr 2
 galliformes 6
 ginneries 3
 goose
-gracefullest 5
+gracefullest 6
 ghrush 5
 gandergoose 5
 girllikeness 3
@@ -3127,7 +3127,7 @@ grips 4
 goan 2
 golandaas 3
 gooseherd 1
-germinative 3
+germinative 4
 grecing 2
 geopolitical 2
 gayer 3
@@ -5186,7 +5186,7 @@ guidwillie
 gainsay 3
 gunbright 5
 grandioseness 3
-gaussbergite 3
+gaussbergite 4
 gleamy 1
 gorer
 gangliglions 2
@@ -9245,7 +9245,7 @@ glucagon 5
 gyroceran 2
 gemeled 4
 gristlier 3
-grazingly 1
+grazingly 2
 grene 1
 grasper 2
 gueridon 3
