@@ -6004,7 +6004,7 @@ feldsher 1
 fez 2
 floorwise
 featishness 3
-fusty 4
+fusty 5
 foolscaps 5
 felspars 1
 flacon 3
@@ -7892,7 +7892,7 @@ firmaments 1
 flourishingly
 fatter 2
 fendillate 7
-factualist 4
+factualist 5
 florent
 fusillades 2
 froeman 1
@@ -11328,7 +11328,7 @@ formals 3
 fuseplug 3
 frailejon 5
 foalhood 4
-fashioners 5
+fashioners 6
 fallacy 4
 fricandel 1
 formalith 2
