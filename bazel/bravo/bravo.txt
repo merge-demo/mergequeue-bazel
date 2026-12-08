@@ -2342,7 +2342,7 @@ bubbletops 2
 bagging 2
 boxboards 2
 barbotine 4
-bones 4
+bones 5
 bastinade 1
 biolysis
 belligerency 1
@@ -4653,7 +4653,7 @@ bedews 1
 broadgage 2
 brunhild 3
 breakfastless 1
-beltmaking 2
+beltmaking 3
 bhikhari 2
 briquetted 2
 bedfellows 2
@@ -5937,7 +5937,7 @@ bludged
 butylamine 1
 babiche
 belting 2
-basidiomycete 2
+basidiomycete 3
 ballahoo 3
 besticking 1
 bedroom 2
@@ -7895,7 +7895,7 @@ beetleheadedness 3
 bongoists
 bluntishness 3
 blockhouse 3
-byron 2
+byron 3
 bibliophil 4
 benward
 barff 2
@@ -11924,7 +11924,7 @@ boosies 3
 bogbeans
 bordels
 bogberry 1
-baluchi
+baluchi 1
 bogeyman 1
 broommaker
 bloomiest
@@ -11985,7 +11985,7 @@ bottled
 bohemian 5
 bohemianism 2
 bohemium 2
-bidders 4
+bidders 5
 butchered 1
 belladonna 1
 becker 5
@@ -13049,7 +13049,7 @@ balneae 2
 borofluoric 1
 bedrop 1
 braggartry 1
-bulder 1
+bulder 2
 bordroom
 botchier 4
 borinqueno 1
@@ -14055,7 +14055,7 @@ bathhouses 1
 bicuspidate 1
 brachydactylism 3
 bebusy
-bottlebird 1
+bottlebird 2
 brachydodromous 3
 boc
 boding
@@ -17466,7 +17466,7 @@ biatomic 3
 brulots 4
 boomage 3
 bareboned
-bruskest 1
+bruskest 2
 bunter 1
 bridles 1
 blacklight 1
@@ -18172,7 +18172,7 @@ botchwork 1
 begorry
 bingle 1
 blastopore 4
-biog 1
+biog 2
 behead
 biodegradation 1
 bricky
@@ -18187,7 +18187,7 @@ butlers 1
 butlership 1
 bichy 1
 braggadocianism
-besprinkler 1
+besprinkler 2
 buttonlike
 butolism 2
 beltway 1
