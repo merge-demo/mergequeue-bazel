@@ -1091,7 +1091,7 @@ agra 3
 abusefully 1
 abusefulness 1
 arabinose 2
-antiegoism 3
+antiegoism 4
 aminomyelin 2
 aroint 1
 abuses 1
@@ -3645,7 +3645,7 @@ adroitest
 adenolymphocele 2
 asexualized 1
 angelship 1
-adenoliomyofibroma 2
+adenoliomyofibroma 3
 aracari 1
 anarch 1
 agentry 1
@@ -4096,7 +4096,7 @@ aeolididae 1
 affinal
 anglification 1
 admonishments
-appressor 1
+appressor 2
 apply
 agrief
 antihypertensives 3
@@ -10877,7 +10877,7 @@ argolian
 ammono 3
 ammonoidea 1
 ammonoidean 1
-aerocartography 4
+aerocartography 5
 anaglyphy
 ammonoids 2
 ammonolitic 2
@@ -15803,7 +15803,7 @@ appropriament 2
 alkane 1
 acenesthesia 2
 agujon 2
-asport 3
+asport 4
 antiphona
 aminobarbituric 2
 antieugenic 2
@@ -19094,7 +19094,7 @@ alphanumeric
 agritos 1
 actu 2
 amendable 1
-anthocyanidin
+anthocyanidin 1
 acetaminophen 2
 archpriestship 1
 archprimate 1
