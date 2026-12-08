@@ -2694,7 +2694,7 @@ fervence 1
 fortnightlies 3
 futilize 5
 ferventness 2
-frighteningness 1
+frighteningness 2
 floodwall
 fishify 3
 flamant 3
@@ -9033,7 +9033,7 @@ forwork 2
 fiendship 4
 feudaries 2
 flirtational 5
-flintified 2
+flintified 3
 flux 2
 fowlfoot 1
 fared 3
