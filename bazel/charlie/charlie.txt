@@ -5945,7 +5945,7 @@ cathartics 2
 cathartidae 2
 chistera 1
 cathartides 1
-chevied 4
+chevied 5
 carburized 2
 cathartolinum 1
 cathect 1
@@ -6462,7 +6462,7 @@ cavate 1
 conynge
 cancelability
 churning 2
-cossetted
+cossetted 1
 cavatina 2
 concent
 chawl
@@ -10069,7 +10069,7 @@ chimney
 chemise
 chesoun
 chessboards
-counterfugue 2
+counterfugue 3
 collab
 chipchap
 chessdom 1
@@ -16601,7 +16601,7 @@ cosponsorships 2
 circut 3
 clonos 4
 clonothrix
-carangus
+carangus 1
 clonus 1
 cloof 1
 chymaqueous 1
@@ -17215,7 +17215,7 @@ coalers 1
 crucifer 1
 coalescence
 cellarless 2
-coitions
+coitions 1
 coalescency 1
 candlesnuffer 1
 coalescent 1
@@ -25636,7 +25636,7 @@ consolamentum 1
 clankum 1
 corsair 1
 cannula 3
-closestool 1
+closestool 2
 corpulentness 2
 converginerved 2
 corpuscularian 1
@@ -31388,7 +31388,7 @@ curio
 curiolofic 1
 culinarily 2
 chemotropic 3
-curiologically 1
+curiologically 2
 curiologics 1
 chewable 3
 colophon 1

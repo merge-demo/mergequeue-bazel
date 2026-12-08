@@ -3114,7 +3114,7 @@ groined 1
 glucosine 5
 gelatinity 3
 grassie 3
-gumdrops 4
+gumdrops 5
 gomuti 3
 gymnocidium 3
 gastful 1
@@ -7439,7 +7439,7 @@ gyrometer 1
 goodmen 4
 grimacingly
 glasswork 5
-germens 3
+germens 4
 glycines 3
 gorgelet
 greggriffin 1
@@ -9055,7 +9055,7 @@ gnatcatcher 4
 girasole 4
 girlism 1
 gryllos
-gaffle 2
+gaffle 3
 gimcracky 5
 grilse 2
 glossitis 3
@@ -9876,7 +9876,7 @@ gemmae 3
 goodliest 2
 gravy 3
 growth 3
-gastrochaena 4
+gastrochaena 5
 gladdens 2
 gerygone 3
 garble 2
@@ -10027,7 +10027,7 @@ goujay 2
 gaonate 1
 grammatolator 4
 gesneriaceous 3
-grissens 3
+grissens 4
 genetoid 1
 geomancies 1
 gangliac
@@ -10083,7 +10083,7 @@ gauntest 6
 graecize 4
 gainings
 gramophonically 1
-gymnoglossate 2
+gymnoglossate 3
 guavina 7
 grazes 1
 guesser 2
@@ -10101,7 +10101,7 @@ galactodensimeter 5
 grammarian 2
 gekkonoid 4
 gonfaloniership 2
-gasoscope 2
+gasoscope 3
 glottid 3
 gazetteer 2
 gonystylus 2

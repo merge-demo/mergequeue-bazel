@@ -2717,7 +2717,7 @@ acrylonitrile
 attributes 1
 agonistically 1
 appleringie
-antiscorbutic
+antiscorbutic 1
 acrimonious 1
 acrindoline 1
 allamonti 1
@@ -2727,7 +2727,7 @@ anabasin 1
 acritan 2
 acrite 3
 asthenobiosis 2
-astringent 1
+astringent 2
 arriba
 antidysenteric 1
 arctiid
@@ -4561,7 +4561,7 @@ ampullaria 2
 advertizes 1
 atypicality 2
 advice 4
-advices 2
+advices 3
 atomatic 1
 antas
 advisableness 2
@@ -6288,7 +6288,7 @@ agrammatism 2
 authorized 1
 agrammatologia 3
 annattos 1
-ahab 2
+ahab 3
 americaward 2
 agranuloplastic 2
 abelite 3
@@ -18384,7 +18384,7 @@ azorian 2
 adversant 1
 awaiter 4
 anticensoriously
-autoecious 2
+autoecious 3
 araponga 1
 anthurium 4
 araracanga
@@ -20499,7 +20499,7 @@ auriculidae 1
 arterioloscleroses 1
 anoxybiosis
 arteriolosclerosis 1
-afaint 3
+afaint 4
 acrid 1
 arteriomalacia 1
 autoagglutinin 1
