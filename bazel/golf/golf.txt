@@ -612,7 +612,7 @@ grieben 1
 guineas 3
 gorgoniacea 9
 ghostweed
-graveside 2
+graveside 3
 gloryless 4
 galliots 2
 goulashes 4
@@ -1157,7 +1157,7 @@ gantleted 5
 gripier
 grouses 2
 goninidia 5
-gastrogastrotomy 1
+gastrogastrotomy 2
 genin 3
 genio 1
 gnawings 4
@@ -2590,7 +2590,7 @@ guigne 3
 gargling 4
 gametogeny 3
 generant 4
-generate 1
+generate 2
 guitars 3
 gypsiferous 2
 generated 2
@@ -3017,7 +3017,7 @@ garnered 1
 grumbled 1
 glosser 1
 gushingness 2
-gauchest 3
+gauchest 4
 gaggle 4
 glorias 1
 groped 3
@@ -4467,7 +4467,7 @@ gleba 3
 gladiatorship 1
 galloman 4
 gaultherine 2
-gipon 3
+gipon 4
 gaetulan 4
 gunlayer
 gypped 3
@@ -5581,7 +5581,7 @@ guars
 glare 2
 gaz 4
 gesticulacious 4
-gelilah 5
+gelilah 6
 goutier 2
 greenroom 2
 glucaemia 4
@@ -6735,7 +6735,7 @@ gyrostats 6
 glomerate 4
 globulimeter 4
 geyseral 3
-gurdfish 4
+gurdfish 5
 gruine 2
 glenoid 1
 guiltlessness 3
@@ -8967,7 +8967,7 @@ germless 1
 gastrodidymus
 gridelin 1
 griding 6
-gasped 5
+gasped 6
 galvo 3
 greyhens 4
 greenbul 3
