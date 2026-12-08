@@ -3019,7 +3019,7 @@ cowleeching
 cellocut 1
 cantoning 1
 cantonize
-colectomy
+colectomy 1
 countergager 1
 cantoral
 cantoria
