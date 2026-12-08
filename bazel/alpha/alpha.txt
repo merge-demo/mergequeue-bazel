@@ -7502,7 +7502,7 @@ albumens 2
 albumimeter 1
 aftership
 appraisers 2
-ask 2
+ask 3
 abbasid 1
 anthranilate 1
 albuminate
@@ -8868,7 +8868,7 @@ alcoves 1
 allochlorophyll 1
 antigropelos 1
 allochroic 1
-anticosmetic 3
+anticosmetic 4
 aeolodicon 1
 allochthon 1
 antlike
@@ -21700,7 +21700,7 @@ acaudal
 algogenic
 anconad 1
 assegaiing 1
-americanized
+americanized 1
 assegaing 1
 arcubos 1
 autofermentation 1
