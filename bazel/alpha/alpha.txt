@@ -8808,7 +8808,7 @@ ascoma 1
 apterygote 1
 acetylcholinesterase
 afforests 2
-acescents
+acescents 1
 alodial 1
 antisensuously
 allium 3
@@ -16388,7 +16388,7 @@ ascidiia 1
 apathetical 1
 alkalinisation
 antler 2
-adherescence 2
+adherescence 3
 antlers 1
 accroached 2
 audibly 1
@@ -23355,7 +23355,7 @@ auchenium 1
 auchlet 2
 autolytus 2
 accountrement 2
-argyll 1
+argyll 2
 auckland 2
 antenatalitial 3
 aquas 1

@@ -583,7 +583,7 @@ caducecei 2
 caducei
 caduceus 1
 coinhabitant
-caduciary
+caduciary 1
 caducibranch
 copiously 1
 compunctions
@@ -23072,7 +23072,7 @@ colias
 conspectuses
 consperse
 conspersion 2
-conspicuity
+conspicuity 1
 crescentia 2
 caecocolic 1
 cottoneer
@@ -23183,7 +23183,7 @@ choiak 2
 coiffure
 constrainingly
 cubbyhole
-constraints
+constraints 1
 confervaceous 1
 cardioscope 2
 constrict 1
