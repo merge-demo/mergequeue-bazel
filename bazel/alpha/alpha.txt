@@ -1139,7 +1139,7 @@ antirusts
 academist 1
 arboral 1
 academite 2
-academization 2
+academization 3
 allayed
 assurgency 1
 ankylotomy 1
@@ -4461,7 +4461,7 @@ azurine
 advancedness 1
 anagenetic
 adunc 1
-archimperial 1
+archimperial 2
 amplest
 advancive
 answerer
@@ -5695,7 +5695,7 @@ apocopating 1
 antechurch 1
 ajax 1
 angulatosinuous
-agalwoods 1
+agalwoods 2
 arthrodial
 adiposes
 adulter 1
@@ -6928,7 +6928,7 @@ argyranthemous
 antivitalistic 3
 alkalified
 anticomplement
-afflatus 1
+afflatus 2
 airtimes 2
 alanyls 1
 assailment
@@ -8859,7 +8859,7 @@ antevocalic 1
 arrayment
 armouries
 audiometries 1
-alderliefest 1
+alderliefest 2
 adermin 2
 alids
 allochiria 1
@@ -9713,7 +9713,7 @@ alveoli 3
 alveoliform 1
 aduncated
 aquatints
-alveololabial 1
+alveololabial 2
 achene 1
 ambries 1
 alveololingual 3
@@ -10444,7 +10444,7 @@ ametrope 2
 antshrike 1
 ametropia 1
 ametrous
-amhar
+amhar 1
 afterbirths 4
 alcade
 aminophylline 2
@@ -13087,7 +13087,7 @@ actinobacillosis 1
 anigh 1
 apprenticeship
 ablach
-alienize
+alienize 1
 autognosis 1
 acronical 2
 ascus 1
@@ -16286,7 +16286,7 @@ amphigouris
 autoregenerator 1
 anthochlor
 antitobacconist 2
-auscultative 1
+auscultative 2
 antitonic
 artistical 5
 autoneurotoxin 1
@@ -17212,7 +17212,7 @@ aspired 4
 androphagous 2
 althaeas 1
 almudes 3
-antivirus 1
+antivirus 2
 aponeurotomy 1
 aponic 1
 archipterygial 1
@@ -18263,7 +18263,7 @@ acquisitum 1
 adjunct 1
 awshar 2
 arability 2
-arabinic 1
+arabinic 2
 arabinosic
 arabinoside
 alibility 2
@@ -20599,7 +20599,7 @@ alteza 2
 actinomere 1
 athecate
 ating 1
-arthrogastran
+arthrogastran 1
 alfet 5
 aeaean 3
 anesthetists 1
@@ -21685,7 +21685,7 @@ arrhinia
 audiotape 1
 askar 1
 almandine 1
-antivenene
+antivenene 1
 apothegmatical 1
 amidoacetophenone 3
 asseal 1
@@ -22339,7 +22339,7 @@ amollish 1
 abbr 1
 astrocytomas
 anagnost 2
-ashy 1
+ashy 2
 anal
 anhaline 2
 asperger 1
@@ -23227,7 +23227,7 @@ anapaganize
 atticisms
 atticist 1
 apollonicon
-atticomastoid 4
+atticomastoid 5
 amandin
 apiculture 2
 attila 1

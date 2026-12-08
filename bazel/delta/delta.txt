@@ -75,7 +75,7 @@ dacoiting 1
 depressibility 4
 debilitating 2
 dactylion
-deltal 1
+deltal 2
 dobbin 2
 disfavorer 2
 damning 1
@@ -832,7 +832,7 @@ daddy
 downpours 2
 danic
 dingthrift 5
-dwell
+dwell 1
 dams 1
 dyscrystalline 1
 danoranja 1
@@ -1377,7 +1377,7 @@ duodecillion 1
 denierage 2
 diatomin 3
 doyennes
-derry 1
+derry 2
 deworm
 dave 2
 davenport 1
@@ -5971,7 +5971,7 @@ deprogrammings
 deprograms 3
 dropforged 2
 deprome 1
-demisphere 3
+demisphere 4
 drawling 2
 disaffectedly 1
 deprostrate
@@ -7386,7 +7386,7 @@ discount 2
 demoniacally
 demiadult 3
 detonating 2
-decenyl 1
+decenyl 2
 detonation 3
 disowned 2
 detonations 1
@@ -7878,7 +7878,7 @@ drofland 6
 disard 1
 desmocyte
 dispenser 7
-dihydrogen 2
+dihydrogen 3
 dewberries 1
 dewcap 2
 disbudder 3
@@ -8610,7 +8610,7 @@ decigramme 3
 dibatis 2
 dystaxia 2
 diapsida
-dyskinetic 2
+dyskinetic 3
 deathin 2
 douanier 1
 dyarchy 5
@@ -11828,7 +11828,7 @@ daydreamed 4
 devitalised 2
 dogma 2
 defiler
-discruciate
+discruciate 1
 dived
 dislimning 1
 damascenine 2
@@ -13418,7 +13418,7 @@ dennstaedtia 4
 disrated 3
 disrecommendation 2
 digitalis 4
-disregard 3
+disregard 4
 demiglace
 dought 2
 dumbheaded 2
@@ -13860,7 +13860,7 @@ ductileness
 dancery 1
 devours
 distemperedly
-dendritically 3
+dendritically 4
 drinn 2
 distempering 1
 distemperoid 3
@@ -14506,7 +14506,7 @@ diwani 3
 drugge 1
 dividually 2
 disports 2
-didn 3
+didn 4
 dad 1
 demurest 2
 diformin 3
@@ -14962,7 +14962,7 @@ defrauders 2
 doesn 1
 desiccatory 2
 doffing 1
-demiracle 2
+demiracle 3
 diaphanometry 4
 dhikr
 disconsonancy 1
@@ -15008,7 +15008,7 @@ dreamland
 dueler 1
 dogfennel 4
 darabukka 1
-discernibly 3
+discernibly 4
 dogfights 1
 diagrammatically 3
 divus 2
@@ -15290,7 +15290,7 @@ dolomedes
 discovery 4
 dolomite 2
 derries 3
-dose
+dose 1
 dolomitic 2
 descriptives 1
 dorididae 2
@@ -15984,7 +15984,7 @@ dumfounds 5
 dermestidae 3
 dotterels 3
 ducato
-dammara 3
+dammara 4
 dottier
 dragonnade 1
 dia
@@ -17158,7 +17158,7 @@ diaphaneity 2
 diswont 1
 drinks
 dynamics 1
-dansants
+dansants 1
 daffiest 1
 decachord 1
 dreary 3
@@ -17847,7 +17847,7 @@ denervate 2
 dabb
 desubstantialize 4
 dunst 1
-dezincing 1
+dezincing 2
 dudism
 diaconicum 2
 defilement 1
@@ -18272,7 +18272,7 @@ duckboards 3
 diseuse 3
 demonian 6
 dustcloths 1
-dunkled 4
+dunkled 5
 discipline 4
 discalceate
 diacoca 1
