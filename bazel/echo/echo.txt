@@ -1164,7 +1164,7 @@ edoni 4
 excisemen 3
 entrochite 3
 edplot 1
-edrioasteroidea 3
+edrioasteroidea 4
 epipany 1
 electrotyped 2
 epaulette 1
@@ -2392,7 +2392,7 @@ excathedral 1
 ectromelia 2
 exanguin 3
 exasperating
-epidotization 5
+epidotization 6
 exognathion
 etherealisation 1
 exauthorize 4
@@ -3270,7 +3270,7 @@ eluvies 3
 euphonize 1
 ethopoeia 3
 ellwand 2
-ermitophobia 4
+ermitophobia 5
 empathizes 3
 empiriological 3
 effacement 1
@@ -5767,7 +5767,7 @@ endofaradism 2
 enolases 3
 exition 3
 ethicize 5
-enteroanastomosis
+enteroanastomosis 1
 engiscope 1
 enigmatization
 engystomatidae 1
@@ -12341,7 +12341,7 @@ excepable 1
 eaning 1
 eviscerations 1
 evectant 2
-exertionless 2
+exertionless 3
 eschscholtzia 3
 estuate 2
 elric 2
