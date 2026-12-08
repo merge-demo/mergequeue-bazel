@@ -6382,7 +6382,7 @@ diplotene 2
 disassociation 2
 dorsiventral 8
 dielec
-derodidymus 1
+derodidymus 2
 derog 1
 demeanour 2
 doronicum
