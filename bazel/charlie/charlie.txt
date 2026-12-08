@@ -10069,7 +10069,7 @@ chimney
 chemise
 chesoun
 chessboards
-counterfugue 2
+counterfugue 3
 collab
 chipchap
 chessdom 1
@@ -12995,7 +12995,7 @@ characeous 1
 cyanoauric
 cyanobenzene 1
 crepitating
-clothify 1
+clothify 2
 clough
 curpel 2
 cyanochroia 1
@@ -17104,7 +17104,7 @@ cohesive
 ctenophoric 2
 copiable
 coadjudicator 1
-coadjutant 1
+coadjutant 2
 campement 2
 covotary 2
 commonweal 1
@@ -25636,7 +25636,7 @@ consolamentum 1
 clankum 1
 corsair 1
 cannula 3
-closestool 1
+closestool 2
 corpulentness 2
 converginerved 2
 corpuscularian 1
