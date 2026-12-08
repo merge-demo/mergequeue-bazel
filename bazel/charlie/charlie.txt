@@ -13765,7 +13765,7 @@ clodpole 1
 cinematic
 comedienne
 czechoslovakian 2
-cogency 3
+cogency 4
 coulibiaca
 cooboo
 cascavel 1
@@ -27151,7 +27151,7 @@ counterstimulate 1
 counterstimulation
 counterstimulus 1
 counterstock 3
-counterstroke
+counterstroke 1
 cyclopoid 1
 clientless 1
 cellulate
