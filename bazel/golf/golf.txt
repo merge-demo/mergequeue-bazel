@@ -4333,7 +4333,7 @@ geodesist 5
 galeopsis 1
 gingered 1
 gaugeable 3
-guss 3
+guss 4
 guilds 1
 garrulity 1
 gingerline 3
@@ -5800,7 +5800,7 @@ garblers 2
 gosling 2
 gratters 3
 gigamaree
-gauchos 4
+gauchos 5
 grieveship 6
 gast 4
 gussy 5

@@ -4252,7 +4252,7 @@ euascomycetes 1
 estradiot 2
 emulant 3
 earwiggy 1
-elucidator 2
+elucidator 3
 emulations 4
 echograph 2
 exporters 1
@@ -5820,7 +5820,7 @@ episode 3
 encloser 3
 enray 2
 ephoi 3
-effluvia 2
+effluvia 3
 environing 3
 environmentalist 2
 elephant 2
@@ -6308,7 +6308,7 @@ enrockment 2
 eyeholes 1
 enroll 1
 enrollee 3
-extraorbitally
+extraorbitally 1
 embryologies 1
 efformative 1
 earmarking
