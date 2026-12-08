@@ -3119,7 +3119,7 @@ boneset 1
 baselevel 1
 biradiate 2
 bismarck 1
-bustards 3
+bustards 4
 boswellize
 basella 5
 basellaceae 1
@@ -6815,7 +6815,7 @@ brusqueness 4
 boy 2
 bilic 1
 berwick 2
-bummaree 1
+bummaree 2
 burley 1
 baroi 3
 bes
