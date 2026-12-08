@@ -146,7 +146,7 @@ cardiolith 1
 catholici 1
 crudes
 cabled
-cablegram 1
+cablegram 2
 cablegrams 1
 cruors 1
 clinopyroxene 1
@@ -3828,7 +3828,7 @@ centricity 1
 carbolising
 carbolize 1
 carbolized 1
-carbolizes
+carbolizes 1
 carbolizing
 carmelite
 caladium 1
@@ -6600,7 +6600,7 @@ chatoyancy
 ceaselessness 1
 cryogenically
 ceases 2
-ceasing 1
+ceasing 2
 conferment
 calamariaceae
 cebalrai
@@ -22172,7 +22172,7 @@ chickee 1
 confusion 1
 confusions
 confusticate 1
-clapmatch
+clapmatch 1
 confustication 3
 confutability
 confutator
