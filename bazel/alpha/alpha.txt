@@ -1091,7 +1091,7 @@ agra 3
 abusefully 1
 abusefulness 1
 arabinose 2
-antiegoism 3
+antiegoism 4
 aminomyelin 2
 aroint 1
 abuses 1
@@ -2125,7 +2125,7 @@ anematize 1
 acrostolion 2
 atticize 1
 acroteral 1
-achilous 1
+achilous 2
 achylous 3
 amakosa 2
 alts
@@ -2796,7 +2796,7 @@ antianthropocentric 1
 antireactionary 1
 acroleins 1
 acrolithan
-acheirous 1
+acheirous 2
 apachette
 awork 1
 antiferromagnetic 2
@@ -3645,7 +3645,7 @@ adroitest
 adenolymphocele 2
 asexualized 1
 angelship 1
-adenoliomyofibroma 2
+adenoliomyofibroma 3
 aracari 1
 anarch 1
 agentry 1
@@ -4096,7 +4096,7 @@ aeolididae 1
 affinal
 anglification 1
 admonishments
-appressor 1
+appressor 2
 apply
 agrief
 antihypertensives 3
@@ -5695,7 +5695,7 @@ apocopating 1
 antechurch 1
 ajax 1
 angulatosinuous
-agalwoods 1
+agalwoods 2
 arthrodial
 adiposes
 adulter 1
@@ -8136,7 +8136,7 @@ autocatharsis 1
 algidities
 algidness 4
 agriologist 1
-aeronautics
+aeronautics 1
 afft 1
 anticreationist
 aghlabite 2
@@ -8859,7 +8859,7 @@ antevocalic 1
 arrayment
 armouries
 audiometries 1
-alderliefest 1
+alderliefest 2
 adermin 2
 alids
 allochiria 1
@@ -9713,7 +9713,7 @@ alveoli 3
 alveoliform 1
 aduncated
 aquatints
-alveololabial 1
+alveololabial 2
 achene 1
 ambries 1
 alveololingual 3
@@ -10877,7 +10877,7 @@ argolian
 ammono 3
 ammonoidea 1
 ammonoidean 1
-aerocartography 4
+aerocartography 5
 anaglyphy
 ammonoids 2
 ammonolitic 2
@@ -13087,7 +13087,7 @@ actinobacillosis 1
 anigh 1
 apprenticeship
 ablach
-alienize
+alienize 1
 autognosis 1
 acronical 2
 ascus 1
@@ -14348,7 +14348,7 @@ anthogenetic 2
 anticreation 2
 anthoid
 anthokyan 2
-autographic 2
+autographic 3
 amasesis 2
 antinovels
 anthol 1
@@ -15803,7 +15803,7 @@ appropriament 2
 alkane 1
 acenesthesia 2
 agujon 2
-asport 3
+asport 4
 antiphona
 aminobarbituric 2
 antieugenic 2
@@ -16286,7 +16286,7 @@ amphigouris
 autoregenerator 1
 anthochlor
 antitobacconist 2
-auscultative 1
+auscultative 2
 antitonic
 artistical 5
 autoneurotoxin 1
@@ -18263,7 +18263,7 @@ acquisitum 1
 adjunct 1
 awshar 2
 arability 2
-arabinic 1
+arabinic 2
 arabinosic
 arabinoside
 alibility 2
@@ -19094,7 +19094,7 @@ alphanumeric
 agritos 1
 actu 2
 amendable 1
-anthocyanidin
+anthocyanidin 1
 acetaminophen 2
 archpriestship 1
 archprimate 1
@@ -20330,7 +20330,7 @@ amendments 1
 autolith 1
 apophysitis 1
 arsenious 2
-acephaline 3
+acephaline 4
 amplifiers 2
 abacuses
 arsenites 2
@@ -21685,7 +21685,7 @@ arrhinia
 audiotape 1
 askar 1
 almandine 1
-antivenene
+antivenene 1
 apothegmatical 1
 amidoacetophenone 3
 asseal 1
@@ -22339,7 +22339,7 @@ amollish 1
 abbr 1
 astrocytomas
 anagnost 2
-ashy 1
+ashy 2
 anal
 anhaline 2
 asperger 1
@@ -23227,7 +23227,7 @@ anapaganize
 atticisms
 atticist 1
 apollonicon
-atticomastoid 4
+atticomastoid 5
 amandin
 apiculture 2
 attila 1
@@ -24328,7 +24328,7 @@ autopsychoanalysis 2
 autopsychosis
 autopsied 1
 autopsies 3
-ambrose
+ambrose 1
 archprophet 3
 abaters
 autoptically 2
