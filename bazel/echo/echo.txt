@@ -1528,7 +1528,7 @@ extracalendar 4
 ettarre 2
 emmetropism 4
 egesta 3
-eggberries 1
+eggberries 2
 enfranchising 2
 eurythermal 3
 eyeable 2
@@ -3819,7 +3819,7 @@ electrized 1
 ekerite 4
 enterprisingly 2
 expiratory 3
-esthetical 1
+esthetical 2
 emparl 2
 ethnohistorical 2
 extolled 1
@@ -4494,7 +4494,7 @@ enceinte
 entozoology 4
 entozoal 1
 endolabyrinthitis 2
-encephalomyelopathy 3
+encephalomyelopathy 4
 encenter 1
 ensilage 3
 endolithic 2
@@ -7014,7 +7014,7 @@ entrelac 2
 emetically 1
 epilogued 3
 escalops 2
-eburnation 1
+eburnation 2
 enwood 1
 eneas 1
 eustyle 6
@@ -7036,7 +7036,7 @@ economising 3
 erythrochaete 1
 earphone 4
 enactory 4
-embellished 3
+embellished 4
 epiphenomenon
 eundem 1
 emote 1
@@ -7559,7 +7559,7 @@ encephalopathic
 earnie 4
 electronics 4
 eastward
-epicedian 2
+epicedian 3
 epicedium 4
 entropies 2
 eburine 2
@@ -7852,7 +7852,7 @@ encrinoid 5
 extirpationist 5
 essentialized 1
 euconjugatae 1
-epigonium 1
+epigonium 2
 euraquilo 2
 extractions 3
 epigonous 2
@@ -13575,7 +13575,7 @@ exsufflate 1
 exsufflation 1
 epithymetical
 extracutaneous 5
-evasions 1
+evasions 2
 echidnas 2
 escheating 2
 enjoinder 4
@@ -13777,7 +13777,7 @@ elephas 2
 extolls 4
 eskimos 4
 extorters 4
-extortion 2
+extortion 3
 embroiling 3
 endopterygotism
 earthliness
