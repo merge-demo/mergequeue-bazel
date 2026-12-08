@@ -3827,7 +3827,7 @@ duplexed 2
 dropped 3
 despatched 1
 discommender 3
-deimos 2
+deimos 3
 daffs 1
 dallan 3
 decharm 1
@@ -4663,7 +4663,7 @@ demivolt 1
 disprobative 1
 demissory
 demystify 1
-deus 3
+deus 4
 demystification 3
 demurring
 dismantle 2
