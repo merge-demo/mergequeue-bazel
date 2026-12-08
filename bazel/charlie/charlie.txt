@@ -3815,7 +3815,7 @@ carbohydrogen
 carboy 1
 celestes 1
 carboys
-cyathoid
+cyathoid 1
 carbolate
 carbolated 1
 cerning 1
@@ -14043,7 +14043,7 @@ caecal 1
 cyprinodontes
 cyprinodontoid 1
 camstrary 2
-congenital
+congenital 1
 colusite 1
 cyprinoidean 2
 chasten 1
@@ -15446,7 +15446,7 @@ clarifying 1
 clarin 2
 cleaved
 clarinet
-clarinetist 1
+clarinetist 2
 conditione 1
 comether 1
 clarinetists 2
@@ -15895,7 +15895,7 @@ clinium 2
 camauro 2
 cicatrisate 2
 cannabinaceae 1
-choree 1
+choree 2
 comedown
 clematite 1
 clemence 2
@@ -16716,7 +16716,7 @@ clotty
 clotting 1
 characterful
 cloture
-clotured 1
+clotured 2
 clotures
 confixed
 coachee
@@ -19662,7 +19662,7 @@ cheir 1
 consolidant
 comanic 1
 comarum
-comate 1
+comate 2
 cowerer
 coquilla 2
 camarilla
@@ -23384,7 +23384,7 @@ containerships 1
 centenarianism 1
 containing 2
 covert 2
-contains 1
+contains 2
 canzonetta
 courtby
 contakion
@@ -24597,7 +24597,7 @@ choring
 contemporised
 cosmati 1
 chancily 1
-copihue 3
+copihue 4
 ckw 2
 chutzpahs 1
 centigrade
@@ -25631,7 +25631,7 @@ cleverness
 corpsman 2
 corpulences
 coprah 2
-corpulencies
+corpulencies 1
 consolamentum 1
 clankum 1
 corsair 1
