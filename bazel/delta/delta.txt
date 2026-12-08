@@ -4186,7 +4186,7 @@ deinsularize 2
 depopulations 2
 decylenic 2
 delocalised 3
-delocalize 3
+delocalize 4
 dermoreaction 2
 decrustation 2
 dretch 1
