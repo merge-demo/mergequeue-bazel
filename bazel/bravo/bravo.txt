@@ -845,7 +845,7 @@ bagasses 2
 berceaunette 2
 badhan 3
 bruxisms 1
-beflags 2
+beflags 3
 boohoos 1
 bravura
 bleachs 2
@@ -2719,7 +2719,7 @@ brutalisation 8
 bogomile 3
 buoyantly
 branching 3
-barnumism 5
+barnumism 6
 bienne
 blitum 1
 betrothals 1
@@ -4653,7 +4653,7 @@ bedews 1
 broadgage 2
 brunhild 3
 breakfastless 1
-beltmaking 2
+beltmaking 3
 bhikhari 2
 briquetted 2
 bedfellows 2
@@ -8102,7 +8102,7 @@ birring 1
 biotherapy 1
 bioherms 1
 binocularity
-bourbon 3
+bourbon 4
 bug 3
 blasphemer 2
 beltmaker 2
@@ -8138,7 +8138,7 @@ bespreading 1
 blossomed 2
 bivalencies 1
 bloodbird 3
-bateaux 4
+bateaux 5
 bieldy
 brawlier 1
 bossa 2
@@ -13049,7 +13049,7 @@ balneae 2
 borofluoric 1
 bedrop 1
 braggartry 1
-bulder 1
+bulder 2
 bordroom
 botchier 4
 borinqueno 1
@@ -13955,7 +13955,7 @@ bromatium 2
 barwise 1
 bacteriofluorescin 1
 backstage 3
-borghese
+borghese 1
 barathron 2
 brooders 4
 bassi 3
@@ -14055,7 +14055,7 @@ bathhouses 1
 bicuspidate 1
 brachydactylism 3
 bebusy
-bottlebird 1
+bottlebird 2
 brachydodromous 3
 boc
 boding
@@ -15730,7 +15730,7 @@ brochettes 1
 burble 1
 bigfoot
 brambly 2
-beamster 2
+beamster 3
 bandmasters
 brainiest 2
 bruyere 2
@@ -17466,7 +17466,7 @@ biatomic 3
 brulots 4
 boomage 3
 bareboned
-bruskest 1
+bruskest 2
 bunter 1
 bridles 1
 blacklight 1
@@ -18187,7 +18187,7 @@ butlers 1
 butlership 1
 bichy 1
 braggadocianism
-besprinkler 1
+besprinkler 2
 buttonlike
 butolism 2
 beltway 1
