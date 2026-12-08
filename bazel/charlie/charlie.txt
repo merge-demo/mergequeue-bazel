@@ -956,7 +956,7 @@ changedness 2
 canalling 2
 clipper 1
 conveyancing 2
-cortically
+cortically 1
 chunter
 cholick 1
 charpais 1
@@ -3019,7 +3019,7 @@ cowleeching
 cellocut 1
 cantoning 1
 cantonize
-colectomy
+colectomy 1
 countergager 1
 cantoral
 cantoria
@@ -5225,7 +5225,7 @@ credens
 casky 4
 clearer 2
 casking
-casks 1
+casks 2
 caspar 2
 castings 1
 casparian 1
@@ -6528,7 +6528,7 @@ chemins 1
 cavillous 1
 cavils 1
 cyaathia
-cavina
+cavina 1
 cynicisms
 cavitary 2
 closeup 1
@@ -7992,7 +7992,7 @@ chaber 1
 cucullately 1
 crystalliform 1
 clottedness 1
-chablis 1
+chablis 2
 coelarium
 crannog 1
 chabouk 2
@@ -8231,7 +8231,7 @@ compressing 1
 caracoli 2
 chalazium
 chandam 2
-cellulomonas
+cellulomonas 1
 causewayed 2
 chalazoidite 1
 cercarias
@@ -8833,7 +8833,7 @@ cheville
 characine
 creasiest 3
 coercibly 3
-cuya 1
+cuya 2
 cenospecific
 characins 1
 charity 1
@@ -10430,7 +10430,7 @@ coryphaena 1
 clinocephalic 1
 courtiery
 chihfu 1
-cephalograph
+cephalograph 1
 chihuahuas 1
 comephorous 2
 chikara
@@ -13881,7 +13881,7 @@ cautivo 1
 cinnamodendron 1
 chondroclast 1
 cusconin
-cinnamol
+cinnamol 1
 cinnamonic 1
 cucking
 cinnamonlike 1
@@ -19962,7 +19962,7 @@ commandry 2
 cachinnated
 caudata
 commark 4
-croupal 1
+croupal 2
 coinheres 2
 conjectural 2
 commassation 1
@@ -22705,7 +22705,7 @@ conquerment 1
 conqueror 1
 coster 1
 china
-coalized
+coalized 1
 carbonylated 3
 conquerors 3
 cystadenosarcoma
@@ -25929,7 +25929,7 @@ corticolous 2
 corticose 1
 corticosteroids 1
 clandestinity 1
-convexity 1
+convexity 2
 callovian 1
 ceintures 2
 corticotrophin
@@ -26031,7 +26031,7 @@ contagionist 1
 coypu 2
 cosenator 2
 cosentiency 1
-consignor
+consignor 1
 cosentient
 crannoge
 cosettler 1
@@ -26785,7 +26785,7 @@ coldest 3
 counterdigged
 cladautoicous 2
 cerebroscopy 1
-counterdike
+counterdike 1
 coltishness 1
 caaming
 counterdisengagement
@@ -27170,7 +27170,7 @@ countertally
 countertaste 6
 camarine 4
 countertechnicality 1
-countertendency 1
+countertendency 2
 cavalry 1
 carcasses 2
 cataspilite 1
@@ -28266,7 +28266,7 @@ calcar 3
 colons 1
 crassest 1
 conspiratory
-certioration
+certioration 1
 considerance
 choroidoiritis 2
 cryptogrammic 3
