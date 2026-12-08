@@ -75,7 +75,7 @@ dacoiting 1
 depressibility 4
 debilitating 2
 dactylion
-deltal 1
+deltal 2
 dobbin 2
 disfavorer 2
 damning 1
@@ -2066,7 +2066,7 @@ daikered 2
 devotion 1
 dimedon 3
 downgate
-debilities
+debilities 1
 decaying
 diopsimeter 2
 diety 2
@@ -3995,7 +3995,7 @@ decides
 disintensify
 duplex 3
 devitalise 1
-deputized
+deputized 1
 distune 1
 delectating 4
 damnously 1
@@ -4890,7 +4890,7 @@ denature 1
 dramseller 1
 deactivator 1
 demonolater 2
-drupose 2
+drupose 3
 dismality 1
 dissimilation
 dissecting
@@ -7519,7 +7519,7 @@ deuteration 1
 denucleate 4
 demarcator 2
 desulfurized 3
-digitalizing
+digitalizing 1
 disenchain 2
 dittos 1
 dearnesses
@@ -7762,7 +7762,7 @@ deadweight 3
 deviser 1
 devising
 direption 1
-detailism 3
+detailism 4
 diglyph 1
 devisor
 decrier 1
@@ -12865,7 +12865,7 @@ diacoele 1
 darklier 2
 decalcify 4
 dubhe 1
-drywalls 2
+drywalls 3
 diodia 1
 descensory 2
 disminion
@@ -13181,7 +13181,7 @@ displayable 2
 dumaist 2
 depositive 2
 dhava 1
-dongolas 1
+dongolas 2
 diazole 3
 dovetailed 3
 demoralize 2
@@ -13860,7 +13860,7 @@ ductileness
 dancery 1
 devours
 distemperedly
-dendritically 3
+dendritically 4
 drinn 2
 distempering 1
 distemperoid 3
@@ -13917,7 +13917,7 @@ dinero 2
 disorganizer 4
 donatiaceae 2
 distinctity 1
-dispiritingly 1
+dispiritingly 2
 distinctiveness 1
 diapophyses 4
 distinguee 1
@@ -14338,7 +14338,7 @@ dynastical 2
 deign 1
 deanship 2
 desoxyribose 3
-dishallucination 3
+dishallucination 4
 decimestrial 5
 diuranate
 dreadingly 1
@@ -14535,7 +14535,7 @@ depicters 2
 duodenary 2
 divinizing 2
 detribalization 1
-divisa 1
+divisa 2
 dimethylketol
 diphaser 1
 directrixes 1
@@ -14886,7 +14886,7 @@ dodder 1
 differingly 1
 dormancy 3
 drail 2
-dodderers
+dodderers 1
 dodders 2
 dago
 doddie 1
@@ -15290,7 +15290,7 @@ dolomedes
 discovery 4
 dolomite 2
 derries 3
-dose
+dose 1
 dolomitic 2
 descriptives 1
 dorididae 2
@@ -15346,7 +15346,7 @@ daimioate 2
 donationes 2
 deserver 1
 dome 2
-dyssnite 1
+dyssnite 2
 dysaesthetic
 digitipinnate 2
 dilemmas
@@ -15578,7 +15578,7 @@ doob 1
 diazobenzene 2
 doodab 1
 demurrages 2
-dowdyish 4
+dowdyish 5
 dehnstufe 3
 dyvours 3
 doodlebug 2
@@ -15984,7 +15984,7 @@ dumfounds 5
 dermestidae 3
 dotterels 3
 ducato
-dammara 3
+dammara 4
 dottier
 dragonnade 1
 dia
@@ -16512,7 +16512,7 @@ dilucidate
 disdainable 4
 diomedes 2
 disjuncts 2
-dictated 3
+dictated 4
 dehydrofreezing 2
 dethroning 2
 dibblers
@@ -16833,7 +16833,7 @@ drumbeat 4
 drillbit 2
 darbukka 1
 drawliest
-donnishly 1
+donnishly 2
 dilettante 1
 drawloom 2
 dungari 2
@@ -18171,7 +18171,7 @@ dumpoke 2
 deltohedra 1
 dumps 2
 dissective 1
-dumsola
+dumsola 1
 disdiaclastic 1
 distrust 1
 dunbird
