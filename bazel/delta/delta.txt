@@ -4608,7 +4608,7 @@ dellies 1
 disroof 1
 debentured 1
 disavows 2
-disgust 2
+disgust 3
 dackers 3
 demipique 2
 devotedness 2
