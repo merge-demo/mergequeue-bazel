@@ -4051,7 +4051,7 @@ cardamom
 cicatrise
 cardamon
 centenary 1
-cardamum 3
+cardamum 4
 cardanol
 chymist 2
 cardboard 2
@@ -4575,7 +4575,7 @@ consummatory 1
 chukar 1
 carnitine 2
 collie 1
-carpologically 1
+carpologically 2
 carnival 1
 carnivalesque
 contrastimulation
@@ -12558,7 +12558,7 @@ clattertrap
 chronicling
 chronicon 1
 chronics
-craddy 2
+craddy 3
 chronique
 contingency 1
 commerceless 2
@@ -20225,7 +20225,7 @@ camouflages 1
 classicalize
 commonance
 commoney 2
-cosmogenesis
+cosmogenesis 1
 crossword
 commoning 2
 cambist 1
@@ -28860,7 +28860,7 @@ chollers
 consignified 1
 chorti
 countless
-cretism 2
+cretism 3
 cretize 2
 cretonne 2
 collogue 2
