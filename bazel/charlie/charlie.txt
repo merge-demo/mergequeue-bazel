@@ -9754,7 +9754,7 @@ chelated
 cattish 2
 chelating 3
 chelator
-chelerythrine
+chelerythrine 1
 collisions 2
 conjunctiva 2
 chelicer 2
@@ -19692,7 +19692,7 @@ combating
 combative
 combativeness 2
 cocainized
-chrysanthemum 2
+chrysanthemum 3
 crokinole
 carbone 1
 combatting 1
