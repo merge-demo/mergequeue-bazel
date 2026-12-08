@@ -1457,7 +1457,7 @@ esconson 3
 electrophoresis 1
 eelpout
 effort 3
-ethmovomer 3
+ethmovomer 4
 environic 3
 emmenic
 emeline 1
@@ -2948,7 +2948,7 @@ erythrasma
 elliptical 2
 embarrassments 3
 eyewinks 2
-elicitation 3
+elicitation 4
 elicitor 1
 equivalvular 1
 enricher 5
@@ -3568,7 +3568,7 @@ entocone 5
 embolomalerism 3
 enervator 1
 exceeder
-equoid 3
+equoid 4
 epicureanism 3
 erysipelatoid 1
 exothermally 4
@@ -4010,7 +4010,7 @@ exultancy 4
 esothyropexy 2
 estus 1
 effloresce
-etherealized 6
+etherealized 7
 epilamellar
 etymologise 4
 evangelian 3
@@ -4895,7 +4895,7 @@ exponentiations 1
 elemental 4
 effeminateness 2
 excludible 7
-explete 6
+explete 7
 enjamb 3
 encroachments 2
 epitaxic 3
@@ -5854,7 +5854,7 @@ engrainer 2
 electrocratic 3
 engraining 3
 enwoven 2
-ekaha 1
+ekaha 2
 eulerian 6
 embergeese 1
 engramme 2
@@ -6969,7 +6969,7 @@ entrainment 3
 entrains 2
 emissaryship 2
 entrancedly 3
-entrancement 3
+entrancement 4
 ectotrophi 2
 enscene
 empusa 2
@@ -8000,7 +8000,7 @@ eupraxia 1
 equalizers 4
 epingle
 epinicia 2
-ernie 7
+ernie 8
 extrusion 3
 eyebath 3
 epinyctis 1
@@ -8484,7 +8484,7 @@ electrophotometry 2
 epileptoid
 ergatandrous 1
 exterminators 2
-electrodissolution 2
+electrodissolution 3
 eydent 2
 expansions 2
 externally 2
@@ -9753,7 +9753,7 @@ enrobing 2
 eucharist 1
 exfoliatory 3
 epyllion 2
-estivating
+estivating 1
 erythronium 5
 elamp 3
 eurhythmy 3
@@ -10463,7 +10463,7 @@ ensheath 1
 equiponderation 4
 elytrtra 1
 enoplan 3
-ethicalness 3
+ethicalness 4
 effluviums
 ericius
 etypically 3
@@ -12563,7 +12563,7 @@ enherit 1
 entryman 4
 elkdom 3
 eft 1
-eucosia 5
+eucosia 6
 exmeridian
 endorphin
 exoascaceous 5
@@ -13716,7 +13716,7 @@ elocular 3
 ecologies 1
 eliciting 1
 elementarity 5
-epicarid 4
+epicarid 5
 elatine 1
 endnote 2
 extratemporal 1
