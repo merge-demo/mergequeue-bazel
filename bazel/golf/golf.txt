@@ -10625,7 +10625,7 @@ gimmickry 4
 gunshop 2
 gulches
 gunsmithing 3
-grossification
+grossification 1
 grank 4
 gunstocker 2
 geronto 2
