@@ -6297,7 +6297,7 @@ edaphic 2
 enows
 electrotechnology 2
 euryscope 2
-ecclesiastry 1
+ecclesiastry 2
 enduring
 exspoliation 1
 electroengrave 1
@@ -11918,7 +11918,7 @@ engore 1
 euploeinae 3
 ectoderms 4
 emotionalist 3
-enragement
+enragement 1
 earthenware 1
 expurgation 1
 ephidrosis 3
