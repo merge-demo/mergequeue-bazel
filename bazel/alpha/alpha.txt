@@ -752,7 +752,7 @@ abrash
 abrasing 1
 aeromechanics 1
 abashment 1
-autogyro
+autogyro 1
 agnition 3
 accordatura
 asperation
