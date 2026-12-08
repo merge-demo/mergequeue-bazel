@@ -4190,7 +4190,7 @@ cardiorespiratory 4
 cardiorrhaphy 1
 cardiorrheuma
 cardiospermum 2
-celts 1
+celts 2
 cardiosphygmogram
 cardiosphygmograph
 catmalison 2
@@ -5473,7 +5473,7 @@ casuistess 1
 cormorants 1
 conchobor 1
 chains
-cutaneal 1
+cutaneal 2
 casuistically 1
 cyclopedia 1
 casuistry 2
@@ -11170,7 +11170,7 @@ chleuh
 chloasma 1
 cephalorachidian 4
 chloracne 2
-criminaldom 4
+criminaldom 5
 chloraemia 1
 chloragogue
 chloral 1
@@ -15513,7 +15513,7 @@ clashee 1
 controlling
 cojones 1
 clasher 1
-cleistogenous
+cleistogenous 1
 cogeneration
 clashers 1
 clashes 1
@@ -24558,7 +24558,7 @@ cutches 1
 coperta
 copes
 chelidon 1
-cantate
+cantate 1
 cophosis
 copia
 clapped 1
@@ -29500,7 +29500,7 @@ cravers
 cunye 2
 crystallomancy
 crystallometry
-continuist
+continuist 1
 conjunctional 1
 continental 1
 culpatory 2
