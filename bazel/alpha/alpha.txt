@@ -1139,7 +1139,7 @@ antirusts
 academist 1
 arboral 1
 academite 2
-academization 2
+academization 3
 allayed
 assurgency 1
 ankylotomy 1
@@ -6928,7 +6928,7 @@ argyranthemous
 antivitalistic 3
 alkalified
 anticomplement
-afflatus 1
+afflatus 2
 airtimes 2
 alanyls 1
 assailment
@@ -14819,7 +14819,7 @@ antichloristic 2
 antichlorotic 1
 abscissae
 antievangelical 1
-attinge
+attinge 1
 autoplasties 4
 anthropomorphosis 1
 akiyenik
@@ -17212,7 +17212,7 @@ aspired 4
 androphagous 2
 althaeas 1
 almudes 3
-antivirus 1
+antivirus 2
 aponeurotomy 1
 aponic 1
 archipterygial 1
@@ -20599,7 +20599,7 @@ alteza 2
 actinomere 1
 athecate
 ating 1
-arthrogastran
+arthrogastran 1
 alfet 5
 aeaean 3
 anesthetists 1
@@ -22399,7 +22399,7 @@ aldehydes
 augites 1
 ariolate 1
 aspidiotus
-acromegalic 1
+acromegalic 2
 ailurophobic 1
 assonia 2
 astrolabe 1
@@ -22884,7 +22884,7 @@ atabek
 alligatored 2
 analgesic 2
 abricock 2
-applicabilities 2
+applicabilities 3
 atomology 2
 auras
 afb 1
