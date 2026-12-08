@@ -7386,7 +7386,7 @@ discount 2
 demoniacally
 demiadult 3
 detonating 2
-decenyl 1
+decenyl 2
 detonation 3
 disowned 2
 detonations 1
@@ -17847,7 +17847,7 @@ denervate 2
 dabb
 desubstantialize 4
 dunst 1
-dezincing 1
+dezincing 2
 dudism
 diaconicum 2
 defilement 1

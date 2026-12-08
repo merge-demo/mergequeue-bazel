@@ -2948,7 +2948,7 @@ erythrasma
 elliptical 2
 embarrassments 3
 eyewinks 2
-elicitation 3
+elicitation 4
 elicitor 1
 equivalvular 1
 enricher 5
@@ -4010,7 +4010,7 @@ exultancy 4
 esothyropexy 2
 estus 1
 effloresce
-etherealized 6
+etherealized 7
 epilamellar
 etymologise 4
 evangelian 3
@@ -9753,7 +9753,7 @@ enrobing 2
 eucharist 1
 exfoliatory 3
 epyllion 2
-estivating
+estivating 1
 erythronium 5
 elamp 3
 eurhythmy 3
@@ -12563,7 +12563,7 @@ enherit 1
 entryman 4
 elkdom 3
 eft 1
-eucosia 5
+eucosia 6
 exmeridian
 endorphin
 exoascaceous 5
