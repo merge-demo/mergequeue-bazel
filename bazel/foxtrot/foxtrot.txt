@@ -707,7 +707,7 @@ farcial 1
 flapperhood 1
 flair
 foziness 2
-frettier 7
+frettier 8
 favourably
 fetichmonger 1
 foraminulose 2
@@ -1449,7 +1449,7 @@ fringing 1
 fetched 5
 fatuoid 2
 fatuus 5
-frankly 3
+frankly 4
 fairtime 4
 fantasie 5
 filago 6
@@ -2914,7 +2914,7 @@ feudalists 2
 fractionising 3
 freetrader 2
 fomentations 4
-fulham 2
+fulham 3
 foregahger 2
 featherweights 2
 frumpiness 2
@@ -2943,7 +2943,7 @@ flyoff 3
 filialness 2
 facier 2
 fooleries 3
-flukiness 1
+flukiness 2
 freezed 7
 foxberries 8
 fac 5
@@ -3483,7 +3483,7 @@ fingerable 2
 frostfishes 4
 foreseason 1
 fallback 3
-fighteress 2
+fighteress 3
 fatigation 2
 fighting 2
 formboard 4
@@ -4304,7 +4304,7 @@ firmarii 1
 furmeties 1
 flunkeys 4
 forrader 5
-filthier 2
+filthier 3
 farhand 4
 farragos 5
 flutemouth 2
@@ -5735,7 +5735,7 @@ fungous 2
 fuzzball 2
 frontlessly 3
 favorers 3
-fathoms 2
+fathoms 3
 furnage 2
 fungistatic 1
 frequentation 1
@@ -7050,7 +7050,7 @@ fists
 floriparous
 francis 6
 floater 5
-fimbriae
+fimbriae 1
 functioning 2
 foodful 4
 fulfilled 3
@@ -7793,7 +7793,7 @@ frostbite 3
 fluoridated 4
 fatelike 4
 footrail 4
-fleshier 4
+fleshier 5
 flung 3
 facingly 2
 forjudges 3
@@ -8187,7 +8187,7 @@ formicinae 1
 faddle 1
 fraught 5
 flourishable 5
-furores 3
+furores 4
 flockbed 7
 foghorn
 forewings 2
@@ -8702,7 +8702,7 @@ forgive 3
 flotage 4
 fizzing 4
 filii 2
-fourness 8
+fourness 9
 frightsome 2
 fogydom 5
 fortieth 1
@@ -8926,7 +8926,7 @@ flneuse 2
 footbridge 3
 favorableness 2
 foundrous 2
-farhands 2
+farhands 3
 flotative 6
 foragers 2
 flu 4
@@ -9424,7 +9424,7 @@ foodstuff 4
 foreteeth 2
 frary 2
 flouriness 2
-frolicly 2
+frolicly 3
 forlore 1
 frescoer 3
 fulsomeness 1
@@ -11215,7 +11215,7 @@ fistulae
 foreday 2
 farsang 2
 furzed 3
-funiculars 1
+funiculars 2
 funiform 6
 funje 5
 fount
