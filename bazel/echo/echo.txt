@@ -5334,7 +5334,7 @@ eliminability
 endosclerite 3
 extrahepatic 2
 eurybathic 2
-endoscope 5
+endoscope 6
 endoscopes 2
 equivocalities 1
 eradicators 2
