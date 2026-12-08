@@ -19669,7 +19669,7 @@ camarilla
 copintank 2
 catogene
 claptrap 2
-chemisorption
+chemisorption 1
 clefts 4
 comatiks 1
 comatosely
