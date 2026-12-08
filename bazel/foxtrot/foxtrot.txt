@@ -402,7 +402,7 @@ farfara 2
 fairishly 3
 fister 2
 fronde 4
-farcy
+farcy 1
 ficoes 2
 frislet 3
 faq 1
@@ -414,7 +414,7 @@ fasciae 3
 fibrocartilaginous 1
 forthon 1
 flouting 2
-frows 3
+frows 4
 foredesk 2
 fusetron 2
 festive 3
@@ -3012,7 +3012,7 @@ fiar 2
 fricasseeing 1
 fiaroblast 5
 foreordained
-flirts 4
+flirts 5
 flaggelation 2
 forbs 3
 furiousness 1
@@ -4377,7 +4377,7 @@ frate 2
 fibroplastic 1
 flyte 3
 figureheads 3
-flavo 2
+flavo 3
 furied 2
 frogfishes 2
 fathomed 1
@@ -6559,7 +6559,7 @@ flamless 1
 furrings 4
 flibbertigibbets 4
 flysches 9
-flattened 5
+flattened 6
 feaked 1
 fluxile 4
 faunistical 6
@@ -7246,7 +7246,7 @@ footsy 2
 foiled 5
 footslogger 6
 flailed 6
-financiery 2
+financiery 3
 fatstocks 2
 fluorogen
 foregoing 1
@@ -9033,7 +9033,7 @@ forwork 2
 fiendship 4
 feudaries 2
 flirtational 5
-flintified 2
+flintified 3
 flux 2
 fowlfoot 1
 fared 3
@@ -9256,7 +9256,7 @@ futilely 1
 fraises 4
 fretwise 2
 fascinery 2
-faradomuscular 1
+faradomuscular 2
 frontispieced 2
 fraktur 6
 fasciolet 1
@@ -10242,7 +10242,7 @@ frust 2
 fgrid
 fjarding 3
 firiness
-fishweed
+fishweed 1
 fennecs 5
 flamingoes 2
 foundationed 3
@@ -10523,7 +10523,7 @@ frowl
 fierily
 frowners 2
 faciend 2
-freq 5
+freq 6
 forstand 5
 frowsily 4
 footslogging 7
@@ -11260,7 +11260,7 @@ fenks 3
 felly 3
 finbacks 2
 forrit 4
-funster 1
+funster 2
 furans 1
 furacious
 file 5

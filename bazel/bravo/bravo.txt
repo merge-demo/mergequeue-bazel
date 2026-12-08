@@ -6085,7 +6085,7 @@ beans 1
 balneologic 2
 baronetising 1
 bulbel 1
-bhd 1
+bhd 2
 barricader
 bend 3
 bub 2
@@ -8184,7 +8184,7 @@ binds
 baryes
 baccar 2
 beswarming 2
-burls 1
+burls 2
 besqueeze 4
 bifaces 1
 bootlicked
@@ -8257,7 +8257,7 @@ bluegill 4
 bekerchief
 bawdiest 2
 budgie 2
-broodingly 1
+broodingly 2
 butterflyfish
 biblists
 beak 2
@@ -9637,7 +9637,7 @@ braize 3
 bulleting 1
 bisimine 2
 breaches
-bullish
+bullish 1
 bisymmetry 2
 brandyman
 bushily 3
@@ -12707,7 +12707,7 @@ bailsmen 2
 bookfold 2
 biometric 2
 bookhood 1
-bloodhounds
+bloodhounds 1
 bookings 2
 belamcanda 1
 blah 2
@@ -16010,7 +16010,7 @@ bronchos 2
 bronchoscopic 3
 benempted 2
 breastsummer 1
-bronchoscopist 1
+bronchoscopist 2
 backbear 3
 bronchospasm 1
 buttle 1
