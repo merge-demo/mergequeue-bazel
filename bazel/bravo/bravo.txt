@@ -470,7 +470,7 @@ benzoates 3
 backspaces 2
 blepharocera 4
 backspacing 1
-butteries 2
+butteries 3
 beestings 1
 brubu
 broomier 3
@@ -1686,7 +1686,7 @@ balneotherapia 1
 berdaches 2
 bates 4
 bahera 1
-bunty
+bunty 1
 bedumbing 2
 benzalphthalide 2
 beseeches 2
@@ -5219,7 +5219,7 @@ befurbelowed 1
 befurred 1
 begabled 2
 bowla 1
-begad 4
+begad 5
 bedders 2
 boskopoid 2
 blanky
@@ -6188,7 +6188,7 @@ beetle 1
 baffy 3
 benet 4
 brazas 2
-beneventan 3
+beneventan 4
 bibliography 3
 bijugous 3
 benevolency 3
@@ -8560,7 +8560,7 @@ billfishes 1
 bradypode
 bellflower 1
 balkanized 1
-bhuts 3
+bhuts 4
 bastionary 2
 bearskin
 billfolds 3
@@ -10073,7 +10073,7 @@ bkt
 beflum 3
 baboosh 2
 blaasop 1
-bedawee 1
+bedawee 2
 bodrag 3
 birlieman 3
 boxfish 3
@@ -10237,7 +10237,7 @@ blackness 1
 bebump 2
 bilged 1
 broomwort 2
-blackpatch
+blackpatch 1
 belongings 5
 beavering 2
 blennorrhoea 2
@@ -12735,7 +12735,7 @@ bunyoro 1
 bookmakers 2
 bidarka 1
 begarie
-baguet
+baguet 1
 bepimples 2
 bookmarks
 bastardisation 3
@@ -14997,7 +14997,7 @@ brecht 2
 bungholes
 billitonite 1
 brechtian 3
-bunchberries
+bunchberries 1
 bennettites
 burnut 1
 bredbergite
@@ -18288,7 +18288,7 @@ bamah 3
 buttyman
 biblioclast 1
 backwashing
-bowless 2
+bowless 3
 buttinski 1
 bourout 2
 buttled

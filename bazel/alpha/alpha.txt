@@ -1055,7 +1055,7 @@ abulia 1
 atticizing
 acustom 2
 axhammered 1
-averager 1
+averager 2
 accolent 1
 apt 3
 aggression
@@ -2030,7 +2030,7 @@ awakeable
 amritas 2
 amidoxy
 achagua
-amoret
+amoret 1
 apsychical 1
 apocope
 achalasia 3
@@ -3772,7 +3772,7 @@ ananke 1
 arteriosclerotic 1
 adhesiveness 2
 archaizer 1
-astrogeny 1
+astrogeny 2
 allayers 2
 adhibition 1
 antidemocracies
@@ -5852,7 +5852,7 @@ anisocarpic 1
 ampyx 2
 agendas 2
 aponeurosis 1
-ankylosaur 3
+ankylosaur 4
 agendum 1
 amovability
 agene 1
@@ -6429,7 +6429,7 @@ antiresonance
 amorado 2
 attempering 1
 alnascharism
-antefixa
+antefixa 1
 agrotype
 aurochloride 1
 anthotaxy
@@ -6668,7 +6668,7 @@ acarol
 autosign 3
 ailsyte
 anthropotoxin 2
-asteam 2
+asteam 3
 ailuridae 2
 aneurilemmic 3
 archvillain
@@ -12887,7 +12887,7 @@ antispiritual
 abscise 1
 arverni 2
 apolysin 1
-anatabine 1
+anatabine 2
 avidness 1
 aditio 1
 ameer 2
@@ -13312,7 +13312,7 @@ anorexic 2
 aquilawood 3
 albatross
 artery
-aproning 2
+aproning 3
 anisomyarian 3
 anisomyodous
 aetosaurus 1
@@ -13494,7 +13494,7 @@ arrobas 2
 airproofs
 aerophilatelist
 annihilationistical
-apophony 1
+apophony 2
 autocremation 2
 annihilative
 anaspalin 2
@@ -14814,7 +14814,7 @@ amperes
 antichlorine
 aminoplastic 3
 axile
-avowers 1
+avowers 2
 antichloristic 2
 antichlorotic 1
 abscissae
@@ -15912,7 +15912,7 @@ antipriesthood 1
 aminotriazole 2
 avaritia 1
 arni
-antiprime
+antiprime 1
 antiprinciple 2
 agrotis 1
 arrhizous 1
@@ -15938,7 +15938,7 @@ agalwood 2
 aporiae 2
 antipsalmist 2
 acidimeter 1
-armill
+armill 1
 accidia 1
 amici 1
 arnut
@@ -17630,7 +17630,7 @@ apolaustic 1
 antiagglutination 2
 antediluvial 1
 agouta 1
-apostlehood 2
+apostlehood 3
 appestats 2
 appetence 2
 automobilist 2
@@ -20186,7 +20186,7 @@ arterious
 alphabetise
 aphanesite 2
 argentometric 1
-arrenotoky 4
+arrenotoky 5
 arrentation 1
 arreption 1
 attributional
@@ -20534,7 +20534,7 @@ apperceptionistic 4
 archetype 1
 allemande 1
 areographic 1
-artful 1
+artful 2
 acetify 1
 antienvironmentalist
 artgum 3
@@ -25104,7 +25104,7 @@ amphicondyla 3
 axiferous 2
 antimonarchists 5
 argumentation
-apothegms 2
+apothegms 3
 abaptistum
 annealed 1
 axilemmas
