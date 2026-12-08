@@ -1742,7 +1742,7 @@ complexly 3
 cohabiter
 corneine 1
 calumba 2
-chipped 2
+chipped 3
 coloured 2
 calumniates 2
 comeliness 1
@@ -1837,7 +1837,7 @@ carrys 3
 caman 1
 chroococcaceous 2
 carucal 2
-cercelee
+cercelee 1
 camansi 1
 camara
 camarade 2
@@ -4051,7 +4051,7 @@ cardamom
 cicatrise
 cardamon
 centenary 1
-cardamum 3
+cardamum 4
 cardanol
 chymist 2
 cardboard 2
@@ -4575,7 +4575,7 @@ consummatory 1
 chukar 1
 carnitine 2
 collie 1
-carpologically 1
+carpologically 2
 carnival 1
 carnivalesque
 contrastimulation
@@ -5179,7 +5179,7 @@ cravo 1
 cavendish
 continuando
 casheen
-casher
+casher 1
 catchups 1
 cinematized
 cashers 2
@@ -6112,7 +6112,7 @@ catstep
 catstick 1
 ciderkin 2
 cafeterias
-catstitcher
+catstitcher 1
 carven 4
 calcitreation
 currane 1
@@ -9850,7 +9850,7 @@ coprophilic 2
 copperytailed
 chemistry
 chemists 2
-coenactor 1
+coenactor 2
 countess
 chawer
 chemitypy 1
@@ -12558,7 +12558,7 @@ clattertrap
 chronicling
 chronicon 1
 chronics
-craddy 2
+craddy 3
 chronique
 contingency 1
 commerceless 2
@@ -13578,7 +13578,7 @@ copartner 2
 chignons
 cymbocephalous 2
 convectional 2
-cymbopogon
+cymbopogon 1
 carbuncles
 cote 1
 cimbrian 1
@@ -17931,7 +17931,7 @@ canonics
 coelata
 charring 1
 coelder 3
-coelebogyne 1
+coelebogyne 2
 coelect
 cystonephrosis
 coelection
@@ -18145,7 +18145,7 @@ collar 2
 centralistic
 coequates 1
 creepage 1
-coerce 1
+coerce 2
 coerced
 controversion 1
 combust 3
@@ -21607,7 +21607,7 @@ condensedness 1
 condensers
 condenses 1
 cooba 1
-committeeman
+committeeman 1
 camphorating
 condensity 1
 condescended 2
@@ -22408,7 +22408,7 @@ costliness 2
 conyger 2
 colobin 1
 canterbury
-coniine
+coniine 1
 coextensive 1
 chemosensitivity
 cormophyte 1
@@ -22798,7 +22798,7 @@ caulicles 2
 congiaries 2
 consentable 2
 consentaneity 2
-consentaneous 1
+consentaneous 2
 consentaneousness 2
 continently
 consecutives 3
@@ -23097,7 +23097,7 @@ chkalik 3
 clysmian
 corymbs
 constablewick
-constabular
+constabular 1
 constabularies
 comminute 3
 coccolithophoridae
@@ -29163,7 +29163,7 @@ cotillons
 cryoconite 2
 cryogeny 2
 callidity
-cradleside 2
+cradleside 3
 cryogenics 1
 cloys 2
 catwalks 1
