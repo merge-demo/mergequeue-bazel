@@ -2202,7 +2202,7 @@ gombo 2
 graphanalysis 1
 granitiferous 2
 granes 4
-guarantying 4
+guarantying 5
 ghosting
 guberniya 2
 ganophyllite 3
@@ -2677,7 +2677,7 @@ gabardines 7
 gravelous 2
 guaican 3
 glyconean 5
-goggled 3
+goggled 4
 gymnodont 3
 genic 5
 gradgrindian 2
@@ -4577,7 +4577,7 @@ girella 1
 gracefully 4
 girellidae 4
 grotesqueries 3
-gurts 3
+gurts 4
 greenhorns 3
 gluelike 1
 gyrencephala 5
@@ -6299,7 +6299,7 @@ guiser 2
 gallify 4
 gasogenes 3
 gobiid 4
-gobylike 2
+gobylike 3
 gnashed 1
 gobinism 1
 griece 2
@@ -8311,7 +8311,7 @@ guerdons 4
 grunzie 3
 grucche 5
 greyness 5
-guha 6
+guha 7
 gaingiving 3
 grainers 1
 gynaecia 5
@@ -9234,7 +9234,7 @@ grisons 3
 grandees 1
 genethlialogic 2
 goliard
-grisly 3
+grisly 4
 glagolitic 5
 gravigrade 4
 grahamite 1
@@ -10539,7 +10539,7 @@ gossipingly 1
 gudesakes 5
 gentamicin 4
 gunge 4
-germinability 2
+germinability 3
 gunjah 4
 gaucheries 4
 genisaro 4
