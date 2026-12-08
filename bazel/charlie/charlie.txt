@@ -9567,7 +9567,7 @@ checkweighmen
 closeted 4
 checkwork 1
 cosmologist
-checkwriter
+checkwriter 1
 concurrence 1
 cascading
 cheddar
