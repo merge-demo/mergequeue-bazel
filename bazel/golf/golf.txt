@@ -2426,7 +2426,7 @@ guiac 2
 gummose 1
 gratification 3
 guardship 5
-gemmological 3
+gemmological 4
 gemmologist 5
 goalkeeping 4
 grocers 3
@@ -3972,7 +3972,7 @@ guested 2
 giggliest 4
 grindstones 2
 geds 3
-genospecies 4
+genospecies 5
 gynecocratical 6
 guano 2
 guardage 5
@@ -4502,7 +4502,7 @@ giraffe 5
 gynocardic 1
 gypsyism 5
 gowk 2
-glossokinesthetic 2
+glossokinesthetic 3
 gypsywise 3
 guzzling 2
 grufted 1
@@ -5919,7 +5919,7 @@ gilgames 5
 gewgawish 4
 grackle 5
 grogshops 4
-goofs 1
+goofs 2
 gambirs 5
 glamourizer 2
 gluepot 2
@@ -7139,7 +7139,7 @@ gremio 3
 gagtooth 3
 gorble 4
 gorblin 1
-gorcocks 4
+gorcocks 5
 gypsylike 4
 grasscut 3
 guayaba
@@ -7862,7 +7862,7 @@ gyrostachys 6
 ghastliest 3
 gradualistic 4
 grimes 3
-glossematic 2
+glossematic 3
 grammalogue 4
 gastrohysteropexy 2
 gumby 3
@@ -8138,7 +8138,7 @@ gaspergous 2
 gynaeolater 4
 gulfed 3
 gloat 2
-glowflies 2
+glowflies 3
 granulators
 gripper 1
 gynaecocracy 1
@@ -8185,7 +8185,7 @@ grapelike 4
 gazingstock 3
 galeodes 1
 grapery 5
-goaded 3
+goaded 4
 geniohyoid 2
 gied 6
 grim 1
@@ -8785,7 +8785,7 @@ greenstone
 gimballing 4
 gange 3
 golems 5
-greenswarded 2
+greenswarded 3
 greenware 3
 giveth 5
 greenwoods 6
@@ -9013,7 +9013,7 @@ girned
 glacis 1
 guzzlers 1
 glory 3
-garoter 4
+garoter 5
 grifting 2
 graving 2
 gwantus 6
