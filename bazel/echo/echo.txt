@@ -2402,7 +2402,7 @@ ethnotechnics 4
 epicaridan
 electrodeless
 exponentials 2
-ectogenetic 4
+ectogenetic 5
 energist 3
 electrodeposition
 ebriosity 1
@@ -3825,7 +3825,7 @@ ethnohistorical 2
 extolled 1
 economic 2
 engrain
-expletory 2
+expletory 3
 emended 5
 ecu 4
 emending 2
@@ -4997,7 +4997,7 @@ electrocorticogram 5
 envy 3
 extirpative 1
 equinia 1
-engraphic 4
+engraphic 5
 earthgall 2
 exencephalia
 ebonises
@@ -5104,7 +5104,7 @@ evertebrata 1
 emotiovascular
 endocarpal 2
 egma 2
-extramarital
+extramarital 1
 egoistical 4
 endoceratidae 1
 extraneously 2
@@ -6226,7 +6226,7 @@ encelia
 enlivened
 enolic 3
 enolizable 1
-explicableness 2
+explicableness 3
 etiologic 1
 enological 4
 enterclose 3
@@ -6297,7 +6297,7 @@ edaphic 2
 enows
 electrotechnology 2
 euryscope 2
-ecclesiastry 1
+ecclesiastry 2
 enduring
 exspoliation 1
 electroengrave 1
@@ -8887,7 +8887,7 @@ ergatocrat 2
 epiblast 1
 embreastment
 excambion 2
-ergatogyne 1
+ergatogyne 2
 earflaps
 ergatomorphic 3
 ergo
@@ -10782,7 +10782,7 @@ eucharistizing 3
 establishmentarian 4
 erumpent 2
 enemying 2
-eumenides
+eumenides 1
 emblema 2
 encrinus 1
 electrogilding 1
@@ -11918,7 +11918,7 @@ engore 1
 euploeinae 3
 ectoderms 4
 emotionalist 3
-enragement
+enragement 1
 earthenware 1
 expurgation 1
 ephidrosis 3
