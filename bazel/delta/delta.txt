@@ -1262,7 +1262,7 @@ dothienenteritis 1
 devitalizing 3
 diarrheal
 discovert
-datiscosid 1
+datiscosid 2
 delacerate 3
 drosograph 1
 datisi
@@ -13527,7 +13527,7 @@ disseason 2
 disseat 1
 disgood 3
 diphyodont 4
-donnism 1
+donnism 2
 datelines 2
 doumas
 diving 4
@@ -18115,7 +18115,7 @@ dammed
 demythologizations 1
 duplicate 1
 deterrer 1
-devisors 1
+devisors 2
 debatable 1
 driveboat 1
 diiodo 1
