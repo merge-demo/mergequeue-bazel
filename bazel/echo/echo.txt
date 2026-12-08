@@ -2405,7 +2405,7 @@ exponentials 2
 ectogenetic 4
 energist 3
 electrodeposition
-ebriosity
+ebriosity 1
 epitrochlea 2
 electrodes 1
 etherization 2
