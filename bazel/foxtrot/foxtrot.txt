@@ -3359,7 +3359,7 @@ frowsiest 1
 flotsam 2
 fluorescer 6
 fulmined 1
-foreheaded 3
+foreheaded 4
 forjaskit
 fiedlerite
 fifth 3
@@ -7773,7 +7773,7 @@ flyflower 5
 fabliau 2
 fogyish 1
 fondouk 2
-financial 3
+financial 4
 forejudging 6
 florentines
 funfairs
@@ -11157,7 +11157,7 @@ fiddly 1
 force 4
 figged
 frowy 1
-fungation 2
+fungation 3
 fungia 6
 fremdness 2
 flyblowing 3
