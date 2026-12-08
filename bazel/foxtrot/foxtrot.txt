@@ -696,7 +696,7 @@ familism 3
 firebolted 2
 farmstead 2
 forenotion 2
-farcemeat 2
+farcemeat 3
 ferromagnetic 2
 futilitarianism 1
 fascioloid 1
@@ -4291,7 +4291,7 @@ fendable 2
 fastuous 2
 firk 5
 febrifuges 1
-filacer 6
+filacer 7
 facsimilist 1
 fleers 3
 fibroma 3
@@ -4334,7 +4334,7 @@ fellnesses 3
 fasteners 3
 flectional 1
 foreleech 3
-ferritin 1
+ferritin 2
 farewelled 8
 firms 4
 firns 3
@@ -6479,7 +6479,7 @@ fetishists 1
 frosted 4
 flourlike 4
 fortes 2
-foremessenger 3
+foremessenger 4
 fluoroscoped 3
 furriers 2
 fingerfish 2
@@ -6755,7 +6755,7 @@ fatheaded 1
 fingerspin 1
 frized 2
 fleece 4
-feering 3
+feering 4
 foresworn 1
 felonweed 3
 foiter 3
@@ -7007,7 +7007,7 @@ fruitwoman 1
 flexions 2
 filla 3
 functor 1
-frison 2
+frison 3
 frittered 1
 fondues 4
 forestress 2
@@ -7686,7 +7686,7 @@ foreturn 1
 flotter 8
 furriness 2
 forspeak 3
-favourers 4
+favourers 5
 forehoofs 1
 forehooves 3
 forpit 1
@@ -9756,7 +9756,7 @@ frapp 3
 fallacies 1
 falchion
 fessways 5
-foolhardiest 2
+foolhardiest 3
 fascet 2
 fatigability 3
 fishworm 3
@@ -11062,7 +11062,7 @@ frontality 1
 funambuloes 3
 filled 1
 fixups
-functionated 2
+functionated 3
 fogbow 4
 fructed 4
 frowner 2
