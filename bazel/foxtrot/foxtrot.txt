@@ -4526,7 +4526,7 @@ farmlands 3
 feer 2
 forheed 2
 foreigner 3
-forslake 2
+forslake 3
 flooded 3
 fountainhead 3
 fructify 1
