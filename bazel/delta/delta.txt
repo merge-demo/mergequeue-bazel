@@ -1327,7 +1327,7 @@ dolf 2
 daltonic
 defial 1
 deoxidizers 2
-disjunctions
+disjunctions 1
 deludingly
 delftware 1
 draconism 2
@@ -4890,7 +4890,7 @@ denature 1
 dramseller 1
 deactivator 1
 demonolater 2
-drupose 2
+drupose 3
 dismality 1
 dissimilation
 dissecting
@@ -7762,7 +7762,7 @@ deadweight 3
 deviser 1
 devising
 direption 1
-detailism 3
+detailism 4
 diglyph 1
 devisor
 decrier 1
@@ -8049,7 +8049,7 @@ dharmas
 dolorously 1
 discombobulated 1
 dumpies 1
-dharmic 1
+dharmic 2
 dharnas
 dhaura
 defilements 1
@@ -12865,7 +12865,7 @@ diacoele 1
 darklier 2
 decalcify 4
 dubhe 1
-drywalls 2
+drywalls 3
 diodia 1
 descensory 2
 disminion
@@ -13181,7 +13181,7 @@ displayable 2
 dumaist 2
 depositive 2
 dhava 1
-dongolas 1
+dongolas 2
 diazole 3
 dovetailed 3
 demoralize 2
@@ -13917,7 +13917,7 @@ dinero 2
 disorganizer 4
 donatiaceae 2
 distinctity 1
-dispiritingly 1
+dispiritingly 2
 distinctiveness 1
 diapophyses 4
 distinguee 1
@@ -14338,7 +14338,7 @@ dynastical 2
 deign 1
 deanship 2
 desoxyribose 3
-dishallucination 3
+dishallucination 4
 decimestrial 5
 diuranate
 dreadingly 1
@@ -14535,7 +14535,7 @@ depicters 2
 duodenary 2
 divinizing 2
 detribalization 1
-divisa 1
+divisa 2
 dimethylketol
 diphaser 1
 directrixes 1
@@ -14886,7 +14886,7 @@ dodder 1
 differingly 1
 dormancy 3
 drail 2
-dodderers
+dodderers 1
 dodders 2
 dago
 doddie 1
@@ -15578,7 +15578,7 @@ doob 1
 diazobenzene 2
 doodab 1
 demurrages 2
-dowdyish 4
+dowdyish 5
 dehnstufe 3
 dyvours 3
 doodlebug 2
@@ -16512,7 +16512,7 @@ dilucidate
 disdainable 4
 diomedes 2
 disjuncts 2
-dictated 3
+dictated 4
 dehydrofreezing 2
 dethroning 2
 dibblers
@@ -16833,7 +16833,7 @@ drumbeat 4
 drillbit 2
 darbukka 1
 drawliest
-donnishly 1
+donnishly 2
 dilettante 1
 drawloom 2
 dungari 2

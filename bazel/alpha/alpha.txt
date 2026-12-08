@@ -1318,7 +1318,7 @@ acylating 2
 acaulescence 2
 amidships 2
 acaulescent 1
-acauline 3
+acauline 4
 acc 3
 accable 1
 accel 1
@@ -3307,7 +3307,7 @@ apx 1
 amblychromatic 3
 anomurous 1
 agawam
-adactylous 1
+adactylous 2
 ametabola 1
 adad
 algesic 1
@@ -3645,7 +3645,7 @@ adroitest
 adenolymphocele 2
 asexualized 1
 angelship 1
-adenoliomyofibroma 2
+adenoliomyofibroma 3
 aracari 1
 anarch 1
 agentry 1
@@ -4096,7 +4096,7 @@ aeolididae 1
 affinal
 anglification 1
 admonishments
-appressor 1
+appressor 2
 apply
 agrief
 antihypertensives 3
@@ -4129,7 +4129,7 @@ antiphlogistin 2
 acylamino 2
 adnephrine 1
 anthracene
-annuent 3
+annuent 4
 adnerval 1
 apparatchiks 2
 abutting 1
@@ -10133,7 +10133,7 @@ anagrammatic 1
 ambonnay 1
 autographs 1
 admarginate 1
-anthroposophical
+anthroposophical 1
 ambrain 3
 anguria
 antehuman 1
@@ -15803,7 +15803,7 @@ appropriament 2
 alkane 1
 acenesthesia 2
 agujon 2
-asport 3
+asport 4
 antiphona
 aminobarbituric 2
 antieugenic 2
@@ -18205,7 +18205,7 @@ aquifoliaceous
 aspersor
 aquifuge 2
 aquilaria 1
-acream 2
+acream 3
 adverse 2
 aquilid
 anoetic
@@ -19014,7 +19014,7 @@ azelate
 archmocker 2
 agricolist 1
 anastomosed
-auctionary 1
+auctionary 2
 autochthonic
 authorial 1
 algol
@@ -19094,7 +19094,7 @@ alphanumeric
 agritos 1
 actu 2
 amendable 1
-anthocyanidin
+anthocyanidin 1
 acetaminophen 2
 archpriestship 1
 archprimate 1
@@ -19161,7 +19161,7 @@ antipolo 1
 aggravated 1
 antispastic 1
 adjiger
-allentiac 3
+allentiac 4
 arthropoda 1
 accessorized 1
 arctan
@@ -22312,7 +22312,7 @@ autosoteric
 abraders 1
 appair 2
 assorts 1
-astringed
+astringed 1
 agete 3
 apostolici 2
 antipoints
