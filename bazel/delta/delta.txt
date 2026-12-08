@@ -16734,7 +16734,7 @@ decourse
 dolichocephaly 3
 dult 2
 disjoin
-dyscratic
+dyscratic 1
 draperied 3
 downline 1
 drapetomania 1
