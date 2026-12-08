@@ -3114,7 +3114,7 @@ groined 1
 glucosine 5
 gelatinity 3
 grassie 3
-gumdrops 4
+gumdrops 5
 gomuti 3
 gymnocidium 3
 gastful 1
@@ -3704,7 +3704,7 @@ goalmouth 3
 gyrencephalic 4
 ghostier 3
 galah 5
-geodetically 3
+geodetically 4
 glumelike 2
 ghostish 4
 gelatigenous 2
@@ -5619,7 +5619,7 @@ gradable 3
 geophilidae 1
 gondolet 2
 gymnasium 2
-golfers 3
+golfers 4
 glossocomium
 gruelingly
 guidebook 7
