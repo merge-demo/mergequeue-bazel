@@ -14842,7 +14842,7 @@ bluetops
 buttress 1
 bronchopulmonary 2
 besliming
-bedewer
+bedewer 1
 bihourly 2
 bestializes 5
 bonetta
