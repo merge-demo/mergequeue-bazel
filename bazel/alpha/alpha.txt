@@ -5852,7 +5852,7 @@ anisocarpic 1
 ampyx 2
 agendas 2
 aponeurosis 1
-ankylosaur 3
+ankylosaur 4
 agendum 1
 amovability
 agene 1
@@ -6100,7 +6100,7 @@ antifeudalism
 agitators 1
 apteral
 ablock
-agamospore 1
+agamospore 2
 agitatrix 1
 agitprops 1
 aglance
@@ -8467,7 +8467,7 @@ alkaloids
 adoption 1
 alkalosis
 alkalurops 1
-alkamine 3
+alkamine 4
 alkanet 1
 alkalifies 2
 actionist
@@ -12887,7 +12887,7 @@ antispiritual
 abscise 1
 arverni 2
 apolysin 1
-anatabine 1
+anatabine 2
 avidness 1
 aditio 1
 ameer 2
@@ -17630,7 +17630,7 @@ apolaustic 1
 antiagglutination 2
 antediluvial 1
 agouta 1
-apostlehood 2
+apostlehood 3
 appestats 2
 appetence 2
 automobilist 2
@@ -24588,7 +24588,7 @@ antimachine 1
 airmails 1
 availing
 amapondo
-apollyon
+apollyon 1
 abrogators 1
 admixture 1
 aumaga 3
