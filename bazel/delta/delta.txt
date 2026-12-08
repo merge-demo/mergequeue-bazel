@@ -1535,7 +1535,7 @@ denture 1
 dieugard 5
 dynamisms 1
 dupondius 3
-dedoggerelize 3
+dedoggerelize 4
 deacons
 demobilizes 2
 diphygenic
@@ -3418,7 +3418,7 @@ dichlorvos 4
 devitrifying 2
 deflesh 2
 deflexibility 3
-dysgenics 1
+dysgenics 2
 diversely 2
 deflocculant 2
 dragsman 1
@@ -5849,7 +5849,7 @@ doxologizing 3
 dreidel 2
 dimagnesic 2
 depraver 1
-dragonfly 1
+dragonfly 2
 dewaxing
 deadtongue 1
 dags 2
@@ -6027,7 +6027,7 @@ diagonally 2
 daffadowndillies 2
 dermitis 6
 depe 2
-differentiative
+differentiative 1
 darkrooms
 dipyramidal 3
 dodge 2
@@ -7956,7 +7956,7 @@ doublelunged 2
 disallowable 1
 demicylinder 1
 defunctive 1
-downsteepy 1
+downsteepy 2
 diathermal 1
 decimeters
 dextroaural
@@ -11664,7 +11664,7 @@ discorded 1
 discordous 2
 dotishness 2
 dialogged
-didest 2
+didest 3
 demiditone 5
 dishexecontahedroid 3
 discost 2

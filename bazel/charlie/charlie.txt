@@ -5945,7 +5945,7 @@ cathartics 2
 cathartidae 2
 chistera 1
 cathartides 1
-chevied 4
+chevied 5
 carburized 2
 cathartolinum 1
 cathect 1
@@ -17215,7 +17215,7 @@ coalers 1
 crucifer 1
 coalescence
 cellarless 2
-coitions
+coitions 1
 coalescency 1
 candlesnuffer 1
 coalescent 1
@@ -31388,7 +31388,7 @@ curio
 curiolofic 1
 culinarily 2
 chemotropic 3
-curiologically 1
+curiologically 2
 curiologics 1
 chewable 3
 colophon 1
