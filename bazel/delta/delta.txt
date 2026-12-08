@@ -2066,7 +2066,7 @@ daikered 2
 devotion 1
 dimedon 3
 downgate
-debilities
+debilities 1
 decaying
 diopsimeter 2
 diety 2
@@ -12865,7 +12865,7 @@ diacoele 1
 darklier 2
 decalcify 4
 dubhe 1
-drywalls 2
+drywalls 3
 diodia 1
 descensory 2
 disminion
@@ -13181,7 +13181,7 @@ displayable 2
 dumaist 2
 depositive 2
 dhava 1
-dongolas 1
+dongolas 2
 diazole 3
 dovetailed 3
 demoralize 2
@@ -13917,7 +13917,7 @@ dinero 2
 disorganizer 4
 donatiaceae 2
 distinctity 1
-dispiritingly 1
+dispiritingly 2
 distinctiveness 1
 diapophyses 4
 distinguee 1
@@ -14886,7 +14886,7 @@ dodder 1
 differingly 1
 dormancy 3
 drail 2
-dodderers
+dodderers 1
 dodders 2
 dago
 doddie 1

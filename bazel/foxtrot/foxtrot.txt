@@ -379,7 +379,7 @@ from 2
 fieldfight
 froes 2
 fluorides 1
-faintly
+faintly 1
 ferrymen 1
 fearer 3
 filicauline 4
@@ -3012,7 +3012,7 @@ fiar 2
 fricasseeing 1
 fiaroblast 5
 foreordained
-flirts 4
+flirts 5
 flaggelation 2
 forbs 3
 furiousness 1
@@ -10252,7 +10252,7 @@ flavedos 4
 froideur 1
 froise 3
 frokin 4
-filum 2
+filum 3
 felons 2
 frolic 4
 felstone 5

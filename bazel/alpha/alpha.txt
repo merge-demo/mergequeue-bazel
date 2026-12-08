@@ -1091,7 +1091,7 @@ agra 3
 abusefully 1
 abusefulness 1
 arabinose 2
-antiegoism 3
+antiegoism 4
 aminomyelin 2
 aroint 1
 abuses 1
@@ -2796,7 +2796,7 @@ antianthropocentric 1
 antireactionary 1
 acroleins 1
 acrolithan
-acheirous 1
+acheirous 2
 apachette
 awork 1
 antiferromagnetic 2
@@ -10877,7 +10877,7 @@ argolian
 ammono 3
 ammonoidea 1
 ammonoidean 1
-aerocartography 4
+aerocartography 5
 anaglyphy
 ammonoids 2
 ammonolitic 2
