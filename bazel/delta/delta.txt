@@ -1569,7 +1569,7 @@ dim
 denominant
 deadheartedly
 deadheartedness 1
-deady
+deady 1
 dominancy 2
 defilades 2
 deadish 1
@@ -7320,7 +7320,7 @@ dishevely 5
 durene 1
 depilate 3
 dairies 3
-dialogically 1
+dialogically 2
 dalesmen 2
 disemploying 3
 dowless
@@ -8618,7 +8618,7 @@ deadbeat 4
 dehydrant 1
 drainless
 duckhouse 1
-dyarchies 2
+dyarchies 3
 disjunctor 4
 davis 1
 dinge
@@ -8799,7 +8799,7 @@ diabolized 1
 dansant 1
 dictations 1
 diffident 2
-dung 1
+dung 2
 deeryard 2
 diazoimide 1
 dyschroia 2
@@ -13240,7 +13240,7 @@ diacetate 4
 digynia 1
 disportment 1
 ditali 1
-dangerfully
+dangerfully 1
 decohesion 2
 disposedness 1
 disposement
