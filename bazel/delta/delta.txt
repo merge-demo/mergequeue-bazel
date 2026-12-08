@@ -6774,7 +6774,7 @@ depraving 1
 dodecatyl 2
 disally 2
 dirtboard 1
-datatype 2
+datatype 3
 demoralizer
 detestably
 diathermic 2
