@@ -724,7 +724,7 @@ florigens 1
 featherlet 4
 famp 2
 famuli 2
-frustrater 3
+frustrater 4
 fana 1
 feoffment 3
 fluxion 8
@@ -1296,7 +1296,7 @@ falconoid 5
 fatalists 3
 fop 2
 fleeced 2
-former 3
+former 4
 foxtails 1
 fructivorous 3
 fatbird 1
@@ -2022,7 +2022,7 @@ freshens 3
 farmers 6
 fieldwards 3
 fathomage 1
-fradicin 4
+fradicin 5
 frogger 4
 fantasticly 2
 faineant
@@ -3217,7 +3217,7 @@ flutterers 4
 flavourer 1
 flotages 2
 fringiness 1
-foods 1
+foods 2
 fogman 2
 feloness 1
 fluework 4
@@ -3257,7 +3257,7 @@ forcene 1
 fireballs 1
 fictitiousness 4
 fistularioid 4
-fable 1
+fable 2
 fortieths 1
 ftnerr 2
 frizziest 2
@@ -3664,7 +3664,7 @@ furlana 2
 frangula 2
 franchisee 5
 fannier 5
-foregoneness 4
+foregoneness 5
 fanes 2
 frayn 3
 fulfilment 1
@@ -3956,7 +3956,7 @@ foeniculum 3
 flitted 2
 fictionmonger 3
 furcating 1
-fogyism 5
+fogyism 6
 foxtongue 4
 foal 3
 feedbacks 1
@@ -4185,7 +4185,7 @@ filaria 1
 fucaceae 4
 fanos 1
 fingent 3
-floodtime
+floodtime 1
 firebrick 2
 foulmouthed 4
 foretokening 5
@@ -4526,7 +4526,7 @@ farmlands 3
 feer 2
 forheed 2
 foreigner 3
-forslake 2
+forslake 3
 flooded 3
 fountainhead 3
 fructify 1
@@ -4561,7 +4561,7 @@ foolable
 faciolingual 2
 fourth 2
 feudists 1
-frit 4
+frit 5
 futtocks 3
 forespoken 4
 feuder 2
@@ -4903,7 +4903,7 @@ farina 4
 federationist 5
 flakage 3
 floggings 2
-flotsen 2
+flotsen 3
 flamboyantism 3
 funiculi 3
 fascial 3
@@ -5763,7 +5763,7 @@ fenmen 1
 flited 2
 frontate 3
 foge 3
-freckliness 3
+freckliness 4
 foehns 3
 finebent 2
 finings 4
@@ -5844,7 +5844,7 @@ fierasfer 2
 fodders 2
 flounders 6
 flotas 1
-floatier 1
+floatier 2
 flustrum 1
 fulcrums 7
 flidge
@@ -6471,7 +6471,7 @@ flightful 1
 foulness 2
 fictor 2
 fruitages 2
-fissilingual 2
+fissilingual 3
 farriery 2
 flatboat 3
 fording 4
@@ -7089,7 +7089,7 @@ fleapit 1
 forespeech 2
 factious 2
 fusional 3
-fingerstall 1
+fingerstall 2
 forgeability 1
 fungicide 2
 foolproof 2
@@ -7253,7 +7253,7 @@ foregoing 1
 fissuration 4
 fledglings 2
 fetisheer 5
-fratricidal 4
+fratricidal 5
 foeffment 1
 flares 5
 forecasts 5
@@ -8876,7 +8876,7 @@ forum 2
 furbelow 4
 flambage 4
 froghopper 2
-faulter 3
+faulter 4
 foujdarry 5
 fibrousness 2
 foul 4
@@ -8894,7 +8894,7 @@ fidation 2
 feazed 2
 firmer 1
 forepast
-falsificator
+falsificator 1
 fretfulness 2
 flown 4
 funambulic
@@ -9114,7 +9114,7 @@ follows 3
 formalins
 furtum 4
 fortresses 1
-fribblish 2
+fribblish 3
 filters 4
 fantasias 1
 fortifies 5
@@ -9926,7 +9926,7 @@ fittable 4
 friezer 4
 fiercely
 frig 2
-fossilated 1
+fossilated 2
 fantoms 6
 fumatorium 1
 freckled 3
@@ -10381,7 +10381,7 @@ frontignan 4
 fucate 1
 fronting
 fizzle 2
-focus 1
+focus 2
 furoid 2
 feedable
 feared 3
@@ -10757,7 +10757,7 @@ fulmars 4
 foredated 5
 fouth 3
 formlessly 3
-fruticose 1
+fruticose 2
 folles 3
 forweep 2
 farreation 4
@@ -10888,7 +10888,7 @@ fractural 2
 ferris 5
 fulled 5
 feeing 2
-fieldwort 1
+fieldwort 2
 fliskier 6
 forsworn
 falloffs 4
@@ -11014,7 +11014,7 @@ farmery 1
 fumet 3
 forcipate 2
 falafel 2
-fumets 4
+fumets 5
 fumiest 2
 fluoroscope
 frivolist 2
@@ -11109,7 +11109,7 @@ formality 2
 firecrackers
 fins 3
 factionate 4
-fundatrices 3
+fundatrices 4
 forhoo 4
 frizzed 7
 frostbit 3
@@ -11424,7 +11424,7 @@ furcated 2
 fishings 7
 furfuraceously 4
 fingerlike 2
-furred 3
+furred 4
 frieze 2
 frowstiest 3
 fettering 2

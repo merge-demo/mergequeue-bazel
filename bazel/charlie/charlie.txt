@@ -583,7 +583,7 @@ caducecei 2
 caducei
 caduceus 1
 coinhabitant
-caduciary
+caduciary 1
 caducibranch
 copiously 1
 compunctions
@@ -1064,7 +1064,7 @@ calcariform
 chugalugs 1
 calcate
 cadish
-calceate 2
+calceate 3
 curiology
 calced
 calcedon 1
@@ -1980,7 +1980,7 @@ cameration 2
 camery
 camerier
 camerine
-casavas
+casavas 1
 camerinidae 1
 camerist 2
 circummigrate 2
@@ -11012,7 +11012,7 @@ crenelling 1
 cowkeeper
 consimilating
 comonomer
-chirpingly 1
+chirpingly 2
 chats 2
 creammaker 2
 comourner
@@ -11046,7 +11046,7 @@ chiselly 1
 chisellike
 chiselling 2
 coevolvedcoevolves
-collectable 1
+collectable 2
 chiselmouth 2
 chisels 1
 chisled 1
@@ -15647,7 +15647,7 @@ craniotympanic 3
 cartilaginification 1
 clausthalite 1
 claustral 1
-claustration 1
+claustration 2
 characinoid 5
 concludence
 coenoecium
@@ -18463,7 +18463,7 @@ coharmonious 1
 coharmonize
 cohead
 celiorrhea 2
-coheading 1
+coheading 2
 claviature
 cassate 2
 cessations 1
@@ -19441,7 +19441,7 @@ charas 1
 colossians
 colosso
 chemises 1
-colossochelys
+colossochelys 1
 colostomies 1
 compositous
 confederationist 1
@@ -19669,7 +19669,7 @@ camarilla
 copintank 2
 catogene
 claptrap 2
-chemisorption
+chemisorption 1
 clefts 4
 comatiks 1
 comatosely
@@ -19701,7 +19701,7 @@ commixed 2
 chowdering 1
 combfish 1
 comby 1
-combinability
+combinability 1
 cytozyme 1
 combinable 1
 combinably
@@ -23072,7 +23072,7 @@ colias
 conspectuses
 consperse
 conspersion 2
-conspicuity
+conspicuity 1
 crescentia 2
 caecocolic 1
 cottoneer
@@ -23085,7 +23085,7 @@ conspiration
 confocal
 conspirative 1
 conspirators 2
-carotid 2
+carotid 3
 carraways
 conspiratress 1
 conspire
@@ -23183,7 +23183,7 @@ choiak 2
 coiffure
 constrainingly
 cubbyhole
-constraints
+constraints 1
 confervaceous 1
 cardioscope 2
 constrict 1
@@ -24222,7 +24222,7 @@ crinital
 contumaciously 1
 clippings
 callistemon
-contakia
+contakia 1
 candled 3
 caponised 2
 craped 3
@@ -29121,7 +29121,7 @@ czarisms 1
 concretization
 charmwise 3
 crinkliest
-catherine 2
+catherine 3
 cellulation 2
 civilisatory 2
 crinoidea 2
@@ -30981,7 +30981,7 @@ cumber
 consumptiveness 2
 congeries 3
 cumberer
-cumbering 1
+cumbering 2
 cumberland 1
 codefendants 1
 cumberless
