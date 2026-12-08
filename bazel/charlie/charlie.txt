@@ -6112,7 +6112,7 @@ catstep
 catstick 1
 ciderkin 2
 cafeterias
-catstitcher
+catstitcher 1
 carven 4
 calcitreation
 currane 1
