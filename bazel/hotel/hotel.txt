@@ -574,7 +574,7 @@ halsal 3
 halsdprm 1
 halsm 2
 halt 1
-haltfhj
+haltfhj 1
 haltnmgho 1
 haltydqovz 2
 halv
