@@ -6100,7 +6100,7 @@ antifeudalism
 agitators 1
 apteral
 ablock
-agamospore 1
+agamospore 2
 agitatrix 1
 agitprops 1
 aglance
