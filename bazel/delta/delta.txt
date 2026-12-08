@@ -6760,7 +6760,7 @@ desucration 1
 desilicify 1
 desilicified
 desiliconization 2
-dribbed
+dribbed 1
 doubly 1
 disuniters 2
 decollating 2
@@ -15519,7 +15519,7 @@ dismalness
 diabolism 1
 despicability 2
 dendral
-dobbie 1
+dobbie 2
 dualists
 desensitize 2
 dongola 1
