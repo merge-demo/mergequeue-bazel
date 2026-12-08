@@ -240,7 +240,7 @@ gundy 2
 glowfly 3
 graffiti 3
 gabbles 2
-gestatorium 2
+gestatorium 3
 germanomaniac 3
 golpe 4
 gulaman 3
@@ -260,7 +260,7 @@ glamorous 4
 guao 3
 gemless 2
 glaires 3
-gizmo 4
+gizmo 5
 glyph 3
 gumminess
 grapta 1
@@ -1333,7 +1333,7 @@ groundling 6
 gristbite 2
 gignate 1
 gra 4
-ganoine
+ganoine 1
 goanese 3
 guslee 1
 greenhouse 3
@@ -1831,7 +1831,7 @@ golandause 2
 grushie 3
 granat 3
 gratility 1
-gaggling 1
+gaggling 2
 gouts 3
 gemmiparity 5
 guinean 2
@@ -3482,7 +3482,7 @@ gallophobia 1
 graptomancy 4
 gourdlike 1
 gallous 3
-gentling 3
+gentling 4
 griefful 1
 glathsheim 2
 gimper 4
@@ -4898,7 +4898,7 @@ goldurns 2
 goatly 2
 gastroenteric 2
 gladship
-galleylike 5
+galleylike 6
 gastrosplenic 1
 gamer 2
 glairiest
@@ -8702,7 +8702,7 @@ guttled 2
 gawkier 4
 guttling 3
 germiniparous 2
-greekize 2
+greekize 3
 gleave 3
 gulravage 2
 gavelling 5
@@ -10520,7 +10520,7 @@ goblinry 1
 gundie 3
 graspingness 4
 galipots 1
-goladar 2
+goladar 3
 girl 1
 geometrina 2
 geodesical 1

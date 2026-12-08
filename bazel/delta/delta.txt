@@ -4608,12 +4608,12 @@ dellies 1
 disroof 1
 debentured 1
 disavows 2
-disgust 2
+disgust 3
 dackers 3
 demipique 2
 devotedness 2
 dishtowel 2
-demipomada 3
+demipomada 4
 damned 3
 deproceduring
 diazid 1
@@ -5515,7 +5515,7 @@ dorbug 2
 depancreatization 2
 disilluminate 2
 dichotriaene 5
-drummy
+drummy 1
 downheaded
 depardieu 2
 dinger 2
@@ -6382,7 +6382,7 @@ diplotene 2
 disassociation 2
 dorsiventral 8
 dielec
-derodidymus 1
+derodidymus 2
 derog 1
 demeanour 2
 doronicum
@@ -7602,7 +7602,7 @@ dactylonomy 2
 devadasi 2
 deval 1
 devaloka 1
-drenched 2
+drenched 3
 declinable 3
 devaluates
 droppingly
