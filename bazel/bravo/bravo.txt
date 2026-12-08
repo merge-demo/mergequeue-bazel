@@ -1217,7 +1217,7 @@ bruchus 2
 backslid 1
 beds 2
 bittersweetness 1
-buxbaumia 1
+buxbaumia 2
 becreep 3
 baldachined
 beeswaxes
@@ -4767,7 +4767,7 @@ bedrabbling 1
 bauds
 bedrails 1
 binnacle 2
-bedral 3
+bedral 4
 bedraping
 bedread 1
 bedrench 2
@@ -5400,7 +5400,7 @@ babelic 2
 begulf 5
 blastomycotic 2
 bakshish 2
-begummed 2
+begummed 3
 biolite 1
 barbacoa 2
 behallow 2
@@ -12548,7 +12548,7 @@ bellwind 3
 brant 2
 brooklike 4
 boning
-bakemeat
+bakemeat 1
 bonitary
 bistroic 1
 bonitarian 4
@@ -14504,7 +14504,7 @@ bahan 3
 branchiomeric 2
 branchellion
 blattoidea
-babroot 2
+babroot 3
 beadle 4
 branchiae 2
 bradyglossia 2
