@@ -1539,7 +1539,7 @@ dedoggerelize 3
 deacons
 demobilizes 2
 diphygenic
-deactivate 6
+deactivate 7
 discoglossid 4
 distractedly
 dallies 3
@@ -7320,7 +7320,7 @@ dishevely 5
 durene 1
 depilate 3
 dairies 3
-dialogically 1
+dialogically 2
 dalesmen 2
 disemploying 3
 dowless
@@ -7585,7 +7585,7 @@ dingily
 deutoplastic 2
 diversifiability 1
 deutschemark 1
-dracaenas 1
+dracaenas 2
 dolefulness 2
 deutschland 3
 deutzia 1
@@ -8618,7 +8618,7 @@ deadbeat 4
 dehydrant 1
 drainless
 duckhouse 1
-dyarchies 2
+dyarchies 3
 disjunctor 4
 davis 1
 dinge
@@ -8799,7 +8799,7 @@ diabolized 1
 dansant 1
 dictations 1
 diffident 2
-dung 1
+dung 2
 deeryard 2
 diazoimide 1
 dyschroia 2
@@ -12648,7 +12648,7 @@ dibble 3
 disembodying 3
 diskelion 1
 downers
-dysury 2
+dysury 3
 desmocytoma
 disker 2
 dystomic 2
@@ -17366,7 +17366,7 @@ dasypygal 2
 doigt 1
 derivability 1
 delime 1
-dillydallies
+dillydallies 1
 deallocation 3
 delactation
 deviants 1
