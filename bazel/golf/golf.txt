@@ -6070,7 +6070,7 @@ grinningly 1
 grane 3
 gnathopodite 2
 gneissic 4
-gasifying 6
+gasifying 7
 gruffiness 2
 gemuetlich 2
 grizelin 2
@@ -8910,7 +8910,7 @@ goniopholidae 4
 gentman 2
 gobang 1
 grete 2
-grainage 1
+grainage 2
 ganglier 5
 giros 1
 geoducks
@@ -10001,7 +10001,7 @@ graveness 5
 gargled 2
 gelatinify 5
 galago 6
-grignet 5
+grignet 6
 gaslike 6
 gateau
 gudame 3
