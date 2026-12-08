@@ -781,7 +781,7 @@ dandled
 dopaoxidase 2
 dandler 2
 dandlers 4
-defs 1
+defs 2
 dispurpose 1
 drawn 2
 devolatilize
@@ -2226,7 +2226,7 @@ decasualized 2
 dialectological 2
 didymous 2
 decathlons 1
-disunionist 4
+disunionist 5
 digitoxose
 dripped 4
 diallyl 2
@@ -7172,7 +7172,7 @@ deerkill 3
 desulphurize 1
 depauperate
 depullulation 3
-diplospondylism 2
+diplospondylism 3
 doves 3
 dubbeltje 2
 disgusts
@@ -9582,7 +9582,7 @@ drunks 1
 dignotion 3
 dependants 1
 desmitis 2
-deuterons 3
+deuterons 4
 digonal 1
 digoneutism 1
 differentness
@@ -12274,7 +12274,7 @@ dishwater 1
 dataflow 4
 dispatriated
 discrepancy 2
-disgorged 1
+disgorged 2
 disendowed
 drawing 3
 distrusting 2
