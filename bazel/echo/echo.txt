@@ -1711,7 +1711,7 @@ enamel 5
 electrolyses 1
 earpieces 1
 echolocate 1
-endogenicity 1
+endogenicity 2
 ejaculating 3
 enterosyphilis 2
 embolon 1
@@ -3028,7 +3028,7 @@ expeditor 1
 eyereach 2
 ebenezer 1
 elitist 2
-elytrocele 3
+elytrocele 4
 epidotes 3
 elytroposis 4
 elytrorhagia 3
@@ -3568,7 +3568,7 @@ entocone 5
 embolomalerism 3
 enervator 1
 exceeder
-equoid 3
+equoid 4
 epicureanism 3
 erysipelatoid 1
 exothermally 4
@@ -3854,7 +3854,7 @@ einkanter 3
 encyclopediast 3
 emerituti 4
 emasculate 2
-eodiscid 1
+eodiscid 2
 entreasured 4
 emerizing 1
 engrieve 1
@@ -4015,7 +4015,7 @@ epilamellar
 etymologise 4
 evangelian 3
 estrapade 1
-enage 2
+enage 3
 extirpated 2
 epionychia 1
 empexa 4
@@ -4223,7 +4223,7 @@ enwound 2
 extratheistic 1
 emptiers 2
 emptiness 1
-emptio 4
+emptio 5
 externship 1
 emptor 3
 eccyclema 4
@@ -4457,7 +4457,7 @@ encarnalized
 exalts 1
 epidermal 3
 embreach 3
-emanates 3
+emanates 4
 extremists 1
 econometrically 2
 encarnalizing 2
@@ -4895,7 +4895,7 @@ exponentiations 1
 elemental 4
 effeminateness 2
 excludible 7
-explete 6
+explete 7
 enjamb 3
 encroachments 2
 epitaxic 3
@@ -5015,7 +5015,7 @@ eightscore 4
 endenization 3
 excusator 2
 ecarte 1
-escritorial 1
+escritorial 2
 equipollentness 2
 eumoirous 4
 exhibitional 2
@@ -7500,7 +7500,7 @@ eugenia 2
 epidiascopic 2
 effluency 3
 ephor
-encounterer 1
+encounterer 2
 ekphory 4
 euda 1
 ephraimite 1
@@ -7996,7 +7996,7 @@ enclaving 3
 ergotinine 2
 endostea 2
 eczematization 3
-eupraxia
+eupraxia 1
 equalizers 4
 epingle
 epinicia 2
@@ -9554,7 +9554,7 @@ electrolysed 2
 embeam 1
 eupatoriaceous 2
 earls 7
-eskualdun 6
+eskualdun 7
 elevations 1
 eslisor 1
 eatberry 3
@@ -10267,7 +10267,7 @@ everblooming 5
 ethiodide 1
 excides 2
 excluded 1
-epilogist
+epilogist 1
 enspangle 4
 effodientia 2
 elasticizer 2
@@ -10885,7 +10885,7 @@ esclandre 3
 exsolve 1
 exrupeal 3
 emmetropia 2
-eutectic 1
+eutectic 2
 extensor 3
 embryoplastic 3
 esthetic 2
@@ -11666,13 +11666,13 @@ exactness 3
 edeology 2
 exactors 1
 enterophthisis 4
-erotics 3
+erotics 4
 electrophone 2
 equimomental 4
 elasmobranch 5
 electromechanics 3
 ethnical 1
-exaestuate 3
+exaestuate 4
 eyeball 1
 erept 2
 embracers 2
@@ -11986,7 +11986,7 @@ eurylaimidae
 excited 3
 epicure 3
 excitedly 2
-eulytin 3
+eulytin 4
 empeine 4
 ententes 5
 emergence 1
@@ -13203,7 +13203,7 @@ elicited 1
 elapinae 2
 emphatically 4
 embale 4
-expires 1
+expires 2
 earthworms 3
 esteemable
 expressivity 5
