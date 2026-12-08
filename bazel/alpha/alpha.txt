@@ -8859,7 +8859,7 @@ antevocalic 1
 arrayment
 armouries
 audiometries 1
-alderliefest 1
+alderliefest 2
 adermin 2
 alids
 allochiria 1
@@ -18263,7 +18263,7 @@ acquisitum 1
 adjunct 1
 awshar 2
 arability 2
-arabinic 1
+arabinic 2
 arabinosic
 arabinoside
 alibility 2
