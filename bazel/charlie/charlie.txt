@@ -9052,7 +9052,7 @@ curlily
 cymblings
 cervantist 1
 charmingest
-chepster 1
+chepster 2
 charmingness 3
 charmless 3
 charmlessly 4
@@ -9827,7 +9827,7 @@ crucifige 1
 ciliary 1
 curtaining 1
 computist
-couldnt
+couldnt 1
 chemiculture 1
 crampet
 chemigraphy
@@ -30654,7 +30654,7 @@ chlorids
 cucurb 1
 compole 1
 cucurbita
-cucurbitaceous
+cucurbitaceous 1
 cucurbite 3
 clinicist
 compromis
