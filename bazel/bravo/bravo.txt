@@ -143,7 +143,7 @@ butyrically 3
 bestab 1
 backlog 2
 bashara 4
-bethylidae 3
+bethylidae 4
 babkas
 beinness 3
 bolshevists
@@ -845,7 +845,7 @@ bagasses 2
 berceaunette 2
 badhan 3
 bruxisms 1
-beflags 2
+beflags 3
 boohoos 1
 bravura
 bleachs 2
@@ -2719,7 +2719,7 @@ brutalisation 8
 bogomile 3
 buoyantly
 branching 3
-barnumism 5
+barnumism 6
 bienne
 blitum 1
 betrothals 1
@@ -4002,7 +4002,7 @@ beshamed 2
 beadlehood 2
 besiegement
 blepharophimosis
-brawnier 2
+brawnier 3
 beads 1
 builds 3
 begild
@@ -5122,7 +5122,7 @@ bebed 3
 bookless 4
 bradytelic 4
 broncobusting 1
-busier 2
+busier 3
 bhangs 2
 bombshells 4
 beflour 2
@@ -7378,7 +7378,7 @@ betinge 1
 bailed 2
 betire
 betis
-betises 1
+betises 2
 byproduct 3
 botrycymose 3
 birdbath
@@ -8102,7 +8102,7 @@ birring 1
 biotherapy 1
 bioherms 1
 binocularity
-bourbon 3
+bourbon 4
 bug 3
 blasphemer 2
 beltmaker 2
@@ -8138,7 +8138,7 @@ bespreading 1
 blossomed 2
 bivalencies 1
 bloodbird 3
-bateaux 4
+bateaux 5
 bieldy
 brawlier 1
 bossa 2
@@ -9365,7 +9365,7 @@ brachtmema
 birdhood 1
 birdhouse 3
 breezed 3
-barramundi 4
+barramundi 5
 bullety 3
 birdies 1
 boondocker 2
@@ -10240,7 +10240,7 @@ broomwort 2
 blackpatch
 belongings 5
 beavering 2
-blennorrhoea 1
+blennorrhoea 2
 bilobiate 2
 boolean 2
 bellweather 1
@@ -11164,7 +11164,7 @@ bloodwite 2
 bailee
 bushgoat 3
 bugfish 1
-biquadratic 2
+biquadratic 3
 bloodworthy 2
 belched 2
 blearily 1
@@ -13955,7 +13955,7 @@ bromatium 2
 barwise 1
 bacteriofluorescin 1
 backstage 3
-borghese
+borghese 1
 barathron 2
 brooders 4
 bassi 3
@@ -14842,7 +14842,7 @@ bluetops
 buttress 1
 bronchopulmonary 2
 besliming
-bedewer
+bedewer 1
 bihourly 2
 bestializes 5
 bonetta
@@ -15730,7 +15730,7 @@ brochettes 1
 burble 1
 bigfoot
 brambly 2
-beamster 2
+beamster 3
 bandmasters
 brainiest 2
 bruyere 2
