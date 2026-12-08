@@ -7917,7 +7917,7 @@ epileny 2
 endopeptidase
 extensible 3
 exotospore
-entomeric
+entomeric 1
 exuccous 2
 exarchic 1
 eidola 4
