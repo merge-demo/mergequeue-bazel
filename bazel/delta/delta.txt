@@ -16406,7 +16406,7 @@ dulc
 drawcansir 2
 draggletailedness 1
 doxa
-doxastic 2
+doxastic 3
 doxasticon
 dghaisa 3
 doxie 1
