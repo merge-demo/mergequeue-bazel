@@ -240,7 +240,7 @@ cacatuinae
 coactions
 currency
 cacciatora 1
-capeador 1
+capeador 2
 cacei 2
 cachaemic
 cyphellae
@@ -3815,7 +3815,7 @@ carbohydrogen
 carboy 1
 celestes 1
 carboys
-cyathoid
+cyathoid 1
 carbolate
 carbolated 1
 cerning 1
@@ -4195,7 +4195,7 @@ cardiosphygmogram
 cardiosphygmograph
 catmalison 2
 citternhead 2
-cardiotrophotherapy
+cardiotrophotherapy 1
 cardiovascular 1
 coalhole 1
 chamomile
@@ -8751,7 +8751,7 @@ colonises 2
 chapelry 1
 combflower 2
 chapelries
-cinerins 1
+cinerins 2
 chapels
 chapelward 1
 chaperno 1
@@ -14861,7 +14861,7 @@ cosmine
 complected
 cheapies 3
 cajolingly 1
-cytopathogenic
+cytopathogenic 1
 cytopathogenicity 2
 confuting
 cytopathologic 1
@@ -15895,7 +15895,7 @@ clinium 2
 camauro 2
 cicatrisate 2
 cannabinaceae 1
-choree 1
+choree 2
 comedown
 clematite 1
 clemence 2
@@ -23384,7 +23384,7 @@ containerships 1
 centenarianism 1
 containing 2
 covert 2
-contains 1
+contains 2
 canzonetta
 courtby
 contakion
@@ -24597,7 +24597,7 @@ choring
 contemporised
 cosmati 1
 chancily 1
-copihue 3
+copihue 4
 ckw 2
 chutzpahs 1
 centigrade
@@ -26640,7 +26640,7 @@ curtlax
 ciliolum 2
 countably 4
 coccyges
-cicatrizant
+cicatrizant 1
 clads
 countdom 1
 chargeableness 2

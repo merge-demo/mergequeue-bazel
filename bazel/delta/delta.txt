@@ -2212,7 +2212,7 @@ decasepalous 2
 diplograph 3
 dreich 3
 derivedly 2
-diatomaceae
+diatomaceae 1
 desultoriness
 deliliria 4
 divvying 1
@@ -5532,7 +5532,7 @@ directionality 1
 drought 5
 dyvour 2
 disilicate 1
-disattire 2
+disattire 3
 debunked 2
 deutomala 1
 department 2
@@ -7851,7 +7851,7 @@ divesting 2
 diprotodon
 divertise 4
 donnered 3
-duomos 2
+duomos 3
 dukery 2
 disproving 1
 devove 3
@@ -9194,7 +9194,7 @@ dusterman
 delaine 2
 diebacks 3
 donk 1
-dehydrogenation 2
+dehydrogenation 3
 diecious 1
 diectasis 1
 dead 2
@@ -11792,7 +11792,7 @@ discretive 2
 discretiveness 2
 dousers
 discreteness
-dandification
+dandification 1
 demirep 2
 diplococcoid 3
 dollarleaf 4
@@ -11884,7 +11884,7 @@ diallagoid 3
 disdainfulness 2
 delations 3
 deflagrating
-drawknives 1
+drawknives 2
 dentel
 dispermic 1
 daying 1
@@ -16185,7 +16185,7 @@ distent 3
 downsliding 2
 doughnuts 1
 davyum 1
-deflorate
+deflorate 1
 dowdier
 demophon 3
 doblas
@@ -16630,7 +16630,7 @@ dragrope 3
 decades
 dexterousness 3
 debiteuse 2
-deathbeds 2
+deathbeds 3
 dragstaff 3
 drone 3
 designation 2
@@ -16724,7 +16724,7 @@ disadvised 3
 dewily 1
 drammocks 1
 descriptively 1
-dicey
+dicey 1
 desalt 3
 disauthorize 3
 disentomb 1
