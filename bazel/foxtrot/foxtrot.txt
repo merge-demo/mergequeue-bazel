@@ -1873,7 +1873,7 @@ fanback 1
 frisson 3
 fallacious 3
 flexional 3
-frohlich 2
+frohlich 3
 fecundator 4
 fuligula 2
 feedwater 6
@@ -5598,7 +5598,7 @@ fanaticized 3
 forefeel 2
 fossilation 3
 formulary 2
-fmt 2
+fmt 3
 flyer
 forfar 4
 fingerwise 3
@@ -5770,7 +5770,7 @@ finings 4
 fulth 2
 ferrochrome 5
 flitfold 3
-flytiers 4
+flytiers 5
 fulhams 3
 fpsps 1
 fictile 1
@@ -5941,7 +5941,7 @@ flooder 4
 fowlpoxes
 freakiness 1
 fichtean 6
-foggers 3
+foggers 4
 falstaffian 6
 flatwash 2
 foreworld 2
@@ -7127,7 +7127,7 @@ flinchers 3
 footboard 2
 footboards 1
 frotteurs 1
-feckful 1
+feckful 2
 friszka 6
 footboy 3
 fossette 4
@@ -8512,7 +8512,7 @@ forwoden 2
 foxtrot 3
 flunkydom 1
 fistiana 1
-flouring 1
+flouring 2
 flowages 5
 filefishes 2
 fetiparous 4
@@ -9850,7 +9850,7 @@ fibrosarcoma 1
 flexanimous 5
 flexibleness 4
 flinger 3
-fabianism 4
+fabianism 5
 foulage 2
 fucatious 2
 fetishmonger 2
@@ -10156,7 +10156,7 @@ foreannouncement 3
 forbit 3
 forepredicament 2
 feued 1
-frizing 3
+frizing 4
 frizzante 5
 fishyback 3
 finch 2
