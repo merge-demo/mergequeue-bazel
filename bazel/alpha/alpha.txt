@@ -7554,7 +7554,7 @@ autotoxin 2
 albutannin 2
 aswoon 4
 abolitionise 1
-acetal 2
+acetal 3
 aquamanale 2
 artificiality 3
 amphipodal 4
@@ -8026,7 +8026,7 @@ accadian
 altruistically
 alexia 2
 arenicole
-archeologist
+archeologist 1
 archanthropine 2
 alexine 1
 allower
