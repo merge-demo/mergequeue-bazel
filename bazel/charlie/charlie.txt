@@ -3828,7 +3828,7 @@ centricity 1
 carbolising
 carbolize 1
 carbolized 1
-carbolizes
+carbolizes 1
 carbolizing
 carmelite
 caladium 1
