@@ -2028,7 +2028,7 @@ goitrogenicity 7
 groof 2
 gainsayers 3
 glacon 4
-gonna 2
+gonna 3
 giggly
 gel 3
 gelatiniform
@@ -2120,7 +2120,7 @@ geranials 4
 greensward
 gawm 4
 gaining 3
-gazabo
+gazabo 1
 guarantors 4
 galidia 3
 ganodus
@@ -2954,7 +2954,7 @@ gosh 4
 gastroscopic 3
 gooseflower 3
 grotty 4
-gunks
+gunks 1
 guardingly 1
 ganymede 5
 gusts 5
@@ -3120,7 +3120,7 @@ gymnocidium 3
 gastful 1
 guffaws 3
 gullage
-gurglet 5
+gurglet 6
 grees
 geopolar 2
 grips 4
@@ -3382,7 +3382,7 @@ ghostcraft 3
 germs 4
 glaucescence 3
 griseous 2
-garment 3
+garment 4
 gigartinaceae 5
 gypseous 3
 gaertnerian 3
@@ -3430,7 +3430,7 @@ gorgons 1
 goldwater 4
 gerrymanders 2
 guilts 5
-genitofemoral 2
+genitofemoral 3
 goldenrod 3
 gers 4
 gliffs 1
@@ -3559,7 +3559,7 @@ ganglions 1
 gymnorhina 3
 geomagnetist 1
 gluconeogenesis 1
-grugru 3
+grugru 4
 gunslinging 3
 grinded 2
 geo 4
@@ -4502,7 +4502,7 @@ giraffe 5
 gynocardic 1
 gypsyism 5
 gowk 2
-glossokinesthetic 2
+glossokinesthetic 3
 gypsywise 3
 guzzling 2
 grufted 1
@@ -5040,7 +5040,7 @@ glowed 1
 gelt 5
 geosynclinal 2
 glaum 3
-gilliflirt 6
+gilliflirt 7
 gamekeepers
 glariness 3
 gregarinae 2
@@ -5919,7 +5919,7 @@ gilgames 5
 gewgawish 4
 grackle 5
 grogshops 4
-goofs 1
+goofs 2
 gambirs 5
 glamourizer 2
 gluepot 2
@@ -6446,7 +6446,7 @@ grandeeship 4
 geneses 4
 gallivanted 3
 gouger 6
-guineapig 2
+guineapig 3
 golden 2
 gordian 3
 grandmaternal 2
@@ -6477,7 +6477,7 @@ goldy 1
 glimmerous 3
 galahads 4
 guileless
-grandisonianism 1
+grandisonianism 2
 glossopodium 4
 garrupa 4
 gannister 4
@@ -6930,7 +6930,7 @@ greekdom 3
 gharry 1
 gametophobia 1
 grandmama 4
-gristhorbia 4
+gristhorbia 5
 gruffest 2
 grimness 2
 grandeval 2
@@ -7137,7 +7137,7 @@ gorbelly 2
 gyttja 4
 gremio 3
 gagtooth 3
-gorble 3
+gorble 4
 gorblin 1
 gorcocks 4
 gypsylike 4
@@ -7862,7 +7862,7 @@ gyrostachys 6
 ghastliest 3
 gradualistic 4
 grimes 3
-glossematic 2
+glossematic 3
 grammalogue 4
 gastrohysteropexy 2
 gumby 3
@@ -8185,7 +8185,7 @@ grapelike 4
 gazingstock 3
 galeodes 1
 grapery 5
-goaded 3
+goaded 4
 geniohyoid 2
 gied 6
 grim 1
@@ -8396,7 +8396,7 @@ gaucherie 2
 gawby 1
 grebe 4
 gizzards 2
-gulping 1
+gulping 2
 grippes 3
 giantry 2
 gunplay 4
@@ -9013,7 +9013,7 @@ girned
 glacis 1
 guzzlers 1
 glory 3
-garoter 4
+garoter 5
 grifting 2
 graving 2
 gwantus 6
@@ -9955,7 +9955,7 @@ guarico 4
 gonidial 1
 graphostatic 4
 getaways 2
-grievousness 8
+grievousness 9
 gigadoid 5
 greably 2
 gritless 4
