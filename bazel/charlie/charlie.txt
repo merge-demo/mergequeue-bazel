@@ -1682,7 +1682,7 @@ caloriduct 1
 calorie 1
 claytonia 1
 cele 1
-curlicuing 1
+curlicuing 2
 circ 1
 cestoi
 counterdiscipline
@@ -2744,7 +2744,7 @@ cannalling 1
 clubhauling 1
 comedietta 1
 cannat
-canned 2
+canned 3
 cannel 1
 coeno 2
 cannellate
@@ -4501,7 +4501,7 @@ carmelitess 1
 carmeloite 3
 carmen
 counts 1
-comales 1
+comales 2
 carminette
 corvetto
 controvertibly 1
@@ -5210,7 +5210,7 @@ casimiroa 1
 curarine 1
 charet 1
 casings 2
-casiri 1
+casiri 2
 casita
 casket
 corpl
@@ -10772,7 +10772,7 @@ chining
 clava
 chinkapin
 craggier 1
-callitriche 2
+callitriche 3
 consequents
 casinet 1
 chinkara 1
@@ -12801,7 +12801,7 @@ confronted 1
 crooknecks 2
 chunk 3
 chunked
-circumumbilical 1
+circumumbilical 2
 crucifers
 chunkiest 3
 crumpy 2
@@ -13866,7 +13866,7 @@ cyanocarbonic
 cinnabar 1
 cinnabarine
 cinnabars 1
-cinnamaldehyde
+cinnamaldehyde 1
 collaborationism 1
 cinnamate
 cinnamein 2
@@ -16418,7 +16418,7 @@ cowage 1
 copart
 cheveron 2
 cutlets 3
-castellanus 1
+castellanus 2
 circulable 3
 ceriferous 1
 cloacinal 1
@@ -18346,7 +18346,7 @@ cogitabundly
 cogitabundous 1
 creamcups 1
 cogitant
-cogitates 1
+cogitates 2
 cogitation 1
 centrosomic
 cogitativity
@@ -26956,7 +26956,7 @@ countermined 1
 countermission
 coinfeftment 2
 chromophor 2
-circumsciss
+circumsciss 1
 carburizing
 countermoved
 casebound 1
@@ -30474,7 +30474,7 @@ ctenophore
 codesigning 1
 ctenoplana
 ctenostomata
-ctetology 1
+ctetology 2
 cto 2
 charcuteries
 carbo 2
