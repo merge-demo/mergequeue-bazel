@@ -1072,7 +1072,7 @@ enormous 2
 ead 6
 ensanguining 2
 edhs
-esculic 4
+esculic 5
 envergure 4
 exostotic 1
 edible 2
@@ -3319,7 +3319,7 @@ enthraller
 emanatism
 euphorias 4
 explanatoriness
-equipaga 2
+equipaga 3
 embassade 5
 emanatist 1
 epical 1
@@ -7584,7 +7584,7 @@ electrocoating 4
 extemporal 2
 epichondrosis 6
 epichordal 1
-etiologically
+etiologically 1
 erosely
 enterocoelous 1
 ensnarled 2
@@ -7599,7 +7599,7 @@ epicycle 1
 epicyemate 4
 eeyuch 5
 experiments 2
-esogastritis 1
+esogastritis 2
 excurvate 2
 eolithic 1
 euglena
@@ -12031,7 +12031,7 @@ enamelled 4
 epidialogue
 exclusivistic 3
 exclusivity 3
-effluents 1
+effluents 2
 excogitated 3
 emigrator 3
 excogitator 1
@@ -12905,7 +12905,7 @@ enthused 1
 enwinds 6
 electroneutrality
 echea 2
-euryaleae 1
+euryaleae 2
 erythropenia 2
 engr 5
 eosaurus 2
