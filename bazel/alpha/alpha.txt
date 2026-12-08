@@ -2057,7 +2057,7 @@ amylohydrolytic
 antiputrefactive 2
 anammonid 2
 altitudinal 2
-acheiria
+acheiria 1
 aboveboard
 antidromic 1
 achenes 2
@@ -5788,7 +5788,7 @@ agast 1
 anguillulidae 1
 azotine
 antismog 2
-ashmen 1
+ashmen 2
 aggregational 2
 agastric 2
 awacs
@@ -12261,7 +12261,7 @@ arteriosympathectomy
 archcupbearer 2
 ancientest 4
 anciently 3
-ancile 3
+ancile 4
 alshain 2
 ancilla 2
 anticks 2
@@ -12305,7 +12305,7 @@ ancony
 amblyopsis 4
 anconoid 2
 aruncus
-argufiers 1
+argufiers 2
 ancora
 ancraophobia 2
 archpublican 2
@@ -13934,7 +13934,7 @@ antaean
 antaeus 3
 agriotypidae 5
 alvelos 1
-advantaging 1
+advantaging 2
 antagony 4
 auscultator 1
 antiprestidigitation
@@ -17374,7 +17374,7 @@ airmobile
 apostrophus 1
 apotactic
 auditioning
-apotactici
+apotactici 1
 agriculturalist 1
 astuciously
 aginners 2
