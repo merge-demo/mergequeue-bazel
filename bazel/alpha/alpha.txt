@@ -3999,7 +3999,7 @@ anthus 1
 acerola 1
 arrows 1
 ankuses 1
-acronymize 1
+acronymize 2
 advect
 aphaeresis 3
 admerveylle
@@ -6089,7 +6089,7 @@ aminocaproic 3
 airproofed 3
 apothegmatic 1
 anostosis
-axumite
+axumite 1
 availment 1
 apogeny 1
 agitatorial
@@ -6277,7 +6277,7 @@ agpaitic
 agr 2
 attirement 1
 angaries 1
-agrace 1
+agrace 2
 amortising 3
 alliterational 3
 agral 1
@@ -8148,7 +8148,7 @@ antioptimism 1
 amaterialistic 1
 ambitendency
 autobasidium 2
-alcapton 3
+alcapton 4
 algiomuscular 1
 algoesthesiometer 1
 anteing 2
@@ -11366,7 +11366,7 @@ antonina 1
 ampyxes 3
 abies 1
 amphigaean 1
-amigas 1
+amigas 2
 asperite
 answerably
 amplectant 1
@@ -15342,7 +15342,7 @@ amphicyon 3
 antihistaminic 3
 angiospermatous 3
 antidogmatism
-antipragmaticism 1
+antipragmaticism 2
 attorning
 anteriad 1
 agreing
@@ -15583,7 +15583,7 @@ avale 1
 armadillo
 ailurophile
 aquage
-altrose 2
+altrose 3
 approves
 assumpt 2
 antimoralistic 1
@@ -16909,7 +16909,7 @@ apioceridae 1
 anthroposomatology 1
 apetalose 5
 apioid 2
-ambagiosity
+ambagiosity 1
 arcadians 2
 apiol 1
 almswomen 2
@@ -21332,7 +21332,7 @@ acknowledgement 2
 asymmetries 4
 asymmetron
 afridi 1
-asymptomatic 2
+asymptomatic 3
 alizarin 1
 asymptote 3
 accompletive 1
@@ -23173,7 +23173,7 @@ antifundamentalism
 abiding 2
 altared 1
 attenuable
-automanipulative 3
+automanipulative 4
 attenuator
 antitheistic 1
 aliethmoidal 1
@@ -24149,7 +24149,7 @@ attendee
 acetylthymol 2
 alewives 2
 avast 1
-arache 4
+arache 5
 altoist
 antianarchist 2
 absorbance 5
