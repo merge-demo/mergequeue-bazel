@@ -6474,7 +6474,7 @@ desamidase 1
 desands 3
 desc 3
 descale 2
-downrightly 5
+downrightly 6
 descant
 dentinoblast 1
 disencumber 3
@@ -16734,7 +16734,7 @@ decourse
 dolichocephaly 3
 dult 2
 disjoin
-dyscratic
+dyscratic 1
 draperied 3
 downline 1
 drapetomania 1
