@@ -146,7 +146,7 @@ cardiolith 1
 catholici 1
 crudes
 cabled
-cablegram 1
+cablegram 2
 cablegrams 1
 cruors 1
 clinopyroxene 1
@@ -956,7 +956,7 @@ changedness 2
 canalling 2
 clipper 1
 conveyancing 2
-cortically
+cortically 1
 chunter
 cholick 1
 charpais 1
@@ -3828,7 +3828,7 @@ centricity 1
 carbolising
 carbolize 1
 carbolized 1
-carbolizes
+carbolizes 1
 carbolizing
 carmelite
 caladium 1
@@ -5225,7 +5225,7 @@ credens
 casky 4
 clearer 2
 casking
-casks 1
+casks 2
 caspar 2
 castings 1
 casparian 1
@@ -6600,7 +6600,7 @@ chatoyancy
 ceaselessness 1
 cryogenically
 ceases 2
-ceasing 1
+ceasing 2
 conferment
 calamariaceae
 cebalrai
@@ -19962,7 +19962,7 @@ commandry 2
 cachinnated
 caudata
 commark 4
-croupal 1
+croupal 2
 coinheres 2
 conjectural 2
 commassation 1
@@ -22172,7 +22172,7 @@ chickee 1
 confusion 1
 confusions
 confusticate 1
-clapmatch
+clapmatch 1
 confustication 3
 confutability
 confutator
@@ -22705,7 +22705,7 @@ conquerment 1
 conqueror 1
 coster 1
 china
-coalized
+coalized 1
 carbonylated 3
 conquerors 3
 cystadenosarcoma
@@ -27170,7 +27170,7 @@ countertally
 countertaste 6
 camarine 4
 countertechnicality 1
-countertendency 1
+countertendency 2
 cavalry 1
 carcasses 2
 cataspilite 1

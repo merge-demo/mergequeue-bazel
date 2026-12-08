@@ -2373,7 +2373,7 @@ barcoo 2
 beslab 2
 bemoisten 1
 besplash 1
-bardcraft
+bardcraft 1
 beleve 2
 buckhorn 1
 brabant
@@ -9149,7 +9149,7 @@ biotins 2
 basics 1
 beefhead 2
 biogeographer 2
-biotypes
+biotypes 1
 browbeats 6
 brickred 1
 biotypic 1
@@ -9260,7 +9260,7 @@ bobolink 2
 biplanes
 beclogging 2
 bonavist 2
-butler 2
+butler 3
 bantamweights 1
 becafico 2
 bipod 1
@@ -10240,7 +10240,7 @@ broomwort 2
 blackpatch
 belongings 5
 beavering 2
-blennorrhoea 1
+blennorrhoea 2
 bilobiate 2
 boolean 2
 bellweather 1
@@ -10816,7 +10816,7 @@ blere 2
 behooved 1
 blesboks
 blessedness 2
-blesser 1
+blesser 2
 bowered 2
 blurb 2
 befriz 2
@@ -11164,7 +11164,7 @@ bloodwite 2
 bailee
 bushgoat 3
 bugfish 1
-biquadratic 2
+biquadratic 3
 bloodworthy 2
 belched 2
 blearily 1
@@ -15363,7 +15363,7 @@ brieve 2
 beanier 1
 beslings 2
 birthstone 3
-briza 2
+briza 3
 brigaded 3
 beblooded 5
 barkometer 2
@@ -16010,7 +16010,7 @@ bronchos 2
 bronchoscopic 3
 benempted 2
 breastsummer 1
-bronchoscopist 1
+bronchoscopist 2
 backbear 3
 bronchospasm 1
 buttle 1
@@ -18202,7 +18202,7 @@ bremely 1
 busycon 3
 butsu 4
 binately 3
-brushiest 2
+brushiest 3
 brigbote
 boredness 1
 blissless 2
