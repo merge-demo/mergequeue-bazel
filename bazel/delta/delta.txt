@@ -1139,7 +1139,7 @@ definitional
 diporpa 2
 dashmaker 3
 deprocedured 1
-disoriented 1
+disoriented 2
 depotentiate
 defilers
 decadarchy 1
@@ -2212,7 +2212,7 @@ decasepalous 2
 diplograph 3
 dreich 3
 derivedly 2
-diatomaceae
+diatomaceae 1
 desultoriness
 deliliria 4
 divvying 1
@@ -3281,7 +3281,7 @@ duodecillionth 1
 doublethought 1
 dominie 1
 departs 1
-defibrillated 1
+defibrillated 2
 dominants 1
 dalles
 doty 2
@@ -8067,7 +8067,7 @@ dealcoholist
 diaclase
 dhobis 2
 duchesse 2
-dysacusia 1
+dysacusia 2
 delve 5
 dhooly 4
 dowiness 2
@@ -8790,7 +8790,7 @@ dequeen 1
 dragsmen 1
 depeter 2
 dragonkind
-diestruses
+diestruses 1
 deftness 1
 dj 1
 diazohydroxide 1
@@ -10360,7 +10360,7 @@ diordinal
 duplet
 disgregation 1
 dipotassic 2
-disassimilate 1
+disassimilate 2
 dioscurian 2
 disenfranchised 3
 diurons
@@ -11179,7 +11179,7 @@ disbars 2
 disbase 5
 dani 1
 disbeliefs 1
-diarchic 1
+diarchic 2
 decemjugate 1
 dissociating 1
 disbelieved 3
@@ -11792,7 +11792,7 @@ discretive 2
 discretiveness 2
 dousers
 discreteness
-dandification
+dandification 1
 demirep 2
 diplococcoid 3
 dollarleaf 4
@@ -13857,7 +13857,7 @@ decipherment 1
 distemper 1
 dollship 4
 ductileness
-dancery 1
+dancery 2
 devours
 distemperedly
 dendritically 4
@@ -15639,7 +15639,7 @@ doorstone 1
 daggers 2
 dissembler
 departement 3
-directable 3
+directable 4
 doorstop
 devotionality 1
 diverge
@@ -16185,7 +16185,7 @@ distent 3
 downsliding 2
 doughnuts 1
 davyum 1
-deflorate
+deflorate 1
 dowdier
 demophon 3
 doblas
@@ -16673,7 +16673,7 @@ deponer 2
 dedifferentiate 4
 diplarthrous 2
 draintile 3
-deserves 1
+deserves 2
 debouchure 1
 draisine
 duodiode
