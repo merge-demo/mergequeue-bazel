@@ -2127,7 +2127,7 @@ campanulous 1
 cowbells 1
 campbell 2
 campbellisms 2
-campbellites
+campbellites 1
 cixiid 1
 capriciousness 1
 campcraft
@@ -3145,7 +3145,7 @@ coatimondie 1
 closemouth
 caper
 caperbush 2
-capercaillie
+capercaillie 1
 chaulmoogric
 colored
 capercut
@@ -8303,7 +8303,7 @@ chalina 2
 coonskin 3
 complexity
 carbure 2
-corallet 1
+corallet 2
 choyroot 2
 chalinitis
 chalkboard 2
@@ -14529,7 +14529,7 @@ cystectasia 1
 contestate 2
 campout 3
 chaptalizing
-cnidophore
+cnidophore 1
 cysted 1
 cysteinic 1
 cysteins 1
@@ -16267,7 +16267,7 @@ carvol 2
 clinopinacoid
 cephalin 1
 chayaroot 1
-convector
+convector 1
 clinopodium 1
 conterminous 1
 constrainment 1
@@ -16298,7 +16298,7 @@ clypeastroid 1
 carnivaller
 clypeate
 conspicuous 3
-caraco
+caraco 1
 clypeated
 clypeiform 1
 clypeola 1
@@ -21347,7 +21347,7 @@ coassession 2
 chaperoning
 canicide
 clast
-cliqued 3
+cliqued 4
 cupped
 conciliabulum
 centremost 1
