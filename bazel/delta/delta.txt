@@ -535,7 +535,7 @@ dalton
 denomination 1
 dermaskeleton
 dama 1
-damageability 2
+damageability 3
 damageably 2
 detonatable 1
 damaged 2
@@ -781,7 +781,7 @@ dandled
 dopaoxidase 2
 dandler 2
 dandlers 4
-defs 1
+defs 2
 dispurpose 1
 drawn 2
 devolatilize
@@ -2226,7 +2226,7 @@ decasualized 2
 dialectological 2
 didymous 2
 decathlons 1
-disunionist 4
+disunionist 5
 digitoxose
 dripped 4
 diallyl 2
@@ -5849,7 +5849,7 @@ doxologizing 3
 dreidel 2
 dimagnesic 2
 depraver 1
-dragonfly 1
+dragonfly 2
 dewaxing
 deadtongue 1
 dags 2
@@ -6027,7 +6027,7 @@ diagonally 2
 daffadowndillies 2
 dermitis 6
 depe 2
-differentiative
+differentiative 1
 darkrooms
 dipyramidal 3
 dodge 2
@@ -7172,7 +7172,7 @@ deerkill 3
 desulphurize 1
 depauperate
 depullulation 3
-diplospondylism 2
+diplospondylism 3
 doves 3
 dubbeltje 2
 disgusts
@@ -7956,7 +7956,7 @@ doublelunged 2
 disallowable 1
 demicylinder 1
 defunctive 1
-downsteepy 1
+downsteepy 2
 diathermal 1
 decimeters
 dextroaural
@@ -12274,7 +12274,7 @@ dishwater 1
 dataflow 4
 dispatriated
 discrepancy 2
-disgorged 1
+disgorged 2
 disendowed
 drawing 3
 distrusting 2
