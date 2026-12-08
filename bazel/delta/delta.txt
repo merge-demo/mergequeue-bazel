@@ -781,7 +781,7 @@ dandled
 dopaoxidase 2
 dandler 2
 dandlers 4
-defs 1
+defs 2
 dispurpose 1
 drawn 2
 devolatilize
@@ -1262,7 +1262,7 @@ dothienenteritis 1
 devitalizing 3
 diarrheal
 discovert
-datiscosid 1
+datiscosid 2
 delacerate 3
 drosograph 1
 datisi
@@ -1569,7 +1569,7 @@ dim
 denominant
 deadheartedly
 deadheartedness 1
-deady
+deady 1
 dominancy 2
 defilades 2
 deadish 1
@@ -6474,7 +6474,7 @@ desamidase 1
 desands 3
 desc 3
 descale 2
-downrightly 5
+downrightly 6
 descant
 dentinoblast 1
 disencumber 3
@@ -7172,7 +7172,7 @@ deerkill 3
 desulphurize 1
 depauperate
 depullulation 3
-diplospondylism 2
+diplospondylism 3
 doves 3
 dubbeltje 2
 disgusts
@@ -9582,7 +9582,7 @@ drunks 1
 dignotion 3
 dependants 1
 desmitis 2
-deuterons 3
+deuterons 4
 digonal 1
 digoneutism 1
 differentness
@@ -12274,7 +12274,7 @@ dishwater 1
 dataflow 4
 dispatriated
 discrepancy 2
-disgorged 1
+disgorged 2
 disendowed
 drawing 3
 distrusting 2
@@ -13240,7 +13240,7 @@ diacetate 4
 digynia 1
 disportment 1
 ditali 1
-dangerfully
+dangerfully 1
 decohesion 2
 disposedness 1
 disposement
@@ -13527,7 +13527,7 @@ disseason 2
 disseat 1
 disgood 3
 diphyodont 4
-donnism 1
+donnism 2
 datelines 2
 doumas
 diving 4
@@ -15942,7 +15942,7 @@ dynamitic 5
 distasting 1
 deprivers 3
 doted 1
-diploplacula 2
+diploplacula 3
 doters 4
 donable 3
 dotes 1
@@ -16734,7 +16734,7 @@ decourse
 dolichocephaly 3
 dult 2
 disjoin
-dyscratic
+dyscratic 1
 draperied 3
 downline 1
 drapetomania 1
@@ -18115,7 +18115,7 @@ dammed
 demythologizations 1
 duplicate 1
 deterrer 1
-devisors 1
+devisors 2
 debatable 1
 driveboat 1
 diiodo 1
