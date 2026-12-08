@@ -3568,7 +3568,7 @@ entocone 5
 embolomalerism 3
 enervator 1
 exceeder
-equoid 3
+equoid 4
 epicureanism 3
 erysipelatoid 1
 exothermally 4
@@ -4895,7 +4895,7 @@ exponentiations 1
 elemental 4
 effeminateness 2
 excludible 7
-explete 6
+explete 7
 enjamb 3
 encroachments 2
 epitaxic 3
@@ -6969,7 +6969,7 @@ entrainment 3
 entrains 2
 emissaryship 2
 entrancedly 3
-entrancement 3
+entrancement 4
 ectotrophi 2
 enscene
 empusa 2
@@ -8484,7 +8484,7 @@ electrophotometry 2
 epileptoid
 ergatandrous 1
 exterminators 2
-electrodissolution 2
+electrodissolution 3
 eydent 2
 expansions 2
 externally 2
@@ -9554,7 +9554,7 @@ electrolysed 2
 embeam 1
 eupatoriaceous 2
 earls 7
-eskualdun 6
+eskualdun 7
 elevations 1
 eslisor 1
 eatberry 3
@@ -10463,7 +10463,7 @@ ensheath 1
 equiponderation 4
 elytrtra 1
 enoplan 3
-ethicalness 3
+ethicalness 4
 effluviums
 ericius
 etypically 3
@@ -13716,7 +13716,7 @@ elocular 3
 ecologies 1
 eliciting 1
 elementarity 5
-epicarid 4
+epicarid 5
 elatine 1
 endnote 2
 extratemporal 1
