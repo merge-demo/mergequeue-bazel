@@ -4036,7 +4036,7 @@ burglarproofing 2
 buchu 3
 bom 1
 butled 3
-beamed 2
+beamed 3
 bedrock 1
 beamers 3
 beamfilling 2
