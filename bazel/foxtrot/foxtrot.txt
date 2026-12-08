@@ -1873,7 +1873,7 @@ fanback 1
 frisson 3
 fallacious 3
 flexional 3
-frohlich 2
+frohlich 3
 fecundator 4
 fuligula 2
 feedwater 6
@@ -5941,7 +5941,7 @@ flooder 4
 fowlpoxes
 freakiness 1
 fichtean 6
-foggers 3
+foggers 4
 falstaffian 6
 flatwash 2
 foreworld 2
