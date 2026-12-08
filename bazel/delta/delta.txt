@@ -97,7 +97,7 @@ delater 2
 depark 2
 demibrute 2
 dictyoceratine 3
-dreadfulness 5
+dreadfulness 6
 daffery
 dactylosymphysis 1
 deliriant
@@ -966,7 +966,7 @@ dodecastyle 2
 doctors 1
 dizzyingly 2
 dextrosazone 1
-dipsey 2
+dipsey 3
 dray 1
 disjoints 2
 doughmen
@@ -13041,7 +13041,7 @@ deplethoric 1
 dispassion 2
 dispended 1
 dunfish 2
-dissipative 1
+dissipative 2
 dopes 1
 dipeptide 1
 dekastere 1
@@ -13397,7 +13397,7 @@ deliverymen 3
 disquisit
 disquisite 1
 dermophlebitis 1
-distillment 2
+distillment 3
 despoliation 2
 diazotic 3
 diarsenide 2
@@ -18041,7 +18041,7 @@ decreed
 delves 4
 dullbrained 5
 donna 1
-dauted 2
+dauted 3
 dullification 2
 dambrod 2
 dulling 2
