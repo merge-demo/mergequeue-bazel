@@ -1007,7 +1007,7 @@ artifice
 arthrochondritis 3
 antidromous 1
 abtruse
-aquitanian
+aquitanian 1
 affluxes
 abstractitious
 abstractive 1
@@ -3999,7 +3999,7 @@ anthus 1
 acerola 1
 arrows 1
 ankuses 1
-acronymize 1
+acronymize 2
 advect
 aphaeresis 3
 admerveylle
@@ -8148,7 +8148,7 @@ antioptimism 1
 amaterialistic 1
 ambitendency
 autobasidium 2
-alcapton 3
+alcapton 4
 algiomuscular 1
 algoesthesiometer 1
 anteing 2
@@ -8808,7 +8808,7 @@ ascoma 1
 apterygote 1
 acetylcholinesterase
 afforests 2
-acescents
+acescents 1
 alodial 1
 antisensuously
 allium 3
@@ -13352,7 +13352,7 @@ anisotrope 3
 anisotropically
 anencephalotrophia 2
 anystidae
-aloin 1
+aloin 2
 alectoropodes 1
 anisum
 appinite 1
@@ -15342,7 +15342,7 @@ amphicyon 3
 antihistaminic 3
 angiospermatous 3
 antidogmatism
-antipragmaticism 1
+antipragmaticism 2
 attorning
 anteriad 1
 agreing
@@ -15536,7 +15536,7 @@ actualized 1
 arrack 1
 antimonarchism 1
 arianism 2
-aviating
+aviating 1
 albin 1
 almondlike 1
 ancoral
@@ -15583,7 +15583,7 @@ avale 1
 armadillo
 ailurophile
 aquage
-altrose 2
+altrose 3
 approves
 assumpt 2
 antimoralistic 1
@@ -16015,7 +16015,7 @@ attackingly
 ambaree 2
 actinomorphous 5
 antirealist 1
-askoye
+askoye 1
 angekut
 aestuation
 akee
@@ -16388,7 +16388,7 @@ ascidiia 1
 apathetical 1
 alkalinisation
 antler 2
-adherescence 2
+adherescence 3
 antlers 1
 accroached 2
 audibly 1
@@ -22506,7 +22506,7 @@ atacamenan
 ataigal
 ataiyal
 ataman 2
-atamasco 1
+atamasco 2
 aberrate 1
 alw
 arranging 1
@@ -23355,7 +23355,7 @@ auchenium 1
 auchlet 2
 autolytus 2
 accountrement 2
-argyll 1
+argyll 2
 auckland 2
 antenatalitial 3
 aquas 1
@@ -24149,7 +24149,7 @@ attendee
 acetylthymol 2
 alewives 2
 avast 1
-arache 4
+arache 5
 altoist
 antianarchist 2
 absorbance 5
@@ -24398,7 +24398,7 @@ antisuffragist
 acetylenation 4
 autostyly
 asinegoes 3
-accessorizing
+accessorizing 1
 avouches
 almistry 1
 azlactone
