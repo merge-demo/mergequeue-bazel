@@ -2861,7 +2861,7 @@ bursted 2
 barracouta
 brushlessness 1
 bicep 1
-blanketless 1
+blanketless 2
 barrad 2
 bridebowl 1
 boskage 1
@@ -5011,7 +5011,7 @@ bhowani 1
 beslubber
 beetiest 1
 bombernickel 2
-beetled 2
+beetled 3
 boite 2
 banqueteer 3
 braunschweiger
@@ -6475,7 +6475,7 @@ bepen 3
 beleaguer 3
 backdown 1
 bepepper 3
-ballat 4
+ballat 5
 booting 1
 bephilter 4
 booley 3
@@ -6760,7 +6760,7 @@ bufonid
 bushiest 1
 berry 1
 buchnerite 1
-binturong 2
+binturong 3
 banshee 3
 bitte
 bedscrew 3
@@ -8671,7 +8671,7 @@ buttermouth 1
 broom 1
 barbadoes 1
 bourbonist 1
-bimastic 3
+bimastic 4
 bengal
 backberand 2
 bimaxillary 1
@@ -8786,7 +8786,7 @@ binh 2
 bounden
 besets 2
 bini 1
-beraking 2
+beraking 3
 bettering
 berakoth 4
 biniou
@@ -11490,7 +11490,7 @@ bigamous
 begged 2
 branchiostegan 3
 bathometer 2
-bluffs 2
+bluffs 3
 behaves
 broadshare 1
 bromthymol 1
@@ -13253,7 +13253,7 @@ bonducnut 2
 bedstaff 3
 bokard
 brune 1
-bossily 4
+bossily 5
 bowler 1
 boarish 1
 bosniac 3
@@ -14514,7 +14514,7 @@ bravados
 branchicolous 1
 besoothing
 branchiest
-blizz
+blizz 1
 branchiferous 1
 birthrates 1
 broma 1
@@ -15727,7 +15727,7 @@ brochant 2
 bananaquit
 beneficiating 1
 brochettes 1
-burble 1
+burble 2
 bigfoot
 brambly 2
 beamster 3
@@ -16641,7 +16641,7 @@ brember 1
 balza 1
 buccolabial 2
 bucconinae 2
-buccopharyngeal 5
+buccopharyngeal 6
 bucculae 6
 butyr
 bloused 2
