@@ -26816,7 +26816,7 @@ counterenthusiasm 1
 counterentry 1
 counterequivalent 2
 credited 2
-counterermine
+counterermine 1
 coninidia 3
 counterespionage 1
 contumelies 1
@@ -29317,7 +29317,7 @@ cryptogamic
 cryptogamical
 cryptogamist 2
 cryptogenic 2
-cryptoglioma 3
+cryptoglioma 4
 caried
 custody
 cryptogram
