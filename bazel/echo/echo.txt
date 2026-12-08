@@ -1605,7 +1605,7 @@ erecting 1
 emblems 2
 egomaniacally 3
 egomism 1
-eumenorrhea 1
+eumenorrhea 2
 ephorship 2
 evolutility 2
 epibiotic 3
@@ -6472,7 +6472,7 @@ extensionless 3
 embroideries 2
 elvira 3
 ensober 2
-ensorceled
+ensorceled 1
 encephalometer 2
 earfuls 2
 encheck 1
@@ -7365,7 +7365,7 @@ equinoctial 2
 eparterial 3
 emasculations 2
 experiencible 1
-epaulement
+epaulement 1
 enstranged
 epauleted 3
 eyries

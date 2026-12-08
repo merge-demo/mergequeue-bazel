@@ -2373,7 +2373,7 @@ barcoo 2
 beslab 2
 bemoisten 1
 besplash 1
-bardcraft
+bardcraft 1
 beleve 2
 buckhorn 1
 brabant
@@ -10816,7 +10816,7 @@ blere 2
 behooved 1
 blesboks
 blessedness 2
-blesser 1
+blesser 2
 bowered 2
 blurb 2
 befriz 2
@@ -16010,7 +16010,7 @@ bronchos 2
 bronchoscopic 3
 benempted 2
 breastsummer 1
-bronchoscopist 1
+bronchoscopist 2
 backbear 3
 bronchospasm 1
 buttle 1
@@ -18202,7 +18202,7 @@ bremely 1
 busycon 3
 butsu 4
 binately 3
-brushiest 2
+brushiest 3
 brigbote
 boredness 1
 blissless 2
