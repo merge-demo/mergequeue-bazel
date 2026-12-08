@@ -1539,7 +1539,7 @@ dedoggerelize 3
 deacons
 demobilizes 2
 diphygenic
-deactivate 6
+deactivate 7
 discoglossid 4
 distractedly
 dallies 3
@@ -2483,7 +2483,7 @@ delays 3
 dixy 5
 decisively 1
 darkened 2
-decitizenize 1
+decitizenize 2
 decivilize 1
 dateline 2
 deckel
@@ -5224,7 +5224,7 @@ deek 2
 desmosis 2
 declination 1
 declaimers 3
-denunciations 1
+denunciations 2
 deputy 1
 denominations 3
 desired 1
@@ -7585,7 +7585,7 @@ dingily
 deutoplastic 2
 diversifiability 1
 deutschemark 1
-dracaenas 1
+dracaenas 2
 dolefulness 2
 deutschland 3
 deutzia 1
@@ -12648,7 +12648,7 @@ dibble 3
 disembodying 3
 diskelion 1
 downers
-dysury 2
+dysury 3
 desmocytoma
 disker 2
 dystomic 2
