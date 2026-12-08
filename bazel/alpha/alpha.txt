@@ -1139,7 +1139,7 @@ antirusts
 academist 1
 arboral 1
 academite 2
-academization 2
+academization 3
 allayed
 assurgency 1
 ankylotomy 1
@@ -7607,7 +7607,7 @@ alcestis
 asop
 antisteapsin 2
 atrocity 3
-arabite
+arabite 1
 agau
 asylum 3
 arrhythmical
@@ -9176,7 +9176,7 @@ apotheosising 1
 absentation
 ageist
 acquitted 2
-almner 1
+almner 2
 almohad 2
 aorta 1
 anticlimactical 2
@@ -12244,7 +12244,7 @@ anchorman
 auriculae 2
 avars 2
 altingiaceae 4
-anchormen 1
+anchormen 2
 asthmatically 1
 anchoveta 2
 anchusa 3
@@ -12816,7 +12816,7 @@ androgyn
 asseize 2
 angiopressure 2
 acquaintance 1
-angiorrhaphy
+angiorrhaphy 1
 angiorrhea 2
 armorwise
 ammocoetid 2
@@ -14819,7 +14819,7 @@ antichloristic 2
 antichlorotic 1
 abscissae
 antievangelical 1
-attinge
+attinge 1
 autoplasties 4
 anthropomorphosis 1
 akiyenik
@@ -16463,7 +16463,7 @@ anesthetically 1
 aphelinus 1
 acrochordidae
 adulterize
-anuretic 2
+anuretic 3
 anury
 anuric
 arthrogenous
@@ -20599,7 +20599,7 @@ alteza 2
 actinomere 1
 athecate
 ating 1
-arthrogastran
+arthrogastran 1
 alfet 5
 aeaean 3
 anesthetists 1
@@ -22506,7 +22506,7 @@ atacamenan
 ataigal
 ataiyal
 ataman 2
-atamasco 1
+atamasco 2
 aberrate 1
 alw
 arranging 1
@@ -22884,7 +22884,7 @@ atabek
 alligatored 2
 analgesic 2
 abricock 2
-applicabilities 2
+applicabilities 3
 atomology 2
 auras
 afb 1
@@ -24398,7 +24398,7 @@ antisuffragist
 acetylenation 4
 autostyly
 asinegoes 3
-accessorizing
+accessorizing 1
 avouches
 almistry 1
 azlactone
