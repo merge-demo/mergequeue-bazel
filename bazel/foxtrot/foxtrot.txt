@@ -4909,7 +4909,7 @@ funiculi 3
 fascial 3
 fruitfulness
 fireworkless 6
-fulgural 6
+fulgural 7
 flourescent 1
 fino 1
 fourscore 3
@@ -10390,7 +10390,7 @@ fatalist 3
 friller 2
 forecatching 2
 fusoid 4
-flags 5
+flags 6
 fitche 3
 footer 3
 fraggings 2
@@ -10648,7 +10648,7 @@ forblack 2
 flocculency 4
 fruitester 3
 fargood 2
-fivepence 2
+fivepence 3
 fitments 4
 forenamed 3
 florican 5
