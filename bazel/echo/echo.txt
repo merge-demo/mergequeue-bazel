@@ -750,7 +750,7 @@ effaces 1
 endermatic 2
 effascinate 1
 exuvium 1
-ecotype 2
+ecotype 3
 ecotipically
 ecotypically 6
 ecotonal 3
@@ -2306,7 +2306,7 @@ espressos
 exurbias 3
 endocrania
 edana 3
-expert 2
+expert 3
 essene 2
 entheal 2
 euphuism 2
@@ -2405,7 +2405,7 @@ exponentials 2
 ectogenetic 4
 energist 3
 electrodeposition
-ebriosity
+ebriosity 1
 epitrochlea 2
 electrodes 1
 etherization 2
@@ -4299,7 +4299,7 @@ ectogenous 3
 engs 4
 enhydra 1
 ethnobiological 1
-equiponderate 4
+equiponderate 5
 excerpts 3
 effectible 2
 edifyingly 1
@@ -5242,7 +5242,7 @@ endomorphy 1
 exta 1
 ekebergite 3
 either 1
-endoneurium 4
+endoneurium 5
 edify
 equestrianism 3
 equinely 1
@@ -6995,7 +6995,7 @@ entreasuring 5
 enforcingly 2
 ecdemite 2
 easily 2
-entreatful 2
+entreatful 3
 eclipsing 1
 endjunk 3
 entreaties 1
@@ -7247,7 +7247,7 @@ evolutionally 1
 epicurize 4
 excrescences 2
 eohippus 2
-eohippuses
+eohippuses 1
 electronegativity
 eoith 1
 eoiths 2
@@ -9559,7 +9559,7 @@ elevations 1
 eslisor 1
 eatberry 3
 evection 1
-esmeralda
+esmeralda 1
 epithecia 2
 einsteinium 2
 esnecy 2
@@ -10730,7 +10730,7 @@ exedra 6
 elicitory 2
 equiformal
 employless 1
-egriot 3
+egriot 4
 eulachan
 ensulphur 1
 exhibiters 2
@@ -10984,7 +10984,7 @@ endocervicitis 1
 excludes 1
 electrizing 2
 eurhythmic 1
-epichirema 1
+epichirema 2
 echeloot 2
 eoside 1
 eigenfrequency 3
@@ -11028,7 +11028,7 @@ echinostomatidae 3
 elemol 1
 elapoid 5
 euhages
-enisle 4
+enisle 5
 encurtain
 earings 2
 euangiotic 3
@@ -14166,7 +14166,7 @@ extensive 3
 epiloia 3
 escamoteur
 enaena 1
-exuding 1
+exuding 2
 ethane
 equalled 4
 envenomization 2
