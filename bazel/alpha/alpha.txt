@@ -15342,7 +15342,7 @@ amphicyon 3
 antihistaminic 3
 angiospermatous 3
 antidogmatism
-antipragmaticism 1
+antipragmaticism 2
 attorning
 anteriad 1
 agreing
@@ -15583,7 +15583,7 @@ avale 1
 armadillo
 ailurophile
 aquage
-altrose 2
+altrose 3
 approves
 assumpt 2
 antimoralistic 1
@@ -24149,7 +24149,7 @@ attendee
 acetylthymol 2
 alewives 2
 avast 1
-arache 4
+arache 5
 altoist
 antianarchist 2
 absorbance 5
