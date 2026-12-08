@@ -2807,7 +2807,7 @@ guemul 4
 garblings 3
 grandisonous 3
 gathers 2
-gazettal 2
+gazettal 3
 grigris 1
 gormless 3
 glottalite 1
@@ -3675,7 +3675,7 @@ gangwa 2
 georgie 3
 gillnets 2
 gigantine 3
-ghizite 2
+ghizite 3
 glops
 gurgly
 governorships 4
@@ -5399,7 +5399,7 @@ giusto 3
 girdle 1
 gynandromorphic 1
 goodtemperedness 4
-glimmer 5
+glimmer 6
 graphometry 4
 groundswell 1
 generall 1
@@ -6408,7 +6408,7 @@ glommed 2
 gastroduodenoscopy 1
 gemmules 2
 gematria 1
-gymnoblastea 2
+gymnoblastea 3
 gymnodiniidae 2
 gongorist 5
 geostationary 1
