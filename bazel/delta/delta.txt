@@ -7172,7 +7172,7 @@ deerkill 3
 desulphurize 1
 depauperate
 depullulation 3
-diplospondylism 2
+diplospondylism 3
 doves 3
 dubbeltje 2
 disgusts
@@ -9582,7 +9582,7 @@ drunks 1
 dignotion 3
 dependants 1
 desmitis 2
-deuterons 3
+deuterons 4
 digonal 1
 digoneutism 1
 differentness
