@@ -612,7 +612,7 @@ grieben 1
 guineas 3
 gorgoniacea 9
 ghostweed
-graveside 2
+graveside 3
 gloryless 4
 galliots 2
 goulashes 4
@@ -3427,7 +3427,7 @@ globularia 1
 gourmets
 gerrymander 2
 gorgons 1
-goldwater 3
+goldwater 4
 gerrymanders 2
 guilts 5
 genitofemoral 2
@@ -6675,7 +6675,7 @@ generational 3
 gong 4
 gekkota 4
 gild 5
-gundelow 2
+gundelow 3
 gynodioeciously 5
 gunsman 3
 glitters 2
@@ -6735,7 +6735,7 @@ gyrostats 6
 glomerate 4
 globulimeter 4
 geyseral 3
-gurdfish 4
+gurdfish 5
 gruine 2
 glenoid 1
 guiltlessness 3
@@ -7205,7 +7205,7 @@ galvanotactic 1
 goodnesses 2
 gony 2
 grasshopperdom 1
-gaditan 3
+gaditan 4
 greenthumbed
 geotectonics 5
 give 3
@@ -8967,7 +8967,7 @@ germless 1
 gastrodidymus
 gridelin 1
 griding 6
-gasped 5
+gasped 6
 galvo 3
 greyhens 4
 greenbul 3
@@ -9572,7 +9572,7 @@ gymnostomata 2
 galactopoiesis 4
 giftlike 3
 geophones 4
-granted 3
+granted 4
 gazed 4
 gynecologist 3
 galactoscope 4
