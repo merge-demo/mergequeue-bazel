@@ -1856,7 +1856,7 @@ acertannin
 allseed 2
 awn 2
 antitabetic 3
-acerval 4
+acerval 5
 aggressions 2
 antiphysic
 acervate 2
@@ -2717,7 +2717,7 @@ acrylonitrile
 attributes 1
 agonistically 1
 appleringie
-antiscorbutic
+antiscorbutic 1
 acrimonious 1
 acrindoline 1
 allamonti 1
@@ -2727,7 +2727,7 @@ anabasin 1
 acritan 2
 acrite 3
 asthenobiosis 2
-astringent 1
+astringent 2
 arriba
 antidysenteric 1
 arctiid
@@ -3457,7 +3457,7 @@ addicting
 adaptedness
 aix 1
 antirealistically 3
-addictions
+addictions 1
 aids 1
 ampassy 1
 abodah
@@ -6288,7 +6288,7 @@ agrammatism 2
 authorized 1
 agrammatologia 3
 annattos 1
-ahab 2
+ahab 3
 americaward 2
 agranuloplastic 2
 abelite 3
@@ -10578,7 +10578,7 @@ assisted 3
 ambulatoriums
 alcuinian 1
 archduchy 2
-aequian 1
+aequian 2
 anophele 2
 amygdalin 1
 antepenuit
@@ -20199,7 +20199,7 @@ arrester
 alphanumerically 4
 aiglette
 anisalcohol 1
-autooxidation 2
+autooxidation 3
 arrestingly
 arrestive 1
 assuagements 1
@@ -20499,7 +20499,7 @@ auriculidae 1
 arterioloscleroses 1
 anoxybiosis
 arteriolosclerosis 1
-afaint 3
+afaint 4
 acrid 1
 arteriomalacia 1
 autoagglutinin 1
@@ -23018,7 +23018,7 @@ atropisms 4
 atropos
 atropous
 atrorubent
-aeoline 2
+aeoline 3
 angiocarditis 3
 apelike 1
 abrim
