@@ -1686,7 +1686,7 @@ balneotherapia 1
 berdaches 2
 bates 4
 bahera 1
-bunty
+bunty 1
 bedumbing 2
 benzalphthalide 2
 beseeches 2
@@ -2467,7 +2467,7 @@ bereason
 bibliophilism 2
 binotic 3
 bigram 2
-baresthesia 1
+baresthesia 2
 bottom 1
 busies 1
 bifunctional
@@ -5219,7 +5219,7 @@ befurbelowed 1
 befurred 1
 begabled 2
 bowla 1
-begad 4
+begad 5
 bedders 2
 boskopoid 2
 blanky
@@ -5658,7 +5658,7 @@ belderroot 1
 bodgie 1
 beleaguering 4
 bongar 2
-badgeless 3
+badgeless 4
 beleapt 4
 belection 1
 brining
@@ -10237,7 +10237,7 @@ blackness 1
 bebump 2
 bilged 1
 broomwort 2
-blackpatch
+blackpatch 1
 belongings 5
 beavering 2
 blennorrhoea 2
