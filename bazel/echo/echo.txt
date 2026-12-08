@@ -1334,7 +1334,7 @@ exuberate
 effectuous 1
 endostracum 2
 epigastrical
-effeir 2
+effeir 3
 eumoiriety 1
 eriocomi 3
 eisteddfodism 4
@@ -2145,7 +2145,7 @@ epeisodia 2
 embryologists
 emcees 4
 engarde
-egged 1
+egged 2
 elated 2
 etherealise
 epitria 2
@@ -2733,7 +2733,7 @@ ediya 1
 essenianism 1
 employment 2
 endways 1
-estadal 4
+estadal 5
 enceint 1
 eleemosinar 2
 ebons 4
@@ -3206,7 +3206,7 @@ emmeleia 1
 elopes 2
 elops 2
 elicit 4
-emission 2
+emission 3
 epiphanized 3
 everything 2
 extruding 4
@@ -8263,7 +8263,7 @@ exulcerate 2
 enweave 3
 eleostearate 2
 epistlers 4
-epistolarian 1
+epistolarian 2
 elderhood
 ethylin 1
 escribe 2
@@ -9808,7 +9808,7 @@ escapade 3
 estaminet 4
 emittance 1
 exergue
-emunctories 1
+emunctories 2
 exprobrate 5
 estampage
 empiric 2
@@ -11534,7 +11534,7 @@ evincive 3
 excavationist 2
 echnida 4
 evite 1
-estrone 2
+estrone 3
 emissi
 epidotiferous 3
 epiphytical 2
@@ -13523,7 +13523,7 @@ externomedian
 evillest 4
 exscinds 3
 entailers 4
-epiphenomenally
+epiphenomenally 1
 elopements 3
 exscissor 2
 eyass 2
