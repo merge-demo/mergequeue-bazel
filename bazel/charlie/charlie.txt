@@ -4051,7 +4051,7 @@ cardamom
 cicatrise
 cardamon
 centenary 1
-cardamum 3
+cardamum 4
 cardanol
 chymist 2
 cardboard 2
@@ -4575,7 +4575,7 @@ consummatory 1
 chukar 1
 carnitine 2
 collie 1
-carpologically 1
+carpologically 2
 carnival 1
 carnivalesque
 contrastimulation
@@ -5131,7 +5131,7 @@ caseharden
 capsaicin
 callosity
 casehardening 1
-candida 1
+candida 2
 casey
 caseic 1
 chrysographer 1
@@ -6788,7 +6788,7 @@ churchiness
 celiocolpotomy 3
 celioelytrotomy
 careeringly 1
-chary
+chary 1
 chancres 1
 chondroskeleton 2
 cubhood 1
@@ -9754,7 +9754,7 @@ chelated
 cattish 2
 chelating 3
 chelator
-chelerythrine
+chelerythrine 1
 collisions 2
 conjunctiva 2
 chelicer 2
@@ -12558,7 +12558,7 @@ clattertrap
 chronicling
 chronicon 1
 chronics
-craddy 2
+craddy 3
 chronique
 contingency 1
 commerceless 2
@@ -13037,7 +13037,7 @@ cyanoplatinous 1
 cyanose
 cyanoses
 chemitype
-cyanosite 1
+cyanosite 2
 cyanotic 1
 chatting
 cyanotype
@@ -13100,7 +13100,7 @@ cyborg
 ceros 2
 cibory 1
 ciboules 1
-cyc
+cyc 1
 cicad 1
 cycadaceae
 canopied
@@ -13462,7 +13462,7 @@ cyke 1
 cyl 1
 comburivorous
 cilectomy 1
-cornichon 2
+cornichon 3
 chassis 3
 cartesianism 1
 cilery 2
@@ -15410,7 +15410,7 @@ clapwort
 culbuter 2
 claque 1
 candescently 4
-calipering 1
+calipering 2
 canneries 3
 claques
 claqueur 2
@@ -18243,7 +18243,7 @@ capelets 1
 chemicovital
 coffeehouse 1
 coffeehouses 4
-coffeeman
+coffeeman 1
 classico 1
 coffeepots 2
 colloidize
@@ -19692,7 +19692,7 @@ combating
 combative
 combativeness 2
 cocainized
-chrysanthemum 2
+chrysanthemum 3
 crokinole
 carbone 1
 combatting 1
@@ -20225,7 +20225,7 @@ camouflages 1
 classicalize
 commonance
 commoney 2
-cosmogenesis
+cosmogenesis 1
 crossword
 commoning 2
 cambist 1
@@ -21805,7 +21805,7 @@ cone 1
 compt
 communistical 3
 couvades
-coneflower
+coneflower 1
 confr 2
 chlorinators
 courtiership
@@ -24584,7 +24584,7 @@ calembour 1
 celioenterotomy 2
 copycutter
 ctenacanthus 2
-cindie 1
+cindie 2
 copydesk 2
 copier
 cerebrogalactose
@@ -28860,7 +28860,7 @@ chollers
 consignified 1
 chorti
 countless
-cretism 2
+cretism 3
 cretize 2
 cretonne 2
 collogue 2

@@ -3710,7 +3710,7 @@ antilogarithmic
 alloted 1
 abrenounce 3
 alliteration
-antiquity 1
+antiquity 2
 anchorhold
 aligreek 2
 autere 1
@@ -3999,7 +3999,7 @@ anthus 1
 acerola 1
 arrows 1
 ankuses 1
-acronymize 1
+acronymize 2
 advect
 aphaeresis 3
 admerveylle
@@ -5043,7 +5043,7 @@ aurum 3
 altumal 1
 athletically
 amalaka 2
-agerasia 2
+agerasia 3
 aerose
 aerosolization
 altisonous 2
@@ -6089,7 +6089,7 @@ aminocaproic 3
 airproofed 3
 apothegmatic 1
 anostosis
-axumite
+axumite 1
 availment 1
 apogeny 1
 agitatorial
@@ -6277,7 +6277,7 @@ agpaitic
 agr 2
 attirement 1
 angaries 1
-agrace 1
+agrace 2
 amortising 3
 alliterational 3
 agral 1
@@ -11366,7 +11366,7 @@ antonina 1
 ampyxes 3
 abies 1
 amphigaean 1
-amigas 1
+amigas 2
 asperite
 answerably
 amplectant 1
@@ -13706,7 +13706,7 @@ auriculariaceae 1
 anomalotrophy 1
 anomalousness
 antilles 2
-antisyndicalist 1
+antisyndicalist 2
 albinism 1
 asps 2
 anomaluridae
@@ -15342,7 +15342,7 @@ amphicyon 3
 antihistaminic 3
 angiospermatous 3
 antidogmatism
-antipragmaticism 1
+antipragmaticism 2
 attorning
 anteriad 1
 agreing
@@ -16909,7 +16909,7 @@ apioceridae 1
 anthroposomatology 1
 apetalose 5
 apioid 2
-ambagiosity
+ambagiosity 1
 arcadians 2
 apiol 1
 almswomen 2
@@ -20826,7 +20826,7 @@ aquintocubitalism
 acetosity 1
 arum
 annapurna
-archdisturber
+archdisturber 1
 arundiferous 1
 avouter 2
 adpao
@@ -21332,7 +21332,7 @@ acknowledgement 2
 asymmetries 4
 asymmetron
 afridi 1
-asymptomatic 2
+asymptomatic 3
 alizarin 1
 asymptote 3
 accompletive 1
@@ -21700,7 +21700,7 @@ acaudal
 algogenic
 anconad 1
 assegaiing 1
-americanized
+americanized 1
 assegaing 1
 arcubos 1
 autofermentation 1
@@ -23173,7 +23173,7 @@ antifundamentalism
 abiding 2
 altared 1
 attenuable
-automanipulative 3
+automanipulative 4
 attenuator
 antitheistic 1
 aliethmoidal 1
