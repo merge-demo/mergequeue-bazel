@@ -16839,7 +16839,7 @@ clubfist 4
 clubfisted
 cenotaph 1
 clubfoot 1
-clubfooted
+clubfooted 1
 clubhand
 clubhands 1
 cerebralgia 2
@@ -21559,7 +21559,7 @@ corsepresent 1
 concrescible 1
 calyceraceous
 coercer 1
-cofinal 1
+cofinal 2
 concurring 4
 concurs 1
 christologist 2
