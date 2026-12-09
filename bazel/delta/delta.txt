@@ -4898,7 +4898,7 @@ discreditableness
 dishmonger 1
 discage
 diluting 2
-deigns 1
+deigns 2
 diminuendo 1
 dialogist 1
 demonologer 1
@@ -16961,7 +16961,7 @@ demihorse 4
 dullness
 downcurve 4
 dredgeful 3
-disintegrate 1
+disintegrate 2
 discerp 1
 dithery 2
 dredgers
