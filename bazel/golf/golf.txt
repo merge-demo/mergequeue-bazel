@@ -3504,7 +3504,7 @@ gnathotheca 4
 gussied 3
 gynospore 2
 gestical 3
-gesticulant 2
+gesticulant 3
 gesticulations 3
 grueller 1
 gentiin 1
@@ -5742,7 +5742,7 @@ gurus
 geologize 2
 gratia 3
 gammons 1
-goldsmithery 4
+goldsmithery 5
 glockenspiel 1
 gallopade 2
 glossohyal 1
