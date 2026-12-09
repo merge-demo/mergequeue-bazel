@@ -8790,7 +8790,7 @@ dequeen 1
 dragsmen 1
 depeter 2
 dragonkind
-diestruses
+diestruses 1
 deftness 1
 dj 1
 diazohydroxide 1
