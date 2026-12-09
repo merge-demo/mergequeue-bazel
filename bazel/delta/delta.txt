@@ -5423,7 +5423,7 @@ decontrol 6
 delim 3
 deschampsia 3
 denudating 2
-disordained 1
+disordained 2
 deltidial 2
 dissolves 1
 diplomatics 1
@@ -15641,7 +15641,7 @@ dissembler
 departement 3
 directable 4
 doorstop
-devotionality 1
+devotionality 2
 diverge
 diodes 4
 desensitizer 2
