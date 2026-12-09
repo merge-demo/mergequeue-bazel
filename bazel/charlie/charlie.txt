@@ -6422,7 +6422,7 @@ cautioner 1
 cautioners
 caff 1
 cornutus 3
-cienega
+cienega 1
 cautiones 1
 canard
 carbarns 1
@@ -7381,7 +7381,7 @@ cephalomere
 cyclostylar 3
 cephalometric
 clysis
-cephalonasal
+cephalonasal 1
 cephalopathy 1
 cephalopharyngeal
 cephalophyma 1
@@ -10146,7 +10146,7 @@ counterexamples
 chevrolet
 chevrolets
 chlorodized
-chevron
+chevron 1
 chiropatagium 2
 charioteer 2
 cumbha 3
@@ -18630,7 +18630,7 @@ coinherence 2
 concubinehood 1
 catjang 1
 coinheritor 1
-costiform 2
+costiform 3
 cytozymase 2
 coining
 curialism 2
