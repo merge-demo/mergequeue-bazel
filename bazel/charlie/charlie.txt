@@ -11782,7 +11782,7 @@ chondropterygious
 chondrosarcomatous 1
 construed
 codder 2
-colpohysterotomy 3
+colpohysterotomy 4
 chondrosin
 conopid 1
 chondrosis
@@ -20812,7 +20812,7 @@ compared 1
 componendo
 component
 componented
-confronters 1
+confronters 2
 crocodilian 1
 componential 1
 challoth
@@ -21931,7 +21931,7 @@ cymbella
 confidante 2
 copout 1
 coresort
-confidants 2
+confidants 3
 centaurs
 counterproductivity 1
 coseismic
@@ -28616,7 +28616,7 @@ cornball
 cremaster 1
 calendarian 2
 cremasterial
-cremasteric
+cremasteric 1
 cremate 1
 chemicomechanical 2
 crossbowmen
