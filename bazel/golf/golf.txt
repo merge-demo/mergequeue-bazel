@@ -78,7 +78,7 @@ geotical 4
 gay 3
 gabunese
 governeress 1
-goop 4
+goop 5
 gluey 3
 guidelines 2
 groupoid 3
@@ -861,7 +861,7 @@ gire 3
 geometrician 1
 grammaticality 1
 gonagia 2
-gonadotropin 2
+gonadotropin 3
 girdlingly 1
 gameless 1
 gammy
@@ -1837,7 +1837,7 @@ gemmiparity 5
 guinean 2
 gullah 5
 gingiva 2
-gatekeeper 1
+gatekeeper 2
 grizel
 grassy 3
 glummer 3
@@ -2726,7 +2726,7 @@ gemmoid 1
 genit 4
 gnatho 2
 groundmass 2
-glozing 3
+glozing 4
 gryllidae 4
 grather 1
 gonopodium 4
@@ -8734,7 +8734,7 @@ greenery 3
 globin 2
 geraniaceous 4
 gismo 5
-groundenell 2
+groundenell 3
 grubby 5
 gambit 5
 glucosuric 2
@@ -10625,7 +10625,7 @@ gimmickry 4
 gunshop 2
 gulches
 gunsmithing 3
-grossification
+grossification 1
 grank 4
 gunstocker 2
 geronto 2
@@ -10707,7 +10707,7 @@ grams 1
 gumma 2
 gunship 2
 gismondine 3
-gastrolytic 2
+gastrolytic 3
 gutnic 2
 gracioso 2
 guywire 1
