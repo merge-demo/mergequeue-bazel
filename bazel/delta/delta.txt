@@ -11600,7 +11600,7 @@ digester 1
 dunkle 5
 dysoxidizable
 divulgator 2
-disposable
+disposable 1
 discontentedness 2
 discriminantal 1
 dognaped 2
