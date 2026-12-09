@@ -1021,7 +1021,7 @@ feverweed 2
 fretful 3
 federalese
 filicornia 3
-fragmentalize 3
+fragmentalize 4
 flatboats 2
 finalists 2
 farinometer 2
@@ -1127,7 +1127,7 @@ forlornness 4
 fubs 4
 footprints
 fitted 6
-foreguts 2
+foreguts 3
 flog 3
 falseheartedness 3
 fennels 3
@@ -3894,7 +3894,7 @@ forfit 1
 flabbergastingly 1
 flashlamps 3
 finaglers 2
-finalization
+finalization 1
 futile 6
 filleting 5
 feckless 1
