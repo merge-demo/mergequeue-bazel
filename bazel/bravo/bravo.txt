@@ -4401,7 +4401,7 @@ briskness 2
 bakeboard 2
 bonzian 3
 bepress
-barrable 3
+barrable 4
 butyrousness 2
 bickers 1
 bushwhacker 2
@@ -11724,7 +11724,7 @@ bobjerom 2
 bioelectricity 2
 boorish 1
 backpacker
-behung 1
+behung 2
 buzzword 2
 bobol 2
 biconvex
