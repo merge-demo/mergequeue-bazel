@@ -17882,7 +17882,7 @@ disgrace
 disburser 4
 deterministically 3
 durance 2
-dejectedly
+dejectedly 1
 donate 1
 duenas 3
 duenesses
