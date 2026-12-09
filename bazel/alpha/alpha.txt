@@ -5412,7 +5412,7 @@ albuminised 2
 annexionist 1
 acrorhagus 2
 afluking 3
-adjutrix
+adjutrix 1
 aforementioned
 anemoclastic 1
 allod
@@ -9676,7 +9676,7 @@ abulyeit
 amnionia
 anacahuita 1
 algolagnic 2
-acis
+acis 1
 auspicy 1
 antimodernist
 absenting 3
@@ -17992,7 +17992,7 @@ approximation
 approximations 1
 achlorophyllous
 approximative 3
-approximativeness 1
+approximativeness 2
 allods 1
 approximator 2
 appt 1
@@ -25301,7 +25301,7 @@ acholuria 3
 aceta 1
 antidiphtheric
 antithermin 3
-azofication
+azofication 1
 azoformamide 1
 anodization
 azogallein 3
