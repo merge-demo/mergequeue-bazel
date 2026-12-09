@@ -3281,7 +3281,7 @@ duodecillionth 1
 doublethought 1
 dominie 1
 departs 1
-defibrillated 1
+defibrillated 2
 dominants 1
 dalles
 doty 2
@@ -4186,7 +4186,7 @@ deinsularize 2
 depopulations 2
 decylenic 2
 delocalised 3
-delocalize 3
+delocalize 4
 dermoreaction 2
 decrustation 2
 dretch 1
@@ -4460,7 +4460,7 @@ directoral 1
 dampcourse 4
 demethylate 1
 definitize 2
-demetricize
+demetricize 1
 deceits 2
 diceplay 3
 duress 1
@@ -6400,7 +6400,7 @@ dooja
 dermovaccine 1
 dischurch 2
 drawer 2
-deplorate 4
+deplorate 5
 disincorporating 2
 deferentially 1
 distenant 2
@@ -6653,7 +6653,7 @@ doubleganger 1
 dianisidine
 deplump 4
 draughtswoman 2
-desertification 3
+desertification 4
 dodecahedric 3
 deserting
 drabs 5
@@ -8067,7 +8067,7 @@ dealcoholist
 diaclase
 dhobis 2
 duchesse 2
-dysacusia 1
+dysacusia 2
 delve 5
 dhooly 4
 dowiness 2
@@ -8790,7 +8790,7 @@ dequeen 1
 dragsmen 1
 depeter 2
 dragonkind
-diestruses
+diestruses 1
 deftness 1
 dj 1
 diazohydroxide 1
@@ -9509,7 +9509,7 @@ dinarzade
 disapproval 1
 diggable 3
 digged 3
-deuterostome 3
+deuterostome 4
 demonstrational 5
 dighted
 dighter 2
@@ -10360,7 +10360,7 @@ diordinal
 duplet
 disgregation 1
 dipotassic 2
-disassimilate 1
+disassimilate 2
 dioscurian 2
 disenfranchised 3
 diurons
@@ -11114,7 +11114,7 @@ dulled 4
 dorhawk 4
 dotless 3
 dissertator 2
-disarticulating
+disarticulating 1
 disarticulation 3
 detruded 2
 disarticulator 1
@@ -11792,7 +11792,7 @@ discretive 2
 discretiveness 2
 dousers
 discreteness
-dandification
+dandification 1
 demirep 2
 diplococcoid 3
 dollarleaf 4
@@ -13571,7 +13571,7 @@ dissenter
 daemonic 1
 dissentience
 duende 1
-dehydrofrozen 2
+dehydrofrozen 3
 deerhorn 4
 decimally
 doodling 2
@@ -13857,7 +13857,7 @@ decipherment 1
 distemper 1
 dollship 4
 ductileness
-dancery 1
+dancery 2
 devours
 distemperedly
 dendritically 4
@@ -15307,7 +15307,7 @@ dochter 4
 delusional 3
 dialler 2
 diffuse 1
-diasporas
+diasporas 1
 dolphin 1
 dirling 1
 diospyros 3
@@ -16185,7 +16185,7 @@ distent 3
 downsliding 2
 doughnuts 1
 davyum 1
-deflorate
+deflorate 1
 dowdier
 demophon 3
 doblas
@@ -16263,7 +16263,7 @@ downstair 2
 duodenocystostomy 3
 dacryolite 2
 dipsaceous 1
-denominationalist 1
+denominationalist 2
 desiderant 3
 dowels 2
 decrown 4
@@ -16673,7 +16673,7 @@ deponer 2
 dedifferentiate 4
 diplarthrous 2
 draintile 3
-deserves 1
+deserves 2
 debouchure 1
 draisine
 duodiode

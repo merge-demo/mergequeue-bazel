@@ -78,7 +78,7 @@ geotical 4
 gay 3
 gabunese
 governeress 1
-goop 4
+goop 5
 gluey 3
 guidelines 2
 groupoid 3
@@ -922,7 +922,7 @@ gated 2
 gnashes 3
 glycaemia 3
 grumousness 1
-glucosemia 1
+glucosemia 2
 gawkishness 1
 gatewise 1
 gashed 1
@@ -1681,7 +1681,7 @@ guayabo
 gastroduodenitis 4
 guadua 1
 gastroduodenostomy 2
-gastritis 3
+gastritis 4
 ganodont 1
 gottfried 2
 gamed 4
@@ -1970,7 +1970,7 @@ gangers 2
 gruelly 3
 gaunty 10
 gypsite 2
-genealogically 3
+genealogically 4
 greywacke 2
 glairs 5
 garnishments 2
@@ -2440,7 +2440,7 @@ gype 3
 grograms 5
 glutch 2
 grandpas 4
-gemmologists 4
+gemmologists 5
 gekkones 3
 gimels 4
 grillage
@@ -2726,7 +2726,7 @@ gemmoid 1
 genit 4
 gnatho 2
 groundmass 2
-glozing 3
+glozing 4
 gryllidae 4
 grather 1
 gonopodium 4
@@ -3529,7 +3529,7 @@ getling 4
 goldenest 2
 getpenny 3
 gibberish 2
-greaselessness 2
+greaselessness 3
 gatewayman 3
 gaunter 6
 gracile 2
@@ -4230,7 +4230,7 @@ gynaecium 4
 gunned 4
 grovel 1
 goloka 3
-gois 3
+gois 4
 gaetuli 6
 gyromagnetic 1
 galvanomagnetism 3
@@ -4272,7 +4272,7 @@ gunshots 4
 gleamed 3
 gastroscope
 gangliated 2
-gibeonite 3
+gibeonite 4
 gasconism 4
 gynecological 3
 gramineousness 4
@@ -4525,7 +4525,7 @@ glycolipide 2
 gutters 2
 gardevisure 4
 glyptology 2
-grame 2
+grame 3
 gyrose 1
 grindingly 3
 grandmothers
@@ -4621,7 +4621,7 @@ gnathobase 2
 grecianize 2
 giro 4
 glossae 3
-gastronomist 2
+gastronomist 3
 gillhooter 1
 germanyl 1
 gruys 5
@@ -5239,7 +5239,7 @@ glottidean 4
 guineaman 3
 glottiscope 5
 gastriloquist 1
-gibbals 1
+gibbals 2
 gourding 2
 genethlialogy 2
 goldin 2
@@ -6218,7 +6218,7 @@ guahibo 1
 glyptodontidae 2
 giantize
 grimacier 5
-goatfishes 5
+goatfishes 6
 gigmanic 4
 gytrash 1
 gilbertine 3
@@ -6686,7 +6686,7 @@ gastroscopies 4
 graptolithida 4
 gallflies 3
 gimlets 2
-gayway 2
+gayway 3
 garce 1
 guarnieri 4
 gumboils 4
@@ -6977,7 +6977,7 @@ germander 4
 garrigue 2
 garhwali 3
 groundsman 1
-gastroepiploic 3
+gastroepiploic 4
 geswarp 1
 generalism 3
 goof 6
@@ -7151,7 +7151,7 @@ gordioid 3
 gearboxes 3
 gored 2
 gores 1
-goldenness 5
+goldenness 6
 guango 3
 gingerbready
 giggler 4
@@ -9260,7 +9260,7 @@ gibingly 3
 glowworm 1
 guts 6
 grizzly 3
-gunsel 4
+gunsel 5
 gaugeably 3
 grizzling 2
 groaned 3
@@ -9350,7 +9350,7 @@ goliad 8
 gunnysacks 3
 ghaznevid 3
 ghaist 1
-gasparillo 5
+gasparillo 6
 gyrostat 4
 gimmick
 gonocoel 4
@@ -10707,7 +10707,7 @@ grams 1
 gumma 2
 gunship 2
 gismondine 3
-gastrolytic 2
+gastrolytic 3
 gutnic 2
 gracioso 2
 guywire 1

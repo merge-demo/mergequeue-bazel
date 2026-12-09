@@ -1045,7 +1045,7 @@ farmership 1
 flypaper 1
 formicarian
 frieda 4
-focalization
+focalization 1
 flopper 6
 felspathose 2
 foined 2
@@ -1197,7 +1197,7 @@ fright 3
 fund 1
 fluoroscopy 2
 fleech 3
-fears 1
+fears 2
 fascistization 3
 foxproof 2
 fountainlike 2
@@ -1361,7 +1361,7 @@ fatigue 3
 fossicks 3
 fatiguesome 1
 fragmenting 2
-fishbones 4
+fishbones 5
 fulminuric 2
 fatiha 3
 fidate 4
@@ -1601,7 +1601,7 @@ floppies 2
 faffle 6
 funambulo 1
 functionating 2
-fallalery 1
+fallalery 2
 faniente 1
 favouring 2
 footroom 4
@@ -2036,7 +2036,7 @@ farouche 1
 frogmouth 3
 fourpounder 4
 ferngrower 1
-frontspiece 4
+frontspiece 5
 feinter 3
 feudary 3
 fundi 3
@@ -2562,7 +2562,7 @@ freshmanship 1
 feedsman 4
 fiduciaries 3
 fanti 4
-fimbriatum 1
+fimbriatum 2
 flappy 2
 filicidal 1
 fluidification 4
@@ -3406,7 +3406,7 @@ faculative 2
 finmarks 1
 filename 2
 flighting
-foxish 2
+foxish 3
 foresters 2
 firmation 3
 flowcharts 2
@@ -4512,7 +4512,7 @@ forblow 1
 feebleheartedness
 foreshank 3
 festschrift
-flicking 2
+flicking 3
 fissilinguia 5
 flinder 1
 fabulist 1
@@ -5208,7 +5208,7 @@ fiot 2
 foreclaw 4
 fuchsia 6
 frumpery 4
-funest 4
+funest 5
 fraternizes 3
 formylating 2
 fictionising 3
@@ -6052,7 +6052,7 @@ filippo 4
 farandine 2
 forethoughted 2
 flewed 3
-familiarize 3
+familiarize 4
 fateful 4
 floriation 2
 freet 3
@@ -7362,7 +7362,7 @@ forbborne 4
 freshen 4
 feudalism 4
 forby 2
-famelessly 2
+famelessly 3
 foreparent 2
 forebodingly 2
 footplate 1
@@ -9202,7 +9202,7 @@ foveoles 1
 footled 3
 fries 6
 fragileness 2
-foreknown 3
+foreknown 4
 faceplate 2
 fucus 4
 fledged 3
@@ -10369,7 +10369,7 @@ fletcherite 1
 formatting 4
 frontierless 3
 fireproofness 1
-farmyards 1
+farmyards 2
 fungite 2
 flusterment
 fibroplasia 2
@@ -10489,7 +10489,7 @@ felsosphaerite 4
 frostroot 2
 floe 5
 freshment 1
-frillery 1
+frillery 2
 favouringly 2
 frot 3
 froth 4
