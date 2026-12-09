@@ -4270,7 +4270,7 @@ epityphlon 4
 escutcheons 4
 experiment 1
 endometrium 5
-electrodispersive 2
+electrodispersive 3
 evertile 2
 exclusivism 1
 eptatretus 1
@@ -5565,7 +5565,7 @@ exhaustedly 1
 ethions 3
 enfettering 3
 enophthalmos 1
-expandability 3
+expandability 4
 episcopality 2
 ecphrasis 2
 endoergic
@@ -13683,7 +13683,7 @@ escarp 5
 earthing 3
 ewelease 1
 equalizes 2
-externalistic 4
+externalistic 5
 euphorbium
 explorativeness 2
 externalities 3
