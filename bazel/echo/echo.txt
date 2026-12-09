@@ -2818,7 +2818,7 @@ elenchize 1
 ecthlipsis
 eath 1
 endamask
-effeminately 3
+effeminately 4
 epipubic 5
 exampleless 2
 ecodeme 4
@@ -2974,7 +2974,7 @@ electrotropism
 europiums 1
 epistoler 1
 ekronite
-entomology 6
+entomology 7
 elidible 2
 etagere 3
 epistasy
@@ -5625,7 +5625,7 @@ enfolders
 epimacus 4
 emigratory 1
 enfoldings 3
-elevators 2
+elevators 3
 enfolds 2
 eneuch 1
 emigated 3
@@ -9957,7 +9957,7 @@ ertebolle 2
 eschars 2
 ennew 1
 ecclesiae 3
-estrif 5
+estrif 6
 estrin 2
 elk 1
 estrums 5
@@ -12393,7 +12393,7 @@ electrolyze 2
 eucleidae
 earn 2
 estriol 3
-encephalology 3
+encephalology 4
 ephemerida
 exposures 1
 exhibition 3
