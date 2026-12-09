@@ -375,7 +375,7 @@ copyright 1
 carper
 cacogastric 1
 cacogenesis 1
-cacogenic 1
+cacogenic 2
 capsulate 2
 cacogeusia
 cacoglossia
@@ -14622,7 +14622,7 @@ chillum 1
 cystonectae
 cystoneuralgia
 csi 1
-customarily
+customarily 1
 cholochrome 1
 campodeiform
 cystophora 1
@@ -15125,7 +15125,7 @@ coracoacromial
 cerebromalacia 1
 censurer 1
 cladonia
-craniometrical 1
+craniometrical 2
 cladoniaceae
 cathismata 1
 cladonioid 1
@@ -21623,7 +21623,7 @@ carideer
 condescensions
 crownation
 ceromez
-condescensive 2
+condescensive 3
 callout 1
 condescensively 2
 condescensiveness 1
@@ -23586,7 +23586,7 @@ continuers
 corseleted 3
 columns
 continuingly 2
-continuity 2
+continuity 3
 cassiaceae 1
 capfuls 2
 continuously 1
@@ -28059,7 +28059,7 @@ crammingly 2
 cramoisies 2
 cramp
 cramped 2
-colonalgia 3
+colonalgia 4
 cloriodid 1
 conversions 2
 crampette 2

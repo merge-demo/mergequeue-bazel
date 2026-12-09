@@ -336,7 +336,7 @@ engaze 2
 eastman 1
 enclaret 3
 encephalograph 1
-estops 3
+estops 4
 eastre 6
 extents 2
 enturret 2
@@ -3355,7 +3355,7 @@ entrep
 eulogic 2
 expresses 1
 environed 2
-elegies 1
+elegies 2
 encheer 2
 ermit 2
 enrace 2
@@ -10437,7 +10437,7 @@ estruation 5
 etymologization 6
 evaluator 2
 eurypteroid 3
-eviscerated 3
+eviscerated 4
 eloinment 2
 embryoniferous 5
 etymon 1
@@ -11289,7 +11289,7 @@ eikonogen 3
 evaporates 3
 edp 2
 eimer 5
-enwiden 2
+enwiden 3
 extrascholastic 1
 euphorbine 4
 elbowboard 1
@@ -12650,7 +12650,7 @@ exoenzyme 5
 enterobacterial 3
 exogamies 1
 ephete 1
-enuretic
+enuretic 1
 empyemas
 emissarium 2
 exogen 5
@@ -12810,7 +12810,7 @@ exoteric 4
 exoterica 1
 elementalistically 5
 excitomotor 2
-embryology
+embryology 1
 epicystotomy 1
 equine 1
 emajagua 3
