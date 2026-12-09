@@ -2352,7 +2352,7 @@ fronton 3
 fetations 3
 filmable 3
 flanneled 3
-fencelike
+fencelike 1
 floaters 5
 flunked 4
 friarly 3
