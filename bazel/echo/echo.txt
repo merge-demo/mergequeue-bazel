@@ -3885,7 +3885,7 @@ engendering 3
 environmental 2
 extracted 3
 endometry
-electroculture 1
+electroculture 2
 exotheca 1
 emigrating 2
 enflagellate
@@ -5334,7 +5334,7 @@ eliminability
 endosclerite 3
 extrahepatic 2
 eurybathic 2
-endoscope 5
+endoscope 6
 endoscopes 2
 equivocalities 1
 eradicators 2
@@ -5655,7 +5655,7 @@ endocentric 2
 encouraging 1
 eirene 2
 epilogation 4
-enforest 3
+enforest 4
 epacme 1
 enform
 ergometric 1
