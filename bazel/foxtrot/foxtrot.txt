@@ -678,7 +678,7 @@ fizzier 4
 fireman 3
 filemot 2
 floccing 1
-funkier 6
+funkier 7
 flannelmouths 2
 feathercut
 fairish
@@ -1735,7 +1735,7 @@ foreshore 5
 floriferous 1
 freedman
 foveal 5
-feeded 6
+feeded 7
 forecastlemen 8
 foresaddle
 fluphenazine 4
@@ -2416,7 +2416,7 @@ fashionable 2
 fifie 5
 ferlying 1
 foiler 2
-ferling 3
+ferling 4
 furls 1
 fortnightly 2
 fermail 3
@@ -2710,7 +2710,7 @@ fouette 4
 fervor 3
 flamenco 2
 frondous 2
-fashions 2
+fashions 3
 fruitive 3
 flatteress 1
 funnier 5
@@ -3172,7 +3172,7 @@ fibrositis 1
 farreate 3
 ferrugo 2
 fingerpost 1
-ferment 1
+ferment 2
 frighty
 frisii 2
 fenceplay 2
@@ -8342,7 +8342,7 @@ fair 2
 foundling 1
 fils 2
 furriner 3
-flagellata 2
+flagellata 3
 forkedness 4
 folderol 1
 feastful 4
@@ -8616,7 +8616,7 @@ farmyard
 forescript 1
 floury 2
 foredid 5
-fir 2
+fir 3
 fittings 1
 ferretto 6
 flamefishes 2
