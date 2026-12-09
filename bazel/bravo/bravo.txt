@@ -538,7 +538,7 @@ belch 4
 burnooses 2
 butyl 1
 bernard 3
-blit 2
+blit 3
 backwardness 1
 bootboy
 blastema 1
@@ -15545,7 +15545,7 @@ bdelloida
 barraclade
 braggadocio 1
 bryozoon 1
-belyingly
+belyingly 1
 brique 1
 bilbos
 brisances 3
