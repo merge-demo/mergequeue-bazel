@@ -2048,7 +2048,7 @@ degamis
 dentatocrenate 6
 dayward 1
 decahedrons 1
-dominical 3
+dominical 4
 decahydronaphthalene 1
 dramaturge
 desiatin 1
@@ -3885,7 +3885,7 @@ deism 1
 decentred
 deistical 4
 dressages 2
-dismast
+dismast 1
 discastle 4
 dissect 1
 disp 2
@@ -6476,7 +6476,7 @@ desc 3
 descale 2
 downrightly 6
 descant
-dentinoblast 1
+dentinoblast 2
 disencumber 3
 diffusedly 1
 deranged 4
@@ -17910,7 +17910,7 @@ duffadar 1
 dinman 5
 demarcating 4
 dumpier 2
-duffed 3
+duffed 4
 doublers 2
 dispermous
 degasser 2
