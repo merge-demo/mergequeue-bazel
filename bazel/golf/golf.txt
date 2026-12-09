@@ -5070,7 +5070,7 @@ garland 2
 ganged 1
 gret 1
 glassful 2
-gonotocont 1
+gonotocont 2
 grapplers 5
 gloxinia 7
 glasshouses 5
@@ -7076,7 +7076,7 @@ goyle 4
 gynandrarchy 4
 gunnage 6
 guelphic 5
-giottesque 4
+giottesque 5
 glaces 2
 gestalter 2
 gourounut 2
