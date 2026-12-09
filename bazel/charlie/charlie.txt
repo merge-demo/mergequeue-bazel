@@ -2320,7 +2320,7 @@ cipher 3
 canalete
 canali 2
 canalicular
-convenance 1
+convenance 2
 curatial 3
 canaliculate 1
 ceremoniously 1
@@ -7425,7 +7425,7 @@ cardionephric
 cephus 2
 ceps 1
 contrastable 2
-corynebacterial 2
+corynebacterial 3
 chairmaned
 cerago
 ceramal 1
@@ -17793,7 +17793,7 @@ conceptualizations 2
 codebtors 1
 cognominally 3
 carrotiness 1
-codec 3
+codec 4
 centroclinal 1
 cysterethism 1
 conjunctivitis
@@ -23142,7 +23142,7 @@ clubbed 2
 constipates
 constipation 1
 constituency 1
-cytostatic 2
+cytostatic 3
 ciphers 1
 constituencies
 cantillated 3
