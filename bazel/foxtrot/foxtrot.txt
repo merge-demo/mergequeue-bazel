@@ -1092,7 +1092,7 @@ fastback 3
 farrisite 2
 fleerish 4
 firehalls 3
-figulate 3
+figulate 4
 forthcame 8
 flyings 2
 farruca 2
@@ -1496,7 +1496,7 @@ fient 3
 forebodingness 2
 forestology
 freebooters 1
-formamido 4
+formamido 5
 fastens 4
 fermentatory 3
 fetchingly 2
@@ -4803,7 +4803,7 @@ fooling 1
 flaggy
 formicated 1
 foaly 3
-foreshowed 3
+foreshowed 4
 facetted 1
 forfeiting
 fraudful 4
@@ -5212,7 +5212,7 @@ funest 5
 fraternizes 3
 formylating 2
 fictionising 3
-flinders 3
+flinders 4
 flautino 1
 fisherman 7
 foulmouthedness 1
