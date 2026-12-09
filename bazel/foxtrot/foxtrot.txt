@@ -10439,7 +10439,7 @@ fluxional 3
 frontspieces 4
 fleet 4
 fwd 2
-fisted 2
+fisted 3
 flche 4
 frontstall 2
 forstall
