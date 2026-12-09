@@ -944,7 +944,7 @@ bahay 4
 bahaist 1
 blocs 1
 bahamians 1
-babbitter 1
+babbitter 2
 boated
 blitheness
 bisulfite 2
@@ -1793,7 +1793,7 @@ brimming 2
 beaconed
 beglads 3
 blancmanger 3
-bemuse 5
+bemuse 6
 botanizer
 bananaland
 blowen 1
@@ -9186,7 +9186,7 @@ biparentally 5
 bakerlike 1
 businesswoman 1
 blackboard 2
-bushelmen
+bushelmen 1
 bunolophodont 3
 bobbinwork 1
 bipartisanship

@@ -9881,7 +9881,7 @@ cryptographers
 crystallisation 1
 chemoreflex
 contrabassoon 1
-chemoresistance
+chemoresistance 1
 chemoserotherapy
 chemosynthesis 1
 chemosynthetic 1
@@ -13912,7 +13912,7 @@ coadjacently 1
 casusistry 1
 calliopes 1
 calombigas 2
-criminalities 2
+criminalities 3
 cynomys 2
 criticizingly
 cynomolgus 3
@@ -19655,7 +19655,7 @@ comandanti 1
 cutis
 catocala
 cinematics
-chaptering 1
+chaptering 2
 comandra 1
 capetown 2
 cheir 1
@@ -24928,7 +24928,7 @@ combfishes 1
 corantoes
 centesimi 2
 chan
-crowbill 2
+crowbill 3
 capitaling 1
 clemclemalats 1
 concentrating 3
