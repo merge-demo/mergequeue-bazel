@@ -4249,7 +4249,7 @@ frogmouths 2
 fracases 6
 freakishness 4
 fatting 5
-fireplug 5
+fireplug 6
 firepot 7
 foreflank 2
 fructoside 5
@@ -11318,7 +11318,7 @@ faceted
 fictional 1
 formful 4
 furfures 1
-fusulina 2
+fusulina 3
 foldless 5
 fps 5
 furfurine 4

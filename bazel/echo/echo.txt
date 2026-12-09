@@ -2485,7 +2485,7 @@ endows 2
 eupolyzoa 4
 eleve 2
 exegete 2
-ellipsoids 3
+ellipsoids 4
 eurythmical 3
 enstatite 5
 electrogasdynamics
@@ -11351,7 +11351,7 @@ estrildine
 eth 1
 eveline 6
 equidifferent 1
-epitrochlear 4
+epitrochlear 5
 equiparate 1
 evenfall 1
 ennerve 4
