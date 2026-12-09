@@ -1109,7 +1109,7 @@ exploders 1
 extermined 1
 exhibitorship 3
 erinite 2
-edwina 2
+edwina 3
 extempory 3
 epeisodion 4
 esterification 3
@@ -5658,7 +5658,7 @@ epilogation 4
 enforest 4
 epacme 1
 enform
-ergometric 1
+ergometric 2
 enfort 3
 embarrasses 3
 epicritic 2
