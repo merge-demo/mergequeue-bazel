@@ -4030,7 +4030,7 @@ gubbings 2
 gellert 4
 grounds 3
 gilds 1
-gildhall 2
+gildhall 3
 gastrotrich 4
 grandness
 gildship 3
@@ -5101,7 +5101,7 @@ glassmaking
 guerite 2
 glyc 2
 gallberries 2
-grav 3
+grav 4
 gomerec
 grittier 1
 gunman 5
