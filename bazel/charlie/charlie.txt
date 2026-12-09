@@ -9397,7 +9397,7 @@ carbonero 2
 chitarrino 2
 capitolian 2
 coying
-cromwell
+cromwell 1
 chaws 2
 chawstick
 catering 1
@@ -16593,7 +16593,7 @@ clonking
 clonorchiasis 1
 crypt 1
 clonorchis 4
-cardinality
+cardinality 1
 chapeaus 1
 catacomb 1
 circumoesophagal 2
