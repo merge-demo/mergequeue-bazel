@@ -575,7 +575,7 @@ echis 3
 enthean 3
 euglenas 3
 echitamine 1
-eccentrical 3
+eccentrical 4
 ecstatical 7
 epigynum 4
 excision
@@ -5029,7 +5029,7 @@ encamp 2
 erogeneity 5
 eggplants
 epithelioblastoma 1
-endogastric 2
+endogastric 3
 enders 1
 expelled
 evangelistics 1
@@ -6449,7 +6449,7 @@ eucryphiaceous 1
 eastern 1
 epithetician
 equatorial 3
-epeirogenetic 2
+epeirogenetic 3
 ecophene 1
 embarrassing 3
 endangerments 3
