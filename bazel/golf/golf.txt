@@ -1633,7 +1633,7 @@ glassteel 2
 gravitational
 grimly 5
 grimines 6
-glibness 1
+glibness 2
 gastricism 2
 glycolipid 2
 gaskin 2
@@ -4649,7 +4649,7 @@ gunlocks 4
 gaudy 2
 guerinet 2
 glossitic 3
-guttersnipish 2
+guttersnipish 3
 griggles 2
 graphometer 3
 gastrodialysis 3
@@ -6142,7 +6142,7 @@ gnotobiosis 4
 gnotobiotically
 galactorrhoea 2
 gnow 5
-guttulous 3
+guttulous 4
 gns 5
 geese 2
 gatefolds 4
@@ -8400,7 +8400,7 @@ gulping 2
 grippes 3
 giantry 2
 gunplay 4
-ghawazi 1
+ghawazi 2
 grainfield 3
 gallinacei
 gildedness 1
