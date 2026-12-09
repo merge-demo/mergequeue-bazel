@@ -6343,7 +6343,7 @@ genarchaship 7
 graptoloidea 2
 goatsucker 1
 graplines 3
-gamic 1
+gamic 2
 greentail 3
 gastrectasis 5
 gonake 2
@@ -7481,7 +7481,7 @@ groundwater 2
 gazing 2
 gulpy 1
 gladiatory 5
-goura 3
+goura 4
 glyphography 1
 gonad 2
 gamesmanship 7

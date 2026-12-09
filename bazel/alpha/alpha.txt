@@ -11368,7 +11368,7 @@ abies 1
 amphigaean 1
 amigas 2
 asperite
-answerably
+answerably 1
 amplectant 1
 argyrocephalous
 adempt 3
@@ -21099,7 +21099,7 @@ archwise 1
 assignee
 antefurcae
 aortography 5
-ascones 1
+ascones 2
 asconoid 2
 abaff
 air 1
@@ -24774,7 +24774,7 @@ aymara 1
 alexines 1
 adamine 1
 avidity 1
-arithmetized 1
+arithmetized 2
 autologous 2
 anticonstitutionalism 1
 anitrogenous 3
