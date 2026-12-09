@@ -8869,7 +8869,7 @@ characteristicalness
 cucaracha
 characteristicness 2
 cognizableness 2
-characterization
+characterization 1
 characterizing 2
 characterless
 characterlessness 2
@@ -9567,7 +9567,7 @@ checkweighmen
 closeted 4
 checkwork 1
 cosmologist
-checkwriter
+checkwriter 1
 concurrence 1
 cascading
 cheddar
@@ -14043,7 +14043,7 @@ caecal 1
 cyprinodontes
 cyprinodontoid 1
 camstrary 2
-congenital
+congenital 1
 colusite 1
 cyprinoidean 2
 chasten 1
@@ -15446,7 +15446,7 @@ clarifying 1
 clarin 2
 cleaved
 clarinet
-clarinetist 1
+clarinetist 2
 conditione 1
 comether 1
 clarinetists 2
@@ -16716,7 +16716,7 @@ clotty
 clotting 1
 characterful
 cloture
-clotured 1
+clotured 2
 clotures
 confixed
 coachee
@@ -19662,7 +19662,7 @@ cheir 1
 consolidant
 comanic 1
 comarum
-comate 1
+comate 2
 cowerer
 coquilla 2
 camarilla
@@ -25631,7 +25631,7 @@ cleverness
 corpsman 2
 corpulences
 coprah 2
-corpulencies
+corpulencies 1
 consolamentum 1
 clankum 1
 corsair 1
@@ -27151,7 +27151,7 @@ counterstimulate 1
 counterstimulation
 counterstimulus 1
 counterstock 3
-counterstroke
+counterstroke 1
 cyclopoid 1
 clientless 1
 cellulate
