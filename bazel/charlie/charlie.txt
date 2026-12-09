@@ -8957,7 +8957,7 @@ chargehouse 1
 chargeless 1
 charger
 charges 2
-charybdian
+charybdian 1
 crankman 2
 charybdis 1
 chestnutty 3
