@@ -456,7 +456,7 @@ genny 3
 gyms
 gemmation 1
 gerontogeous 3
-gonopoietic 2
+gonopoietic 3
 gerberas 3
 gastroanastomosis 2
 grubbier
@@ -788,7 +788,7 @@ gamashes 2
 goombay 1
 gastrospasm 2
 guamuchil 3
-graf 1
+graf 2
 gimlet 2
 gambade 6
 gravata
@@ -4735,7 +4735,7 @@ gowland 5
 gitanos 2
 gite 2
 gonarthritis 5
-gnawn 4
+gnawn 5
 gitim 2
 glamourousness 2
 gecks 2
