@@ -4717,7 +4717,7 @@ beekmantown 1
 bedkey
 bandpass 2
 braved 2
-braze 2
+braze 3
 bootlegger 1
 bedlamised 2
 bottlers 3
@@ -13870,7 +13870,7 @@ bowing
 bowings 1
 bowkail 2
 barkentine
-blad
+blad 1
 bowlder 3
 bluefishes 1
 bauno 3

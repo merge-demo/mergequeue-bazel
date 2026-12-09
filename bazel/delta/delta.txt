@@ -5742,7 +5742,7 @@ dolls
 deplumes 2
 dentation 1
 dewanee 1
-doliolum 4
+doliolum 5
 deoxidiser
 demonland 2
 depoetize 1
@@ -6296,7 +6296,7 @@ deozonizer 1
 decolonization
 debatter 3
 dermatorrhagia 2
-drossy 1
+drossy 2
 dial
 dendrolatry 1
 dicranaceae
@@ -13861,7 +13861,7 @@ dancery 2
 devours
 distemperedly
 dendritically 4
-drinn 2
+drinn 3
 distempering 1
 distemperoid 3
 distending 4
@@ -16807,7 +16807,7 @@ dispermy 3
 datto 2
 drawerful 5
 dorhawks
-diametrical 1
+diametrical 2
 delaines 3
 dominee 1
 dey 2

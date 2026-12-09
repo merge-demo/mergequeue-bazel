@@ -4656,7 +4656,7 @@ caroteel 4
 costosuperior 2
 cornelius
 carotenes 2
-chaser
+chaser 1
 carneol 1
 cursoria 1
 chinas
@@ -22306,7 +22306,7 @@ congregable 1
 congreganist
 crooks 1
 congregant
-castanean
+castanean 1
 congregated 1
 congregating 1
 congregation 2
@@ -24344,7 +24344,7 @@ caritas 2
 cookshop 1
 cookshops 4
 chiliasms 2
-cards
+cards 1
 cookstove 1
 colligible
 contumacies
