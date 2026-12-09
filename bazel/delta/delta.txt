@@ -5197,7 +5197,7 @@ danceress 1
 doctrinalist 1
 dartoic 2
 debone 4
-dyings 1
+dyings 2
 daemon
 doghole 2
 decephalization 3
@@ -6200,7 +6200,7 @@ derivates 2
 discanonized 4
 disnosed 1
 disconnects 1
-derivations
+derivations 1
 degrading 2
 describably 1
 demising 1
