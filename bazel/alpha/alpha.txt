@@ -4324,7 +4324,7 @@ ascript
 adroitly 5
 acetmethylanilide 1
 adrowse 1
-arecaine 1
+arecaine 2
 abridgments
 atabrine 2
 amortizing
@@ -13956,7 +13956,7 @@ algist 2
 apronlike
 antagonists 1
 antagonization
-aclu
+aclu 1
 antiempiricism
 antagonizing 1
 azaleamum 2
@@ -20177,7 +20177,7 @@ aoli 1
 acidulation 1
 arratel
 asclepieion 1
-apothem 2
+apothem 3
 arrau
 assiduously 3
 arrearage 3

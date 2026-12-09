@@ -6111,7 +6111,7 @@ catstane
 catstep
 catstick 1
 ciderkin 2
-cafeterias
+cafeterias 1
 catstitcher 1
 carven 4
 calcitreation
@@ -8706,7 +8706,7 @@ chapanec
 cartboot 2
 chapapote 1
 cacoxenite 2
-cassican
+cassican 1
 cartwheels 1
 coto
 chaparejos 2
@@ -8833,7 +8833,7 @@ cheville
 characine
 creasiest 3
 coercibly 3
-cuya 2
+cuya 3
 cenospecific
 characins 1
 charity 1
@@ -9615,7 +9615,7 @@ contrabandism 1
 cheered 1
 cheerfulize 1
 cheerfuller 1
-columbier 1
+columbier 2
 combatted
 carceral 1
 charqued
@@ -25458,7 +25458,7 @@ concertstuck
 cornute 3
 cru 1
 cambodians 2
-clathrina 2
+clathrina 3
 cornuting 1
 caddisflies
 clong
@@ -29884,7 +29884,7 @@ coxal 2
 catarrhed 1
 crossbreeding 1
 crosscuts
-coachman 1
+coachman 2
 courtier
 coling 1
 cuttikin 1
