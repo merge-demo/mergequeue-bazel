@@ -1760,7 +1760,7 @@ dividend 1
 diphyllobothrium 4
 deathtrap 1
 devocalization
-drof
+drof 1
 deathward
 dikaryon 2
 ductility 2
