@@ -11106,7 +11106,7 @@ dishonouring 1
 disarray 2
 dictatorial 2
 downflow 1
-disarrays 1
+disarrays 2
 disarranges 1
 do 2
 discernibility 2
@@ -11600,7 +11600,7 @@ digester 1
 dunkle 5
 dysoxidizable
 divulgator 2
-disposable
+disposable 1
 discontentedness 2
 discriminantal 1
 dognaped 2
@@ -15784,7 +15784,7 @@ deflorations 1
 dorsa 3
 dentiparous 3
 demountability 3
-dramatizer 1
+dramatizer 2
 diallela 2
 dorsabdominal 1
 dungier 7
