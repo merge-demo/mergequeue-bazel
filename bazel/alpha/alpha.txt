@@ -11567,7 +11567,7 @@ anacampsis 3
 almighty 1
 archhead 3
 after
-anacamptics
+anacamptics 1
 araquaju 2
 antiperistasis
 anacanthine
