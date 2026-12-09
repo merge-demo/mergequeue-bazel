@@ -12825,7 +12825,7 @@ baseboard 2
 burglary
 basiliscine
 blink 1
-barnabite 1
+barnabite 2
 bioprecipitation 1
 blizzardous
 barthite 1
