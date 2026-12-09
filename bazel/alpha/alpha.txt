@@ -5226,7 +5226,7 @@ ankerite 1
 almendron 1
 ampulated 2
 agrias
-ameloblastic
+ameloblastic 1
 artifactual
 applotment 2
 almsman 2
