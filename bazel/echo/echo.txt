@@ -278,7 +278,7 @@ easterling 5
 exhumers 1
 epigoneion
 enqueue 1
-enantioblastic 4
+enantioblastic 5
 endognath
 ectocuniform
 esquired 1
@@ -6499,7 +6499,7 @@ entr 1
 embrocated 1
 electrolyzing 1
 epizoisms 2
-ensurance 4
+ensurance 5
 ensuring 4
 equators 1
 enswathement 3
@@ -10765,7 +10765,7 @@ extramoralist 3
 eigenvector 2
 emer 3
 endogalvanism 1
-eucnemidae 5
+eucnemidae 6
 excursions 3
 exercitant 2
 extemporaneity
