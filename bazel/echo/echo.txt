@@ -2772,7 +2772,7 @@ encrusts 3
 eutocia 1
 extrusions 4
 exhilaratory 2
-evergreenite 2
+evergreenite 3
 exchangeably 1
 equangular 4
 explorations 2
@@ -9036,7 +9036,7 @@ epicardiac
 epiphyll 2
 entria 2
 ephesine 4
-emlen
+emlen 1
 endothermic 1
 exocyclic 2
 equiglacial 2
@@ -14096,7 +14096,7 @@ ectozoa 1
 extrasacerdotal 4
 extricable 1
 extricably 1
-egbo 2
+egbo 3
 enjoyer 2
 ericad 1
 exorcize 4
