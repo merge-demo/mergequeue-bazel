@@ -421,7 +421,7 @@ bidcock 3
 beamer
 bromocamphor 2
 backpedal
-backpedaling 2
+backpedaling 3
 backpiece 5
 backplane 2
 bushwas 2
@@ -8712,7 +8712,7 @@ bimethyls 3
 bimillenium 1
 bimillionaire 4
 buoyancies 2
-battish 3
+battish 4
 bubblingly
 bimodule 2
 bimong
