@@ -1400,7 +1400,7 @@ fatnesses 3
 furaciousness 1
 fatshedera 3
 foodlessness 4
-forges 1
+forges 2
 fatsia 2
 formy 4
 fatsoes 5
@@ -8833,7 +8833,7 @@ forespoke 7
 fricandoes 1
 flagellulae 4
 frakfurt 4
-fleeringly 2
+fleeringly 3
 fossillike 1
 foozles 5
 fossilogy 2

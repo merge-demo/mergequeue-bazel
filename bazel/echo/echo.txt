@@ -5773,7 +5773,7 @@ enigmatization
 engystomatidae 1
 enatic
 etherol 2
-extinguish 2
+extinguish 3
 ephorus 2
 enticers 2
 englacial
@@ -6449,7 +6449,7 @@ eucryphiaceous 1
 eastern 1
 epithetician
 equatorial 3
-epeirogenetic 2
+epeirogenetic 3
 ecophene 1
 embarrassing 3
 endangerments 3
