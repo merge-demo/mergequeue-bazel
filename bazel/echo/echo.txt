@@ -1050,7 +1050,7 @@ etchareottine
 excisable 3
 eyeless 2
 endoskeleton 2
-eqpt
+eqpt 1
 edgar 2
 expatiatory 3
 edgeboned 4
@@ -6537,7 +6537,7 @@ encephalorrhagia 1
 eleventhly
 erythrocytometer 3
 entamoebic 1
-endostosis
+endostosis 1
 ephyra 3
 exactly 4
 extratension
@@ -9705,7 +9705,7 @@ eventuated 4
 entoptoscopic
 essay 1
 epistomata 2
-embargo 5
+embargo 6
 erethism 1
 empyrical 6
 envapor 3
