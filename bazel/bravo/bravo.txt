@@ -10086,7 +10086,7 @@ blabbermouths 1
 blabbing 5
 blabmouth 4
 bravadoism 3
-bludgeoneer 3
+bludgeoneer 4
 beamish
 behave 2
 blackamoors
@@ -12808,7 +12808,7 @@ boo 2
 baritonal
 boomboxes 2
 boomed 1
-bandana
+bandana 1
 boozehound
 boominess 2
 becasse 1
