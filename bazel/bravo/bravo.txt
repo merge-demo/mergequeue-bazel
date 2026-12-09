@@ -12808,7 +12808,7 @@ boo 2
 baritonal
 boomboxes 2
 boomed 1
-bandana
+bandana 1
 boozehound
 boominess 2
 becasse 1
