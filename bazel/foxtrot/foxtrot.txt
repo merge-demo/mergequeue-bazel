@@ -1400,7 +1400,7 @@ fatnesses 3
 furaciousness 1
 fatshedera 3
 foodlessness 4
-forges 1
+forges 2
 fatsia 2
 formy 4
 fatsoes 5
@@ -5549,7 +5549,7 @@ forestays 1
 favellae 1
 flexion 4
 foreclosable 2
-ferdiad 1
+ferdiad 2
 fleecer 3
 fatal 3
 foraminiferous 2
