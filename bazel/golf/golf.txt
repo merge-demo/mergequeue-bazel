@@ -3959,7 +3959,7 @@ graphomaniac 4
 grice 1
 ganner 5
 graphis 2
-gimping 2
+gimping 3
 grubworms 2
 gigawatts 4
 glioma 1
@@ -4515,7 +4515,7 @@ galactemia 3
 gawcey 2
 gorry 2
 graveless 7
-gypsology 2
+gypsology 3
 gymnotokous 1
 glib 7
 gulp
@@ -4985,7 +4985,7 @@ goldhead
 genealogists 3
 goofballs 2
 growled 2
-guilty 5
+guilty 6
 guariba 1
 glandered 1
 global 2
@@ -6124,7 +6124,7 @@ gliosis 5
 gastroid 5
 geissorhiza 2
 genep 4
-geitonogamous
+geitonogamous 1
 gnomologist 1
 gyroma 5
 greit 1
@@ -8752,7 +8752,7 @@ gralloch 5
 graminaceous 4
 gerenuks 4
 greenish 2
-gluhwein 2
+gluhwein 3
 grisgris
 goodlihead 3
 gamene 1
@@ -9381,7 +9381,7 @@ geneserin
 graciosity 7
 galtonia 4
 geordie 1
-gadrooned 2
+gadrooned 3
 grosgrains 3
 grossed
 graphomaniacal 7
