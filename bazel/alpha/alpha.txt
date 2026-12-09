@@ -2030,7 +2030,7 @@ awakeable
 amritas 2
 amidoxy
 achagua
-amoret
+amoret 1
 apsychical 1
 apocope
 achalasia 3
@@ -15938,7 +15938,7 @@ agalwood 2
 aporiae 2
 antipsalmist 2
 acidimeter 1
-armill
+armill 1
 accidia 1
 amici 1
 arnut
