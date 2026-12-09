@@ -2227,7 +2227,7 @@ achromatopia 2
 achromatopsy 3
 apologizes 1
 achromatopsia
-australia 1
+australia 2
 adcraft 2
 achromatosis 1
 akinesia 1
@@ -12722,7 +12722,7 @@ agnamed 3
 anelectric 2
 allograft 2
 angeluses 1
-anger 5
+anger 6
 adiaphoresis 2
 acrasieae 1
 adversifolious 2
@@ -14898,7 +14898,7 @@ antliate 1
 angeles
 anticyclically 3
 anticity 4
-anticytolysin 3
+anticytolysin 4
 almsgiving 1
 alphorn 1
 autohemolysin 1
