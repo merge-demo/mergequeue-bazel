@@ -1882,7 +1882,7 @@ fewer 3
 fecundize 4
 flintier 6
 footingly 2
-foredoom
+foredoom 1
 footstep 4
 fourdrinier 3
 flamboyantize 4
@@ -5626,7 +5626,7 @@ fernery 4
 forepassed 4
 fireboot 2
 fuci 6
-flyless 3
+flyless 4
 forbearingly 1
 fuddle 2
 fulgurata
@@ -11549,7 +11549,7 @@ ferociousness 3
 footlessly 1
 fetting 3
 fusiform 3
-fusil 5
+fusil 6
 frictionized 4
 fowage 5
 figurations 4
