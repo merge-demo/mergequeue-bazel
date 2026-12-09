@@ -829,7 +829,7 @@ flummox 3
 fannia 5
 forbecause 4
 fanon 5
-fronted 2
+fronted 3
 fantailed 5
 fingermark 5
 fermi 1
@@ -1361,7 +1361,7 @@ fatigue 3
 fossicks 3
 fatiguesome 1
 fragmenting 2
-fishbones 4
+fishbones 5
 fulminuric 2
 fatiha 3
 fidate 4
@@ -3284,7 +3284,7 @@ ficoidal 1
 fiddlecome 1
 fracedinous
 farewells 3
-fiddlefaced 2
+fiddlefaced 3
 fiddlerfish 2
 fraticellian 4
 ferrites 3
@@ -11130,7 +11130,7 @@ farle 4
 footmarks 3
 furuncular 1
 flaggery 5
-formylated 1
+formylated 2
 forumize 1
 foreallot 2
 fanega 2
