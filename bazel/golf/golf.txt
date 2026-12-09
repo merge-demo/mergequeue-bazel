@@ -4950,7 +4950,7 @@ gladdened 4
 grouter 5
 greenbottle 1
 gestural 4
-glaives 5
+glaives 6
 get 6
 gent 3
 galangal 4
