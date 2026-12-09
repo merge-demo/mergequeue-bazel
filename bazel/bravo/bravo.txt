@@ -1919,7 +1919,7 @@ bework 2
 boreus 2
 bandsawn 1
 bandsman 2
-bandstand 2
+bandstand 3
 beacon 3
 beseechment 2
 broadly 2
@@ -2160,7 +2160,7 @@ baptistry 1
 brazils 1
 bitingly 1
 broncos
-bemingled 1
+bemingled 2
 baptizement
 boundness 5
 benzpyrene 1
