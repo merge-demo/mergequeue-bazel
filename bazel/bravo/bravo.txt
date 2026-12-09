@@ -4036,7 +4036,7 @@ burglarproofing 2
 buchu 3
 bom 1
 butled 3
-beamed 2
+beamed 3
 bedrock 1
 beamers 3
 beamfilling 2
@@ -13001,7 +13001,7 @@ bueno 1
 barbecued 1
 bombarde 3
 bibles
-baptismally 1
+baptismally 2
 boraginaceous 2
 borago 3
 bedamn 1
