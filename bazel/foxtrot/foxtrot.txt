@@ -2660,7 +2660,7 @@ flashy 6
 frump 3
 feckulence 5
 ferter 1
-felliducous 2
+felliducous 3
 fittyways
 flamb 4
 fertile 2
@@ -3481,7 +3481,7 @@ fleeches
 fanfares 3
 fingerable 2
 frostfishes 4
-foreseason 1
+foreseason 2
 fallback 3
 fighteress 3
 fatigation 2
@@ -6407,7 +6407,7 @@ floatmaker 1
 fireworm 1
 fatiguabilities 3
 fossae 4
-fluoride 3
+fluoride 4
 fibromyositis 2
 frasera 4
 flyboat 1
