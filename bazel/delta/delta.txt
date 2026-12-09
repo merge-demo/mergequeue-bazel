@@ -4186,7 +4186,7 @@ deinsularize 2
 depopulations 2
 decylenic 2
 delocalised 3
-delocalize 3
+delocalize 4
 dermoreaction 2
 decrustation 2
 dretch 1
@@ -6400,7 +6400,7 @@ dooja
 dermovaccine 1
 dischurch 2
 drawer 2
-deplorate 4
+deplorate 5
 disincorporating 2
 deferentially 1
 distenant 2
@@ -13571,7 +13571,7 @@ dissenter
 daemonic 1
 dissentience
 duende 1
-dehydrofrozen 2
+dehydrofrozen 3
 deerhorn 4
 decimally
 doodling 2
