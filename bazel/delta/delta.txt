@@ -5233,7 +5233,7 @@ dine 1
 depolarisation 2
 dusun 2
 deafer 2
-denotatively
+denotatively 1
 dauerlauf 1
 dampens 1
 denotativeness 3
@@ -12414,7 +12414,7 @@ deamidize
 deplantation 2
 drybrush 4
 desecate
-disheriting 4
+disheriting 5
 deforms 3
 declivate 5
 dishevelled 2
