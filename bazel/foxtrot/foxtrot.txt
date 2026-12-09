@@ -7239,7 +7239,7 @@ flanderkin
 fb 5
 fecial 3
 flashback 3
-famishing
+famishing 1
 fiorded 2
 flumed 5
 footsy 2
