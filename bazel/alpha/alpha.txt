@@ -3772,7 +3772,7 @@ ananke 1
 arteriosclerotic 1
 adhesiveness 2
 archaizer 1
-astrogeny 1
+astrogeny 2
 allayers 2
 adhibition 1
 antidemocracies
@@ -6668,7 +6668,7 @@ acarol
 autosign 3
 ailsyte
 anthropotoxin 2
-asteam 2
+asteam 3
 ailuridae 2
 aneurilemmic 3
 archvillain
@@ -15912,7 +15912,7 @@ antipriesthood 1
 aminotriazole 2
 avaritia 1
 arni
-antiprime
+antiprime 1
 antiprinciple 2
 agrotis 1
 arrhizous 1
