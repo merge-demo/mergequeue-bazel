@@ -1727,7 +1727,7 @@ feastraw 1
 fledgling 2
 formican 4
 foreordainment 1
-filiality 1
+filiality 2
 featherbird 3
 feoffors 4
 forfare 4
@@ -7870,7 +7870,7 @@ floppers 3
 firestorm 2
 floretum 2
 forepurpose 4
-fruitwomen 4
+fruitwomen 5
 fibrochondritis 1
 forbear 3
 foreran 3
