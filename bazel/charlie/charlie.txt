@@ -27151,7 +27151,7 @@ counterstimulate 1
 counterstimulation
 counterstimulus 1
 counterstock 3
-counterstroke
+counterstroke 1
 cyclopoid 1
 clientless 1
 cellulate
