@@ -340,7 +340,7 @@ estops 4
 eastre 6
 extents 2
 enturret 2
-empresse 3
+empresse 4
 embleming 3
 epirogenic 3
 eagerer
