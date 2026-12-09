@@ -2665,7 +2665,7 @@ gynophagite 8
 gardeviance 1
 gibbles 3
 genevan 6
-grabbing 4
+grabbing 5
 giboia 2
 gadgets 2
 gribbles 2
@@ -7719,7 +7719,7 @@ gelations 1
 gos 3
 gliomatous 3
 gyassa 1
-governors 2
+governors 3
 graduses 5
 gentium 1
 glome 5
