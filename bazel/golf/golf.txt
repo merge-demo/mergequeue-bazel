@@ -78,7 +78,7 @@ geotical 4
 gay 3
 gabunese
 governeress 1
-goop 4
+goop 5
 gluey 3
 guidelines 2
 groupoid 3
@@ -861,7 +861,7 @@ gire 3
 geometrician 1
 grammaticality 1
 gonagia 2
-gonadotropin 2
+gonadotropin 3
 girdlingly 1
 gameless 1
 gammy
@@ -1311,7 +1311,7 @@ gamekeeping 2
 ginglymoid 3
 gateward 4
 gibbered 2
-groomers 1
+groomers 2
 gas
 globalism 2
 galilee 2
@@ -1362,7 +1362,7 @@ gesturers
 garmentmaker 2
 grafting 3
 gemmel 3
-gelogenic 5
+gelogenic 6
 germanely 1
 green 3
 garments 3
@@ -1763,7 +1763,7 @@ gorgonacea 2
 gastrophilism 1
 gorgeously 3
 gyrofrequencies 3
-grivation 1
+grivation 2
 glacify 1
 groupoids 2
 gastropneumonic
@@ -1837,7 +1837,7 @@ gemmiparity 5
 guinean 2
 gullah 5
 gingiva 2
-gatekeeper 1
+gatekeeper 2
 grizel
 grassy 3
 glummer 3
@@ -2632,7 +2632,7 @@ gypsyweed 2
 gramma 6
 gonocalyx 1
 gynecia 2
-galores 2
+galores 3
 grayware 5
 graal 1
 glims 1
@@ -3140,7 +3140,7 @@ gelosin 1
 grassplot
 georgemas 2
 germanite 4
-gurgles 2
+gurgles 3
 georgics 2
 glycosyl 1
 gnathal 1
@@ -3504,7 +3504,7 @@ gnathotheca 4
 gussied 3
 gynospore 2
 gestical 3
-gesticulant 2
+gesticulant 3
 gesticulations 3
 grueller 1
 gentiin 1
@@ -5216,7 +5216,7 @@ grottesco 3
 grimful 1
 geometricism 5
 guiler 3
-gripsacks 2
+gripsacks 3
 guttae 3
 groundsheet 2
 gale 2
@@ -5532,7 +5532,7 @@ genear 1
 globalizing 3
 gisants 1
 groggeries 5
-gyrovagi 4
+gyrovagi 5
 gently 2
 gump 2
 grassfinch 4
@@ -5742,7 +5742,7 @@ gurus
 geologize 2
 gratia 3
 gammons 1
-goldsmithery 4
+goldsmithery 5
 glockenspiel 1
 gallopade 2
 glossohyal 1
@@ -5786,7 +5786,7 @@ galacaceae 2
 gangways 3
 goofiest 3
 garlicky 3
-gumhar 2
+gumhar 3
 garrulously 3
 goony 7
 grunts 4
@@ -6073,7 +6073,7 @@ gneissic 4
 gasifying 7
 gruffiness 2
 gemuetlich 2
-grizelin 2
+grizelin 3
 guly 4
 gonzo 1
 gallature 3
@@ -6592,7 +6592,7 @@ gingivolabial 1
 gynandrian 2
 gelsemin 5
 guff 3
-gruis 2
+gruis 3
 gawkiest
 geldesprung 2
 graduateship 6
@@ -6622,7 +6622,7 @@ glummy
 garous 5
 granivorous 3
 glegnesses 5
-gonaduct 3
+gonaduct 4
 guiling 3
 gonalgia 7
 gallinipper 5
@@ -7271,7 +7271,7 @@ grace 4
 gormandism 1
 gormandize 3
 glomi
-gormandizes 2
+gormandizes 3
 gundeck 1
 gangsa 2
 gleaming 2
@@ -7817,7 +7817,7 @@ glagol 6
 gestion 4
 guanche 4
 gangplank 9
-graisse 1
+graisse 2
 gerately 6
 gufa 3
 greenkeeper 5
@@ -8734,7 +8734,7 @@ greenery 3
 globin 2
 geraniaceous 4
 gismo 5
-groundenell 2
+groundenell 3
 grubby 5
 gambit 5
 glucosuric 2
@@ -9327,7 +9327,7 @@ gauffre
 gallipot 2
 gromia 2
 gerundially 5
-gigantostracan 2
+gigantostracan 3
 grinder 1
 geomagnetically 5
 grond 3
@@ -10625,7 +10625,7 @@ gimmickry 4
 gunshop 2
 gulches
 gunsmithing 3
-grossification
+grossification 1
 grank 4
 gunstocker 2
 geronto 2
@@ -10707,7 +10707,7 @@ grams 1
 gumma 2
 gunship 2
 gismondine 3
-gastrolytic 2
+gastrolytic 3
 gutnic 2
 gracioso 2
 guywire 1

@@ -829,7 +829,7 @@ flummox 3
 fannia 5
 forbecause 4
 fanon 5
-fronted 2
+fronted 3
 fantailed 5
 fingermark 5
 fermi 1
@@ -1045,7 +1045,7 @@ farmership 1
 flypaper 1
 formicarian
 frieda 4
-focalization
+focalization 1
 flopper 6
 felspathose 2
 foined 2
@@ -1361,7 +1361,7 @@ fatigue 3
 fossicks 3
 fatiguesome 1
 fragmenting 2
-fishbones 4
+fishbones 5
 fulminuric 2
 fatiha 3
 fidate 4
@@ -1601,7 +1601,7 @@ floppies 2
 faffle 6
 funambulo 1
 functionating 2
-fallalery 1
+fallalery 2
 faniente 1
 favouring 2
 footroom 4
@@ -1931,7 +1931,7 @@ fangot
 froze 5
 forebearing 2
 floccule 2
-finagling 3
+finagling 4
 fonly 3
 flanchard 4
 forworn 2
@@ -1965,7 +1965,7 @@ fothergilla 7
 fancy 1
 feebless 1
 filatory 2
-fillock 3
+fillock 4
 fernticle 3
 fibratus 3
 functionalize 3
@@ -3284,7 +3284,7 @@ ficoidal 1
 fiddlecome 1
 fracedinous
 farewells 3
-fiddlefaced 2
+fiddlefaced 3
 fiddlerfish 2
 fraticellian 4
 ferrites 3
@@ -3577,7 +3577,7 @@ fulgence 1
 foggily 1
 filched 4
 fellowmen
-frenchism 3
+frenchism 4
 fogie 2
 flamboyance
 fencelet 3
@@ -3812,7 +3812,7 @@ ferroconcretor 2
 fizzer 4
 fraterniser 6
 fillingly 2
-fingerboard 3
+fingerboard 4
 flyflap 3
 freon 4
 ferritization 3
@@ -4241,7 +4241,7 @@ formed 2
 fohat 2
 firepinks 4
 fireplace 2
-fiendishness 4
+fiendishness 5
 fraist 3
 fussification 3
 flanky 1
@@ -5875,7 +5875,7 @@ filariae 1
 fortunite 4
 film 2
 feyer 2
-fluctuation 2
+fluctuation 3
 festine 3
 fecund 1
 fistfight
@@ -5892,7 +5892,7 @@ flushes 1
 flaxier 1
 flocker 1
 filaree 2
-fasts 2
+fasts 3
 frogged 3
 furandi 6
 flockiest 2
@@ -7880,7 +7880,7 @@ forereading 1
 forereckon 5
 foredates 4
 flannelbush 3
-forerun 3
+forerun 4
 fname 2
 factiousness 4
 franklinia 1
@@ -8202,7 +8202,7 @@ forewritten 2
 fundamentals 5
 forgeries 3
 fatigated 1
-fictioneer 1
+fictioneer 2
 feudalities 3
 flaggelated 3
 friezing 3
@@ -8468,7 +8468,7 @@ formel 4
 furiant 4
 foresinger 2
 formelt 1
-ferritic 2
+ferritic 3
 filmsetter 2
 fortin 2
 frondesce 2
@@ -9286,7 +9286,7 @@ foldboats 1
 fistulization 3
 frowsiness 4
 filthiest 1
-frances 2
+frances 3
 figurants 2
 forcelet 4
 franchisees 3
@@ -9305,7 +9305,7 @@ fluidise 3
 faulting
 flappers 4
 forty 3
-foveae 1
+foveae 2
 figured 4
 furfurole 2
 forgivingly 1
@@ -9734,7 +9734,7 @@ forgathered 4
 frenetically 3
 forlorner 2
 frenula 1
-frenular 2
+frenular 3
 footlicker 2
 fornicate 2
 friends 6
@@ -10322,7 +10322,7 @@ frondless 5
 feezing 4
 ferrado 1
 fantasized 2
-frondlet 3
+frondlet 4
 frondose 2
 focometer 4
 frustrated 3
@@ -10451,7 +10451,7 @@ frontwards 4
 fragrant 1
 fermatian 1
 fungitoxic 4
-factionalist 5
+factionalist 6
 fribblers 2
 ferruling 1
 farrant 1
@@ -11130,7 +11130,7 @@ farle 4
 footmarks 3
 furuncular 1
 flaggery 5
-formylated 1
+formylated 2
 forumize 1
 foreallot 2
 fanega 2
@@ -11427,7 +11427,7 @@ fingerlike 2
 furred 4
 frieze 2
 frowstiest 3
-fettering 2
+fettering 3
 forebemoaned 2
 founte 1
 fortunetell 1
