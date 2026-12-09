@@ -5875,7 +5875,7 @@ filariae 1
 fortunite 4
 film 2
 feyer 2
-fluctuation 2
+fluctuation 3
 festine 3
 fecund 1
 fistfight
@@ -8468,7 +8468,7 @@ formel 4
 furiant 4
 foresinger 2
 formelt 1
-ferritic 2
+ferritic 3
 filmsetter 2
 fortin 2
 frondesce 2
@@ -10451,7 +10451,7 @@ frontwards 4
 fragrant 1
 fermatian 1
 fungitoxic 4
-factionalist 5
+factionalist 6
 fribblers 2
 ferruling 1
 farrant 1
