@@ -6111,7 +6111,7 @@ catstane
 catstep
 catstick 1
 ciderkin 2
-cafeterias
+cafeterias 1
 catstitcher 1
 carven 4
 calcitreation
@@ -25458,7 +25458,7 @@ concertstuck
 cornute 3
 cru 1
 cambodians 2
-clathrina 2
+clathrina 3
 cornuting 1
 caddisflies
 clong
@@ -29884,7 +29884,7 @@ coxal 2
 catarrhed 1
 crossbreeding 1
 crosscuts
-coachman 1
+coachman 2
 courtier
 coling 1
 cuttikin 1
