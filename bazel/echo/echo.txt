@@ -303,7 +303,7 @@ exploitation 1
 echos 4
 exhumation 2
 epilepsies 2
-elrage
+elrage 1
 encamps 5
 epitheliums
 enterolobium 3
@@ -2854,7 +2854,7 @@ escars 2
 elephantoid 5
 elephantoidal 1
 enantiopathy 3
-estrays 1
+estrays 2
 elettaria 2
 emotionlessly 6
 eurylaimus 5
@@ -12374,7 +12374,7 @@ entermise 3
 exhales 3
 elihu 2
 elfins 2
-erythrocatalysis 4
+erythrocatalysis 5
 elderbrotherhood 1
 exhaust 1
 erythrulose 1
