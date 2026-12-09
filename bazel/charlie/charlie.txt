@@ -3609,7 +3609,7 @@ carabinier 4
 carabiniere 1
 carabinieri
 cotrespasser 1
-choosable
+choosable 1
 caraboa 1
 caaba
 cinques
