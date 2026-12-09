@@ -194,7 +194,7 @@ bhadon
 barat 4
 beamlike 1
 berceau 1
-bargainee
+bargainee 1
 bacchants
 bismanol 4
 bridleless
@@ -3550,7 +3550,7 @@ bipinnaria 1
 bathymetry 2
 bathymetrical 2
 biggonet 1
-bathing
+bathing 1
 bastinadoes 1
 beckoning 3
 bridgekeeper 2
@@ -4036,7 +4036,7 @@ burglarproofing 2
 buchu 3
 bom 1
 butled 3
-beamed 2
+beamed 3
 bedrock 1
 beamers 3
 beamfilling 2
@@ -5939,7 +5939,7 @@ babiche
 belting 2
 basidiomycete 3
 ballahoo 3
-besticking 1
+besticking 2
 bedroom 2
 bangalay 2
 bude
@@ -13001,7 +13001,7 @@ bueno 1
 barbecued 1
 bombarde 3
 bibles
-baptismally 1
+baptismally 2
 boraginaceous 2
 borago 3
 bedamn 1
@@ -17790,7 +17790,7 @@ bounce
 bejabers 3
 bearnaise 1
 bandeng 1
-banjoists 1
+banjoists 2
 bursty 1
 buoyances 1
 breakback 6
