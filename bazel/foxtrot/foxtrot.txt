@@ -1361,7 +1361,7 @@ fatigue 3
 fossicks 3
 fatiguesome 1
 fragmenting 2
-fishbones 4
+fishbones 5
 fulminuric 2
 fatiha 3
 fidate 4
@@ -3284,7 +3284,7 @@ ficoidal 1
 fiddlecome 1
 fracedinous
 farewells 3
-fiddlefaced 2
+fiddlefaced 3
 fiddlerfish 2
 fraticellian 4
 ferrites 3
@@ -3577,7 +3577,7 @@ fulgence 1
 foggily 1
 filched 4
 fellowmen
-frenchism 3
+frenchism 4
 fogie 2
 flamboyance
 fencelet 3
@@ -3812,7 +3812,7 @@ ferroconcretor 2
 fizzer 4
 fraterniser 6
 fillingly 2
-fingerboard 3
+fingerboard 4
 flyflap 3
 freon 4
 ferritization 3
@@ -6088,7 +6088,7 @@ filchery
 florisugent 2
 fanfare 4
 flauntingly 4
-forsook 1
+forsook 2
 feak 2
 foretriangle 2
 fleyland 2
@@ -7880,7 +7880,7 @@ forereading 1
 forereckon 5
 foredates 4
 flannelbush 3
-forerun 3
+forerun 4
 fname 2
 factiousness 4
 franklinia 1
@@ -8202,7 +8202,7 @@ forewritten 2
 fundamentals 5
 forgeries 3
 fatigated 1
-fictioneer 1
+fictioneer 2
 feudalities 3
 flaggelated 3
 friezing 3
@@ -9734,7 +9734,7 @@ forgathered 4
 frenetically 3
 forlorner 2
 frenula 1
-frenular 2
+frenular 3
 footlicker 2
 fornicate 2
 friends 6
@@ -11130,7 +11130,7 @@ farle 4
 footmarks 3
 furuncular 1
 flaggery 5
-formylated 1
+formylated 2
 forumize 1
 foreallot 2
 fanega 2
