@@ -5529,7 +5529,7 @@ drama 4
 dematiaceous 1
 denotement 1
 directionality 1
-drought 5
+drought 6
 dyvour 2
 disilicate 1
 disattire 3
@@ -8200,7 +8200,7 @@ deputable 3
 dactylic
 drabbets 1
 diacranterian 2
-diffractions
+diffractions 1
 dicyema 2
 diacromyodi
 defrosted 2
@@ -12130,7 +12130,7 @@ disreputed 3
 drapers 2
 doorknobs 3
 dialogism 5
-dp 1
+dp 2
 deutoscolex
 deescalates
 dorbie
@@ -13592,7 +13592,7 @@ drawlers 3
 dosadh 3
 distingue 1
 diseurs 2
-depuration 3
+depuration 4
 daffodowndilly 1
 dieffenbachia 4
 dissertate 1
