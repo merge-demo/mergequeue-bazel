@@ -10041,7 +10041,7 @@ bilander
 boomerang 2
 bizarreness
 blacklisting
-burys
+burys 1
 bradynosus 4
 boudoiresque 2
 baseband 3
