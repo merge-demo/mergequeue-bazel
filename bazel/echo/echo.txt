@@ -647,7 +647,7 @@ ehrman 4
 etatism 1
 excretitious 1
 establishment 3
-equisufficiency 4
+equisufficiency 5
 esophagocele 3
 estonians 2
 engravings 1
@@ -3372,7 +3372,7 @@ ethylenediamine
 extranormal 2
 emballonuridae 1
 eulachons 1
-essentialities 3
+essentialities 4
 equus 1
 energeticalness 1
 eternising 1
@@ -8398,7 +8398,7 @@ englory 1
 earplug 1
 espontoon 5
 enwreathe
-entertain 1
+entertain 2
 ethylenation 1
 elroquite 1
 exindusiate 1
