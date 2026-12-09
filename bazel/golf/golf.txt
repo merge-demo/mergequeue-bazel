@@ -5962,7 +5962,7 @@ gensengs 3
 graylag 1
 geodesics 4
 gazogenes 2
-galactopathy 2
+galactopathy 3
 grubs 2
 ginkgoes 1
 geoemtry
