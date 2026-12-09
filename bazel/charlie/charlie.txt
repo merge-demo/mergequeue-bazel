@@ -8124,7 +8124,7 @@ cudgeller 1
 chagan 1
 chagga 2
 chagigah
-chagoma
+chagoma 1
 concubitant 2
 commiphora 1
 chagrining
@@ -28942,7 +28942,7 @@ cribriform 1
 cribriformity 3
 convertaplane 1
 cribs
-conelike 1
+conelike 2
 cribworks 2
 cardinalate
 convocated 1

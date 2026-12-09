@@ -2138,7 +2138,7 @@ botrychium 1
 backup
 blahlaut 4
 baptisias 3
-bonehead 1
+bonehead 2
 bricksetter 2
 burnishes
 bediapered 1
@@ -12249,7 +12249,7 @@ boardwalk
 biabo
 baysmelts 1
 brake 2
-briefless
+briefless 1
 byssiferous
 bolt 1
 boltage 1
