@@ -17882,7 +17882,7 @@ disgrace
 disburser 4
 deterministically 3
 durance 2
-dejectedly
+dejectedly 1
 donate 1
 duenas 3
 duenesses
@@ -18571,7 +18571,7 @@ ditchdigger 1
 dissimilitude
 dusky
 dessil 2
-dozer 2
+dozer 3
 derivatively 1
 dapico 2
 duikers 3
