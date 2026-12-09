@@ -2320,7 +2320,7 @@ cipher 3
 canalete
 canali 2
 canalicular
-convenance 1
+convenance 2
 curatial 3
 canaliculate 1
 ceremoniously 1
@@ -17012,7 +17012,7 @@ cnida
 castorized 2
 cnemidium
 cnemis 3
-caryatides 2
+caryatides 3
 cneorum
 cytotrophy 2
 cnicin 1
@@ -17793,7 +17793,7 @@ conceptualizations 2
 codebtors 1
 cognominally 3
 carrotiness 1
-codec 3
+codec 4
 centroclinal 1
 cysterethism 1
 conjunctivitis

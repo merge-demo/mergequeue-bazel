@@ -44,7 +44,7 @@ beneficiation 2
 bechirp 3
 bish 1
 bundocks 1
-babbly
+babbly 1
 befrogged
 brushable 3
 babbit
@@ -16653,7 +16653,7 @@ brevicipitid
 buchanite
 baronies 2
 bucharest 1
-buchloe 1
+buchloe 2
 bunkoing
 burros 2
 bloomy
