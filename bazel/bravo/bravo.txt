@@ -1415,7 +1415,7 @@ bops 4
 bedazzled 3
 bureaucratical
 bedye 1
-brankier 5
+brankier 6
 begroan 1
 bight 1
 bioclimatological 1
@@ -11597,7 +11597,7 @@ boardings
 boardsmanship 2
 boatloads 1
 blonde 1
-bedrapes 2
+bedrapes 3
 buceros 2
 britzka 3
 boardwalks 2
