@@ -11284,7 +11284,7 @@ aloofly
 amphisarca 1
 aqua 4
 aperitifs
-actuated 1
+actuated 2
 administratorship 1
 apiose 3
 acropodium 1
@@ -13767,7 +13767,7 @@ approved 1
 amusable 2
 abortuses
 ambisyllabic 1
-altimeter
+altimeter 1
 accrementition
 ancyrene 3
 alani 1
@@ -16123,7 +16123,7 @@ antisepticism
 agateware 1
 accipiter 1
 asset 2
-ascertainable
+ascertainable 1
 ashochimi 2
 archine
 advection
