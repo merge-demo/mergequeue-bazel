@@ -4242,7 +4242,7 @@ emigrations 4
 epicenism 1
 empurpled
 excitedness 1
-enterochlorophyll
+enterochlorophyll 1
 empuzzle 2
 eosinophilous 3
 eerie 3
@@ -9943,7 +9943,7 @@ ebraick 4
 estral 3
 evermore 2
 exoccipital 3
-electrogenetic 5
+electrogenetic 6
 episodal 4
 epididymitis 3
 esophagoptosis
