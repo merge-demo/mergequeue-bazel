@@ -887,7 +887,7 @@ furfooz 3
 foundationlessness 3
 forestlike 5
 fatheads 4
-featural 2
+featural 3
 flatheads 3
 fortake 3
 fishhook 5
@@ -1991,7 +1991,7 @@ forerake 1
 fitched 1
 flossflower 3
 fortunel 2
-floative 4
+floative 5
 fayed 3
 futiley 1
 fissipeds 2
@@ -2704,7 +2704,7 @@ faithing 1
 fungused 3
 firebird 2
 feigher 4
-flaggella 2
+flaggella 3
 factorization 3
 fouette 4
 fervor 3
@@ -4883,7 +4883,7 @@ fixes 3
 firmhearted 2
 ferrimagnetism 1
 frondiferous 3
-fetching
+fetching 1
 factuality 4
 frightenedness 1
 fabricational 2
@@ -5219,7 +5219,7 @@ foulmouthedness 1
 focoids 2
 flautist 1
 fuse 3
-flav 2
+flav 3
 flavanilin 2
 fiscals 2
 flavescence 4
@@ -7239,7 +7239,7 @@ flanderkin
 fb 5
 fecial 3
 flashback 3
-famishing
+famishing 1
 fiorded 2
 flumed 5
 footsy 2
@@ -9630,7 +9630,7 @@ floriform 4
 freemasonical 1
 finitesimal 3
 flatfootedness 3
-freen 2
+freen 3
 featherfoil 4
 flowerer 2
 forwardly 5
@@ -10489,7 +10489,7 @@ felsosphaerite 4
 frostroot 2
 floe 5
 freshment 1
-frillery 1
+frillery 2
 favouringly 2
 frot 3
 froth 4
@@ -10733,7 +10733,7 @@ frustrative 1
 fohn 2
 feminized 4
 furfuramid 2
-frustratory 6
+frustratory 7
 focuses 1
 flat 4
 felup
