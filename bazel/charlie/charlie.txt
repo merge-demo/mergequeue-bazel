@@ -1556,7 +1556,7 @@ callippic 3
 callirrhoe
 callisaurus 1
 callisteia 2
-callistephus
+callistephus 1
 callisthenic
 cossid 1
 cenotaphic 1
@@ -15111,7 +15111,7 @@ centinel
 crimsoning 1
 cladodont 1
 closetful
-cruelties
+cruelties 1
 chubbily 1
 cornucopiae
 cladodontidae 1
@@ -23913,7 +23913,7 @@ contusive
 conns 3
 cicadellidae 1
 conf
-chaffing
+chaffing 1
 clysmic 2
 conubium 3
 comminuate
