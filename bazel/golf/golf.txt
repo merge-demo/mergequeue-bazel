@@ -4841,7 +4841,7 @@ gladhearted 4
 greeted 4
 geometroidea 4
 giggish 4
-glaciology 2
+glaciology 3
 glaciomarine 3
 guideway 1
 gypaetus 1
@@ -6814,7 +6814,7 @@ goodwill 2
 gibel 2
 gravilea 1
 glycosyls
-gonochorismal 5
+gonochorismal 6
 geryonia 4
 garle 6
 glutimate 3
@@ -10706,7 +10706,7 @@ gu 3
 grams 1
 gumma 2
 gunship 2
-gismondine 3
+gismondine 4
 gastrolytic 3
 gutnic 2
 gracioso 2

@@ -1942,7 +1942,7 @@ echinulate 3
 estoppal
 eurypterid 1
 elaphe 1
-essenical 1
+essenical 2
 ejected 3
 eupatorine 2
 epinette 4
@@ -3968,7 +3968,7 @@ emotioned
 emotionize
 eugregarinida 2
 epimeron
-emolument 1
+emolument 2
 elevator 1
 emotivity 1
 epileptology 1
@@ -6380,7 +6380,7 @@ enthrals 1
 evenfalls 1
 endangiitis
 enshield 3
-endostitis 3
+endostitis 4
 ebbed 1
 episcopize 2
 eprouvette 3
@@ -10880,7 +10880,7 @@ euxine 2
 equilibrations 2
 eyeful
 edea 2
-empair 1
+empair 2
 esclandre 3
 exsolve 1
 exrupeal 3
