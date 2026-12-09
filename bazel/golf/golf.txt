@@ -6071,7 +6071,7 @@ grane 3
 gnathopodite 2
 gneissic 4
 gasifying 7
-gruffiness 2
+gruffiness 3
 gemuetlich 2
 grizelin 3
 guly 4
@@ -9311,7 +9311,7 @@ grogshop 3
 gigmaness 2
 geosyncline 4
 gnathalgia 2
-guignol 6
+guignol 7
 glopnen
 gerland
 groins 3
