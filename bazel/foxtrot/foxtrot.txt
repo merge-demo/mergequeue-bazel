@@ -478,7 +478,7 @@ fumble 1
 fanciers 3
 foreclosures 4
 fleetful
-fuseau 4
+fuseau 5
 fakeer 4
 fissiparism 3
 fretting 1
@@ -1913,7 +1913,7 @@ franklinization 3
 federalised 3
 fanglike 2
 federalism 5
-fykes 2
+fykes 3
 fecalith 3
 frithborh 2
 fixure 1
