@@ -3122,7 +3122,7 @@ cystolithectomy 2
 caparison
 caparisoned
 caparisoning
-caparisons
+caparisons 1
 capataz
 capcase
 celotomy
@@ -24544,7 +24544,7 @@ cleistothecopsis 2
 cyzicene 3
 coplaintiff 1
 coper 2
-copernican
+copernican 1
 creatophagous
 citrinous 5
 cassonade
