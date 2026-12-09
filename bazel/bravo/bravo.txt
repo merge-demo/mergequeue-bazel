@@ -15724,7 +15724,7 @@ broch 2
 benzophenazine 1
 backtracked 3
 brochant 2
-bananaquit
+bananaquit 1
 beneficiating 1
 brochettes 1
 burble 2
@@ -17831,7 +17831,7 @@ beuncled
 booze
 banjara 4
 bursitos
-burst 1
+burst 2
 booksellers
 breezeful 3
 burster 1
@@ -18393,7 +18393,7 @@ buzzing 3
 bibcocks 2
 brachials 2
 brachygrapher 3
-buzzingly 5
+buzzingly 6
 bothlike
 bubber
 buttes 2

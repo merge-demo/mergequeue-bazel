@@ -3014,7 +3014,7 @@ dromaeognathism 1
 ditchside
 dolittle 4
 deemie 2
-decrepitate 4
+decrepitate 5
 dorian
 denicotine 3
 deoxidizing 1
@@ -5423,7 +5423,7 @@ decontrol 6
 delim 3
 deschampsia 3
 denudating 2
-disordained 1
+disordained 2
 deltidial 2
 dissolves 1
 diplomatics 1
@@ -9398,7 +9398,7 @@ durabilities 2
 decadic
 discontentive 2
 dissoluble 2
-diffusate 3
+diffusate 4
 dipnoous
 deploring 2
 djinni 1
@@ -15641,7 +15641,7 @@ dissembler
 departement 3
 directable 4
 doorstop
-devotionality 1
+devotionality 2
 diverge
 diodes 4
 desensitizer 2
