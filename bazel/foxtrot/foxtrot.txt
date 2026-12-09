@@ -829,7 +829,7 @@ flummox 3
 fannia 5
 forbecause 4
 fanon 5
-fronted 2
+fronted 3
 fantailed 5
 fingermark 5
 fermi 1
@@ -10098,7 +10098,7 @@ fenetre 1
 fluviometer 3
 fiberizing 3
 flyover 3
-flintifying 2
+flintifying 3
 forefatherly 4
 franion 2
 foretopman 1
@@ -10285,7 +10285,7 @@ floscularian 2
 faquirs 5
 flandowser 4
 fitten 3
-finary 1
+finary 2
 folksongs 5
 fanged 2
 fingerings 1
