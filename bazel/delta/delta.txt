@@ -4660,7 +4660,7 @@ deliming
 demiss 1
 dryopithecid 2
 demivolt 1
-disprobative 1
+disprobative 2
 demissory
 demystify 1
 deus 4
@@ -12341,7 +12341,7 @@ disgustingly 2
 dealated 1
 dishabilitate
 dishabille 2
-devilish 2
+devilish 3
 disclosures
 dinomic 1
 dye 1
