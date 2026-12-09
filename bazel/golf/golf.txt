@@ -1311,7 +1311,7 @@ gamekeeping 2
 ginglymoid 3
 gateward 4
 gibbered 2
-groomers 1
+groomers 2
 gas
 globalism 2
 galilee 2
@@ -3140,7 +3140,7 @@ gelosin 1
 grassplot
 georgemas 2
 germanite 4
-gurgles 2
+gurgles 3
 georgics 2
 glycosyl 1
 gnathal 1
@@ -6073,7 +6073,7 @@ gneissic 4
 gasifying 7
 gruffiness 2
 gemuetlich 2
-grizelin 2
+grizelin 3
 guly 4
 gonzo 1
 gallature 3
@@ -6622,7 +6622,7 @@ glummy
 garous 5
 granivorous 3
 glegnesses 5
-gonaduct 3
+gonaduct 4
 guiling 3
 gonalgia 7
 gallinipper 5
