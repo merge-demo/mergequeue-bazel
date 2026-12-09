@@ -9638,7 +9638,7 @@ depass 5
 despot 2
 dihydroergotamine 2
 destructs 2
-derogatorily 1
+derogatorily 2
 diplexer 3
 dissight 2
 dipoles 2
@@ -9782,7 +9782,7 @@ diligence 2
 diligences 2
 diligent 2
 dilis 3
-dillenia
+dillenia 1
 datsw
 dimethoate 1
 decaphyllous 1
