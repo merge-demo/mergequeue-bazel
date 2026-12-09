@@ -8949,7 +8949,7 @@ clements
 chargeably 3
 chargeant 1
 charged 1
-cupping 1
+cupping 2
 chargee
 cataphasia
 chargeful
@@ -29415,7 +29415,7 @@ chairperson
 crisic 1
 crispated 1
 crispbread 3
-circassian
+circassian 1
 crispens 2
 crispers
 craaled 1

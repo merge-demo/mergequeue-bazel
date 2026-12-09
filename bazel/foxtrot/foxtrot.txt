@@ -633,7 +633,7 @@ frowstier 2
 flyways
 flagmen 1
 falsity 3
-faltboat 2
+faltboat 3
 flugelmen 2
 faltere 3
 flavored 3
@@ -7247,7 +7247,7 @@ foiled 5
 footslogger 6
 flailed 6
 financiery 3
-fatstocks 2
+fatstocks 3
 fluorogen
 foregoing 1
 fissuration 4
@@ -10408,7 +10408,7 @@ fossified 2
 fountainously 4
 firsts 5
 fusileers 4
-flandan 1
+flandan 2
 forewarm 3
 fluorinated 4
 frontlash 1
