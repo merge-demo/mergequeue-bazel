@@ -1055,7 +1055,7 @@ abulia 1
 atticizing
 acustom 2
 axhammered 1
-averager 1
+averager 2
 accolent 1
 apt 3
 aggression
@@ -3580,7 +3580,7 @@ apetalae 3
 acceptation
 accorporate 3
 amphicyrtous 1
-adelarthrosomatous 1
+adelarthrosomatous 2
 azoospermia
 angionosis 2
 allyl
@@ -3772,7 +3772,7 @@ ananke 1
 arteriosclerotic 1
 adhesiveness 2
 archaizer 1
-astrogeny 1
+astrogeny 2
 allayers 2
 adhibition 1
 antidemocracies
@@ -5226,7 +5226,7 @@ ankerite 1
 almendron 1
 ampulated 2
 agrias
-ameloblastic
+ameloblastic 1
 artifactual
 applotment 2
 almsman 2
@@ -6429,7 +6429,7 @@ antiresonance
 amorado 2
 attempering 1
 alnascharism
-antefixa
+antefixa 1
 agrotype
 aurochloride 1
 anthotaxy
@@ -6668,7 +6668,7 @@ acarol
 autosign 3
 ailsyte
 anthropotoxin 2
-asteam 2
+asteam 3
 ailuridae 2
 aneurilemmic 3
 archvillain
@@ -8338,7 +8338,7 @@ alabandite 5
 automatical
 amphiphithyra
 affectum 2
-alimony
+alimony 1
 abrenunciate 4
 argolet
 alymphia 3
@@ -8995,7 +8995,7 @@ aureolas 2
 allosome
 allosteric 1
 allotee 2
-allotelluric 1
+allotelluric 2
 allothigenetically 1
 antimonarchal 1
 anthropomorphising 1
@@ -12343,7 +12343,7 @@ americanism 2
 alkenna 1
 apolytikion 1
 assiduous 2
-andesites
+andesites 1
 archipresbyter 1
 andevo
 asphyxiant 2
@@ -13206,7 +13206,7 @@ animikean 2
 animis
 abow
 aftereffects 1
-adornments 1
+adornments 2
 almaine 3
 alleviant 1
 animist
@@ -13312,7 +13312,7 @@ anorexic 2
 aquilawood 3
 albatross
 artery
-aproning 2
+aproning 3
 anisomyarian 3
 anisomyodous
 aetosaurus 1
@@ -15609,7 +15609,7 @@ antinephritic 1
 adiaphorite 3
 antineuritic 2
 antineutralism 2
-argyles 1
+argyles 2
 attritive
 antineutrino 1
 ametria
@@ -15912,7 +15912,7 @@ antipriesthood 1
 aminotriazole 2
 avaritia 1
 arni
-antiprime
+antiprime 1
 antiprinciple 2
 agrotis 1
 arrhizous 1
@@ -19974,7 +19974,7 @@ armplate 1
 agamas 3
 angkhak 2
 azans 1
-aborsement 1
+aborsement 2
 afterclap 1
 armseye 1
 actuators
@@ -24052,7 +24052,7 @@ affeeble 2
 autodepolymerization 1
 autodiagnostic
 artemas 1
-aviador 2
+aviador 3
 alutaceous 1
 aardvark
 autodialed
