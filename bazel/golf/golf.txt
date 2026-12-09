@@ -3522,7 +3522,7 @@ gelignite 5
 gnomical 3
 guyots
 gramercies 4
-gluier
+gluier 1
 girding 4
 gaspar 2
 getling 4
@@ -3768,7 +3768,7 @@ gratifyingly
 glossology 5
 gentian
 gouges 2
-giantship 4
+giantship 5
 glycolate 1
 garrafa
 gapping 1
@@ -8984,7 +8984,7 @@ gumbolike 2
 glaucopis 4
 grievable 2
 grievance 3
-gantlines 5
+gantlines 6
 grievances
 grievous 3
 gearbox 1
