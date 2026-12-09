@@ -1510,7 +1510,7 @@ basted 2
 batterdock 3
 ballads 2
 balete 2
-baralipton 1
+baralipton 2
 bloodmonger
 blackware 1
 ballas 2
@@ -15724,7 +15724,7 @@ broch 2
 benzophenazine 1
 backtracked 3
 brochant 2
-bananaquit
+bananaquit 1
 beneficiating 1
 brochettes 1
 burble 2
