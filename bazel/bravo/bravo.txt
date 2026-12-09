@@ -194,7 +194,7 @@ bhadon
 barat 4
 beamlike 1
 berceau 1
-bargainee
+bargainee 1
 bacchants
 bismanol 4
 bridleless
@@ -3550,7 +3550,7 @@ bipinnaria 1
 bathymetry 2
 bathymetrical 2
 biggonet 1
-bathing
+bathing 1
 bastinadoes 1
 beckoning 3
 bridgekeeper 2
