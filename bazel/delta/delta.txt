@@ -16959,7 +16959,7 @@ drecks 2
 dermatherm 3
 demihorse 4
 dullness
-downcurve 4
+downcurve 5
 dredgeful 3
 disintegrate 2
 discerp 1
