@@ -13455,7 +13455,7 @@ extrusile 4
 exorate 1
 expropriator 5
 eringo 1
-epenthetic
+epenthetic 1
 electrolyse
 equilibrize 2
 ensuingly 3

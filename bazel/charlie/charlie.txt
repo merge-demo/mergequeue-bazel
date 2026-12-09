@@ -28942,7 +28942,7 @@ cribriform 1
 cribriformity 3
 convertaplane 1
 cribs
-conelike 1
+conelike 2
 cribworks 2
 cardinalate
 convocated 1
