@@ -8200,7 +8200,7 @@ deputable 3
 dactylic
 drabbets 1
 diacranterian 2
-diffractions
+diffractions 1
 dicyema 2
 diacromyodi
 defrosted 2
@@ -14283,7 +14283,7 @@ dytiscus 1
 ditokous 2
 dichrooscope 1
 dibasic 2
-ditolyl 2
+ditolyl 3
 ditremid 1
 disharmonies 1
 diffusiveness 2
@@ -15401,7 +15401,7 @@ dedications 1
 dominae 1
 delineament 2
 decarburization 4
-disserviceably 2
+disserviceably 3
 derisions 1
 desperacy 2
 digestedness
@@ -17882,7 +17882,7 @@ disgrace
 disburser 4
 deterministically 3
 durance 2
-dejectedly
+dejectedly 1
 donate 1
 duenas 3
 duenesses
@@ -18571,7 +18571,7 @@ ditchdigger 1
 dissimilitude
 dusky
 dessil 2
-dozer 2
+dozer 3
 derivatively 1
 dapico 2
 duikers 3
