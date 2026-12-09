@@ -6422,7 +6422,7 @@ cautioner 1
 cautioners
 caff 1
 cornutus 3
-cienega
+cienega 1
 cautiones 1
 canard
 carbarns 1
@@ -7381,7 +7381,7 @@ cephalomere
 cyclostylar 3
 cephalometric
 clysis
-cephalonasal
+cephalonasal 1
 cephalopathy 1
 cephalopharyngeal
 cephalophyma 1
@@ -10146,7 +10146,7 @@ counterexamples
 chevrolet
 chevrolets
 chlorodized
-chevron
+chevron 1
 chiropatagium 2
 charioteer 2
 cumbha 3
@@ -13377,7 +13377,7 @@ czarists
 cyclothymic 1
 cocooned
 cyclothure 2
-cyclothurine
+cyclothurine 1
 canaanite 1
 conducingly
 cantico
@@ -15052,7 +15052,7 @@ coxalgic
 civitas 2
 civite 4
 caridomorpha 2
-chinchasuyu
+chinchasuyu 1
 corrida
 civory
 civvy 4
@@ -16987,7 +16987,7 @@ clutching
 cymbaleer
 candela 2
 clutchingly 2
-consignificate
+consignificate 1
 clutchman
 clues
 carders
@@ -18630,7 +18630,7 @@ coinherence 2
 concubinehood 1
 catjang 1
 coinheritor 1
-costiform 2
+costiform 3
 cytozymase 2
 coining
 curialism 2
@@ -27031,7 +27031,7 @@ counterpotence
 cantilated 2
 counterpotency 2
 counterpotent 1
-constance 2
+constance 3
 centenarian
 cajuela
 chemotherapeuticness 1
@@ -27820,7 +27820,7 @@ contraire 2
 craquelures 2
 chelonin 1
 citharista 2
-counterquery 1
+counterquery 2
 curcuma
 chariotee
 circaea 1
