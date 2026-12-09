@@ -2777,7 +2777,7 @@ ballistocardiographic 1
 benzeneazobenzene 1
 bedcase 2
 brachyurous 5
-backbencher 1
+backbencher 2
 barong 2
 befilch 4
 backstroking 1
@@ -18239,7 +18239,7 @@ bleinerite
 bugproof
 battles 1
 batik 3
-bacteraemia
+bacteraemia 1
 bases 4
 bioreaction 1
 bocci 1
