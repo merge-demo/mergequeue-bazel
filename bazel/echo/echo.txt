@@ -303,7 +303,7 @@ exploitation 1
 echos 4
 exhumation 2
 epilepsies 2
-elrage
+elrage 1
 encamps 5
 epitheliums
 enterolobium 3
@@ -2854,7 +2854,7 @@ escars 2
 elephantoid 5
 elephantoidal 1
 enantiopathy 3
-estrays 1
+estrays 2
 elettaria 2
 emotionlessly 6
 eurylaimus 5
@@ -7599,7 +7599,7 @@ epicycle 1
 epicyemate 4
 eeyuch 5
 experiments 2
-esogastritis 1
+esogastritis 2
 excurvate 2
 eolithic 1
 euglena
@@ -10152,7 +10152,7 @@ elope 1
 extraorbital 2
 etherialised
 epicrates 4
-elaborators 5
+elaborators 6
 exsomatic 5
 edgier 4
 emmove 7
@@ -12031,7 +12031,7 @@ enamelled 4
 epidialogue
 exclusivistic 3
 exclusivity 3
-effluents 1
+effluents 2
 excogitated 3
 emigrator 3
 excogitator 1
@@ -12374,7 +12374,7 @@ entermise 3
 exhales 3
 elihu 2
 elfins 2
-erythrocatalysis 4
+erythrocatalysis 5
 elderbrotherhood 1
 exhaust 1
 erythrulose 1
