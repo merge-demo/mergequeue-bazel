@@ -1112,7 +1112,7 @@ gravitate 4
 graptolitic
 gallants 2
 guillotining 2
-gwyniad 5
+gwyniad 6
 grivet 5
 granet 2
 giddier 1
@@ -1249,7 +1249,7 @@ grogged 3
 galactostasis 4
 gooding 1
 gonglike 3
-gooroo 3
+gooroo 4
 grassman 3
 garbill 5
 guyline
@@ -1633,7 +1633,7 @@ glassteel 2
 gravitational
 grimly 5
 grimines 6
-glibness 1
+glibness 2
 gastricism 2
 glycolipid 2
 gaskin 2
@@ -2014,7 +2014,7 @@ goutify 1
 grubberies 4
 galatian 2
 gars 2
-generalness 6
+generalness 7
 gambogic 3
 gums 2
 gauzewing 2
@@ -3086,7 +3086,7 @@ glowworms 3
 gucki 3
 geocline 3
 grits 1
-gipping 4
+gipping 5
 geophagism 3
 gemels 2
 grubhood 3
@@ -3291,7 +3291,7 @@ geriatrician 2
 geriatrist 2
 goxes 1
 german 4
-geckos 4
+geckos 5
 gunstocks 5
 germanify 4
 graminiferous 3
@@ -4649,7 +4649,7 @@ gunlocks 4
 gaudy 2
 guerinet 2
 glossitic 3
-guttersnipish 2
+guttersnipish 3
 griggles 2
 graphometer 3
 gastrodialysis 3
@@ -6142,7 +6142,7 @@ gnotobiosis 4
 gnotobiotically
 galactorrhoea 2
 gnow 5
-guttulous 3
+guttulous 4
 gns 5
 geese 2
 gatefolds 4
@@ -6343,7 +6343,7 @@ genarchaship 7
 graptoloidea 2
 goatsucker 1
 graplines 3
-gamic 1
+gamic 2
 greentail 3
 gastrectasis 5
 gonake 2
@@ -7401,7 +7401,7 @@ gunflints 2
 gelsemine 3
 gunnery 2
 gothish 2
-globousness 2
+globousness 3
 grangerization 5
 gadean 5
 grateless
@@ -7481,7 +7481,7 @@ groundwater 2
 gazing 2
 gulpy 1
 gladiatory 5
-goura 3
+goura 4
 glyphography 1
 gonad 2
 gamesmanship 7
@@ -8400,7 +8400,7 @@ gulping 2
 grippes 3
 giantry 2
 gunplay 4
-ghawazi 1
+ghawazi 2
 grainfield 3
 gallinacei
 gildedness 1
@@ -9336,7 +9336,7 @@ gamodeme 3
 genuflect 4
 gangtide 5
 gradines
-geronomite 2
+geronomite 3
 glossas 2
 goldurn 2
 glycuronid 3
