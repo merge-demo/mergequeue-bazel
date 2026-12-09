@@ -7442,7 +7442,7 @@ ephas
 ephebea 5
 enchaining 2
 excepts
-employes
+employes 1
 elenctic 1
 escapers 2
 entanglement 1
@@ -8292,7 +8292,7 @@ epidemicity
 epigrammatized 2
 enlife 2
 ecophobia 2
-erythrismal 2
+erythrismal 3
 enroller 2
 eschynite 3
 embosoms 4
