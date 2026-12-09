@@ -10392,7 +10392,7 @@ chield
 conemaker 6
 chierete 1
 chievance 3
-chieve 2
+chieve 3
 chifferobe 1
 causalgia
 cosmocratic 1
@@ -12293,7 +12293,7 @@ christianly 1
 contraindicative
 curviest
 cummins
-cafard
+cafard 1
 carotene
 careener
 christianopaganism 2
