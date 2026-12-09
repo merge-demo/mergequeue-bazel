@@ -5637,7 +5637,7 @@ buccobranchial 3
 brocks
 becuffed 4
 billyer
-barristerial
+barristerial 1
 bathrobe
 busheller 2
 bovovaccination
@@ -14224,7 +14224,7 @@ bakerless 2
 bartered 1
 boobyalla 1
 bayhead 2
-bisacromial 3
+bisacromial 4
 bradyseism
 brassware 1
 bombycinous 1
@@ -15806,7 +15806,7 @@ bimaculated 1
 bourguignonne 2
 biocentric 2
 borism 2
-bargeer 1
+bargeer 2
 brainlessness 1
 brokenheartedly 2
 binder
