@@ -2940,7 +2940,7 @@ barrelmaker 3
 blissfully 4
 bamboozlement 1
 boules 1
-brassavola 3
+brassavola 4
 bracketed 2
 barrelwise 2
 barretor 2
@@ -3143,7 +3143,7 @@ bonnes 1
 burghemot 2
 bronchography 1
 bleat
-briskly 4
+briskly 5
 brachiating 2
 basenjis 4
 biphase 1
@@ -4036,7 +4036,7 @@ burglarproofing 2
 buchu 3
 bom 1
 butled 3
-beamed 2
+beamed 3
 bedrock 1
 beamers 3
 beamfilling 2
@@ -7893,7 +7893,7 @@ boscages 1
 befuddlement 2
 beetleheadedness 3
 bongoists
-bluntishness 3
+bluntishness 4
 blockhouse 3
 byron 3
 bibliophil 4
@@ -13001,7 +13001,7 @@ bueno 1
 barbecued 1
 bombarde 3
 bibles
-baptismally 1
+baptismally 2
 boraginaceous 2
 borago 3
 bedamn 1
@@ -14157,7 +14157,7 @@ belicoseness
 bracked 2
 brackened 3
 bromochloromethane 1
-buckboard 1
+buckboard 2
 blacken 3
 beseeched 2
 bilifaction 1
@@ -17790,7 +17790,7 @@ bounce
 bejabers 3
 bearnaise 1
 bandeng 1
-banjoists 1
+banjoists 2
 bursty 1
 buoyances 1
 breakback 6
