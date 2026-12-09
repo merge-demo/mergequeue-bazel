@@ -1686,7 +1686,7 @@ balneotherapia 1
 berdaches 2
 bates 4
 bahera 1
-bunty
+bunty 1
 bedumbing 2
 benzalphthalide 2
 beseeches 2
@@ -6188,7 +6188,7 @@ beetle 1
 baffy 3
 benet 4
 brazas 2
-beneventan 3
+beneventan 4
 bibliography 3
 bijugous 3
 benevolency 3
@@ -9268,7 +9268,7 @@ bipods 1
 botches 4
 bipolarity 4
 bipolarization 3
-besmear 1
+besmear 2
 bloodlusting 2
 bishopess 3
 bipotentiality 3
@@ -10073,7 +10073,7 @@ bkt
 beflum 3
 baboosh 2
 blaasop 1
-bedawee 1
+bedawee 2
 bodrag 3
 birlieman 3
 boxfish 3
@@ -10336,7 +10336,7 @@ boil 4
 boozers 1
 blame 2
 blamefully 4
-bicyclical
+bicyclical 1
 betise 2
 blamefulness 2
 boston 2
@@ -12735,7 +12735,7 @@ bunyoro 1
 bookmakers 2
 bidarka 1
 begarie
-baguet
+baguet 1
 bepimples 2
 bookmarks
 bastardisation 3
@@ -14997,7 +14997,7 @@ brecht 2
 bungholes
 billitonite 1
 brechtian 3
-bunchberries
+bunchberries 1
 bennettites
 burnut 1
 bredbergite
@@ -16324,7 +16324,7 @@ bossing 2
 bifurcal 3
 bubonoceze
 breadths 2
-brachyuranic 3
+brachyuranic 4
 bihari 1
 basson
 butterfingered
@@ -18288,7 +18288,7 @@ bamah 3
 buttyman
 biblioclast 1
 backwashing
-bowless 2
+bowless 3
 buttinski 1
 bourout 2
 buttled
