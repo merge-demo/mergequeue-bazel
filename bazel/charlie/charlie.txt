@@ -6111,7 +6111,7 @@ catstane
 catstep
 catstick 1
 ciderkin 2
-cafeterias
+cafeterias 1
 catstitcher 1
 carven 4
 calcitreation
