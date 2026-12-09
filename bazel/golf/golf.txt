@@ -4562,7 +4562,7 @@ gil 5
 generalate 1
 goosebill 5
 geometrid 1
-grating 2
+grating 3
 goupen 2
 grasscutter 2
 giojoso 2
