@@ -6697,7 +6697,7 @@ enterotome 3
 encharged 1
 enright 3
 enterotoxemia 4
-enterotoxication
+enterotoxication 1
 evenmindedness 2
 enlight
 equestrianize 2
