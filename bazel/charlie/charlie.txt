@@ -20481,7 +20481,7 @@ composition 2
 compartments 2
 chapin 3
 celticist 1
-compass
+compass 1
 compassability 1
 compassable
 compassed
