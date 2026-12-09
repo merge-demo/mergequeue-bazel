@@ -3798,7 +3798,7 @@ baboon 2
 bazzite 4
 browsing 1
 bescorched 1
-balancer 1
+balancer 2
 bristlecone
 bauckie 4
 beerish
@@ -4517,7 +4517,7 @@ brigadiership 1
 barricaded 2
 burnsides 3
 batata 1
-balushai
+balushai 1
 becudgels 1
 bosons 3
 bilixanthin 3
