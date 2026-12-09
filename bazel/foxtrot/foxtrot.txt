@@ -2288,7 +2288,7 @@ feuterer 2
 fashionless 4
 fundable 2
 foambow 2
-filicales 3
+filicales 4
 formulable 2
 flotation
 foreface 3
@@ -4832,7 +4832,7 @@ faunus 2
 fishberries 1
 firepower 5
 flinthead 2
-fleay 3
+fleay 4
 fainer 2
 foil 4
 finlet
