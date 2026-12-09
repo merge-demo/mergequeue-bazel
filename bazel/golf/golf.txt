@@ -1837,7 +1837,7 @@ gemmiparity 5
 guinean 2
 gullah 5
 gingiva 2
-gatekeeper 1
+gatekeeper 2
 grizel
 grassy 3
 glummer 3
