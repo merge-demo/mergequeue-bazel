@@ -1274,7 +1274,7 @@ dimouts 4
 danthonia 2
 discal 1
 dusted 2
-diazoic 1
+diazoic 2
 denari
 demitasses 3
 datives
@@ -12414,7 +12414,7 @@ deamidize
 deplantation 2
 drybrush 4
 desecate
-disheriting 4
+disheriting 5
 deforms 3
 declivate 5
 dishevelled 2
