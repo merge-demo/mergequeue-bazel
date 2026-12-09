@@ -7346,7 +7346,7 @@ afford
 architectural
 albe 3
 actinoelectric 2
-awmbrie 3
+awmbrie 4
 ariole 2
 anglesite 1
 avenues 1
@@ -8001,7 +8001,7 @@ annotto 1
 aurigo 2
 aleuronic
 aleurons 1
-alevin
+alevin 1
 autocade 1
 acrospire
 antheses 3
