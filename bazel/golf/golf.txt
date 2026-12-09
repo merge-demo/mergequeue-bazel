@@ -2584,7 +2584,7 @@ goosefish 2
 granodiorite 3
 giltheads
 guillotined 6
-grassed 4
+grassed 5
 gyrogonite 3
 guigne 3
 gargling 5
@@ -4274,7 +4274,7 @@ gastroscope
 gangliated 2
 gibeonite 4
 gasconism 4
-gynecological 3
+gynecological 4
 gramineousness 4
 greenwithe 2
 geoform 3
