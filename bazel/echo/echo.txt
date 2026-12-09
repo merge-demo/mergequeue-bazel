@@ -714,7 +714,7 @@ eyefuls 2
 enterozoa 5
 equalable 1
 expressionable 3
-epiglottic 3
+epiglottic 4
 embraciveg 2
 eosinate 2
 enneaspermous 1
@@ -7956,7 +7956,7 @@ expounds 3
 epimanikion 1
 epimeres
 electrostenolysis 1
-epimerism 1
+epimerism 2
 enterolithiasis 3
 evangels 1
 epitomate 1
@@ -9484,7 +9484,7 @@ enghosted
 excurved 4
 eupneas 3
 essayistic 2
-esca 2
+esca 3
 earthquaking 2
 eulogia 2
 electrolithotrity 1
