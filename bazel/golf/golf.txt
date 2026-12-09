@@ -1633,7 +1633,7 @@ glassteel 2
 gravitational
 grimly 5
 grimines 6
-glibness 1
+glibness 2
 gastricism 2
 glycolipid 2
 gaskin 2
@@ -6142,7 +6142,7 @@ gnotobiosis 4
 gnotobiotically
 galactorrhoea 2
 gnow 5
-guttulous 3
+guttulous 4
 gns 5
 geese 2
 gatefolds 4
