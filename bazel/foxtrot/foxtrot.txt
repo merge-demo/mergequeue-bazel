@@ -1092,7 +1092,7 @@ fastback 3
 farrisite 2
 fleerish 4
 firehalls 3
-figulate 3
+figulate 4
 forthcame 8
 flyings 2
 farruca 2
@@ -1496,7 +1496,7 @@ fient 3
 forebodingness 2
 forestology
 freebooters 1
-formamido 4
+formamido 5
 fastens 4
 fermentatory 3
 fetchingly 2
@@ -2885,7 +2885,7 @@ fantasize 2
 fogies
 formicarium 2
 frabjously 4
-formats 1
+formats 2
 frouncing 3
 foaled 3
 flowstone 1
@@ -3577,7 +3577,7 @@ fulgence 1
 foggily 1
 filched 4
 fellowmen
-frenchism 3
+frenchism 4
 fogie 2
 flamboyance
 fencelet 3
@@ -4803,7 +4803,7 @@ fooling 1
 flaggy
 formicated 1
 foaly 3
-foreshowed 3
+foreshowed 4
 facetted 1
 forfeiting
 fraudful 4
@@ -5212,7 +5212,7 @@ funest 5
 fraternizes 3
 formylating 2
 fictionising 3
-flinders 3
+flinders 4
 flautino 1
 fisherman 7
 foulmouthedness 1
@@ -5713,7 +5713,7 @@ flush 3
 flavins
 flirt 2
 fixatif 5
-footed 3
+footed 4
 flirtatiously 5
 flosculariidae 2
 flirtatiousness 4
@@ -5962,7 +5962,7 @@ frenchification 3
 frailly 2
 floodlilit 2
 fivepins 2
-futileness 2
+futileness 3
 frightening 4
 fallibility 4
 floodlit 1
@@ -6088,7 +6088,7 @@ filchery
 florisugent 2
 fanfare 4
 flauntingly 4
-forsook 1
+forsook 2
 feak 2
 foretriangle 2
 fleyland 2
@@ -6337,7 +6337,7 @@ fourb 2
 flunkyish 2
 flunkyize 3
 fuzziness 1
-fidepromission 4
+fidepromission 5
 forefingers 4
 ferments
 fumigatorium 3
@@ -7880,7 +7880,7 @@ forereading 1
 forereckon 5
 foredates 4
 flannelbush 3
-forerun 3
+forerun 4
 fname 2
 factiousness 4
 franklinia 1
@@ -8164,7 +8164,7 @@ fasthold 2
 fribbling 4
 fideicommissor 1
 foundlings 1
-fingerboards
+fingerboards 1
 fuliginous 2
 fidgeting 1
 fulicinae 5
@@ -8202,7 +8202,7 @@ forewritten 2
 fundamentals 5
 forgeries 3
 fatigated 1
-fictioneer 1
+fictioneer 2
 feudalities 3
 flaggelated 3
 friezing 3
@@ -9734,7 +9734,7 @@ forgathered 4
 frenetically 3
 forlorner 2
 frenula 1
-frenular 2
+frenular 3
 footlicker 2
 fornicate 2
 friends 6
