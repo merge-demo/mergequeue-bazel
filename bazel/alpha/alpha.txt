@@ -2965,7 +2965,7 @@ automatize 1
 appendages
 ashless 1
 antiheroism
-actinias
+actinias 1
 actinic 2
 akene 3
 antitropical 1
@@ -9010,7 +9010,7 @@ amuses
 allothogenic
 astrakanite 3
 angora 1
-allotypes 2
+allotypes 3
 annotates 1
 acidified 2
 anthroropolith 2
@@ -16409,7 +16409,7 @@ antoecians
 agitator 1
 ascogonia 2
 anticonvention
-adramelech 1
+adramelech 2
 account
 affluence 2
 antoinette 4
