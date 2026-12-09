@@ -880,7 +880,7 @@ anniellidae 1
 astray 1
 antlered
 anthropodus 3
-absinthiin
+absinthiin 1
 avianizes 2
 ambisexualities
 adjt 3
@@ -2227,7 +2227,7 @@ achromatopia 2
 achromatopsy 3
 apologizes 1
 achromatopsia
-australia 1
+australia 2
 adcraft 2
 achromatosis 1
 akinesia 1
@@ -3776,7 +3776,7 @@ astrogeny 2
 allayers 2
 adhibition 1
 antidemocracies
-apologies 3
+apologies 4
 anthobiology
 alberta 1
 awol
@@ -10556,7 +10556,7 @@ actionizing 2
 apomictically
 adenoidism 3
 aviator
-alien
+alien 1
 automatism 3
 antibacchic 1
 algaesthesia
@@ -12722,7 +12722,7 @@ agnamed 3
 anelectric 2
 allograft 2
 angeluses 1
-anger 5
+anger 6
 adiaphoresis 2
 acrasieae 1
 adversifolious 2
@@ -14708,7 +14708,7 @@ antibacchius 1
 amphitricha 2
 antibacterial
 anaglyptograph 1
-antiballooner
+antiballooner 1
 artisanry 1
 antibasilican 1
 antibenzaldoxime
@@ -14898,7 +14898,7 @@ antliate 1
 angeles
 anticyclically 3
 anticity 4
-anticytolysin 3
+anticytolysin 4
 almsgiving 1
 alphorn 1
 autohemolysin 1
@@ -15197,7 +15197,7 @@ antifederalism 3
 assentient 3
 antifelony
 antarctalian 1
-antiferromagnetism 3
+antiferromagnetism 4
 antifertility 2
 accreditation 1
 archseducer
@@ -19159,7 +19159,7 @@ angiospermal
 acrobystitis 1
 antipolo 1
 aggravated 1
-antispastic 1
+antispastic 2
 adjiger
 allentiac 4
 arthropoda 1
@@ -20157,7 +20157,7 @@ arrand 1
 arrangeable 1
 arrangement 4
 agoge 1
-arrayals 1
+arrayals 2
 away 2
 auscultated
 arrangers
