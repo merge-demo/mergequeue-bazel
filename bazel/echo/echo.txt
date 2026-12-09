@@ -1050,7 +1050,7 @@ etchareottine
 excisable 3
 eyeless 2
 endoskeleton 2
-eqpt
+eqpt 1
 edgar 2
 expatiatory 3
 edgeboned 4
@@ -1133,7 +1133,7 @@ editorialization 4
 elsa 3
 ecphory 1
 expunction 1
-enclosed 1
+enclosed 2
 emblematising
 editorializers 3
 elephantic 2
@@ -1697,7 +1697,7 @@ experimently 5
 effectualize 2
 eyed 4
 experientialistic 4
-exultant 1
+exultant 2
 ersh 1
 ergophile 1
 encapsulations 4
@@ -2032,7 +2032,7 @@ encurl 1
 exophasia 2
 elytrigerous 1
 emersion 3
-etherish 3
+etherish 4
 ethiopic 1
 examinational 4
 elaenia 3
@@ -6537,7 +6537,7 @@ encephalorrhagia 1
 eleventhly
 erythrocytometer 3
 entamoebic 1
-endostosis
+endostosis 1
 ephyra 3
 exactly 4
 extratension
@@ -9247,7 +9247,7 @@ existences
 ejido 1
 engraftation 3
 errancies 1
-endospermous 2
+endospermous 3
 entrapments 2
 egressing 1
 electra 1
@@ -9705,7 +9705,7 @@ eventuated 4
 entoptoscopic
 essay 1
 epistomata 2
-embargo 5
+embargo 6
 erethism 1
 empyrical 6
 envapor 3
@@ -10436,7 +10436,7 @@ engraved 1
 estruation 5
 etymologization 6
 evaluator 2
-eurypteroid 2
+eurypteroid 3
 eviscerated 3
 eloinment 2
 embryoniferous 5
@@ -12946,7 +12946,7 @@ emblematized 2
 electrolysation 3
 enhaunt
 eulogiae 2
-expectancy 3
+expectancy 4
 endotherm 2
 epistemophilia 2
 ecologist 2
