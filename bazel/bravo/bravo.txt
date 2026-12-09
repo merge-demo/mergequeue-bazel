@@ -194,7 +194,7 @@ bhadon
 barat 4
 beamlike 1
 berceau 1
-bargainee
+bargainee 1
 bacchants
 bismanol 4
 bridleless
@@ -1919,7 +1919,7 @@ bework 2
 boreus 2
 bandsawn 1
 bandsman 2
-bandstand 2
+bandstand 3
 beacon 3
 beseechment 2
 broadly 2
@@ -2160,7 +2160,7 @@ baptistry 1
 brazils 1
 bitingly 1
 broncos
-bemingled 1
+bemingled 2
 baptizement
 boundness 5
 benzpyrene 1
@@ -3550,7 +3550,7 @@ bipinnaria 1
 bathymetry 2
 bathymetrical 2
 biggonet 1
-bathing
+bathing 1
 bastinadoes 1
 beckoning 3
 bridgekeeper 2
@@ -12597,7 +12597,7 @@ blackballer 1
 bloodroots 3
 bigeminal
 billposting 2
-braccate 2
+braccate 3
 bakshaish 2
 beshag 1
 beaproned 2
@@ -14916,7 +14916,7 @@ bungerly 3
 bitthead 1
 breaster 3
 breastfast 4
-bura 2
+bura 3
 bearing
 balantidium 2
 breastheight
@@ -14962,7 +14962,7 @@ bearwood 4
 breathability 1
 bilateralism 1
 browbeat 3
-begun 2
+begun 3
 brigous 2
 brassicas 1
 breathe 1
