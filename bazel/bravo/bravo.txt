@@ -944,7 +944,7 @@ bahay 4
 bahaist 1
 blocs 1
 bahamians 1
-babbitter 1
+babbitter 2
 boated
 blitheness
 bisulfite 2
@@ -1793,7 +1793,7 @@ brimming 2
 beaconed
 beglads 3
 blancmanger 3
-bemuse 5
+bemuse 6
 botanizer
 bananaland
 blowen 1
@@ -1919,7 +1919,7 @@ bework 2
 boreus 2
 bandsawn 1
 bandsman 2
-bandstand 2
+bandstand 3
 beacon 3
 beseechment 2
 broadly 2
@@ -2160,7 +2160,7 @@ baptistry 1
 brazils 1
 bitingly 1
 broncos
-bemingled 1
+bemingled 2
 baptizement
 boundness 5
 benzpyrene 1
@@ -3091,7 +3091,7 @@ bronteana 4
 bonitas 2
 boithrin 1
 butylene 5
-basculation 2
+basculation 3
 bulbils 3
 bromobenzyl
 bambuk
@@ -5296,7 +5296,7 @@ brachytic 2
 barretries 2
 boltonia 2
 beforested
-breathlessness 2
+breathlessness 3
 biscuitmaker 2
 bezzants 2
 bipinnate 1
@@ -6393,7 +6393,7 @@ booboisie 2
 brinishness 4
 burely 1
 barfy 4
-benzonaphthol 4
+benzonaphthol 5
 benzonitrile 2
 behedge 6
 benzophenothiazine 4
@@ -6425,7 +6425,7 @@ bedlamer 5
 behoot 2
 byliner 4
 blowup 1
-benzothiazine 1
+benzothiazine 2
 benzothiazoline 1
 bitripartite 2
 bregmata 1
@@ -8321,7 +8321,7 @@ bepelt 3
 bigheaded 1
 blastostylar 5
 balk 1
-brusque 3
+brusque 4
 blastocarpous 5
 bantings 2
 bonefishes 2
@@ -9186,7 +9186,7 @@ biparentally 5
 bakerlike 1
 businesswoman 1
 blackboard 2
-bushelmen
+bushelmen 1
 bunolophodont 3
 bobbinwork 1
 bipartisanship
@@ -10041,7 +10041,7 @@ bilander
 boomerang 2
 bizarreness
 blacklisting
-burys
+burys 1
 bradynosus 4
 boudoiresque 2
 baseband 3
@@ -12332,7 +12332,7 @@ brightsomeness
 beeregar 4
 brandle 2
 bantered 3
-bombycine
+bombycine 1
 bagpiper 1
 blacky 2
 bombilation 2
@@ -12597,7 +12597,7 @@ blackballer 1
 bloodroots 3
 bigeminal
 billposting 2
-braccate 2
+braccate 3
 bakshaish 2
 beshag 1
 beaproned 2
@@ -14962,7 +14962,7 @@ bearwood 4
 breathability 1
 bilateralism 1
 browbeat 3
-begun 2
+begun 3
 brigous 2
 brassicas 1
 breathe 1
@@ -18275,7 +18275,7 @@ burweed 3
 bencher 2
 butterworker 1
 broadaxe 1
-boulimy 3
+boulimy 4
 buttgenbachite 1
 bolimba 2
 boomeranging 2
