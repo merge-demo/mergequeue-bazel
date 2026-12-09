@@ -1741,7 +1741,7 @@ genotypes 1
 glike
 gunsmiths 1
 geogonical 5
-gastronosus 3
+gastronosus 4
 gnarrs 1
 gammon 3
 glibber 3
