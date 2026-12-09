@@ -1213,7 +1213,7 @@ acanthopodous 2
 aqueously
 acanthopteran
 ataunt 1
-airlike 1
+airlike 2
 acanthopterygian 3
 adversed 2
 acromia 3
@@ -2564,7 +2564,7 @@ antagonisms 1
 accoutering 1
 allylene 1
 alumins 3
-autogeneal 3
+autogeneal 4
 aljamiah
 ancestrial
 arctomys 2
@@ -3580,7 +3580,7 @@ apetalae 3
 acceptation
 accorporate 3
 amphicyrtous 1
-adelarthrosomatous 1
+adelarthrosomatous 2
 azoospermia
 angionosis 2
 allyl
@@ -5226,7 +5226,7 @@ ankerite 1
 almendron 1
 ampulated 2
 agrias
-ameloblastic
+ameloblastic 1
 artifactual
 applotment 2
 almsman 2
@@ -7963,7 +7963,7 @@ actos 2
 autarchy 1
 arabin 2
 angie 1
-alethiologist 2
+alethiologist 3
 acrophobia 1
 amelioratory 1
 alethopteis 3
@@ -8338,7 +8338,7 @@ alabandite 5
 automatical
 amphiphithyra
 affectum 2
-alimony
+alimony 1
 abrenunciate 4
 argolet
 alymphia 3
@@ -13206,7 +13206,7 @@ animikean 2
 animis
 abow
 aftereffects 1
-adornments 1
+adornments 2
 almaine 3
 alleviant 1
 animist
@@ -14729,7 +14729,7 @@ antibiotically
 anthrohopobiological 2
 appointee 1
 antidiffuser 1
-acushla
+acushla 1
 actorish 1
 ambulacral 2
 attractableness 1
@@ -15609,7 +15609,7 @@ antinephritic 1
 adiaphorite 3
 antineuritic 2
 antineutralism 2
-argyles 1
+argyles 2
 attritive
 antineutrino 1
 ametria
@@ -18444,7 +18444,7 @@ arbela 1
 adeline 2
 aliyas 4
 antipendium
-antitussive
+antitussive 1
 arber 2
 autolesion 1
 aviates 1
@@ -18621,7 +18621,7 @@ authoritativeness 3
 amplified 4
 amberlike 4
 archaeolith 2
-archaeologer 3
+archaeologer 4
 adding 2
 adiathermal 1
 artemisic 5
@@ -19680,7 +19680,7 @@ aristeia
 acetanilide 3
 aristocracy 3
 aristocraticalness 1
-alphyn 1
+alphyn 2
 aggregates 1
 aristocraticism 1
 araroba 2
@@ -20735,7 +20735,7 @@ altitonant 1
 artifactually 3
 ascents 1
 artifex 1
-activates 1
+activates 2
 aerobiology
 artificial 2
 adverted
@@ -22623,7 +22623,7 @@ auditoria 1
 antinomist 1
 antipathida 3
 autohemic 2
-agreers 3
+agreers 4
 arseniuret
 athar 1
 apatite 1
@@ -23077,7 +23077,7 @@ ataxics 1
 antiquarians
 acholic 1
 attainders 2
-asfast
+asfast 1
 attainment 1
 attainor 1
 acridium 1
@@ -24052,7 +24052,7 @@ affeeble 2
 autodepolymerization 1
 autodiagnostic
 artemas 1
-aviador 2
+aviador 3
 alutaceous 1
 aardvark
 autodialed
