@@ -870,7 +870,7 @@ dankishness 3
 discardable 2
 disprovement 2
 delesseria
-developability 3
+developability 4
 dannebrog 4
 diactinism 1
 defiantness
@@ -4574,7 +4574,7 @@ dupes 2
 demimonde 1
 dumpishly 1
 disseise 3
-demineralization 2
+demineralization 3
 dovetail 1
 demineralized
 demonstrators 3
@@ -7303,7 +7303,7 @@ donnie 1
 dress 2
 diphthongia 1
 diphthongization 3
-determinated 2
+determinated 3
 driftwood 1
 determinately 2
 dirtiness
@@ -11061,7 +11061,7 @@ divorcees 3
 disbowelling 4
 distended 2
 decrepitly 1
-dullsville 3
+dullsville 4
 deadpan 3
 disappointedly
 diakinesis 2
@@ -12474,7 +12474,7 @@ deracinate 5
 declassifying
 doubtably 2
 dertrum 1
-damageableness
+damageableness 1
 dancette
 dexterity 2
 defy 6
@@ -16530,7 +16530,7 @@ draftings
 diesinker 1
 disinterred
 dallop 2
-dendrodont
+dendrodont 1
 dacryops
 disarchbishop 1
 draftsman 1
@@ -18446,7 +18446,7 @@ degreased 1
 disodic 1
 debordment
 downsman 3
-dints 1
+dints 2
 demerge 3
 distrusts 1
 diddler 2
