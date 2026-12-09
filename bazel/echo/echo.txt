@@ -4622,7 +4622,7 @@ erethizontidae 3
 epilimnion 1
 echevin 3
 exeunt 1
-elucubrate
+elucubrate 1
 excellent 1
 exarchs 3
 egotists 6
@@ -7604,7 +7604,7 @@ excurvate 2
 eolithic 1
 euglena
 earnestness
-exterminate 2
+exterminate 3
 eikonology 1
 enfeoffs 3
 essling 1
@@ -13455,7 +13455,7 @@ extrusile 4
 exorate 1
 expropriator 5
 eringo 1
-epenthetic
+epenthetic 1
 electrolyse
 equilibrize 2
 ensuingly 3
