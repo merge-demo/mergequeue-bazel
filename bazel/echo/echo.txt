@@ -1143,7 +1143,7 @@ eponymism 2
 equivalved 2
 eupatrid 4
 easefulness 2
-editorship 1
+editorship 2
 editorships
 elasticness 2
 encrown 2
@@ -1518,7 +1518,7 @@ elderlies 3
 encyclopediac 1
 entomophilous 2
 egalitarians 2
-evected 3
+evected 4
 egality 1
 examens 1
 exaggeratedly 1
@@ -3024,7 +3024,7 @@ extraclaustral 1
 elysiidae 1
 elisor 4
 elissa 3
-expeditor 1
+expeditor 2
 eyereach 2
 ebenezer 1
 elitist 2
@@ -5803,7 +5803,7 @@ englobed 4
 enneahedral
 envelopment 2
 extirp 3
-englut 3
+englut 4
 emhpasizing 3
 encored 1
 eyot 2
@@ -6056,7 +6056,7 @@ endosarcs 2
 expire 3
 ere 3
 epiglottises 8
-enkindles 3
+enkindles 4
 edginess 2
 epiphytotic
 entrepreneuses 2
@@ -10067,7 +10067,7 @@ enchainment 3
 exoneretur 2
 ebonies 2
 encephalographically 3
-editorially 4
+editorially 5
 entitlement 2
 ethanolamine
 ephemeralness
@@ -10852,7 +10852,7 @@ eisteddfodau 2
 euphotic 3
 entailable 2
 equitability 1
-eructation 2
+eructation 3
 ereption 4
 euphemian 1
 electrolyzed 2
@@ -13013,7 +13013,7 @@ estive 2
 expeded
 expatiated
 efflate 4
-expedience 2
+expedience 3
 engrossment 4
 exotropism 1
 elopement
