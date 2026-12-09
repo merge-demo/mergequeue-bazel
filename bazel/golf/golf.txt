@@ -3239,7 +3239,7 @@ greatish 4
 getatability 4
 gally 4
 graffage 1
-gazement 1
+gazement 2
 gormandizer 4
 gynecologists 5
 gerasene 7
@@ -6741,7 +6741,7 @@ glenoid 1
 guiltlessness 3
 goniocraniometry 2
 grouters 3
-gaveller 3
+gaveller 4
 goniodoridae 6
 gnotobiote 2
 granitized 6

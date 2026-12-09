@@ -375,7 +375,7 @@ copyright 1
 carper
 cacogastric 1
 cacogenesis 1
-cacogenic 1
+cacogenic 2
 capsulate 2
 cacogeusia
 cacoglossia
@@ -14622,7 +14622,7 @@ chillum 1
 cystonectae
 cystoneuralgia
 csi 1
-customarily
+customarily 1
 cholochrome 1
 campodeiform
 cystophora 1
@@ -23586,7 +23586,7 @@ continuers
 corseleted 3
 columns
 continuingly 2
-continuity 2
+continuity 3
 cassiaceae 1
 capfuls 2
 continuously 1
