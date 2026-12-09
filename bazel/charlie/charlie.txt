@@ -8224,7 +8224,7 @@ chalazian 1
 cranely 2
 cuckooflower
 cyanol
-counterferment 1
+counterferment 2
 camise 2
 cercomonas
 compressing 1
@@ -8869,7 +8869,7 @@ characteristicalness
 cucaracha
 characteristicness 2
 cognizableness 2
-characterization
+characterization 1
 characterizing 2
 characterless
 characterlessness 2
@@ -9394,7 +9394,7 @@ chawk 1
 contabescence 1
 chawn
 carbonero 2
-chitarrino 1
+chitarrino 2
 capitolian 2
 coying
 cromwell
@@ -9567,7 +9567,7 @@ checkweighmen
 closeted 4
 checkwork 1
 cosmologist
-checkwriter
+checkwriter 1
 concurrence 1
 cascading
 cheddar
@@ -13765,7 +13765,7 @@ clodpole 1
 cinematic
 comedienne
 czechoslovakian 2
-cogency 3
+cogency 4
 coulibiaca
 cooboo
 cascavel 1
@@ -14043,7 +14043,7 @@ caecal 1
 cyprinodontes
 cyprinodontoid 1
 camstrary 2
-congenital
+congenital 1
 colusite 1
 cyprinoidean 2
 chasten 1
@@ -15446,7 +15446,7 @@ clarifying 1
 clarin 2
 cleaved
 clarinet
-clarinetist 1
+clarinetist 2
 conditione 1
 comether 1
 clarinetists 2
@@ -16653,7 +16653,7 @@ crampit 1
 chthonic
 cylindroma
 crusading
-campoo 1
+campoo 2
 criers 2
 closky
 clupeoid 1
@@ -16716,7 +16716,7 @@ clotty
 clotting 1
 characterful
 cloture
-clotured 1
+clotured 2
 clotures
 confixed
 coachee
@@ -19244,7 +19244,7 @@ cuidado 1
 coloenteritis
 closefitting 2
 colog
-choel 1
+choel 2
 colognes 1
 cologs 2
 colola
@@ -19662,7 +19662,7 @@ cheir 1
 consolidant
 comanic 1
 comarum
-comate 1
+comate 2
 cowerer
 coquilla 2
 camarilla
@@ -24982,7 +24982,7 @@ cordaitaceae
 circumflant
 cordaitaceous 1
 cordaites
-cowperitis
+cowperitis 1
 circumpolar 2
 cordal
 cordate 1
@@ -25631,7 +25631,7 @@ cleverness
 corpsman 2
 corpulences
 coprah 2
-corpulencies
+corpulencies 1
 consolamentum 1
 clankum 1
 corsair 1
@@ -27151,7 +27151,7 @@ counterstimulate 1
 counterstimulation
 counterstimulus 1
 counterstock 3
-counterstroke
+counterstroke 1
 cyclopoid 1
 clientless 1
 cellulate
