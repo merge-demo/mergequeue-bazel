@@ -3281,7 +3281,7 @@ duodecillionth 1
 doublethought 1
 dominie 1
 departs 1
-defibrillated 1
+defibrillated 2
 dominants 1
 dalles
 doty 2
@@ -11114,7 +11114,7 @@ dulled 4
 dorhawk 4
 dotless 3
 dissertator 2
-disarticulating
+disarticulating 1
 disarticulation 3
 detruded 2
 disarticulator 1
