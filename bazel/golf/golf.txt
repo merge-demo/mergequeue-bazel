@@ -253,7 +253,7 @@ gillers 1
 gainage 2
 griselda 3
 greenlandic 3
-geologizing 2
+geologizing 3
 ghostlike 1
 gambrelled
 glamorous 4
@@ -901,7 +901,7 @@ grassfire
 gobioid 5
 gusseted 1
 goosebird
-gez 2
+gez 3
 gelatinizability 3
 genome 2
 guahivo 1
@@ -9427,7 +9427,7 @@ gitksan 2
 goldtit 1
 garbline 3
 glorify 2
-gobia 2
+gobia 3
 galliot 1
 gouramis 3
 gemmate 5
