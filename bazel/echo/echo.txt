@@ -306,7 +306,7 @@ epilepsies 2
 elrage 1
 encamps 5
 epitheliums
-enterolobium 3
+enterolobium 4
 enantiosis 2
 ealderman 5
 endark 4
@@ -1837,7 +1837,7 @@ ethylamin
 embodiments 2
 euryprognathous 2
 ethicists 1
-eyeglasses 3
+eyeglasses 4
 enginous 6
 electroballistic 2
 errableness 1
@@ -5160,7 +5160,7 @@ endocrinic 2
 existentialistic
 enterocoel 3
 emergencies 3
-entogenous 3
+entogenous 4
 enteroptotic
 extrudability 4
 eisell 2
@@ -6008,7 +6008,7 @@ equivaliant 6
 eudemon
 ethrog 2
 equiexcellency
-expanding 2
+expanding 3
 epilated 4
 enjoinders 1
 expatiatingly 3
@@ -9292,7 +9292,7 @@ erection 3
 enhancer 2
 engulf 4
 erst 3
-easers 3
+easers 4
 edited 2
 earlish 4
 electroreceptive 1
@@ -10696,7 +10696,7 @@ embraced 3
 endopleural 1
 erebus 2
 euglenoid
-electrotypic 2
+electrotypic 3
 evenworthy 3
 ecossaise 3
 egosyntonic 3
@@ -11354,7 +11354,7 @@ equidifferent 1
 epitrochlear 4
 equiparate 1
 evenfall 1
-ennerve 3
+ennerve 4
 electroscission 1
 eupnoeic 6
 enervative 1
@@ -12398,7 +12398,7 @@ ephemerida
 exposures 1
 exhibition 3
 enforce 2
-eradiate
+eradiate 1
 exhibitionism 1
 essenian 4
 echinidea 2
@@ -12901,7 +12901,7 @@ eructs 2
 erupturient 1
 exploitative 1
 enclasping 4
-enthused 1
+enthused 2
 enwinds 6
 electroneutrality
 echea 2
