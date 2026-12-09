@@ -2603,7 +2603,7 @@ empididae 1
 erythroblastosis 1
 eirenicon 1
 essaying 1
-embassies 3
+embassies 4
 elysian 2
 electropathy 2
 electropathology 1
@@ -9194,7 +9194,7 @@ electrographite 1
 empiricism 2
 exotropia 2
 enclasp 2
-egomaniac 2
+egomaniac 3
 eroticizing 2
 evangelion 1
 exultance 1
@@ -12861,7 +12861,7 @@ exotoxic 4
 exacerbate 2
 enlarger 3
 ecomomist 4
-ensynopticity 2
+ensynopticity 3
 expansum
 eburneoid 6
 evacuators 4
