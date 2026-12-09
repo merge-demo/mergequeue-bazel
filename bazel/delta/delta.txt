@@ -4817,7 +4817,7 @@ dumbbeller 3
 deparliament 1
 demolisher 3
 demolishing
-daily
+daily 1
 discide
 discharge 1
 demolition 2
@@ -11932,7 +11932,7 @@ diseases 3
 diseconomy
 diastemata 2
 dolerites
-diselenid 2
+diselenid 3
 dicetyl 2
 diplostemonous
 depthing 2
@@ -14420,7 +14420,7 @@ dutiful 2
 desmotomy
 diversisporous 1
 dhoul 1
-deindividuate 1
+deindividuate 2
 doctus 3
 datedness 1
 depreciatory 2
@@ -14569,7 +14569,7 @@ divergenge 1
 dondine 1
 divisorial 2
 dreint 1
-diesinking 1
+diesinking 2
 deuteromyosinose
 dispensing 1
 divorcee 2
@@ -16959,7 +16959,7 @@ drecks 2
 dermatherm 3
 demihorse 4
 dullness
-downcurve 4
+downcurve 5
 dredgeful 3
 disintegrate 2
 discerp 1
@@ -17516,7 +17516,7 @@ ditrocha 3
 degassers 2
 dadupanthi 1
 deltahedra 2
-differencingly 1
+differencingly 2
 drugs
 druidess 4
 dunghilly 2

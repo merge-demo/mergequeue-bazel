@@ -6320,7 +6320,7 @@ clarinda 1
 caus 1
 cryingly
 causa
-causae 1
+causae 2
 chilectropion 2
 cycles
 cabrie 1
@@ -12909,7 +12909,7 @@ churruck 2
 churrus 2
 cooeeing 1
 copiers
-clavus 1
+clavus 2
 colorblindness
 carroming 1
 cucullus
@@ -25581,7 +25581,7 @@ cristivomer
 colugos
 corporalities 1
 corporals
-cytostatically
+cytostatically 1
 citronellic
 corporalship
 corporas 1
