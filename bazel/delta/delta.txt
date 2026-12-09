@@ -1274,7 +1274,7 @@ dimouts 4
 danthonia 2
 discal 1
 dusted 2
-diazoic 1
+diazoic 2
 denari
 demitasses 3
 datives
@@ -12414,7 +12414,7 @@ deamidize
 deplantation 2
 drybrush 4
 desecate
-disheriting 4
+disheriting 5
 deforms 3
 declivate 5
 dishevelled 2
@@ -12972,7 +12972,7 @@ disordinance 4
 disordinate 4
 devastator 1
 disconsider
-dysorexia 3
+dysorexia 4
 dusack 1
 disorganise 1
 disorganised
@@ -16264,7 +16264,7 @@ duodenocystostomy 3
 dacryolite 2
 dipsaceous 1
 denominationalist 2
-desiderant 3
+desiderant 4
 dowels 2
 decrown 4
 demiowl 2

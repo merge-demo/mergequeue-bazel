@@ -1942,7 +1942,7 @@ echinulate 3
 estoppal
 eurypterid 1
 elaphe 1
-essenical 1
+essenical 2
 ejected 3
 eupatorine 2
 epinette 4
@@ -3968,7 +3968,7 @@ emotioned
 emotionize
 eugregarinida 2
 epimeron
-emolument 1
+emolument 2
 elevator 1
 emotivity 1
 epileptology 1
