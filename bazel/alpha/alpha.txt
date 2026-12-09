@@ -1574,7 +1574,7 @@ aristolochine
 antiketogenic 1
 abduction 1
 alexandrite
-anthrop
+anthrop 1
 amatorian 5
 accouche 4
 accoucheur 3
@@ -6715,7 +6715,7 @@ andropogon
 argentiferous 1
 ain 1
 anthocyanin
-ablow 3
+ablow 4
 anathematic
 ainaleh
 anthropoclimatologist
@@ -13767,7 +13767,7 @@ approved 1
 amusable 2
 abortuses
 ambisyllabic 1
-altimeter
+altimeter 1
 accrementition
 ancyrene 3
 alani 1
@@ -16123,7 +16123,7 @@ antisepticism
 agateware 1
 accipiter 1
 asset 2
-ascertainable
+ascertainable 1
 ashochimi 2
 archine
 advection
