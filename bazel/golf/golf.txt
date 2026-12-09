@@ -779,7 +779,7 @@ ggr 2
 galliformes 6
 ginneries 3
 goose
-gracefullest 5
+gracefullest 6
 ghrush 5
 gandergoose 5
 girllikeness 3
@@ -1970,7 +1970,7 @@ gangers 2
 gruelly 3
 gaunty 10
 gypsite 2
-genealogically 3
+genealogically 4
 greywacke 2
 glairs 5
 garnishments 2
@@ -4272,7 +4272,7 @@ gunshots 4
 gleamed 3
 gastroscope
 gangliated 2
-gibeonite 3
+gibeonite 4
 gasconism 4
 gynecological 3
 gramineousness 4
@@ -4833,7 +4833,7 @@ glacieret 8
 gouaches 3
 garookuh 4
 glacierist 3
-graphemes 5
+graphemes 6
 glaciers 3
 gowns 3
 gymnothorax 4
