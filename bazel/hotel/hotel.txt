@@ -3772,7 +3772,7 @@ hexm 2
 hexmmuxr 3
 hexmsx 1
 hexnavlfppmx 4
-hexojmp
+hexojmp 1
 hexpkzcsatz 1
 hexpmkmxdgsx 3
 hexq
