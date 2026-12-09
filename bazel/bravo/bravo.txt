@@ -8846,7 +8846,7 @@ bioaccumulation 2
 bioactivities
 bioassaying 3
 bioastronautics
-belcher
+belcher 1
 biobibliographer 1
 barleysick 4
 bioblastic 1
