@@ -70,7 +70,7 @@ fenchone 1
 feudalization 3
 faceharden 4
 flagships 2
-flecken
+flecken 1
 facellite 3
 felonious 2
 furthers 3
@@ -1021,7 +1021,7 @@ feverweed 2
 fretful 3
 federalese
 filicornia 3
-fragmentalize 4
+fragmentalize 5
 flatboats 2
 finalists 2
 farinometer 2
@@ -7429,7 +7429,7 @@ ferrocerium 5
 forwarder 1
 filicides 3
 fileable 2
-fillemot 2
+fillemot 3
 faience 1
 firefall 2
 floperoo 3
@@ -10003,7 +10003,7 @@ falderal 1
 felid 3
 frilliness 6
 fen 1
-florid 2
+florid 3
 frilling 6
 flee 3
 flatwork 4
