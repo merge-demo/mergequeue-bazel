@@ -253,7 +253,7 @@ achariaceous
 abbreviation 2
 abc 3
 angiohypotonia 1
-abcoulomb
+abcoulomb 1
 abietineous
 automative 3
 aba
@@ -401,7 +401,7 @@ abider 2
 advisability 4
 abie 1
 apocatharsis 2
-abye 1
+abye 2
 abient 1
 abusedly 2
 anglophily 1
@@ -5097,7 +5097,7 @@ archaised 1
 aesculin 2
 aplacophora
 archizoic 3
-aesir 1
+aesir 2
 aesop
 aesopian 1
 amtracs
@@ -9676,7 +9676,7 @@ abulyeit
 amnionia
 anacahuita 1
 algolagnic 2
-acis
+acis 1
 auspicy 1
 antimodernist
 absenting 3
@@ -12603,7 +12603,7 @@ aktistete 2
 anesthesiology 2
 anesthesiologies 1
 aasvogel
-angelophany 1
+angelophany 2
 archrascal 1
 asarh 1
 angwantibo
@@ -17087,7 +17087,7 @@ autogamy 1
 asportation 1
 apodematal 2
 abstinence 2
-apodiabolosis
+apodiabolosis 1
 arithmetize 2
 apodictive
 aluminite 3
@@ -22240,7 +22240,7 @@ astonishingly 1
 anaphia 1
 apologetic 3
 aspasia 2
-ariled
+ariled 1
 aerier 1
 atropinize
 alnath 1
@@ -22527,7 +22527,7 @@ accessioned 2
 atavi
 anansi 1
 atavic 1
-atmoclastic 3
+atmoclastic 4
 auxesis 1
 annihilation 1
 acquiescently 1

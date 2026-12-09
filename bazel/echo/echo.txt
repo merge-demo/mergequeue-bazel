@@ -1143,7 +1143,7 @@ eponymism 2
 equivalved 2
 eupatrid 4
 easefulness 2
-editorship 1
+editorship 2
 editorships
 elasticness 2
 encrown 2
@@ -5803,7 +5803,7 @@ englobed 4
 enneahedral
 envelopment 2
 extirp 3
-englut 3
+englut 4
 emhpasizing 3
 encored 1
 eyot 2
@@ -10067,7 +10067,7 @@ enchainment 3
 exoneretur 2
 ebonies 2
 encephalographically 3
-editorially 4
+editorially 5
 entitlement 2
 ethanolamine
 ephemeralness
