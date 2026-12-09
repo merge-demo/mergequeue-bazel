@@ -10556,7 +10556,7 @@ actionizing 2
 apomictically
 adenoidism 3
 aviator
-alien
+alien 1
 automatism 3
 antibacchic 1
 algaesthesia
@@ -14708,7 +14708,7 @@ antibacchius 1
 amphitricha 2
 antibacterial
 anaglyptograph 1
-antiballooner
+antiballooner 1
 artisanry 1
 antibasilican 1
 antibenzaldoxime
@@ -15197,7 +15197,7 @@ antifederalism 3
 assentient 3
 antifelony
 antarctalian 1
-antiferromagnetism 3
+antiferromagnetism 4
 antifertility 2
 accreditation 1
 archseducer
@@ -19159,7 +19159,7 @@ angiospermal
 acrobystitis 1
 antipolo 1
 aggravated 1
-antispastic 1
+antispastic 2
 adjiger
 allentiac 4
 arthropoda 1
