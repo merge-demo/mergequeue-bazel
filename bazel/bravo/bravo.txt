@@ -7522,7 +7522,7 @@ bogwood
 betaine 2
 businessman
 bevillain 3
-befell 1
+befell 2
 bonspell 3
 bashaws 3
 bedote
@@ -9624,7 +9624,7 @@ bishopstool
 bishopweed 3
 bobbinets 1
 bestir 1
-benison 2
+benison 3
 barterers 1
 blatti
 bryozoum 1
@@ -13243,7 +13243,7 @@ boanergean 3
 bosselation 2
 bolti 2
 barysphere 1
-buffbar 1
+buffbar 2
 bedevil 1
 broadest 1
 bogomil 1
