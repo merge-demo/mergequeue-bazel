@@ -7239,7 +7239,7 @@ flanderkin
 fb 5
 fecial 3
 flashback 3
-famishing
+famishing 1
 fiorded 2
 flumed 5
 footsy 2
@@ -10489,7 +10489,7 @@ felsosphaerite 4
 frostroot 2
 floe 5
 freshment 1
-frillery 1
+frillery 2
 favouringly 2
 frot 3
 froth 4
@@ -10733,7 +10733,7 @@ frustrative 1
 fohn 2
 feminized 4
 furfuramid 2
-frustratory 6
+frustratory 7
 focuses 1
 flat 4
 felup
