@@ -9036,7 +9036,7 @@ epicardiac
 epiphyll 2
 entria 2
 ephesine 4
-emlen
+emlen 1
 endothermic 1
 exocyclic 2
 equiglacial 2
