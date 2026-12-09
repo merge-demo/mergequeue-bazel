@@ -10875,7 +10875,7 @@ forehinting
 freestone 2
 flayer 2
 furore
-fullish
+fullish 1
 foeman 1
 frigorifico 5
 fulgurated 1
