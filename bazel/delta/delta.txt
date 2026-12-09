@@ -1341,7 +1341,7 @@ departure 1
 daundering 1
 daitya 1
 didappers 1
-daunt 1
+daunt 2
 daunted
 dhobies 1
 daunters 1
@@ -12446,7 +12446,7 @@ desulfurate 3
 dishorn 3
 discontinue
 douching 2
-dislocable
+dislocable 1
 diastematic
 dishrags 2
 dishtowels 3
