@@ -17034,7 +17034,7 @@ astrophotometry
 albus 1
 ascitic 1
 auriscalp 3
-apocynthion
+apocynthion 1
 apocynthions 3
 apocyte 1
 apocopate 3
