@@ -5709,7 +5709,7 @@ flawlessly 4
 furious 4
 foremilks 2
 flyproof 4
-flush 3
+flush 4
 flavins
 flirt 2
 fixatif 5
@@ -6496,7 +6496,7 @@ fondnesses 3
 fario 5
 factionist 4
 fluxes 3
-floody 2
+floody 3
 flustrated 1
 footages 4
 fotui 1
@@ -9257,7 +9257,7 @@ fraises 4
 fretwise 2
 fascinery 2
 faradomuscular 2
-frontispieced 2
+frontispieced 3
 fraktur 6
 fasciolet 1
 fresnel 3
@@ -9652,7 +9652,7 @@ fourths 1
 floyt 2
 freezy 1
 fubbed 3
-fromage 2
+fromage 3
 foredivine 2
 fletcher 5
 fregata 2
