@@ -4460,7 +4460,7 @@ directoral 1
 dampcourse 4
 demethylate 1
 definitize 2
-demetricize
+demetricize 1
 deceits 2
 diceplay 3
 duress 1
@@ -11792,7 +11792,7 @@ discretive 2
 discretiveness 2
 dousers
 discreteness
-dandification
+dandification 1
 demirep 2
 diplococcoid 3
 dollarleaf 4
@@ -16185,7 +16185,7 @@ distent 3
 downsliding 2
 doughnuts 1
 davyum 1
-deflorate
+deflorate 1
 dowdier
 demophon 3
 doblas
