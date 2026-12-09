@@ -1995,7 +1995,7 @@ condescendent 2
 curvey
 cervicoscapular
 cabineted 2
-convulses
+convulses 1
 centralia
 caloyers 1
 corniplume 1
@@ -11993,7 +11993,7 @@ cyanuret 1
 characetum 1
 choristate 1
 chorister 4
-centralization
+centralization 1
 coenacting 1
 choristership
 choristoblastoma
