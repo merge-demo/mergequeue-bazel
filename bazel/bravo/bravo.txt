@@ -15226,7 +15226,7 @@ bricklayers 1
 bummery
 brickle 1
 bulbospinal 2
-bricklike 2
+bricklike 3
 beclose 2
 blennoid 4
 backstrip 1
