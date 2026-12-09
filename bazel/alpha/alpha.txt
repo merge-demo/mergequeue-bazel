@@ -3166,7 +3166,7 @@ achtel 1
 advolution
 active 1
 academising 2
-aweather 2
+aweather 3
 ahungered
 apostrophized 1
 actives 3
@@ -9413,7 +9413,7 @@ adverts
 alsike 3
 actinolite 1
 aspersoir 1
-arbitrage
+arbitrage 1
 avoir 1
 alsmekill 1
 alsophila 2
