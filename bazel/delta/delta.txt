@@ -7099,7 +7099,7 @@ disorient 2
 desto 2
 disvalues 1
 darted 2
-damselfish 2
+damselfish 3
 destour 3
 demonial 1
 destrer 2
@@ -11648,7 +11648,7 @@ discommune 3
 denominates
 disburgeon 4
 dragooner 1
-divell 2
+divell 3
 dismemberer
 discordable 1
 discordance 5
