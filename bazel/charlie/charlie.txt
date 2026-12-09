@@ -2320,7 +2320,7 @@ cipher 3
 canalete
 canali 2
 canalicular
-convenance 1
+convenance 2
 curatial 3
 canaliculate 1
 ceremoniously 1
@@ -11753,7 +11753,7 @@ connubiate 2
 chondrofibroma 3
 campaigned
 chondrogen 1
-cognation
+cognation 1
 chondrogenesis
 chondroglossal 2
 chondrography
@@ -11918,7 +11918,7 @@ choreographers
 choreographic 2
 chuzwi 1
 choreographically 1
-choreographing
+choreographing 1
 cuds 3
 calculabilities 1
 crestfallenness
@@ -14464,7 +14464,7 @@ cirsomphalos 3
 cirsophthalmia
 completable 2
 cirsotomy
-cirsotomies
+cirsotomies 1
 cirterion 2
 cyrtoceras
 chergui 2
@@ -15419,7 +15419,7 @@ clarain 1
 camelidae 2
 clare
 corrodible 1
-clarence
+clarence 1
 civilizational
 clarences
 clarenceux
@@ -17012,7 +17012,7 @@ cnida
 castorized 2
 cnemidium
 cnemis 3
-caryatides 2
+caryatides 3
 cneorum
 cytotrophy 2
 cnicin 1
@@ -17793,7 +17793,7 @@ conceptualizations 2
 codebtors 1
 cognominally 3
 carrotiness 1
-codec 3
+codec 4
 centroclinal 1
 cysterethism 1
 conjunctivitis

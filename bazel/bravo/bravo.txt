@@ -44,7 +44,7 @@ beneficiation 2
 bechirp 3
 bish 1
 bundocks 1
-babbly
+babbly 1
 befrogged
 brushable 3
 babbit
@@ -1594,7 +1594,7 @@ beauties 2
 balloen 2
 bewray
 ballone
-bullbird 2
+bullbird 3
 ballones 1
 brasier 1
 boiguacu 1
@@ -3087,7 +3087,7 @@ boycotting 3
 bestness 2
 bealach
 barques 1
-bronteana 4
+bronteana 5
 bonitas 2
 boithrin 1
 butylene 5
@@ -16653,7 +16653,7 @@ brevicipitid
 buchanite
 baronies 2
 bucharest 1
-buchloe 1
+buchloe 2
 bunkoing
 burros 2
 bloomy
