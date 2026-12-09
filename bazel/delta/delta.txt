@@ -2032,7 +2032,7 @@ daucus 1
 decagonally 1
 detenus 2
 dothidella 1
-daimen
+daimen 1
 duplicitas
 dichloramin 3
 decagram 1
@@ -12130,7 +12130,7 @@ disreputed 3
 drapers 2
 doorknobs 3
 dialogism 5
-dp 1
+dp 2
 deutoscolex
 deescalates
 dorbie
@@ -17788,7 +17788,7 @@ duckery 2
 duckers 2
 duces 3
 disfigurements 1
-deposita 2
+deposita 3
 decurt
 ducky 2
 diversional
