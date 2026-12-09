@@ -713,7 +713,7 @@ grapholite 3
 grossify
 gooranut 6
 galvanised 3
-germanistic 1
+germanistic 2
 gawn 3
 gladdest 3
 grissen 1
@@ -10819,7 +10819,7 @@ gingellies
 gargety 2
 ghazis 4
 greenhide
-guttus 5
+guttus 6
 galactophthysis 3
 gyokuro 4
 glimmers 5
