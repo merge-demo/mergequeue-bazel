@@ -2139,7 +2139,7 @@ backup
 blahlaut 4
 baptisias 3
 bonehead 2
-bricksetter 2
+bricksetter 3
 burnishes
 bediapered 1
 brutism 1
@@ -17361,7 +17361,7 @@ badged 3
 bundles 5
 bipaliidae 1
 benzantialdoxime 1
-brombenzene 1
+brombenzene 2
 bittern 1
 bagman 1
 basiotribe 2
