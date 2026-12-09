@@ -3122,7 +3122,7 @@ cystolithectomy 2
 caparison
 caparisoned
 caparisoning
-caparisons
+caparisons 1
 capataz
 capcase
 celotomy
@@ -4291,7 +4291,7 @@ carfare
 carfares
 carfloat
 coater
-carfuffle
+carfuffle 1
 capiteaux 1
 camauros 1
 centroidal 1
@@ -4990,7 +4990,7 @@ chiclero 1
 canalman
 cryptovolcanic
 conceptuality 2
-crystallizing 2
+crystallizing 3
 chevrony 1
 cartulary
 cartularies 2
@@ -9416,7 +9416,7 @@ causativity 1
 coignes 2
 ctenophoral 1
 cartsale 1
-chazzenim
+chazzenim 1
 consition 1
 cossetting 1
 chazzens 1
@@ -9881,7 +9881,7 @@ cryptographers
 crystallisation 1
 chemoreflex
 contrabassoon 1
-chemoresistance
+chemoresistance 1
 chemoserotherapy
 chemosynthesis 1
 chemosynthetic 1
@@ -15632,7 +15632,7 @@ cochineal
 claudication 2
 coercend
 claughted
-chapitle 2
+chapitle 3
 cappadochio
 cyanoacetic
 claughts 1
@@ -18412,7 +18412,7 @@ cognizant 1
 cognize
 conveyancer 2
 cognized 1
-cognizes 1
+cognizes 2
 cognizing
 crescive
 cognizor 2
@@ -19618,7 +19618,7 @@ columnists
 callets
 cinematographical
 columnized
-creeperless 1
+creeperless 2
 columnizing 2
 constitutioner
 colure 1
@@ -21912,7 +21912,7 @@ convexities
 confessant 1
 confessary
 coelomopore 1
-cornfield 1
+cornfield 2
 clubrooms
 confessedly
 confesses
@@ -24544,7 +24544,7 @@ cleistothecopsis 2
 cyzicene 3
 coplaintiff 1
 coper 2
-copernican
+copernican 1
 creatophagous
 citrinous 5
 cassonade
@@ -30850,7 +30850,7 @@ cebus
 consentfully 4
 coeliorrhea 1
 culmination
-caryopteris
+caryopteris 1
 covalence 2
 culming
 culms 1
