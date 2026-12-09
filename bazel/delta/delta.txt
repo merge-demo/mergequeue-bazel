@@ -12904,7 +12904,7 @@ drachmae 2
 drawspan 1
 delving 1
 deorientalize 2
-disobeying 2
+disobeying 3
 delineative
 dustiness
 desulphuration
