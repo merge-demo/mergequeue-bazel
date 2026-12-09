@@ -15641,7 +15641,7 @@ dissembler
 departement 3
 directable 4
 doorstop
-devotionality 1
+devotionality 2
 diverge
 diodes 4
 desensitizer 2
