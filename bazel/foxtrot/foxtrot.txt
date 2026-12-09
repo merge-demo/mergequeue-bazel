@@ -3863,7 +3863,7 @@ furthermore 2
 fineless 1
 fract 6
 fiberglas 6
-formicary 1
+formicary 2
 fiberscope 4
 forgiveable 4
 fungistat 2
@@ -6798,7 +6798,7 @@ fiberless 4
 folkmoots 1
 foredoomed 2
 fleshhook 4
-farinulent 5
+farinulent 6
 fervescent 6
 flyers 4
 forseeable 2
@@ -11149,7 +11149,7 @@ funeralize 4
 footnoted 1
 ferulae 3
 featurally
-flowerbed 1
+flowerbed 2
 flintwork
 forefather 1
 funereally 2
