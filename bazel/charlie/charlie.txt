@@ -24344,7 +24344,7 @@ caritas 2
 cookshop 1
 cookshops 4
 chiliasms 2
-cards
+cards 1
 cookstove 1
 colligible
 contumacies
