@@ -1261,7 +1261,7 @@ calendaring 1
 cyprine
 coilability 1
 calendarist
-calendas
+calendas 1
 cribble
 cocainism
 catechistically
@@ -1556,7 +1556,7 @@ callippic 3
 callirrhoe
 callisaurus 1
 callisteia 2
-callistephus
+callistephus 1
 callisthenic
 cossid 1
 cenotaphic 1
@@ -6880,7 +6880,7 @@ cloze 2
 celsian 1
 cashbox 1
 celt 1
-celtiberi 1
+celtiberi 2
 circularizers 1
 cofaster 1
 celtiberian 1
