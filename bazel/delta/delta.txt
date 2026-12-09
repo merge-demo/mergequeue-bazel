@@ -5062,7 +5062,7 @@ denaturants
 docilely 1
 dueller 1
 denaturing 4
-duplicand 2
+duplicand 3
 denaturise 1
 disfigures 2
 dextrogyrate 1
@@ -8831,7 +8831,7 @@ drachmas
 dibbled 1
 degame
 dybbuk 1
-dominantly 4
+dominantly 5
 decentralized 1
 dibbuks 1
 defied 2
