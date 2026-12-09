@@ -1733,7 +1733,7 @@ cervicolingual 2
 contrafocal 1
 caltrop
 coenosite 1
-caltrops 1
+caltrops 2
 cornification 1
 conceptualised
 cortes
@@ -3609,7 +3609,7 @@ carabinier 4
 carabiniere 1
 carabinieri
 cotrespasser 1
-choosable
+choosable 1
 caraboa 1
 caaba
 cinques
@@ -4332,7 +4332,7 @@ calyphyomy 2
 canonicity
 cladophyll
 codeias 2
-caribing
+caribing 1
 caribous
 calpacked 2
 candier 1
@@ -5690,7 +5690,7 @@ creamware
 catoptromancy 1
 catastate 1
 catasterism
-catastrophal 1
+catastrophal 2
 cryptologist 3
 catastrophes
 cystoepiplocele
@@ -9647,7 +9647,7 @@ comatulid
 cheerly 1
 crustedly
 coastman
-catholiciser
+catholiciser 1
 cheeros 2
 castoroides
 coinfer 1
@@ -13136,7 +13136,7 @@ cicatricle 1
 chamberdeacon
 copastorate
 cicatricula 1
-cicatricule 1
+cicatricule 2
 cicatrisant 1
 chipmucks 1
 calcanei 1
@@ -15641,7 +15641,7 @@ claus
 catholically 1
 clausal 1
 clause
-clauses
+clauses 1
 coattends 2
 craniotympanic 3
 cartilaginification 1
@@ -17515,7 +17515,7 @@ cobwebby 1
 coca 1
 cherup
 curf 2
-cocaceous
+cocaceous 1
 chorioepitheliomas 2
 cocaine 3
 cocaines 1
@@ -18638,7 +18638,7 @@ cumulophyric
 coinmate
 climatotherapeutics 1
 coinmates 1
-coins 1
+coins 2
 catallactics 3
 coinspire 2
 chesil 2
@@ -19790,7 +19790,7 @@ crepitous
 comecrudo
 comeddle 1
 chidingly 2
-cincinnati 1
+cincinnati 2
 comedian 2
 counselled 1
 carassows 1
@@ -23873,7 +23873,7 @@ cauterized
 controversy
 controversialism
 controversialist
-cytotrophoblast 1
+cytotrophoblast 2
 controversionalist
 chirotonsory 1
 controverted 1
@@ -25178,7 +25178,7 @@ chemung
 counterbreastwork 1
 corybantish 1
 corybulbin 1
-cornels 3
+cornels 4
 calorics 1
 corycavidine
 corydalin
@@ -28058,7 +28058,7 @@ chameleonic 2
 crammingly 2
 cramoisies 2
 cramp
-cramped 1
+cramped 2
 colonalgia 3
 cloriodid 1
 conversions 2

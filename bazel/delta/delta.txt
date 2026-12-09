@@ -2048,7 +2048,7 @@ degamis
 dentatocrenate 6
 dayward 1
 decahedrons 1
-dominical 3
+dominical 4
 decahydronaphthalene 1
 dramaturge
 desiatin 1
@@ -3885,7 +3885,7 @@ deism 1
 decentred
 deistical 4
 dressages 2
-dismast
+dismast 1
 discastle 4
 dissect 1
 disp 2
@@ -5775,7 +5775,7 @@ deaconed 1
 depolishes 3
 depoliticized
 donia 4
-depoliticizes 2
+depoliticizes 3
 dredged
 dreck
 depones 3
@@ -6476,7 +6476,7 @@ desc 3
 descale 2
 downrightly 6
 descant
-dentinoblast 1
+dentinoblast 2
 disencumber 3
 diffusedly 1
 deranged 4
@@ -9555,7 +9555,7 @@ dialogising 1
 digladiating
 decken 3
 duellos 2
-diglots 3
+diglots 4
 desmatippus
 disenchantment 3
 diglottist 2
@@ -10489,7 +10489,7 @@ dilutedness 1
 dendrodra 1
 disordeine 2
 diphthonging 3
-diphthongisation 2
+diphthongisation 3
 deisticalness 1
 dozent
 dalar 3
@@ -11836,7 +11836,7 @@ devonport 2
 detoxicate 4
 doylies 1
 discerningly 2
-disculpatory 2
+disculpatory 3
 deashes 2
 deathwatch 2
 decrement 1
@@ -11985,7 +11985,7 @@ droving 3
 depucel
 deputizes 3
 descry 3
-decalvation
+decalvation 1
 dewater 1
 dilacerate
 deducing 1
@@ -12460,7 +12460,7 @@ dishwasher
 decryptions
 dishwashers 1
 dichlone 2
-distemperature 1
+distemperature 2
 demonstrant
 dishwashings 3
 dibromobenzene
@@ -14162,7 +14162,7 @@ disencrease 4
 dammish 5
 daywork 1
 deringer 2
-dunair 4
+dunair 5
 disunify 1
 disorientates 1
 dolesman 1
@@ -14383,7 +14383,7 @@ dipolsphene 5
 doley 2
 divans 2
 debatably 2
-distributivity
+distributivity 1
 dysentery 2
 durian 3
 dehydrocorydaline 3
@@ -15169,7 +15169,7 @@ decalcifying
 dedolomitizing 1
 dewooling 3
 dottle 3
-decolourisation 2
+decolourisation 3
 decahydrate 1
 dressily
 dimna 1
@@ -16190,7 +16190,7 @@ dowdier
 demophon 3
 doblas
 dowdily 3
-droseras 1
+droseras 2
 dihydrol 2
 duodiodepentode 3
 dominic 3
@@ -17910,7 +17910,7 @@ duffadar 1
 dinman 5
 demarcating 4
 dumpier 2
-duffed 3
+duffed 4
 doublers 2
 dispermous
 degasser 2

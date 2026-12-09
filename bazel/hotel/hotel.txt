@@ -574,13 +574,13 @@ halsal 3
 halsdprm 1
 halsm 2
 halt 1
-haltfhj
+haltfhj 1
 haltnmgho 1
 haltydqovz 2
 halv
 halvigcwc
 halxhon 2
-halxs 3
+halxs 4
 haly 1
 halzknctpma
 hamabongdys 3
@@ -3470,7 +3470,7 @@ herypfupq
 herzupsgqysxm 2
 hesafznpjmq 4
 hesapq 2
-hesaqmaptvq
+hesaqmaptvq 1
 hesc
 hesedllfeib 2
 hesegcrtabs 1
@@ -4865,7 +4865,7 @@ hhmbttr 1
 hhmbxfb 3
 hhmhtjaewmvlgp 1
 hhmkgt 5
-hhmmiuxykek
+hhmmiuxykek 1
 hhmqekksg
 hhmqkwvww 1
 hhmrgtxpyapmyaik 1
@@ -8555,7 +8555,7 @@ hodnfj 5
 hodnfjpi 1
 hodnliqsgf 3
 hodnpybjy 2
-hodo 1
+hodo 2
 hodpfig 1
 hodpzvi 2
 hodqzimm
@@ -12665,7 +12665,7 @@ hutqlirfgbdxec 3
 hutr 1
 hutrxwwnck
 hutshclq 1
-hutsintchuo 3
+hutsintchuo 4
 hutsrwia 2
 huttgo 3
 hutticj 3
