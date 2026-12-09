@@ -3772,7 +3772,7 @@ hexm 2
 hexmmuxr 3
 hexmsx 1
 hexnavlfppmx 4
-hexojmp
+hexojmp 1
 hexpkzcsatz 1
 hexpmkmxdgsx 3
 hexq
@@ -6275,7 +6275,7 @@ hiwhvqkilzjbss 4
 hiwicukir 5
 hiwidpnczf 2
 hiwiswpckjvzpw 2
-hiwitshthrys 4
+hiwitshthrys 5
 hiwjpl 4
 hiwjznwrnus 3
 hiwk 3
