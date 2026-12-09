@@ -1050,7 +1050,7 @@ etchareottine
 excisable 3
 eyeless 2
 endoskeleton 2
-eqpt
+eqpt 1
 edgar 2
 expatiatory 3
 edgeboned 4
@@ -1857,7 +1857,7 @@ equitemporal 2
 expeller 1
 eremology 4
 erastian 4
-eila
+eila 1
 evenoo 1
 eileen 2
 epictetian 3
@@ -2818,7 +2818,7 @@ elenchize 1
 ecthlipsis
 eath 1
 endamask
-effeminately 3
+effeminately 4
 epipubic 5
 exampleless 2
 ecodeme 4
@@ -2974,7 +2974,7 @@ electrotropism
 europiums 1
 epistoler 1
 ekronite
-entomology 6
+entomology 7
 elidible 2
 etagere 3
 epistasy
@@ -5625,7 +5625,7 @@ enfolders
 epimacus 4
 emigratory 1
 enfoldings 3
-elevators 2
+elevators 3
 enfolds 2
 eneuch 1
 emigated 3
@@ -6537,7 +6537,7 @@ encephalorrhagia 1
 eleventhly
 erythrocytometer 3
 entamoebic 1
-endostosis
+endostosis 1
 ephyra 3
 exactly 4
 extratension
@@ -6972,7 +6972,7 @@ entrancedly 3
 entrancement 4
 ectotrophi 2
 enscene
-empusa 2
+empusa 3
 expressed 1
 etherializing 1
 echinodermata
@@ -9705,7 +9705,7 @@ eventuated 4
 entoptoscopic
 essay 1
 epistomata 2
-embargo 5
+embargo 6
 erethism 1
 empyrical 6
 envapor 3
@@ -9957,7 +9957,7 @@ ertebolle 2
 eschars 2
 ennew 1
 ecclesiae 3
-estrif 5
+estrif 6
 estrin 2
 elk 1
 estrums 5
@@ -10436,7 +10436,7 @@ engraved 1
 estruation 5
 etymologization 6
 evaluator 2
-eurypteroid 2
+eurypteroid 3
 eviscerated 3
 eloinment 2
 embryoniferous 5
@@ -10496,7 +10496,7 @@ ettercap 2
 ettirone 2
 escalan 1
 ettle 2
-ecclesiolatry 1
+ecclesiolatry 2
 eucgia 1
 eightpenny 3
 enologies 1
