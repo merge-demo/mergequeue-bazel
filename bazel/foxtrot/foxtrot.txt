@@ -641,7 +641,7 @@ frequenter 1
 frithsoken 2
 falx 3
 further 2
-fallbacks 4
+fallbacks 5
 fluocarbonate 4
 fireclays 5
 fortitudinous 5
@@ -6840,7 +6840,7 @@ fabled 4
 furomonazole 2
 foliary
 frescoers 3
-format 2
+format 3
 favoringly 2
 foliate 3
 favourableness 3
@@ -11684,7 +11684,7 @@ feru 1
 feminines 1
 felids 3
 fusarial 4
-forelands 4
+forelands 5
 finikin
 flare 1
 flyleaves 3
