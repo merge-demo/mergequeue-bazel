@@ -438,7 +438,7 @@ bernie
 brushless 3
 brinjaree 2
 betowered
-butanal 3
+butanal 4
 balilla
 bugbear 1
 blolly 1
@@ -7004,7 +7004,7 @@ besoil 2
 biznagas 3
 bookcraft 3
 butterwoman 3
-bioplasms 2
+bioplasms 3
 basing 2
 branchiostomidae 2
 ballpoints
@@ -9962,7 +9962,7 @@ baresma 1
 blattidae 2
 brevirostral 1
 bawdy 1
-ballottine 3
+ballottine 4
 blairmorite 5
 bivalents 2
 bivalvia 1
@@ -16036,7 +16036,7 @@ basifiers
 boubous 3
 brisance 1
 brahmanaspati 1
-bludgeoning
+bludgeoning 1
 bishoprics
 bronk 2
 boxwallah 2
@@ -18096,7 +18096,7 @@ bismuthite
 burgage 1
 butanol 7
 bonked 3
-bibliopegistical
+bibliopegistical 1
 butanols
 bind 2
 bergander
