@@ -8067,7 +8067,7 @@ dealcoholist
 diaclase
 dhobis 2
 duchesse 2
-dysacusia 1
+dysacusia 2
 delve 5
 dhooly 4
 dowiness 2
@@ -8790,7 +8790,7 @@ dequeen 1
 dragsmen 1
 depeter 2
 dragonkind
-diestruses
+diestruses 1
 deftness 1
 dj 1
 diazohydroxide 1
@@ -13857,7 +13857,7 @@ decipherment 1
 distemper 1
 dollship 4
 ductileness
-dancery 1
+dancery 2
 devours
 distemperedly
 dendritically 4
@@ -16673,7 +16673,7 @@ deponer 2
 dedifferentiate 4
 diplarthrous 2
 draintile 3
-deserves 1
+deserves 2
 debouchure 1
 draisine
 duodiode

@@ -608,7 +608,7 @@ excommenge 2
 exostoses 6
 eciliate 2
 emporia 2
-emetics 1
+emetics 2
 eurypharynx 1
 euro 2
 eciton 1
@@ -6730,7 +6730,7 @@ espaliers 1
 epithecal 2
 evaginable 2
 emunge
-enuresis 3
+enuresis 4
 entertake 2
 exstimulate 3
 exhumed 4
@@ -7285,7 +7285,7 @@ eosinic 3
 ergatogynous 1
 eclats 1
 endothorax 1
-eosinoblast 1
+eosinoblast 2
 ennage 5
 equulei 3
 eosinophile 2
@@ -11537,7 +11537,7 @@ evite 1
 estrone 3
 emissi
 epidotiferous 3
-epiphytical 2
+epiphytical 3
 eviting 2
 evangeline 3
 emprize 3
