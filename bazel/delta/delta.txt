@@ -11796,7 +11796,7 @@ dandification 1
 demirep 2
 diplococcoid 3
 dollarleaf 4
-delabialize 1
+delabialize 2
 demot
 duny 2
 dosserets 2
@@ -16971,7 +16971,7 @@ dree 3
 dreepy 3
 docentship 4
 dayan 2
-drometer
+drometer 1
 drencher 2
 disappearing 4
 deflow 2
