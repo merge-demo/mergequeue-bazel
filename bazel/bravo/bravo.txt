@@ -10026,7 +10026,7 @@ bixin 1
 blackfoot 1
 brachycnemic 3
 badgered 1
-booklets 2
+booklets 3
 bummock 4
 blenders 1
 bairntime 1
@@ -15109,7 +15109,7 @@ berlina 1
 breviconic 1
 bunkered 4
 brevilingual
-bestirring
+bestirring 1
 besmearer 2
 breviloquent 1
 blimp 1
