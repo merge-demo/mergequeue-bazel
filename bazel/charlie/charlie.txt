@@ -12405,7 +12405,7 @@ cystatrophy
 chevee 1
 chromed
 counterstratagem 1
-chromes
+chromes 1
 chromesthesia 1
 crabbers
 chromhidrosis
@@ -19697,7 +19697,7 @@ crokinole
 carbone 1
 combatting 1
 connoisseur 1
-commixed 2
+commixed 3
 chowdering 1
 combfish 1
 comby 1
@@ -20812,7 +20812,7 @@ compared 1
 componendo
 component
 componented
-confronters 1
+confronters 2
 crocodilian 1
 componential 1
 challoth
@@ -21931,7 +21931,7 @@ cymbella
 confidante 2
 copout 1
 coresort
-confidants 2
+confidants 3
 centaurs
 counterproductivity 1
 coseismic
@@ -25248,7 +25248,7 @@ corium
 chiasmal 1
 chirurgic 1
 contradistinctively 2
-canonicate 2
+canonicate 3
 coryza
 cork
 corkage 1
@@ -28616,7 +28616,7 @@ cornball
 cremaster 1
 calendarian 2
 cremasterial
-cremasteric
+cremasteric 1
 cremate 1
 chemicomechanical 2
 crossbowmen

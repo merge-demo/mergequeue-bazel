@@ -2139,7 +2139,7 @@ backup
 blahlaut 4
 baptisias 3
 bonehead 2
-bricksetter 2
+bricksetter 3
 burnishes
 bediapered 1
 brutism 1
@@ -8029,7 +8029,7 @@ brawned 1
 ballerine 1
 browband 1
 bicorn
-bourrelet 1
+bourrelet 2
 blanque 1
 boatman 4
 buckbeans 2
@@ -12518,7 +12518,7 @@ bonfires 1
 benchy 2
 bongoes
 bongoist
-bypast 1
+bypast 2
 borrows 2
 bannimus 1
 beaus 1
@@ -14552,7 +14552,7 @@ batteryman 1
 banefulness 3
 bollocks 2
 bancales 1
-balladeer
+balladeer 1
 branchlet 1
 branchman
 brandenburg
@@ -17296,7 +17296,7 @@ benzinduline 2
 benedick 3
 bunts
 boniest
-bantams
+bantams 1
 bummel 7
 bummie 3
 bumming 2
@@ -17361,7 +17361,7 @@ badged 3
 bundles 5
 bipaliidae 1
 benzantialdoxime 1
-brombenzene 1
+brombenzene 2
 bittern 1
 bagman 1
 basiotribe 2
