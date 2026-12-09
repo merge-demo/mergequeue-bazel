@@ -267,7 +267,7 @@ aquamaniles 3
 aristolochiales 1
 abdicant 1
 abhorrence 2
-abdications 1
+abdications 2
 anthropomorphizing
 adze 2
 amphistyly 4
@@ -3776,7 +3776,7 @@ astrogeny 2
 allayers 2
 adhibition 1
 antidemocracies
-apologies 3
+apologies 4
 anthobiology
 alberta 1
 awol
@@ -11368,7 +11368,7 @@ abies 1
 amphigaean 1
 amigas 2
 asperite
-answerably
+answerably 1
 amplectant 1
 argyrocephalous
 adempt 3
@@ -13466,7 +13466,7 @@ aob 1
 ahnfeltia
 annexa 2
 attitudist 2
-annexation 2
+annexation 3
 annexational
 areaways 1
 alette 2
@@ -21099,7 +21099,7 @@ archwise 1
 assignee
 antefurcae
 aortography 5
-ascones 1
+ascones 2
 asconoid 2
 abaff
 air 1
@@ -24774,7 +24774,7 @@ aymara 1
 alexines 1
 adamine 1
 avidity 1
-arithmetized 1
+arithmetized 2
 autologous 2
 anticonstitutionalism 1
 anitrogenous 3
