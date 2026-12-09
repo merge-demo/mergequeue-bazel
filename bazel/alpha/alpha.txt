@@ -2030,7 +2030,7 @@ awakeable
 amritas 2
 amidoxy
 achagua
-amoret
+amoret 1
 apsychical 1
 apocope
 achalasia 3
@@ -15938,7 +15938,7 @@ agalwood 2
 aporiae 2
 antipsalmist 2
 acidimeter 1
-armill
+armill 1
 accidia 1
 amici 1
 arnut
@@ -20186,7 +20186,7 @@ arterious
 alphabetise
 aphanesite 2
 argentometric 1
-arrenotoky 4
+arrenotoky 5
 arrentation 1
 arreption 1
 attributional
@@ -20534,7 +20534,7 @@ apperceptionistic 4
 archetype 1
 allemande 1
 areographic 1
-artful 1
+artful 2
 acetify 1
 antienvironmentalist
 artgum 3
