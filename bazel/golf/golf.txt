@@ -4950,7 +4950,7 @@ gladdened 4
 grouter 5
 greenbottle 1
 gestural 4
-glaives 5
+glaives 6
 get 6
 gent 3
 galangal 4
@@ -5739,7 +5739,7 @@ grieshuckle 3
 girasols
 gyrolite 5
 gurus
-geologize 2
+geologize 3
 gratia 3
 gammons 1
 goldsmithery 5
@@ -10133,7 +10133,7 @@ glottologic 4
 gaby 2
 guglet 7
 goldenhair
-gynecocracy 5
+gynecocracy 6
 galways 4
 guerrila 3
 gurgling 5
