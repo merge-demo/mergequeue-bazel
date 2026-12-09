@@ -2014,7 +2014,7 @@ goutify 1
 grubberies 4
 galatian 2
 gars 2
-generalness 6
+generalness 7
 gambogic 3
 gums 2
 gauzewing 2
@@ -3086,7 +3086,7 @@ glowworms 3
 gucki 3
 geocline 3
 grits 1
-gipping 4
+gipping 5
 geophagism 3
 gemels 2
 grubhood 3
@@ -3291,7 +3291,7 @@ geriatrician 2
 geriatrist 2
 goxes 1
 german 4
-geckos 4
+geckos 5
 gunstocks 5
 germanify 4
 graminiferous 3

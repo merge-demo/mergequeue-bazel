@@ -5713,7 +5713,7 @@ flush 3
 flavins
 flirt 2
 fixatif 5
-footed 3
+footed 4
 flirtatiously 5
 flosculariidae 2
 flirtatiousness 4
@@ -5962,7 +5962,7 @@ frenchification 3
 frailly 2
 floodlilit 2
 fivepins 2
-futileness 2
+futileness 3
 frightening 4
 fallibility 4
 floodlit 1
@@ -8164,7 +8164,7 @@ fasthold 2
 fribbling 4
 fideicommissor 1
 foundlings 1
-fingerboards
+fingerboards 1
 fuliginous 2
 fidgeting 1
 fulicinae 5
