@@ -3082,7 +3082,7 @@ basalts
 brecciating 1
 basaltware 2
 bombiccite
-basaree 2
+basaree 3
 boycotting 3
 bestness 2
 bealach
@@ -10948,7 +10948,7 @@ bellhop 1
 batement 4
 benchmar 2
 blinkingly
-blinter 2
+blinter 3
 batel
 blocky 3
 brassage 2
@@ -18239,7 +18239,7 @@ bleinerite
 bugproof
 battles 1
 batik 3
-bacteraemia
+bacteraemia 1
 bases 4
 bioreaction 1
 bocci 1
