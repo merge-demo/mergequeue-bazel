@@ -4135,7 +4135,7 @@ broths 2
 beastishness
 brockages 3
 bearishly 3
-bearm 4
+bearm 5
 barbastel 2
 bagwigs 1
 baddishness
@@ -8846,7 +8846,7 @@ bioaccumulation 2
 bioactivities
 bioassaying 3
 bioastronautics
-belcher
+belcher 1
 biobibliographer 1
 barleysick 4
 bioblastic 1
