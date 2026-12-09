@@ -1240,7 +1240,7 @@ fluorography 2
 folds 2
 fassalite 1
 fastbacks 6
-frigor 3
+frigor 4
 flatdom 4
 faradism 2
 fastening 3
@@ -9613,7 +9613,7 @@ featherbone
 forte 3
 feteritas 3
 firemaster 3
-forlet 2
+forlet 3
 freeholdership 2
 feeders 3
 falcata 2
