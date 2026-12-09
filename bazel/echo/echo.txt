@@ -1133,7 +1133,7 @@ editorialization 4
 elsa 3
 ecphory 1
 expunction 1
-enclosed 1
+enclosed 2
 emblematising
 editorializers 3
 elephantic 2
@@ -1518,7 +1518,7 @@ elderlies 3
 encyclopediac 1
 entomophilous 2
 egalitarians 2
-evected 3
+evected 4
 egality 1
 examens 1
 exaggeratedly 1
@@ -6056,7 +6056,7 @@ endosarcs 2
 expire 3
 ere 3
 epiglottises 8
-enkindles 3
+enkindles 4
 edginess 2
 epiphytotic
 entrepreneuses 2
@@ -13013,7 +13013,7 @@ estive 2
 expeded
 expatiated
 efflate 4
-expedience 2
+expedience 3
 engrossment 4
 exotropism 1
 elopement
