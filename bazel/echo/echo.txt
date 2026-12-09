@@ -303,7 +303,7 @@ exploitation 1
 echos 4
 exhumation 2
 epilepsies 2
-elrage
+elrage 1
 encamps 5
 epitheliums
 enterolobium 3
@@ -608,7 +608,7 @@ excommenge 2
 exostoses 6
 eciliate 2
 emporia 2
-emetics 1
+emetics 2
 eurypharynx 1
 euro 2
 eciton 1
@@ -647,7 +647,7 @@ ehrman 4
 etatism 1
 excretitious 1
 establishment 3
-equisufficiency 4
+equisufficiency 5
 esophagocele 3
 estonians 2
 engravings 1
@@ -1837,7 +1837,7 @@ ethylamin
 embodiments 2
 euryprognathous 2
 ethicists 1
-eyeglasses 3
+eyeglasses 4
 enginous 6
 electroballistic 2
 errableness 1
@@ -2854,7 +2854,7 @@ escars 2
 elephantoid 5
 elephantoidal 1
 enantiopathy 3
-estrays 1
+estrays 2
 elettaria 2
 emotionlessly 6
 eurylaimus 5
@@ -3372,7 +3372,7 @@ ethylenediamine
 extranormal 2
 emballonuridae 1
 eulachons 1
-essentialities 3
+essentialities 4
 equus 1
 energeticalness 1
 eternising 1
@@ -3885,7 +3885,7 @@ engendering 3
 environmental 2
 extracted 3
 endometry
-electroculture 1
+electroculture 2
 exotheca 1
 emigrating 2
 enflagellate
@@ -3894,7 +3894,7 @@ eclipsis 1
 eyeletting 1
 executers
 endodontic 1
-emigration 2
+emigration 3
 egressive 3
 equivote 3
 echeneis 3
@@ -5160,7 +5160,7 @@ endocrinic 2
 existentialistic
 enterocoel 3
 emergencies 3
-entogenous 3
+entogenous 4
 enteroptotic
 extrudability 4
 eisell 2
@@ -5334,7 +5334,7 @@ eliminability
 endosclerite 3
 extrahepatic 2
 eurybathic 2
-endoscope 5
+endoscope 6
 endoscopes 2
 equivocalities 1
 eradicators 2
@@ -5655,7 +5655,7 @@ endocentric 2
 encouraging 1
 eirene 2
 epilogation 4
-enforest 3
+enforest 4
 epacme 1
 enform
 ergometric 1
@@ -6730,7 +6730,7 @@ espaliers 1
 epithecal 2
 evaginable 2
 emunge
-enuresis 3
+enuresis 4
 entertake 2
 exstimulate 3
 exhumed 4
@@ -7285,7 +7285,7 @@ eosinic 3
 ergatogynous 1
 eclats 1
 endothorax 1
-eosinoblast 1
+eosinoblast 2
 ennage 5
 equulei 3
 eosinophile 2
@@ -7599,7 +7599,7 @@ epicycle 1
 epicyemate 4
 eeyuch 5
 experiments 2
-esogastritis 1
+esogastritis 2
 excurvate 2
 eolithic 1
 euglena
@@ -8398,7 +8398,7 @@ englory 1
 earplug 1
 espontoon 5
 enwreathe
-entertain 1
+entertain 2
 ethylenation 1
 elroquite 1
 exindusiate 1
@@ -9367,7 +9367,7 @@ excommunicable 4
 ergonomics 2
 eupepsia 1
 escalated 1
-exilition 2
+exilition 3
 eucti 4
 eulogistic 4
 esseda 4
@@ -10152,7 +10152,7 @@ elope 1
 extraorbital 2
 etherialised
 epicrates 4
-elaborators 5
+elaborators 6
 exsomatic 5
 edgier 4
 emmove 7
@@ -10696,7 +10696,7 @@ embraced 3
 endopleural 1
 erebus 2
 euglenoid
-electrotypic 2
+electrotypic 3
 evenworthy 3
 ecossaise 3
 egosyntonic 3
@@ -11015,7 +11015,7 @@ encyclopaedic 5
 eternalist 2
 euryprosopic
 excipuliform 1
-eroses 2
+eroses 3
 exornate 3
 extravagant 3
 emolliate 5
@@ -11537,7 +11537,7 @@ evite 1
 estrone 3
 emissi
 epidotiferous 3
-epiphytical 2
+epiphytical 3
 eviting 2
 evangeline 3
 emprize 3
@@ -12031,7 +12031,7 @@ enamelled 4
 epidialogue
 exclusivistic 3
 exclusivity 3
-effluents 1
+effluents 2
 excogitated 3
 emigrator 3
 excogitator 1
@@ -12374,7 +12374,7 @@ entermise 3
 exhales 3
 elihu 2
 elfins 2
-erythrocatalysis 4
+erythrocatalysis 5
 elderbrotherhood 1
 exhaust 1
 erythrulose 1
@@ -12761,7 +12761,7 @@ euhemeristically 1
 eucarpous 2
 eremochaetous 2
 emperess 3
-entertissue 4
+entertissue 5
 exorcism 1
 elacolite 4
 exorcistic 2
@@ -12901,7 +12901,7 @@ eructs 2
 erupturient 1
 exploitative 1
 enclasping 4
-enthused 1
+enthused 2
 enwinds 6
 electroneutrality
 echea 2
