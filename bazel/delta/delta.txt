@@ -12414,7 +12414,7 @@ deamidize
 deplantation 2
 drybrush 4
 desecate
-disheriting 4
+disheriting 5
 deforms 3
 declivate 5
 dishevelled 2
