@@ -6085,7 +6085,7 @@ comical
 coroado
 catoblepas 1
 catocarthartic 2
-catoctin 1
+catoctin 2
 catogenic 1
 categorizing
 catonian 1
@@ -6422,7 +6422,7 @@ cautioner 1
 cautioners
 caff 1
 cornutus 3
-cienega
+cienega 1
 cautiones 1
 canard
 carbarns 1
@@ -7381,7 +7381,7 @@ cephalomere
 cyclostylar 3
 cephalometric
 clysis
-cephalonasal
+cephalonasal 1
 cephalopathy 1
 cephalopharyngeal
 cephalophyma 1
@@ -10146,7 +10146,7 @@ counterexamples
 chevrolet
 chevrolets
 chlorodized
-chevron
+chevron 1
 chiropatagium 2
 charioteer 2
 cumbha 3
@@ -13130,7 +13130,7 @@ cytogenies 2
 coverless
 cudgelled
 cicatrice 1
-colocolo 1
+colocolo 2
 cicatrices
 cicatricle 1
 chamberdeacon
@@ -13377,7 +13377,7 @@ czarists
 cyclothymic 1
 cocooned
 cyclothure 2
-cyclothurine
+cyclothurine 1
 canaanite 1
 conducingly
 cantico
@@ -16987,7 +16987,7 @@ clutching
 cymbaleer
 candela 2
 clutchingly 2
-consignificate
+consignificate 1
 clutchman
 clues
 carders
@@ -18630,7 +18630,7 @@ coinherence 2
 concubinehood 1
 catjang 1
 coinheritor 1
-costiform 2
+costiform 3
 cytozymase 2
 coining
 curialism 2
@@ -27736,7 +27736,7 @@ cosmolining
 clinochlore 1
 cytidines
 coleus
-cowpoxes 1
+cowpoxes 2
 consortium 2
 chuprassi 1
 champagnizing 2
@@ -28058,7 +28058,7 @@ chameleonic 2
 crammingly 2
 cramoisies 2
 cramp
-cramped 1
+cramped 2
 colonalgia 3
 cloriodid 1
 conversions 2
