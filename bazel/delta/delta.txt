@@ -1634,7 +1634,7 @@ deisin 2
 disfranchising
 deliverable 2
 difficulty 1
-daylong 1
+daylong 2
 dimetrodon 1
 deodate
 datolitic 1
