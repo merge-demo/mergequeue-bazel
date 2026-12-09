@@ -2466,7 +2466,7 @@ baphomet 1
 bereason
 bibliophilism 2
 binotic 3
-bigram 2
+bigram 3
 baresthesia 2
 bottom 1
 busies 1
@@ -2907,7 +2907,7 @@ becrawls 1
 barratrously 1
 barrelage 2
 barreled
-barreleyes
+barreleyes 1
 barrelet 2
 bookend 3
 batuque 2
@@ -11040,7 +11040,7 @@ burglarized 2
 basilemma 1
 bails 2
 between 3
-bloats 3
+bloats 4
 brachygnathous 2
 blob 1
 bimetallic 1
