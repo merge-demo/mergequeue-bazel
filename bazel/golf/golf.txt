@@ -5070,7 +5070,7 @@ garland 2
 ganged 1
 gret 1
 glassful 2
-gonotocont 1
+gonotocont 2
 grapplers 5
 gloxinia 7
 glasshouses 5
@@ -7076,7 +7076,7 @@ goyle 4
 gynandrarchy 4
 gunnage 6
 guelphic 5
-giottesque 4
+giottesque 5
 glaces 2
 gestalter 2
 gourounut 2
@@ -7481,7 +7481,7 @@ groundwater 2
 gazing 2
 gulpy 1
 gladiatory 5
-goura 3
+goura 4
 glyphography 1
 gonad 2
 gamesmanship 7
@@ -9050,7 +9050,7 @@ gothlander 3
 gramophonical 1
 grateful 2
 granulomatous 1
-gyrates 2
+gyrates 3
 gnatcatcher 4
 girasole 4
 girlism 1
