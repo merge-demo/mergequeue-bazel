@@ -1733,7 +1733,7 @@ cervicolingual 2
 contrafocal 1
 caltrop
 coenosite 1
-caltrops 1
+caltrops 2
 cornification 1
 conceptualised
 cortes
@@ -13136,7 +13136,7 @@ cicatricle 1
 chamberdeacon
 copastorate
 cicatricula 1
-cicatricule 1
+cicatricule 2
 cicatrisant 1
 chipmucks 1
 calcanei 1
@@ -15641,7 +15641,7 @@ claus
 catholically 1
 clausal 1
 clause
-clauses
+clauses 1
 coattends 2
 craniotympanic 3
 cartilaginification 1
