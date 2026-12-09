@@ -322,7 +322,7 @@ daybooks 3
 deckman 2
 desand 3
 desquamative
-desmidiaceae 2
+desmidiaceae 3
 dribbling 1
 dunkadoo 1
 demobs 3
@@ -3051,7 +3051,7 @@ deerfood 3
 deservings 2
 dragonfish
 disestablishment 2
-deerhound 1
+deerhound 2
 diphthongs 4
 deucedly 7
 dowress 1
@@ -7447,7 +7447,7 @@ detrivorous
 dervish
 damn 1
 doggereled 2
-doebird 2
+doebird 3
 detrude 3
 darbha 3
 diplegic 1
@@ -8191,7 +8191,7 @@ disbind 1
 deywoman 1
 dermalith 1
 diaconal 1
-disenorm
+disenorm 1
 dauby 2
 diaconica 2
 depotentiation
@@ -13557,7 +13557,7 @@ disseminative 1
 devotee 2
 dabster 4
 discretionary 1
-dissimulators 1
+dissimulators 2
 defervescing 1
 decussation 2
 dissension
@@ -14582,7 +14582,7 @@ deeming
 diatomine 1
 disinfeudation 2
 discordantness 1
-dentalman 1
+dentalman 2
 duckeries 2
 deoxyribonucleoprotein
 dismemberment 1
@@ -14878,7 +14878,7 @@ documents 2
 demonism 3
 dowitcher 2
 dolorifuge 3
-dependencies 1
+dependencies 2
 depurging 2
 deglute 1
 dodded 3

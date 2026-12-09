@@ -11230,7 +11230,7 @@ amphigastrium 1
 aspersed 1
 amphigene 1
 aimers
-advocating 1
+advocating 2
 amphigenous 2
 antimetabole
 aminating
@@ -11347,7 +11347,7 @@ alegar 3
 aposthume 1
 abomasi
 amphodarch
-ampholytic 3
+ampholytic 4
 anobiidae 2
 amphora 1
 amphorae 2
@@ -13288,7 +13288,7 @@ annueler 1
 aorticorenal
 anisomyodian 2
 amtrak
-aortopathy
+aortopathy 1
 anisognathism 1
 anisoiconia 1
 amphodelite 1
@@ -23987,7 +23987,7 @@ ariettes
 autocall 1
 antilogarithms 3
 apostatised 1
-alumnal 1
+alumnal 2
 aryanization
 autocarp 1
 ambiences 2
@@ -24021,7 +24021,7 @@ align 3
 acetobacter 2
 autoclave 2
 allemands
-autoclaving 2
+autoclaving 3
 aspheric
 autocollimators
 autocombustion 1
