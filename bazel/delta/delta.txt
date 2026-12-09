@@ -3051,7 +3051,7 @@ deerfood 3
 deservings 2
 dragonfish
 disestablishment 2
-deerhound 1
+deerhound 2
 diphthongs 4
 deucedly 7
 dowress 1
@@ -8191,7 +8191,7 @@ disbind 1
 deywoman 1
 dermalith 1
 diaconal 1
-disenorm
+disenorm 1
 dauby 2
 diaconica 2
 depotentiation
@@ -13557,7 +13557,7 @@ disseminative 1
 devotee 2
 dabster 4
 discretionary 1
-dissimulators 1
+dissimulators 2
 defervescing 1
 decussation 2
 dissension
