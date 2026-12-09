@@ -13471,7 +13471,7 @@ cloying 2
 cilia 1
 cloakedly
 ciliate
-ciliated
+ciliated 1
 ciliately
 coolish 2
 ciliates 2
