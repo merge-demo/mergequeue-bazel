@@ -2272,7 +2272,7 @@ bucculatrix 2
 barbatimao 1
 branchiosaurian 5
 barbe
-bewearies 1
+bewearies 2
 baister 4
 birdcatching 3
 barbecuer
@@ -16907,7 +16907,7 @@ bimetallists
 bugbearish 1
 burdened 1
 barretry 2
-brassbound
+brassbound 1
 beneficiate 2
 banditti
 bugeyes 1
