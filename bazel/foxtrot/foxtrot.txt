@@ -11378,7 +11378,7 @@ furnacelike 1
 firetraps 5
 fosters 4
 furnaces 4
-ferromagneticism
+ferromagneticism 1
 flashlamp 4
 furnariides 2
 flect 4
