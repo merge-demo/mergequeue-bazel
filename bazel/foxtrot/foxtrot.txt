@@ -1601,7 +1601,7 @@ floppies 2
 faffle 6
 funambulo 1
 functionating 2
-fallalery 1
+fallalery 2
 faniente 1
 favouring 2
 footroom 4
@@ -2036,7 +2036,7 @@ farouche 1
 frogmouth 3
 fourpounder 4
 ferngrower 1
-frontspiece 4
+frontspiece 5
 feinter 3
 feudary 3
 fundi 3
