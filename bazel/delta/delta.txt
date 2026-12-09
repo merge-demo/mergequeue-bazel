@@ -3051,7 +3051,7 @@ deerfood 3
 deservings 2
 dragonfish
 disestablishment 2
-deerhound 1
+deerhound 2
 diphthongs 4
 deucedly 7
 dowress 1
@@ -7447,7 +7447,7 @@ detrivorous
 dervish
 damn 1
 doggereled 2
-doebird 2
+doebird 3
 detrude 3
 darbha 3
 diplegic 1
@@ -8191,7 +8191,7 @@ disbind 1
 deywoman 1
 dermalith 1
 diaconal 1
-disenorm
+disenorm 1
 dauby 2
 diaconica 2
 depotentiation
@@ -10035,7 +10035,7 @@ demist
 deck 1
 disordain 2
 decemfoliolate 1
-dynactinometer 2
+dynactinometer 3
 deratize 1
 dazedly 3
 dissipater 1
@@ -13269,7 +13269,7 @@ deutomerite
 daphnoid 3
 dementate 1
 decrees
-dispossession 1
+dispossession 2
 distrustful
 damascus 4
 detuned 3
@@ -13557,7 +13557,7 @@ disseminative 1
 devotee 2
 dabster 4
 discretionary 1
-dissimulators 1
+dissimulators 2
 defervescing 1
 decussation 2
 dissension
