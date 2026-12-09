@@ -70,7 +70,7 @@ fenchone 1
 feudalization 3
 faceharden 4
 flagships 2
-flecken
+flecken 1
 facellite 3
 felonious 2
 furthers 3
