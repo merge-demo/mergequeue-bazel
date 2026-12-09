@@ -21971,7 +21971,7 @@ configure 1
 configures 2
 coxcombry 1
 confinable
-confine 1
+confine 2
 comports 2
 confined 1
 cadging
