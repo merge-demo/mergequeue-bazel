@@ -4517,7 +4517,7 @@ brigadiership 1
 barricaded 2
 burnsides 3
 batata 1
-balushai
+balushai 1
 becudgels 1
 bosons 3
 bilixanthin 3
