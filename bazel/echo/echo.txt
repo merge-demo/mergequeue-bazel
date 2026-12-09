@@ -1857,7 +1857,7 @@ equitemporal 2
 expeller 1
 eremology 4
 erastian 4
-eila
+eila 1
 evenoo 1
 eileen 2
 epictetian 3
@@ -2603,7 +2603,7 @@ empididae 1
 erythroblastosis 1
 eirenicon 1
 essaying 1
-embassies 3
+embassies 4
 elysian 2
 electropathy 2
 electropathology 1
@@ -6972,7 +6972,7 @@ entrancedly 3
 entrancement 4
 ectotrophi 2
 enscene
-empusa 2
+empusa 3
 expressed 1
 etherializing 1
 echinodermata
@@ -9194,7 +9194,7 @@ electrographite 1
 empiricism 2
 exotropia 2
 enclasp 2
-egomaniac 2
+egomaniac 3
 eroticizing 2
 evangelion 1
 exultance 1
@@ -9929,7 +9929,7 @@ epipterygoid 4
 exprimable 2
 euphuists 5
 embolisms
-estovers 1
+estovers 2
 estradiol 1
 electrothermics 4
 emphasis 2
@@ -12495,7 +12495,7 @@ escarbuncle 2
 esophagotomy 2
 enrollees
 eximidus 1
-eximious 2
+eximious 3
 ense
 etiogenic
 eluviates 3
@@ -12861,7 +12861,7 @@ exotoxic 4
 exacerbate 2
 enlarger 3
 ecomomist 4
-ensynopticity 2
+ensynopticity 3
 expansum
 eburneoid 6
 evacuators 4
@@ -13075,7 +13075,7 @@ ecchondrosis 1
 electability 2
 egotizing 3
 everlastingness 1
-embrothelled 3
+embrothelled 4
 embolomeri 1
 echites 1
 expending 1
