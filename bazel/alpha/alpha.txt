@@ -1650,7 +1650,7 @@ accruement 2
 accruer
 anatta 2
 adiabatic 2
-accrues
+accrues 1
 accruing 1
 antiprophet 2
 aneurismal
@@ -21277,7 +21277,7 @@ anisocarpous
 angiospasm 1
 arghan 2
 assignors 1
-austrophilism 2
+austrophilism 3
 ahistorical
 asiatican 1
 asiaticize 1
