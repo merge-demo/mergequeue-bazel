@@ -16961,7 +16961,7 @@ demihorse 4
 dullness
 downcurve 4
 dredgeful 3
-disintegrate 1
+disintegrate 2
 discerp 1
 dithery 2
 dredgers
