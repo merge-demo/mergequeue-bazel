@@ -8996,7 +8996,7 @@ exophthalmos 4
 erythema 1
 evene 1
 erythemal
-elenchical
+elenchical 1
 enterokinesia 3
 enormious 1
 erythemas 4
@@ -12376,7 +12376,7 @@ elihu 2
 elfins 2
 erythrocatalysis 5
 elderbrotherhood 1
-exhaust 1
+exhaust 2
 erythrulose 1
 exhausted 3
 essenize 2
