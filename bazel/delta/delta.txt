@@ -3343,7 +3343,7 @@ dahlin 3
 deergrass 3
 definitiones 2
 disregards 2
-definitions
+definitions 1
 dormant
 dilatant
 deliriate 1
@@ -14168,7 +14168,7 @@ disorientates 1
 dolesman 1
 diastatically 1
 dermatomic 2
-disunion 1
+disunion 2
 drolly 3
 download 2
 disunites 1
