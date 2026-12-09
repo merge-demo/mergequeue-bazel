@@ -3993,7 +3993,7 @@ buoyancy
 beadeye 3
 beader
 bellmaker 4
-barnhardtite 2
+barnhardtite 3
 beerothite 3
 beadings 2
 binges
@@ -10909,7 +10909,7 @@ bemoon 1
 blinding 3
 bescoured
 braciolas 1
-biorbital 1
+biorbital 2
 blindness 1
 bignoniad 4
 bombers 1
