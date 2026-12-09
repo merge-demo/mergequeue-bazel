@@ -9162,7 +9162,7 @@ basil 2
 blowback 1
 borohydride
 balladwise 2
-bromcamphor 1
+bromcamphor 2
 bruja 3
 biotome 1
 boiler 4
@@ -11141,7 +11141,7 @@ bawley
 brachypnea 3
 bloodstream 2
 butylation 2
-bloodstreams 4
+bloodstreams 5
 beforementioned 4
 bolivars
 boastive 2
