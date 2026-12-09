@@ -1197,7 +1197,7 @@ fright 3
 fund 1
 fluoroscopy 2
 fleech 3
-fears 1
+fears 2
 fascistization 3
 foxproof 2
 fountainlike 2
@@ -3406,7 +3406,7 @@ faculative 2
 finmarks 1
 filename 2
 flighting
-foxish 2
+foxish 3
 foresters 2
 firmation 3
 flowcharts 2
@@ -6052,7 +6052,7 @@ filippo 4
 farandine 2
 forethoughted 2
 flewed 3
-familiarize 3
+familiarize 4
 fateful 4
 floriation 2
 freet 3
@@ -10369,7 +10369,7 @@ fletcherite 1
 formatting 4
 frontierless 3
 fireproofness 1
-farmyards 1
+farmyards 2
 fungite 2
 flusterment
 fibroplasia 2
