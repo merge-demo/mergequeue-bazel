@@ -1213,7 +1213,7 @@ acanthopodous 2
 aqueously
 acanthopteran
 ataunt 1
-airlike 1
+airlike 2
 acanthopterygian 3
 adversed 2
 acromia 3
@@ -3580,7 +3580,7 @@ apetalae 3
 acceptation
 accorporate 3
 amphicyrtous 1
-adelarthrosomatous 1
+adelarthrosomatous 2
 azoospermia
 angionosis 2
 allyl
@@ -5226,7 +5226,7 @@ ankerite 1
 almendron 1
 ampulated 2
 agrias
-ameloblastic
+ameloblastic 1
 artifactual
 applotment 2
 almsman 2
@@ -8338,7 +8338,7 @@ alabandite 5
 automatical
 amphiphithyra
 affectum 2
-alimony
+alimony 1
 abrenunciate 4
 argolet
 alymphia 3
@@ -13206,7 +13206,7 @@ animikean 2
 animis
 abow
 aftereffects 1
-adornments 1
+adornments 2
 almaine 3
 alleviant 1
 animist
@@ -15609,7 +15609,7 @@ antinephritic 1
 adiaphorite 3
 antineuritic 2
 antineutralism 2
-argyles 1
+argyles 2
 attritive
 antineutrino 1
 ametria
@@ -24052,7 +24052,7 @@ affeeble 2
 autodepolymerization 1
 autodiagnostic
 artemas 1
-aviador 2
+aviador 3
 alutaceous 1
 aardvark
 autodialed

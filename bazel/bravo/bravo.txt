@@ -5580,7 +5580,7 @@ brassicaceous
 beknottedly 2
 bathythermogram 3
 basophile 1
-biotype 1
+biotype 2
 beknow 3
 blimpishly 2
 bel 1
@@ -5637,7 +5637,7 @@ buccobranchial 3
 brocks
 becuffed 4
 billyer
-barristerial
+barristerial 1
 bathrobe
 busheller 2
 bovovaccination
@@ -9268,7 +9268,7 @@ bipods 1
 botches 4
 bipolarity 4
 bipolarization 3
-besmear 1
+besmear 2
 bloodlusting 2
 bishopess 3
 bipotentiality 3
@@ -14224,7 +14224,7 @@ bakerless 2
 bartered 1
 boobyalla 1
 bayhead 2
-bisacromial 3
+bisacromial 4
 bradyseism
 brassware 1
 bombycinous 1
@@ -15806,7 +15806,7 @@ bimaculated 1
 bourguignonne 2
 biocentric 2
 borism 2
-bargeer 1
+bargeer 2
 brainlessness 1
 brokenheartedly 2
 binder
@@ -16324,7 +16324,7 @@ bossing 2
 bifurcal 3
 bubonoceze
 breadths 2
-brachyuranic 3
+brachyuranic 4
 bihari 1
 basson
 butterfingered
