@@ -5081,7 +5081,7 @@ casavi
 cascabel 2
 carlos 2
 cesspipe 1
-coestate
+coestate 1
 cytocide 3
 chemoprophylaxis 3
 cascable 1
@@ -24978,7 +24978,7 @@ corcle 2
 canalizations
 celling
 casually 1
-cordaitaceae
+cordaitaceae 1
 circumflant
 cordaitaceous 1
 cordaites
