@@ -8299,7 +8299,7 @@ dentin 2
 db
 dracontian 1
 demivolts 1
-dispossess 1
+dispossess 2
 droob
 dissimile 4
 disinvigorate 2
@@ -10035,7 +10035,7 @@ demist
 deck 1
 disordain 2
 decemfoliolate 1
-dynactinometer 2
+dynactinometer 3
 deratize 1
 dazedly 3
 dissipater 1
