@@ -1258,7 +1258,7 @@ evaluation 2
 endopleuritic 3
 enmanche 2
 eelfare 2
-encrinite 3
+encrinite 4
 emperors 4
 enrobe 4
 ecclesiarch 4
@@ -1457,7 +1457,7 @@ esconson 3
 electrophoresis 1
 eelpout
 effort 3
-ethmovomer 4
+ethmovomer 5
 environic 3
 emmenic
 emeline 1
@@ -2586,7 +2586,7 @@ eliasite 1
 embryonate 2
 epitomising 2
 electronically 1
-exclaimed 4
+exclaimed 5
 ecad 2
 encyclopaedian
 electrodiagnoses 3
@@ -3287,7 +3287,7 @@ ensnaring 3
 enrages 2
 equitist 1
 etymologising 3
-expectations 2
+expectations 3
 esophagismus 4
 endoproct 2
 eugenols
