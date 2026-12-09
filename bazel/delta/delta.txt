@@ -1737,7 +1737,7 @@ diobol 1
 deathiness
 dasewe 2
 discantus 1
-duckpond
+duckpond 1
 dysenteric 3
 deathless 1
 decad 1
@@ -10327,7 +10327,7 @@ diseuses 4
 demurrers 2
 diagrammers 1
 ditton 1
-diopter
+diopter 1
 diopters 1
 decumary 3
 delf 3
