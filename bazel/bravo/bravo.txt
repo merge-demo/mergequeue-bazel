@@ -7204,7 +7204,7 @@ blastomeric 3
 bur 1
 bestiarian 2
 bestiarist
-bestock 1
+bestock 2
 bestow 4
 bestowment 1
 burgee
