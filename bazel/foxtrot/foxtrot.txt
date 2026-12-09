@@ -1991,7 +1991,7 @@ forerake 1
 fitched 1
 flossflower 3
 fortunel 2
-floative 4
+floative 5
 fayed 3
 futiley 1
 fissipeds 2
@@ -5219,7 +5219,7 @@ foulmouthedness 1
 focoids 2
 flautist 1
 fuse 3
-flav 2
+flav 3
 flavanilin 2
 fiscals 2
 flavescence 4

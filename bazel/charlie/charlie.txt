@@ -14043,7 +14043,7 @@ caecal 1
 cyprinodontes
 cyprinodontoid 1
 camstrary 2
-congenital
+congenital 1
 colusite 1
 cyprinoidean 2
 chasten 1
@@ -27151,7 +27151,7 @@ counterstimulate 1
 counterstimulation
 counterstimulus 1
 counterstock 3
-counterstroke
+counterstroke 1
 cyclopoid 1
 clientless 1
 cellulate
