@@ -8133,7 +8133,7 @@ du 6
 diabolization 1
 dalk 2
 depilates
-disambiguate
+disambiguate 1
 disventure 2
 delineate
 domesticized 1
