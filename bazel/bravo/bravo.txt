@@ -3143,7 +3143,7 @@ bonnes 1
 burghemot 2
 bronchography 1
 bleat
-briskly 4
+briskly 5
 brachiating 2
 basenjis 4
 biphase 1
@@ -7893,7 +7893,7 @@ boscages 1
 befuddlement 2
 beetleheadedness 3
 bongoists
-bluntishness 3
+bluntishness 4
 blockhouse 3
 byron 3
 bibliophil 4
@@ -14157,7 +14157,7 @@ belicoseness
 bracked 2
 brackened 3
 bromochloromethane 1
-buckboard 1
+buckboard 2
 blacken 3
 beseeched 2
 bilifaction 1

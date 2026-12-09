@@ -4574,7 +4574,7 @@ dupes 2
 demimonde 1
 dumpishly 1
 disseise 3
-demineralization 2
+demineralization 3
 dovetail 1
 demineralized
 demonstrators 3
@@ -5775,7 +5775,7 @@ deaconed 1
 depolishes 3
 depoliticized
 donia 4
-depoliticizes 2
+depoliticizes 3
 dredged
 dreck
 depones 3
@@ -7303,7 +7303,7 @@ donnie 1
 dress 2
 diphthongia 1
 diphthongization 3
-determinated 2
+determinated 3
 driftwood 1
 determinately 2
 dirtiness
@@ -10489,7 +10489,7 @@ dilutedness 1
 dendrodra 1
 disordeine 2
 diphthonging 3
-diphthongisation 2
+diphthongisation 3
 deisticalness 1
 dozent
 dalar 3
@@ -11061,7 +11061,7 @@ divorcees 3
 disbowelling 4
 distended 2
 decrepitly 1
-dullsville 3
+dullsville 4
 deadpan 3
 disappointedly
 diakinesis 2
@@ -12460,7 +12460,7 @@ dishwasher
 decryptions
 dishwashers 1
 dichlone 2
-distemperature 1
+distemperature 2
 demonstrant
 dishwashings 3
 dibromobenzene
@@ -12474,7 +12474,7 @@ deracinate 5
 declassifying
 doubtably 2
 dertrum 1
-damageableness
+damageableness 1
 dancette
 dexterity 2
 defy 6
@@ -13592,7 +13592,7 @@ drawlers 3
 dosadh 3
 distingue 1
 diseurs 2
-depuration 3
+depuration 4
 daffodowndilly 1
 dieffenbachia 4
 dissertate 1
@@ -16190,7 +16190,7 @@ dowdier
 demophon 3
 doblas
 dowdily 3
-droseras 1
+droseras 2
 dihydrol 2
 duodiodepentode 3
 dominic 3
@@ -16530,7 +16530,7 @@ draftings
 diesinker 1
 disinterred
 dallop 2
-dendrodont
+dendrodont 1
 dacryops
 disarchbishop 1
 draftsman 1
