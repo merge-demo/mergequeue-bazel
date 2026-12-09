@@ -5348,7 +5348,7 @@ cynarctomachy 1
 cyrillaceous 1
 capillary 1
 castano
-crawler 1
+crawler 2
 calibered
 castanopsis
 castanospermum 1
@@ -7973,7 +7973,7 @@ ceviche 1
 cevine 6
 cevitamic 3
 cismontane 2
-contes 2
+contes 3
 cf
 cfd 4
 ch
@@ -17447,7 +17447,7 @@ crosstrees 1
 cobbin
 cobbing
 cumulite
-causeries 1
+causeries 2
 cobble 1
 capax 1
 cobbled
