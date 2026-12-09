@@ -14878,7 +14878,7 @@ documents 2
 demonism 3
 dowitcher 2
 dolorifuge 3
-dependencies 1
+dependencies 2
 depurging 2
 deglute 1
 dodded 3
