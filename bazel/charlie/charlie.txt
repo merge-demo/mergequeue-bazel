@@ -1448,7 +1448,7 @@ calyptorhynchus
 calyptraea 3
 cradleman
 calyptranthes 1
-compresbyter 1
+compresbyter 2
 catelectrotonus 3
 coexecutor 2
 currents
@@ -19354,7 +19354,7 @@ chilloes
 clothing
 coloradan
 collies
-colorado
+colorado 1
 chagrin 2
 chorioretinitis
 coloradoite
@@ -30230,7 +30230,7 @@ cruelness 1
 cruels 2
 communbus 2
 cruent
-colmar 1
+colmar 2
 cruentation 1
 cruentous
 choop 1

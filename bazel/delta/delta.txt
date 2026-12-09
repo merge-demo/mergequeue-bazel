@@ -1245,7 +1245,7 @@ dateless 1
 datelessness 3
 denizate 1
 disserve 3
-datelining
+datelining 1
 datemark
 disenter 1
 dentalise 1
@@ -1805,7 +1805,7 @@ debarrance 3
 duryl 1
 debarring 2
 drummock 7
-delectible 1
+delectible 2
 dispiteous 4
 detubation 2
 duped 2
@@ -5836,7 +5836,7 @@ dowel 2
 divestible 2
 dislimns 3
 dulcitol 1
-dichotomously 1
+dichotomously 2
 deafforest 2
 destrier 4
 disestablishes 3
