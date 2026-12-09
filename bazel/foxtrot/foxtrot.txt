@@ -7601,7 +7601,7 @@ forespeak 4
 fecundative 2
 faradising 2
 foredune 3
-freezable 1
+freezable 2
 fervors 3
 forril 3
 festino 4
@@ -10845,7 +10845,7 @@ forficate 2
 flaminian 5
 fortified 4
 fumblingly 2
-fallout 4
+fallout 5
 frisky 3
 flagitiously 1
 forwore 1
