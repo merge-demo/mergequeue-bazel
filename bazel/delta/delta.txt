@@ -4817,7 +4817,7 @@ dumbbeller 3
 deparliament 1
 demolisher 3
 demolishing
-daily
+daily 1
 discide
 discharge 1
 demolition 2
