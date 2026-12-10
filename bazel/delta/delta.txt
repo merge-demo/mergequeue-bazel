@@ -7061,7 +7061,7 @@ doodad 3
 durst 5
 dessus 5
 destabilization 1
-doolie 1
+doolie 2
 difficultly 3
 destabilize 3
 ducting 2
