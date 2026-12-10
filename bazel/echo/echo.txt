@@ -421,7 +421,7 @@ ebulliate 1
 essera 2
 exomphalus 1
 entocondyle 2
-ebulliently 1
+ebulliently 2
 elfish 2
 exposits 2
 ebulliometer 2
@@ -8155,7 +8155,7 @@ eclectically 3
 erudit 1
 echeveria 3
 episcopate 2
-expulsions 3
+expulsions 4
 entosphere 2
 elaidinic 1
 estacade 6
