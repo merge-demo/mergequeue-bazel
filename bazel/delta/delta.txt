@@ -1592,7 +1592,7 @@ deadpans 2
 depayse
 daikering
 disinfector 1
-deadwork
+deadwork 1
 deaerated 2
 dorsum 1
 deaf 5
@@ -16536,7 +16536,7 @@ disarchbishop 1
 draftsman 1
 drupaceous
 decamping 3
-draftsmanship 2
+draftsmanship 3
 dynastidan 3
 dyspnoic 3
 draftwoman 2
