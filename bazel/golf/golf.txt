@@ -3262,7 +3262,7 @@ goetical 4
 gere 3
 gereagle 1
 gleeful 4
-gauze 4
+gauze 5
 geotropically 5
 galagala 1
 gaut 1
@@ -4308,7 +4308,7 @@ gorgonia 2
 gyneolater 1
 guinfo 2
 gelsemia 3
-germicide
+germicide 1
 gynetype 2
 gymnadenia 3
 glazieries 3
