@@ -507,7 +507,7 @@ enrolle 3
 endocrinologists 1
 explorer 3
 exceptionally 5
-epigrammatarian 2
+epigrammatarian 3
 ethnographies 2
 effeminated 2
 ecesic 3
@@ -4661,7 +4661,7 @@ endarchies 4
 exuberantness 3
 elasticizes 4
 epimerase 2
-epimerising
+epimerising 1
 eusuchian 2
 eddies 2
 excretionary 3
@@ -7070,7 +7070,7 @@ epinikian
 enzymolytic 2
 excitomuscular 1
 encompassed 2
-enumerability 3
+enumerability 4
 entry 3
 epris 3
 expansionary 1
