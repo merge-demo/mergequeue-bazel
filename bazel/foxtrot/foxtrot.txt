@@ -4851,7 +4851,7 @@ fustigate 1
 floor 5
 fickleness 5
 fooless 4
-flagstick 2
+flagstick 3
 flagworm 4
 fandangle 3
 feramorz 3
