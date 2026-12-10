@@ -5113,7 +5113,7 @@ eccentrically 4
 enslavers 1
 eremitic 1
 endochorion 1
-endochorionic 1
+endochorionic 2
 engrains 5
 elatha 2
 endocyst 1
@@ -12728,7 +12728,7 @@ epigraphist 4
 embus 1
 exopterygotism 1
 eurypygae 1
-epha 2
+epha 3
 extol 1
 espressivo
 englishman 3
@@ -13581,7 +13581,7 @@ escheating 2
 enjoinder 4
 embroiders 2
 epoxides 4
-elementally 2
+elementally 3
 excern 3
 enteroceptor 2
 endosteomas 1
