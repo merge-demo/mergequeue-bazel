@@ -9114,7 +9114,7 @@ adenalgy 2
 atebrin
 adnation 1
 axisymmetrically 1
-apocryphalness 3
+apocryphalness 4
 achetidae
 allusions 1
 allusive
@@ -22202,7 +22202,7 @@ astigmometer 1
 aglossa 2
 astigmometry
 alluviate 2
-algologist
+algologist 1
 aegritude
 atrophied 2
 astigmoscope 1
