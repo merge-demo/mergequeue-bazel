@@ -1677,7 +1677,7 @@ balneology
 breechesless 1
 balneological
 bestializing
-balneotechnics 1
+balneotechnics 2
 burberry 4
 bridemaidship 1
 balunda
@@ -4736,7 +4736,7 @@ bedlamizing
 bandlimited 1
 bedlamps 2
 boottopping 4
-betitle
+betitle 1
 benitoite 2
 butcherliness
 badmash 2
@@ -7103,7 +7103,7 @@ breadthwise 2
 butterlike 3
 bespill 2
 bathygraphic 2
-bastardies
+bastardies 1
 blurters 2
 butanolid 2
 besplatter 2
