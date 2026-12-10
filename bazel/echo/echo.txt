@@ -2406,7 +2406,7 @@ ectogenetic 5
 energist 3
 electrodeposition
 ebriosity 1
-epitrochlea 2
+epitrochlea 3
 electrodes 1
 etherization 2
 elotherium 3
