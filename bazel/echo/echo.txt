@@ -1144,7 +1144,7 @@ equivalved 2
 eupatrid 4
 easefulness 2
 editorship 2
-editorships
+editorships 1
 elasticness 2
 encrown 2
 enthrill 2
@@ -13349,7 +13349,7 @@ epicotyleal 1
 encyclopaedias 1
 ethicist 2
 extortionately 2
-enlength 2
+enlength 3
 embog 1
 enfonce 1
 excretive 2
