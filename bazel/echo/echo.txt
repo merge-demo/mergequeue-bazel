@@ -1288,7 +1288,7 @@ epinephrin 2
 eq 4
 eeriness 3
 ecostate 2
-epithalamion 4
+epithalamion 5
 encircler 4
 endogenesis 2
 eassel 3
