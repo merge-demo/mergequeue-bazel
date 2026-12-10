@@ -9234,7 +9234,7 @@ chateaus 2
 chateaux
 chatelain
 cordmaker 1
-chatelaines
+chatelaines 1
 chemotherapists 1
 corrosionproof 1
 conceive 3
