@@ -15689,7 +15689,7 @@ chirres 2
 clavy 1
 clavicembalist
 clavicembalo 2
-claviceps
+claviceps 1
 caiarara 2
 cartage
 clavichord 2
@@ -20877,7 +20877,7 @@ complicatedness
 cotarnin
 colicine 2
 carbonyls
-clonked
+clonked 1
 considerative 1
 compoundedness
 compounder
@@ -29857,7 +29857,7 @@ cystoparalysis
 crossbanding 1
 canadianism 1
 crossbar 2
-crossbars 1
+crossbars 2
 cerianthid 1
 compatience
 conflates

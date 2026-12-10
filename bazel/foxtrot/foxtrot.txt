@@ -3514,7 +3514,7 @@ fictionalizes 3
 farness 1
 fermentology 2
 fraternity 2
-fleches 2
+fleches 3
 falcones 1
 fastigiate 4
 futtock 3
@@ -11541,7 +11541,7 @@ fabling 1
 fictionize 5
 fards 3
 floeberg 7
-famulary 3
+famulary 4
 fledgy 2
 folio 2
 fretfully 3
