@@ -9037,7 +9037,7 @@ epiphyll 2
 entria 2
 ephesine 4
 emlen 1
-endothermic 1
+endothermic 2
 exocyclic 2
 equiglacial 2
 episcenium
