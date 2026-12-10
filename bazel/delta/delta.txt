@@ -5354,7 +5354,7 @@ dorsoventrad 2
 derider 1
 dorsimesal 1
 disblame
-decoyed 2
+decoyed 3
 daraf 2
 diaphoretic 4
 displaced 3
