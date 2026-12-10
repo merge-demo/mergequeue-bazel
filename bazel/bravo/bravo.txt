@@ -2260,7 +2260,7 @@ bianco 3
 bysen 1
 broadbrim 3
 bactericholia 1
-bide 2
+bide 3
 bathochromy
 bellman 2
 brownly
@@ -3792,7 +3792,7 @@ bantay 1
 bandwagons 1
 baublery 2
 baubo 2
-bauch 4
+bauch 5
 bondoc 2
 baboon 2
 bazzite 4
@@ -4415,7 +4415,7 @@ balantidiosis 3
 barrators 1
 bitstone 4
 bkcy 5
-blubberer 1
+blubberer 2
 batis 3
 befleas 2
 belchers
@@ -13658,7 +13658,7 @@ bielenite 3
 boys 3
 benzdioxdiazine 2
 bondholder 1
-billboard 3
+billboard 4
 bevelment
 bourasque 1
 ballarag 1
@@ -15967,7 +15967,7 @@ bungee 1
 bogsucker
 bufotenin 2
 brutish
-bronchocephalitis 2
+bronchocephalitis 3
 bronchoconstriction 2
 baptistries 4
 blennorrhagic 1
@@ -18047,7 +18047,7 @@ bustics 1
 barbeque 4
 banjoist 2
 bluely 2
-bugled 2
+bugled 3
 busting 4
 bustle
 birrus 1
