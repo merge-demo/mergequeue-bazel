@@ -2992,7 +2992,7 @@ barruly 4
 bedumb 1
 barsac 1
 backhatch
-becowarding
+becowarding 1
 bioassay 2
 blarneyer 1
 barstools 3
@@ -4996,7 +4996,7 @@ blowers 2
 babbools 1
 bibation 1
 bindweb 2
-ballonette
+ballonette 1
 bilinguist 3
 boodling
 buda 4
