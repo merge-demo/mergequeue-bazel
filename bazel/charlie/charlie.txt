@@ -8735,7 +8735,7 @@ convalescency
 crenelle 1
 chapelgoing 1
 cockpits
-chapelize
+chapelize 1
 chirpier
 coccolithophorid
 chapellany 1
