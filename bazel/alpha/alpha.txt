@@ -8696,7 +8696,7 @@ appareled
 allemand 2
 alleniate 1
 allentato 1
-agaty
+agaty 1
 alsine 2
 acalephan 3
 asterospondylic
@@ -8828,7 +8828,7 @@ abidance 2
 absorption 1
 atturn 2
 allocate 4
-adelina 2
+adelina 3
 anglophobes
 autoimmunization 2
 asthmatics 3
@@ -11036,7 +11036,7 @@ alopecic 1
 amorphously 1
 aristodemocracies 1
 amorphousness
-affirmatory 4
+affirmatory 5
 anguishes
 anthropometer 1
 archegone 1
@@ -22210,7 +22210,7 @@ astylar 1
 apostolos 1
 airfreighter 1
 antalkalis
-anhydromyelia 1
+anhydromyelia 2
 adiamorphic 1
 antiman 1
 advised
@@ -24591,7 +24591,7 @@ amapondo
 apollyon 1
 abrogators 1
 admixture 1
-aumaga 3
+aumaga 4
 ammobium 3
 ambergrease 2
 actinophryan 1
