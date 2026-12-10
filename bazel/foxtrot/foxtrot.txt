@@ -544,7 +544,7 @@ familiarity 1
 forewarn 3
 fluvial 3
 fortress 1
-fragmentising 2
+fragmentising 3
 filicites 2
 froggy 2
 falters 4
