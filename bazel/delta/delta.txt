@@ -6236,7 +6236,7 @@ delimited
 dialytically 4
 dermasurgery 1
 dedolomitization 3
-dermatagra 2
+dermatagra 3
 dermatophagus 2
 dermatotropic 2
 desiccator 2
@@ -6569,7 +6569,7 @@ dabchick 2
 desecrater 1
 duckfooted 2
 duet 2
-dermol 3
+dermol 4
 danburite 3
 desdemona 1
 disinvest
@@ -7257,7 +7257,7 @@ detenues 1
 dephlegmator 2
 deter 2
 deterged 2
-desertlike
+desertlike 1
 dilettantship 1
 dendrachate 2
 decliner 1
@@ -10082,7 +10082,7 @@ dauphins 3
 demological
 dynamograph
 dauerschlaf 2
-dynamometamorphic
+dynamometamorphic 1
 disseverance 2
 dynamometrical 4
 dodipole 1
@@ -16171,7 +16171,7 @@ dovetailwise 1
 drainway 1
 drinkery 1
 dowager 1
-dits 2
+dits 3
 demospongiae 2
 dowagers 1
 dispersions 2
@@ -18203,7 +18203,7 @@ dundasite
 didascalar 1
 downfallen
 depersonalize 1
-delights 4
+delights 5
 ditetragonal 2
 dentatocostate
 diamagnetometer 1
