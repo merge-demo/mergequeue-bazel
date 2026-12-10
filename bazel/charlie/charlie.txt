@@ -1034,7 +1034,7 @@ cyrilla
 capsulated
 cher 1
 compression
-calathus 1
+calathus 2
 calatrava 1
 calavance
 calbroben 1
@@ -6014,7 +6014,7 @@ cryptostomata 2
 catholicalness 1
 chalkography
 catholicisation 1
-choreographs 1
+choreographs 2
 catholicised 1
 catholicist
 chaitya
@@ -10024,7 +10024,7 @@ canephors
 cephalotripsy
 chersydridae 3
 chert
-childishness
+childishness 1
 calcarate 1
 controvert 1
 caverned 1
@@ -14236,7 +14236,7 @@ counterstruggle
 circumincession
 circuminsession 1
 creoles
-canhoop
+canhoop 1
 circumintestinal 1
 circumitineration
 circumjacence 1
@@ -16328,7 +16328,7 @@ cliqueier 3
 cretinize
 cliqueyness 1
 cytome 1
-cliques 4
+cliques 5
 collocalia
 cliquy 1
 creasol 3

@@ -3610,7 +3610,7 @@ embows 2
 exanimate 2
 enculturate 2
 entamoeba 2
-encyclopaediac 4
+encyclopaediac 5
 effusive 1
 equivalents 1
 enchainement 1
@@ -10419,7 +10419,7 @@ ectocranial 5
 ensuite 2
 endemiological 1
 electrotheraputical 3
-ecblastpsis 3
+ecblastpsis 4
 epileptical 1
 educators 1
 emoters 3
