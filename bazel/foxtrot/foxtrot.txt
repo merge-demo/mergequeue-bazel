@@ -462,7 +462,7 @@ folkmoter 1
 foliosity 2
 facticity 1
 faithworthiness 2
-fireplaces 3
+fireplaces 4
 faitours 1
 fornicatress 5
 fomented 2
@@ -2161,7 +2161,7 @@ faery 3
 fondants 2
 frontpiece 4
 fructiferously 2
-ferrous 1
+ferrous 2
 fingerberry 2
 felony
 foreignership 2
