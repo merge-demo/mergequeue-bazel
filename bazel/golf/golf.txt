@@ -3817,7 +3817,7 @@ grippal 3
 gaudily 1
 gouaree 2
 gaul 2
-gygis 2
+gygis 3
 gibstaff 5
 greyhound 1
 gratefulness 5
@@ -5205,7 +5205,7 @@ gastrologically 5
 gabbiest 2
 gnosticizer 2
 gunated
-glouted 2
+glouted 3
 gaposis 1
 galore 4
 gemara 3
@@ -7037,7 +7037,7 @@ gigameter 1
 gaudish 5
 gooseberry 2
 gimbaled 2
-gramash 3
+gramash 4
 greenweed 3
 glacially 2
 galilees 3
@@ -7469,7 +7469,7 @@ guereza 1
 glossist 4
 grabbier 2
 grunerite 5
-gourmandizer 4
+gourmandizer 5
 grapplement 1
 gomerals 6
 gasconaded 5
