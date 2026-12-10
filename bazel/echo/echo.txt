@@ -6476,7 +6476,7 @@ ensorceled 1
 encephalometer 2
 earfuls 2
 encheck 1
-exercisable 2
+exercisable 3
 ensorcellment 2
 ensorrow 3
 encumberment 1
@@ -9041,7 +9041,7 @@ endothermic 1
 exocyclic 2
 equiglacial 2
 episcenium
-empyreans 3
+empyreans 4
 eperotesis 1
 epibranchial 2
 ectocyst 4
