@@ -663,7 +663,7 @@ basos 2
 briars
 barren 3
 brioche 2
-bicorne 1
+bicorne 2
 bombo 2
 bungey
 biannual 2
@@ -4421,7 +4421,7 @@ befleas 2
 belchers
 bypassing 2
 becloaks 3
-blackfriars 2
+blackfriars 3
 batule 1
 bandleader 3
 becloak 2
@@ -4876,7 +4876,7 @@ bedur
 brimmingly 3
 backsplicing 2
 beaded
-bedeswomen 4
+bedeswomen 5
 belavendered 1
 blanket 2
 boucl 3
