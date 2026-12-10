@@ -3778,7 +3778,7 @@ grincome 2
 giantsize
 gaub 5
 gonging 2
-genoblastic 1
+genoblastic 2
 gobbets 3
 gouvernantes 2
 giarra 3
@@ -10044,7 +10044,7 @@ guerdoner 6
 gasterozooid 2
 greatheart 5
 grandnephew 3
-gospelers 4
+gospelers 5
 gonidiferous 3
 gadflies 4
 geomorphologist
