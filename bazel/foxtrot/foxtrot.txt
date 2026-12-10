@@ -6034,7 +6034,7 @@ folletto 2
 flabbiness 3
 fresco 2
 fermorite 7
-flightiness 3
+flightiness 4
 finger 2
 fontange 7
 forgab 2
@@ -10484,7 +10484,7 @@ frostings 1
 fanzine
 finises 4
 fervencies 3
-floggable 5
+floggable 6
 felsosphaerite 4
 frostroot 2
 floe 5
