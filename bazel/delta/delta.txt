@@ -7257,7 +7257,7 @@ detenues 1
 dephlegmator 2
 deter 2
 deterged 2
-desertlike
+desertlike 1
 dilettantship 1
 dendrachate 2
 decliner 1
