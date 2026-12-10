@@ -4308,7 +4308,7 @@ gorgonia 2
 gyneolater 1
 guinfo 2
 gelsemia 3
-germicide
+germicide 1
 gynetype 2
 gymnadenia 3
 glazieries 3
