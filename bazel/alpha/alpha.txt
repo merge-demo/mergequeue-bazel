@@ -8806,7 +8806,7 @@ anfractuousness
 airtightness 1
 ascoma 1
 apterygote 1
-acetylcholinesterase
+acetylcholinesterase 1
 afforests 2
 acescents 1
 alodial 1
@@ -20995,7 +20995,7 @@ ascertaining
 ametoecious 2
 ascertains 1
 ascendant
-arthropterous 3
+arthropterous 4
 ascescency 3
 ascescent 2
 asceses 1
