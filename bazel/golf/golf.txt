@@ -1462,7 +1462,7 @@ grillages 4
 glamouring 5
 gasalier 4
 gaoler 2
-gowks 3
+gowks 4
 gamma 4
 gerousia
 gynocardia 5
@@ -6789,7 +6789,7 @@ galiot 3
 gavyuti 2
 ganglioside 1
 gossiping 3
-geront 6
+geront 7
 gymnogyps 3
 gentilitial 4
 gyrostatics 3
