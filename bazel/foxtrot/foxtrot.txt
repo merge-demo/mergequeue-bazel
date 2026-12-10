@@ -261,7 +261,7 @@ flightily 1
 foetors 3
 faders 1
 firedamp 1
-fadge 5
+fadge 6
 furfuramide 3
 furniment 5
 fermery 2
@@ -3368,7 +3368,7 @@ fiel 1
 falconer 2
 forgetive 2
 firmisternia 4
-flashers 4
+flashers 5
 fieldish 1
 funereality 3
 fattener 4
@@ -7435,7 +7435,7 @@ firefall 2
 floperoo 3
 forevalue 2
 firstship 3
-forcibility 3
+forcibility 4
 forcibleness 3
 filosa 3
 furnacite 3
