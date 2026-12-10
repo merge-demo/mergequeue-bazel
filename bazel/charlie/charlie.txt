@@ -2791,7 +2791,7 @@ cannonarchy
 cannonballed 1
 commercialistic 1
 conglutination 2
-cannoneer
+cannoneer 1
 capitella 1
 chemicophysiological 1
 calycozoon
@@ -6907,7 +6907,7 @@ celtuce 3
 calor 1
 closefisted 2
 cembalo
-cembalon
+cembalon 1
 curiousnesses 1
 chrome 1
 caecostomy 3
