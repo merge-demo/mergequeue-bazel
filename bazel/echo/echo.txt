@@ -10604,7 +10604,7 @@ eparchate 1
 eledone 1
 enterpriseless 2
 epiplopexy 4
-eyewaters 1
+eyewaters 2
 educate 1
 egoizer 1
 eutechnic 2
@@ -11937,7 +11937,7 @@ ecole 3
 espousals 3
 endamebas 2
 exchanges 3
-eristical
+eristical 1
 electrotherapist 2
 exalter 3
 exocataphoria 1
