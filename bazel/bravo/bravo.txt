@@ -9233,7 +9233,7 @@ bipinnatipartite 3
 butyrals 2
 bow 1
 bipinnatisect 1
-bobsledding 1
+bobsledding 2
 brighter
 bipyramid
 bring 3
@@ -13702,7 +13702,7 @@ backsliders
 buchanan
 bourtree 3
 bombination 1
-barrenly
+barrenly 1
 betallow 3
 bookplate 1
 benighten 1
