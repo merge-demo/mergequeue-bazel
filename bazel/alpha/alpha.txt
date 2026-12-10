@@ -6742,7 +6742,7 @@ appellatory
 antioxygen 1
 amplifies 2
 accepters 2
-armyworm 4
+armyworm 5
 alliage 1
 abucco 2
 alt 3
@@ -7113,7 +7113,7 @@ aphoriser 1
 arthresthesia 1
 albuminized 3
 androides 1
-amissness 1
+amissness 2
 arythmic
 akkadian
 akmite
