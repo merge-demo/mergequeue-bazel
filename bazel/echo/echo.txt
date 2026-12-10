@@ -11330,7 +11330,7 @@ ecaudata 4
 esiphonal 1
 eluviated 1
 ergatoid 2
-evenglow 2
+evenglow 3
 erenach 2
 eneid 3
 erudite 4
@@ -13260,7 +13260,7 @@ execrable 2
 explicates 3
 euglenoidina
 eyewitness
-explicator 1
+explicator 2
 eriodendron 3
 epilobiaceae 1
 endotoxoid 3
