@@ -16328,7 +16328,7 @@ cliqueier 3
 cretinize
 cliqueyness 1
 cytome 1
-cliques 4
+cliques 5
 collocalia
 cliquy 1
 creasol 3
@@ -27634,7 +27634,7 @@ coolheaded 1
 chamfered
 croquette 2
 cowbanes 3
-corticosteroid
+corticosteroid 1
 cowberry 5
 cardiology 2
 circumplect
