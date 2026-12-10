@@ -4179,7 +4179,7 @@ glycoproteid 3
 gastroarthritis
 goodly 2
 guaranin 2
-gemmule 2
+gemmule 3
 gaslit 2
 gainful
 gyrocompass 2
@@ -9210,7 +9210,7 @@ gripping 3
 gelandesprung 3
 glycocin 3
 guayule 3
-goshawful 4
+goshawful 5
 geologists 5
 germanous 2
 guaka

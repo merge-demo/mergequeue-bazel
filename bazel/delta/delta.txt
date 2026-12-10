@@ -7051,7 +7051,7 @@ desserts
 dykage 1
 dessertspoon 2
 distillage 2
-disenthroning
+disenthroning 1
 duramen 2
 destinezite 4
 driveable 3
@@ -18383,7 +18383,7 @@ decontrols 1
 daviesia 1
 duodenums 1
 dysphagia 2
-denter
+denter 1
 dimorphite 3
 damsons 4
 deepfreezing
