@@ -4834,7 +4834,7 @@ gouaches 3
 garookuh 4
 glacierist 3
 graphemes 6
-glaciers 3
+glaciers 4
 gowns 3
 gymnothorax 4
 gladhearted 4
@@ -5085,7 +5085,7 @@ gillied 3
 grasni 3
 guddler 1
 glassines 1
-galloping 2
+galloping 3
 glassiness 3
 glasslikeness 2
 goosefoots 4
@@ -10356,7 +10356,7 @@ gallivorous 3
 glaur 2
 grouseberry 4
 gelate 6
-garretmaster 1
+garretmaster 2
 gynic 6
 gonidiospore 6
 gastrothecal 4
