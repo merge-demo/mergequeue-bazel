@@ -4011,7 +4011,7 @@ cycadiform
 carcinological 3
 carcinoma
 carbocyclic 3
-curtesy 1
+curtesy 2
 carcinomata
 corroborees 2
 cutcheries
@@ -11191,7 +11191,7 @@ chloramphenicol 1
 caperwort
 chilopodous 1
 chloranemia
-couchy
+couchy 1
 chloranemic 1
 chuffs
 chloranhydride 1
@@ -26662,7 +26662,7 @@ costrels 1
 chessart 1
 compilation
 counteraction 2
-calcaneotibial
+calcaneotibial 1
 calamumi 1
 compatibly 2
 contendere

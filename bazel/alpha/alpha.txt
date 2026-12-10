@@ -4348,7 +4348,7 @@ atelectasis
 adsmithing
 adelocerous 1
 aikuchi 1
-autotriploid
+autotriploid 1
 adsorbability 3
 archpuritan 2
 allocryptic 1
@@ -9774,7 +9774,7 @@ appanages 1
 amalfitan
 amalgam
 ammochaetae 1
-apophonies 3
+apophonies 4
 amalgamate
 ambolic 2
 adjutory 1
@@ -19161,11 +19161,11 @@ antipolo 1
 aggravated 1
 antispastic 2
 adjiger
-allentiac 4
+allentiac 5
 arthropoda 1
 accessorized 1
 arctan
-attendances 1
+attendances 2
 abusable 1
 antepretonic 1
 antiparliamenteer 3
