@@ -7051,7 +7051,7 @@ desserts
 dykage 1
 dessertspoon 2
 distillage 2
-disenthroning
+disenthroning 1
 duramen 2
 destinezite 4
 driveable 3
