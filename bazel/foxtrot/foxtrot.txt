@@ -4870,7 +4870,7 @@ forearm
 froglet 5
 flagellatory
 ferocities 2
-formalness 3
+formalness 4
 followable 2
 fulgora 1
 flails 2
@@ -9667,7 +9667,7 @@ fowled 4
 flipflop
 foretoken 5
 faldstool 1
-fringe 2
+fringe 3
 fouquieria 2
 foldouts 1
 fourfiusher 3
