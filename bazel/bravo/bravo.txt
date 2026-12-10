@@ -1826,7 +1826,7 @@ bandeau 1
 betula 2
 bancus
 backstabber 1
-bandelette 1
+bandelette 2
 banderma 2
 banderol 2
 banderole 1
@@ -13679,7 +13679,7 @@ bourgeoisie 1
 blessingly 4
 butine 1
 breadlessness
-bourgeons 2
+bourgeons 3
 bourignian 1
 bragas 2
 blanketmaker 7
