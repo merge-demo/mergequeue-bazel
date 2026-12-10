@@ -3738,7 +3738,7 @@ caravanserai
 chromoxylography
 caravanserial
 companeros 2
-caravel
+caravel 1
 confuse
 caravels 1
 cosen
@@ -30586,7 +30586,7 @@ cuboidal 1
 cuneocuboid 1
 caldera 2
 cellarette
-cuboides
+cuboides 1
 casanovas 1
 cuboids
 chondropharyngeal 2

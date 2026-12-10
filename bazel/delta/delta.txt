@@ -1984,7 +1984,7 @@ dupondidii 1
 disvalue 6
 dopant 1
 discostate 1
-debuted 3
+debuted 4
 debuting 2
 desirable 1
 diced 4
@@ -13363,7 +13363,7 @@ disequilibria
 disputisoun
 duala 2
 disheartens
-distributively
+distributively 1
 daguerreotypes 3
 disporting 2
 discanting 2
