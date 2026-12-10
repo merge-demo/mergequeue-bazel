@@ -16786,7 +16786,7 @@ decolorate 1
 demitube 1
 demirobe 2
 dyscrasial
-detritivorous 2
+detritivorous 3
 dichroscopic 1
 diprimary
 drawbore
