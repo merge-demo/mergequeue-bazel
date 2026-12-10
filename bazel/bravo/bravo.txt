@@ -1340,7 +1340,7 @@ beggarliness
 burlap 2
 brayed 3
 butterbump 1
-betwixen
+betwixen 1
 balconies 2
 breeziness 2
 bacule 2
