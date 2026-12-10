@@ -6855,7 +6855,7 @@ bioluminescent 1
 bescourge 2
 baboos 1
 buckeroos 3
-bust 2
+bust 3
 bescramble 3
 bescreen
 barit 1
