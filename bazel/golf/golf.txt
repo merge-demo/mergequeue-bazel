@@ -3778,7 +3778,7 @@ grincome 2
 giantsize
 gaub 5
 gonging 2
-genoblastic 1
+genoblastic 2
 gobbets 3
 gouvernantes 2
 giarra 3
