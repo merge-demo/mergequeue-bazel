@@ -1462,7 +1462,7 @@ grillages 4
 glamouring 5
 gasalier 4
 gaoler 2
-gowks 3
+gowks 4
 gamma 4
 gerousia
 gynocardia 5
@@ -3817,7 +3817,7 @@ grippal 3
 gaudily 1
 gouaree 2
 gaul 2
-gygis 2
+gygis 3
 gibstaff 5
 greyhound 1
 gratefulness 5
@@ -5205,7 +5205,7 @@ gastrologically 5
 gabbiest 2
 gnosticizer 2
 gunated
-glouted 2
+glouted 3
 gaposis 1
 galore 4
 gemara 3
@@ -6789,7 +6789,7 @@ galiot 3
 gavyuti 2
 ganglioside 1
 gossiping 3
-geront 6
+geront 7
 gymnogyps 3
 gentilitial 4
 gyrostatics 3
@@ -7037,7 +7037,7 @@ gigameter 1
 gaudish 5
 gooseberry 2
 gimbaled 2
-gramash 3
+gramash 4
 greenweed 3
 glacially 2
 galilees 3
@@ -7469,7 +7469,7 @@ guereza 1
 glossist 4
 grabbier 2
 grunerite 5
-gourmandizer 4
+gourmandizer 5
 grapplement 1
 gomerals 6
 gasconaded 5
@@ -8325,7 +8325,7 @@ glaucodot 5
 gilenyer 2
 greenslade 2
 gracefulness
-greyer 1
+greyer 2
 gau 3
 glucuronidase 3
 giansar 2
@@ -10000,7 +10000,7 @@ geophysically 3
 graveness 5
 gargled 2
 gelatinify 5
-galago 6
+galago 7
 grignet 6
 gaslike 6
 gateau
