@@ -25118,7 +25118,7 @@ chirotherium 2
 coinstantaneous
 corequisite 1
 corer
-combinantive 3
+combinantive 4
 corers
 cores
 carbonates 2
