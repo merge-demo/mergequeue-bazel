@@ -4522,7 +4522,7 @@ escudo 2
 encephalomeningocele 2
 evenglome
 endoerythrocytic 1
-entothorax 3
+entothorax 4
 embiidae 2
 encephalomyelitic 1
 epochally 1
@@ -9477,7 +9477,7 @@ emergences 3
 ethmomaxillary 2
 escortee 2
 escorts 4
-escot
+escot 1
 endbrain 3
 emperor 2
 enghosted
