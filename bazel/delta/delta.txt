@@ -7114,7 +7114,7 @@ destroy 2
 divisionally 2
 dollops 2
 dietical 2
-dolthead 1
+dolthead 2
 diagnostic 2
 dicoccous 2
 destructions 1
@@ -16786,7 +16786,7 @@ decolorate 1
 demitube 1
 demirobe 2
 dyscrasial
-detritivorous 2
+detritivorous 3
 dichroscopic 1
 diprimary
 drawbore
