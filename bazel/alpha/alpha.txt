@@ -8808,7 +8808,7 @@ ascoma 1
 apterygote 1
 acetylcholinesterase 1
 afforests 2
-acescents 1
+acescents 2
 alodial 1
 antisensuously
 allium 3
@@ -24862,7 +24862,7 @@ avouchers 3
 abetment 2
 avour
 aback 1
-avoutry
+avoutry 1
 antinodal 4
 arthroplasty 2
 anguishously
