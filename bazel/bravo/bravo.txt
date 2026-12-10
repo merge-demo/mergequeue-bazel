@@ -4143,7 +4143,7 @@ bearward 2
 bearwort
 boanthropy
 bravadoing 2
-beasthood
+beasthood 1
 bacons 2
 biomedical
 blenched 2
@@ -12791,7 +12791,7 @@ booleans 3
 booleys 2
 bardy 2
 booly 4
-backhanding 2
+backhanding 3
 betatters 3
 book 3
 borocarbide 1
