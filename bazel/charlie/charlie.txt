@@ -1412,7 +1412,7 @@ cadmopone
 clochards 2
 carfuls 1
 calinut 2
-caliologist 1
+caliologist 2
 calipashes
 calipee
 calipees 1
@@ -3560,7 +3560,7 @@ calvarias
 captives
 comatulae 2
 captor 1
-capturable
+capturable 1
 catechized
 capture 2
 captured
@@ -4730,7 +4730,7 @@ collages 2
 carpeting 2
 carpetlayer 1
 carpetmaking 1
-clubability
+clubability 1
 captivation 1
 carpets 1
 chant 2
@@ -28638,7 +28638,7 @@ crematorial 2
 crematoriria 3
 crematorium
 cremators 3
-coronule 1
+coronule 2
 crembalum 1
 cutties
 cremes
@@ -30817,7 +30817,7 @@ carroty 2
 cytotechnology 1
 cochleary 2
 conchologize
-cullers 3
+cullers 4
 cullet
 cullets 1
 carload 1

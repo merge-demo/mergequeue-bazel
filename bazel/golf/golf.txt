@@ -1955,7 +1955,7 @@ gorbellied 2
 glutetei 5
 gruft 6
 gustoso 2
-gastrilegous 1
+gastrilegous 2
 gamasidae 4
 gobans 1
 gauleiter 4
@@ -3257,12 +3257,12 @@ graywacke 1
 gruellers 2
 glucemia 4
 geometrising 2
-geosynclines 3
+geosynclines 4
 goetical 4
 gere 3
 gereagle 1
 gleeful 4
-gauze 4
+gauze 5
 geotropically 5
 galagala 1
 gaut 1
@@ -4308,7 +4308,7 @@ gorgonia 2
 gyneolater 1
 guinfo 2
 gelsemia 3
-germicide
+germicide 1
 gynetype 2
 gymnadenia 3
 glazieries 3
@@ -8399,7 +8399,7 @@ gizzards 2
 gulping 2
 grippes 3
 giantry 2
-gunplay 4
+gunplay 5
 ghawazi 2
 grainfield 3
 gallinacei
