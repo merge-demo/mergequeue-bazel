@@ -1990,7 +1990,7 @@ firespout 1
 forerake 1
 fitched 1
 flossflower 3
-fortunel 2
+fortunel 3
 floative 5
 fayed 3
 futiley 1
@@ -9485,7 +9485,7 @@ friseur 2
 financed 3
 fishwoman 1
 facinorous 4
-ffa 3
+ffa 4
 frauleins 2
 formaliter 7
 fissiparousness 3
