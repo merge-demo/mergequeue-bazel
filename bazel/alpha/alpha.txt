@@ -2343,7 +2343,7 @@ acies 1
 altometer 1
 acanthopod 3
 acyetic 1
-apprehend 1
+apprehend 2
 albeit 2
 autocrat 2
 aciform
@@ -15697,7 +15697,7 @@ adenosarcomas
 aaliis
 aquaphobia 3
 antipapistical
-afterfriend
+afterfriend 1
 amercement 1
 aurothiosulphate 2
 antiparallel 3

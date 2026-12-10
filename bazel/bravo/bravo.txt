@@ -2846,7 +2846,7 @@ backslashes 3
 bitterbump 4
 bullionist 2
 buttonmold 1
-barbery 2
+barbery 3
 barrabora
 barrack
 borh 2
@@ -6146,7 +6146,7 @@ baubees 1
 brangle
 bushlands 4
 bravo 2
-bisexuals
+bisexuals 1
 benefices 3
 blackthorn
 bluebonnet 1
