@@ -2312,7 +2312,7 @@ antinationalization 2
 asmear
 anacamptically
 acidoses 1
-antiradically
+antiradically 1
 afternoon
 acidosteophyte
 arecuna 1
@@ -22210,7 +22210,7 @@ astylar 1
 apostolos 1
 airfreighter 1
 antalkalis
-anhydromyelia 1
+anhydromyelia 2
 adiamorphic 1
 antiman 1
 advised
@@ -24591,7 +24591,7 @@ amapondo
 apollyon 1
 abrogators 1
 admixture 1
-aumaga 3
+aumaga 4
 ammobium 3
 ambergrease 2
 actinophryan 1
