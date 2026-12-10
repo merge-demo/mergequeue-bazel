@@ -25325,7 +25325,7 @@ corncrib 1
 crisply 4
 centripetal 2
 condylion
-corncribs 1
+corncribs 2
 corncrusher
 ce 1
 coldbloodedness 2
