@@ -5083,7 +5083,7 @@ alloys
 agrostographical
 aerotropism 1
 allantois
-aeruginous
+aeruginous 1
 aerugo 1
 aes 2
 autosepticemia 2
