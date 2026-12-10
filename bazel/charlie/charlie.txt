@@ -3217,7 +3217,7 @@ carpodacus
 cameleon 1
 capillitium
 capillose
-caping
+caping 1
 coelelminthes
 cauli 2
 centrotus
@@ -4462,7 +4462,7 @@ choruslike
 crackleware 2
 carlylean
 carlyleian
-chiromantical 2
+chiromantical 3
 catwood
 carlylian 1
 consignation 2
@@ -15187,7 +15187,7 @@ clair
 clairaudience
 countertug 3
 claire
-coloristic 1
+coloristic 2
 citromyces
 conditionalities 1
 cornicle 1
@@ -28137,7 +28137,7 @@ cento
 circumstance 1
 craniography
 clovered
-cranioid 1
+cranioid 2
 checkable 3
 craniology 1
 craniom
