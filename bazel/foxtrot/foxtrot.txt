@@ -7077,7 +7077,7 @@ footful 1
 foolhardiness 6
 fabulousness 4
 foolhardiship 1
-foredeck 5
+foredeck 6
 flapperdom 1
 fraken 1
 fledge 2
@@ -10484,7 +10484,7 @@ frostings 1
 fanzine
 finises 4
 fervencies 3
-floggable 4
+floggable 5
 felsosphaerite 4
 frostroot 2
 floe 5
