@@ -2949,7 +2949,7 @@ elliptical 2
 embarrassments 3
 eyewinks 2
 elicitation 4
-elicitor 1
+elicitor 2
 equivalvular 1
 enricher 5
 exploiters 1
@@ -10960,7 +10960,7 @@ esopus 2
 envoy 5
 eggy 2
 eupotamic 2
-encoignure
+encoignure 1
 esparcet 3
 equivocalness 3
 echiurid 4
@@ -12355,7 +12355,7 @@ edgeling 1
 evase 2
 expects 3
 exhibitors 4
-endorsers 1
+endorsers 2
 excrescencies 3
 exflect 2
 endower
