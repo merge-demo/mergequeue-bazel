@@ -9331,7 +9331,7 @@ acclimatizable 2
 aboiteau 3
 amphibiontic
 acerose 3
-alphabetic
+alphabetic 1
 abbotships
 adenolymphoma 2
 affectation 2
@@ -16470,7 +16470,7 @@ arthrogenous
 arctoidea
 airish 1
 anusim 1
-amphiboliferous 1
+amphiboliferous 2
 argyrosomus
 abietinic 1
 almacantar
