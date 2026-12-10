@@ -4693,7 +4693,7 @@ forefeeling 1
 fixidity 7
 fixing 1
 flannelleaf 2
-fixt
+fixt 1
 furca 4
 flopwing 5
 fangs
@@ -5331,7 +5331,7 @@ filial 2
 fant 3
 forcepslike 2
 foulmouthedly 2
-fiddlebrained 1
+fiddlebrained 2
 flimflam 1
 focusses 1
 fldxt 1
