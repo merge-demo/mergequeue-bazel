@@ -15099,7 +15099,7 @@ distylar 2
 diagrammable 2
 disfrequent 2
 dogmatise 1
-dogmatised 2
+dogmatised 3
 dressoirs 1
 dogmatizer 1
 dispensator
@@ -16481,7 +16481,7 @@ deliveryman
 deepwater 4
 dandies
 disnumber
-depside 1
+depside 2
 dracontic 1
 dwellings 1
 dairywoman 2
@@ -17176,7 +17176,7 @@ dribbing 1
 drippage 1
 drippers
 deddy 3
-diathermotherapy
+diathermotherapy 1
 drippier 4
 damans 1
 dowily 2
