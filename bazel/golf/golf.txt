@@ -3786,7 +3786,7 @@ gherao 1
 giarre 1
 gastaldo 2
 governing
-geobios 4
+geobios 5
 gallantry 1
 gibber 1
 gaslightness 2
@@ -7780,7 +7780,7 @@ gnomish 2
 gralline 4
 gadman
 gray 1
-getaway
+getaway 1
 greasily 3
 goosishly 1
 gemmative 5
