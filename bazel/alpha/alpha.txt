@@ -22835,7 +22835,7 @@ atmometric
 allheal
 atmosphereful 2
 anatomization 1
-apachite
+apachite 1
 agamic 2
 apanaging 2
 aedilitian 1
