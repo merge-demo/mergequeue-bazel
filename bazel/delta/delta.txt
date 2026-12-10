@@ -1592,7 +1592,7 @@ deadpans 2
 depayse
 daikering
 disinfector 1
-deadwork
+deadwork 1
 deaerated 2
 dorsum 1
 deaf 5
