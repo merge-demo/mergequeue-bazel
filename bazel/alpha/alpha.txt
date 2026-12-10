@@ -21103,7 +21103,7 @@ ascones 2
 asconoid 2
 abaff
 air 1
-ascophore 2
+ascophore 3
 alfas
 aerobiont 1
 aclydes 1
