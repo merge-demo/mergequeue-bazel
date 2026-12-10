@@ -7615,7 +7615,7 @@ edelweiss 1
 epiclinal 2
 ecstaticize 3
 enteric
-epicoele
+epicoele 1
 elkesaite 1
 extolment 2
 espinos 2
