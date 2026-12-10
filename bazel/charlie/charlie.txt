@@ -3217,7 +3217,7 @@ carpodacus
 cameleon 1
 capillitium
 capillose
-caping
+caping 1
 coelelminthes
 cauli 2
 centrotus
@@ -28137,7 +28137,7 @@ cento
 circumstance 1
 craniography
 clovered
-cranioid 1
+cranioid 2
 checkable 3
 craniology 1
 craniom
