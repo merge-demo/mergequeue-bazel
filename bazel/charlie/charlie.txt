@@ -16623,7 +16623,7 @@ clewed 1
 clos 2
 clodknocker 2
 curiologic
-closable 1
+closable 2
 closeable 1
 closecross 2
 closed 1
