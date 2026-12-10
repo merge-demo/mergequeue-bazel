@@ -12477,7 +12477,7 @@ dertrum 1
 damageableness 1
 dancette
 dexterity 2
-defy 6
+defy 7
 deboise 1
 demesne 2
 dislimb 2
@@ -13304,7 +13304,7 @@ directrix 1
 disproportional 1
 dossety 1
 disproportionately 1
-dynamism 1
+dynamism 2
 demographics 2
 demorphinization 3
 dispropriate 1
