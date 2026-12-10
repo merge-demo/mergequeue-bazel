@@ -15689,7 +15689,7 @@ chirres 2
 clavy 1
 clavicembalist
 clavicembalo 2
-claviceps
+claviceps 1
 caiarara 2
 cartage
 clavichord 2
