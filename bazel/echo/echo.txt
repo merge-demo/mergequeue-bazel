@@ -7342,7 +7342,7 @@ economy 5
 epanorthidae 1
 electrojet 6
 ephorates 1
-enravishment 2
+enravishment 3
 epapophysis 3
 easeled 2
 evangeliser
