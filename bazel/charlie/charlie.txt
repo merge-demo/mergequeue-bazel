@@ -3560,7 +3560,7 @@ calvarias
 captives
 comatulae 2
 captor 1
-capturable
+capturable 1
 catechized
 capture 2
 captured
