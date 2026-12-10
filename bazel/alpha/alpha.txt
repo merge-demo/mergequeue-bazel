@@ -6956,7 +6956,7 @@ alogism 3
 acetaldehydrase
 aissor 1
 age 1
-ashot
+ashot 1
 antiferromagnet 1
 aitch 1
 asphaltene 1
