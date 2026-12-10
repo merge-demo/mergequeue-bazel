@@ -1179,7 +1179,7 @@ eident 1
 educatable 3
 educatedness
 electrolyzable 2
-eudiometric 2
+eudiometric 3
 educates 5
 engrainedly 2
 egrimony 3
@@ -7876,7 +7876,7 @@ endonuclease 5
 epilimnia 3
 epigrams 2
 entozoan 2
-epiguanine 2
+epiguanine 3
 elementate 2
 enablement 2
 eireannach
