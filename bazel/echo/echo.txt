@@ -354,7 +354,7 @@ electrodynamic 2
 enchantment 3
 empeirema 2
 epacridaceous 3
-espying 2
+espying 3
 emulsifier 1
 epitaphless 2
 eavedrop 3
@@ -3843,7 +3843,7 @@ espriella 1
 enring 3
 emboweler 2
 estamene 1
-emery
+emery 1
 evitate 3
 europa
 emerying 3
@@ -9144,7 +9144,7 @@ ermanrich 4
 endotheca 1
 entailer
 epizoarian 1
-equiponderancy 4
+equiponderancy 5
 ermiline 1
 epidemy 1
 ermined 3
