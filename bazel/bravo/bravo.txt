@@ -1614,7 +1614,7 @@ burletta 2
 butyrous 2
 balloted 1
 ballotist 3
-ballots 3
+ballots 4
 ballottement
 backlotter 3
 baronage 1
@@ -14102,7 +14102,7 @@ butsudan 1
 brekkle 5
 bumbaze 4
 brighteyes 1
-birdlore 1
+birdlore 2
 brachiosaur 2
 brachiosaurus 3
 brachyphyllum 3
@@ -16138,7 +16138,7 @@ butylated 2
 broomshank 1
 blotting 1
 broomstraw 2
-bonelessness 1
+bonelessness 2
 befret
 billowing 1
 botryomycotic 1

@@ -12485,7 +12485,7 @@ coincidences 1
 chromonematal
 cataphracti 1
 chromoparous 1
-chromophage 1
+chromophage 2
 chromophane 1
 coopee 1
 chromophil 1
@@ -23086,7 +23086,7 @@ confocal
 conspirative 1
 conspirators 2
 carotid 3
-carraways
+carraways 1
 conspiratress 1
 conspire
 curiality 2
