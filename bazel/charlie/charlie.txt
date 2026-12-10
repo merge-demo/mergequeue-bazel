@@ -3560,7 +3560,7 @@ calvarias
 captives
 comatulae 2
 captor 1
-capturable
+capturable 1
 catechized
 capture 2
 captured
@@ -4730,7 +4730,7 @@ collages 2
 carpeting 2
 carpetlayer 1
 carpetmaking 1
-clubability
+clubability 1
 captivation 1
 carpets 1
 chant 2
