@@ -1445,7 +1445,7 @@ fatuitous 1
 foothil 1
 familiarise 1
 floorwalkers 3
-fringing 1
+fringing 2
 fetched 5
 fatuoid 2
 fatuus 5
@@ -3368,7 +3368,7 @@ fiel 1
 falconer 2
 forgetive 2
 firmisternia 4
-flashers 3
+flashers 4
 fieldish 1
 funereality 3
 fattener 4
@@ -9795,7 +9795,7 @@ fusionism 3
 forisfamiliate 3
 fyrdung 2
 fatals 1
-farrows 3
+farrows 4
 feldspathic 4
 fodge 2
 floweret
