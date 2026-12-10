@@ -3669,7 +3669,7 @@ deglutition 1
 deglutitious 1
 degold 3
 decathlon
-disinhibition
+disinhibition 1
 decomposite 1
 dysteleological 2
 degorge 3
@@ -11353,7 +11353,7 @@ difficulties 3
 diggers 1
 dischargeable 1
 dispirited 1
-dilacerating 1
+dilacerating 2
 deodands 3
 dowhacky 2
 devoter 1
