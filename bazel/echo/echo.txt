@@ -9477,7 +9477,7 @@ emergences 3
 ethmomaxillary 2
 escortee 2
 escorts 4
-escot
+escot 1
 endbrain 3
 emperor 2
 enghosted
