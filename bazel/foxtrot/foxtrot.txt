@@ -836,7 +836,7 @@ fermi 1
 fashioner
 faddishness
 finestill 4
-fractures 3
+fractures 4
 freckened 2
 freedoot 3
 fervorous 3
@@ -3563,7 +3563,7 @@ fistule 5
 flexibility 2
 formularise 1
 filarian 1
-fattily 4
+fattily 5
 fluoryl 4
 filaricidal 3
 filariids 4
