@@ -3587,7 +3587,7 @@ embossing 6
 emulsifications 3
 embossman 2
 esophagoplegia
-enchantery 1
+enchantery 2
 emanent 2
 edifier 3
 extracellularly 3
@@ -7342,7 +7342,7 @@ economy 5
 epanorthidae 1
 electrojet 6
 ephorates 1
-enravishment 2
+enravishment 3
 epapophysis 3
 easeled 2
 evangeliser
