@@ -1650,7 +1650,7 @@ balmarcodes 2
 balmawhapple 3
 bimodality 5
 birdwatch
-burton 1
+burton 2
 butyrinase 2
 boko 3
 betokens 2
@@ -10471,7 +10471,7 @@ blastemic 7
 bopyrid 2
 blaster 2
 blastid 2
-blart 1
+blart 2
 blasting
 borolanite 4
 blastings 6
