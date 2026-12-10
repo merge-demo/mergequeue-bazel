@@ -4247,7 +4247,7 @@ grovelling 1
 gumptionless 7
 gloats 2
 gunsling 6
-gasteralgia 5
+gasteralgia 6
 garrisoning 4
 gilty 2
 gluttonise 1
@@ -5205,7 +5205,7 @@ gastrologically 5
 gabbiest 2
 gnosticizer 2
 gunated
-glouted 2
+glouted 3
 gaposis 1
 galore 4
 gemara 3
@@ -6540,7 +6540,7 @@ grand 1
 ganglioneural 4
 grannom 6
 glaucic 3
-graceless 4
+graceless 5
 galls 7
 goma 1
 glossoplegia 4
@@ -7037,7 +7037,7 @@ gigameter 1
 gaudish 5
 gooseberry 2
 gimbaled 2
-gramash 3
+gramash 4
 greenweed 3
 glacially 2
 galilees 3
@@ -8994,7 +8994,7 @@ guaranteed 3
 gradgrindish 3
 glander 4
 gushers 2
-getable 1
+getable 2
 gigant 4
 glenlike 2
 greenbelt 2

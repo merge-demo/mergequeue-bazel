@@ -169,7 +169,7 @@ felaheen 2
 foreribs 2
 farcialize 1
 formicaroid 3
-factionistism 6
+factionistism 7
 flirtatious 2
 fibrointestinal 3
 friborg
@@ -7077,7 +7077,7 @@ footful 1
 foolhardiness 6
 fabulousness 4
 foolhardiship 1
-foredeck 5
+foredeck 6
 flapperdom 1
 fraken 1
 fledge 2
@@ -8381,7 +8381,7 @@ fruitcakes 1
 fullery 1
 felicitating 4
 filed 2
-frass 3
+frass 4
 foot 2
 framers 5
 federalized 2
@@ -9025,7 +9025,7 @@ fregatidae
 fooder 3
 fidded 1
 fluffed 5
-filmier 6
+filmier 7
 flaxwort
 fustian 2
 fractus 4
@@ -10484,7 +10484,7 @@ frostings 1
 fanzine
 finises 4
 fervencies 3
-floggable 4
+floggable 5
 felsosphaerite 4
 frostroot 2
 floe 5
