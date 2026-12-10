@@ -2705,7 +2705,7 @@ deconsecrate
 duels 1
 dareful 4
 deconsecrated 1
-detailedness 3
+detailedness 4
 demitrain
 deconsideration 2
 decontaminating
@@ -13183,7 +13183,7 @@ depositive 2
 dhava 1
 dongolas 2
 diazole 3
-dovetailed 3
+dovetailed 4
 demoralize 2
 dysplasia 2
 demonish
@@ -18371,7 +18371,7 @@ duodenojejunostomies 2
 dillue 3
 douches 4
 duodenoscopy 1
-denotate 1
+denotate 2
 digmeat 5
 duodenostomy 3
 deceptiously 1
