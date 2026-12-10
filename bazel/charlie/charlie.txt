@@ -19763,7 +19763,7 @@ combustibleness
 combusting 2
 combustion 2
 combustious
-combustive
+combustive 1
 combusts 1
 captained 3
 combwise 2
