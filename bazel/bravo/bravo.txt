@@ -855,7 +855,7 @@ bagdad 1
 bloody 2
 bunters 1
 begoniaceae 4
-bauxites 3
+bauxites 4
 bicolour 4
 bagful 3
 baggagemaster 1
@@ -1340,7 +1340,7 @@ beggarliness
 burlap 2
 brayed 3
 butterbump 1
-betwixen
+betwixen 1
 balconies 2
 breeziness 2
 bacule 2
@@ -2485,7 +2485,7 @@ bucchero 1
 bargaining 1
 beechwoods
 burian 4
-bhut
+bhut 1
 bedark 3
 barocco 2
 brachyoura 2
@@ -5317,7 +5317,7 @@ blatant 3
 bakalai 1
 burka 2
 behew 3
-brahmaic 3
+brahmaic 4
 beglerbegluc 2
 biannulate
 becurry 1
@@ -17563,7 +17563,7 @@ bellonion 2
 buccellarius 1
 bhima 1
 bobble 1
-bascule
+bascule 1
 broadacre 2
 bothrops
 burgality 1
