@@ -6542,7 +6542,7 @@ ephyra 3
 exactly 4
 extratension
 entail 1
-entomophthora 5
+entomophthora 6
 elaphodus 4
 endurant 3
 ended 1
