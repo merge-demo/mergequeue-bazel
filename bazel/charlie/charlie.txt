@@ -2049,7 +2049,7 @@ camorrism
 corrections 1
 cropper 1
 capitalizer
-chicomecoatl 2
+chicomecoatl 3
 cypresses 1
 cruelize
 colonial
@@ -31055,7 +31055,7 @@ computerized 2
 cps 2
 cerebrate
 cumulately
-contemplatively
+contemplatively 1
 carnies 2
 cariniform
 certainties 1
