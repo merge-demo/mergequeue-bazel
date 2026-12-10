@@ -2032,7 +2032,7 @@ flosses 1
 feigns 3
 fidleys 4
 flitch 2
-farouche 1
+farouche 2
 frogmouth 3
 fourpounder 4
 ferngrower 1
@@ -3344,7 +3344,7 @@ fullmouthedly 1
 fandom 4
 fulcra 3
 flon 2
-forsung 1
+forsung 2
 flench 3
 furuncle 1
 fidge
