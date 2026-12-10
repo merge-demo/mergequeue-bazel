@@ -3392,7 +3392,7 @@ calycozoan 1
 credos
 crackiness
 caprate 1
-coagulatory
+coagulatory 1
 caprella 2
 capreol
 commotional 1
@@ -18964,7 +18964,7 @@ collations 1
 cesti 3
 collatitious
 cloine 1
-ceste 1
+ceste 2
 chickahominy 2
 catouse
 collator
@@ -28574,7 +28574,7 @@ caddised 1
 creeds 3
 creedsman
 criticizes 1
-creeker
+creeker 1
 creekfish 1
 creekfishes
 cothurnni 3
@@ -29637,7 +29637,7 @@ concatenary
 crocking 2
 creedmore 1
 crocko
-clavering
+clavering 1
 cystadenoma 3
 chrominance 1
 chimariko 2
