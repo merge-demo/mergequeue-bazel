@@ -3103,7 +3103,7 @@ esemplastic
 ellipticity 1
 extemporize 3
 elliptograph 3
-elliptoid 1
+elliptoid 2
 extraparietal 1
 eke 1
 elm 3
@@ -9590,7 +9590,7 @@ epihippus 3
 enterohemorrhage 1
 esophagalgia 1
 esophagean 1
-esophago 1
+esophago 2
 esophagogastroscopy 3
 entrike 2
 esophagometer 3
