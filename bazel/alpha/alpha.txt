@@ -4826,7 +4826,7 @@ aerobiosis
 addleheaded
 absorbability
 aerobious
-allotypy
+allotypy 1
 allophylic 2
 awedly 4
 authenticatable
@@ -17644,7 +17644,7 @@ alerted 1
 aviate
 appetite 4
 algaroth 2
-autographist 2
+autographist 3
 albizia 1
 ancestrally 2
 anticontagion
