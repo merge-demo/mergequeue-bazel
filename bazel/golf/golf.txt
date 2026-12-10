@@ -742,7 +742,7 @@ goniometric 3
 gnawer 2
 greenshank 1
 gasted 3
-galvanology
+galvanology 1
 geomechanics 2
 gombeen 5
 goumi 1
@@ -6747,7 +6747,7 @@ gnotobiote 2
 granitized 6
 gametophore 4
 gagging 2
-grannie
+grannie 1
 gripped 1
 geneticist 3
 georgic 8

@@ -7081,7 +7081,7 @@ enumeration 3
 elsholtzia 1
 eggroll 3
 euphone 7
-efficiency 4
+efficiency 5
 enlinked 2
 enshell 2
 entoiling 3
@@ -7661,7 +7661,7 @@ epiparodos 2
 epicortical 3
 enterostomy 1
 esere 5
-educed
+educed 1
 eidouranion 5
 enterogastritis 2
 epicotyls 2
