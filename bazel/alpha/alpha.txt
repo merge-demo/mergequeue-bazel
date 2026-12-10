@@ -3895,7 +3895,7 @@ adjectives 1
 acetine
 anagogy 3
 agyiomania 4
-anaerobiotically 2
+anaerobiotically 3
 adjoinant
 anticipated
 angoumian 2
@@ -23059,7 +23059,7 @@ asphyxial
 attacking
 arpeggiated 1
 antiparabema 1
-anoints
+anoints 1
 attacus 2
 attagal 4
 attagen
@@ -24117,7 +24117,7 @@ applenut 3
 amenable 2
 acutate 1
 accelerating 2
-aureoles
+aureoles 1
 autunite 1
 antiresonator 2
 autoimmunizing
