@@ -3052,7 +3052,7 @@ bdellostomatidae 5
 baruria 1
 barvel 1
 baleful
-beduin
+beduin 1
 brainwashing 1
 braza 2
 bimetal 3
