@@ -2123,7 +2123,7 @@ gaining 3
 gazabo 1
 guarantors 4
 galidia 3
-ganodus
+ganodus 1
 gormaw 3
 guarabu 2
 gazebo 7
@@ -3578,7 +3578,7 @@ ghan
 glowerer 3
 groper 4
 ghanaian
-glimpsing 2
+glimpsing 3
 greekling
 glumella 1
 gourmandize 1
@@ -9439,7 +9439,7 @@ gabelle
 gotchy 3
 greekery 5
 groundedly 3
-gimmeringly 1
+gimmeringly 2
 grounden 4
 gallybeggar 2
 gorgeous 1
