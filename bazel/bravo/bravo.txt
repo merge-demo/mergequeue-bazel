@@ -12805,7 +12805,7 @@ boomable 2
 best 1
 boomah
 boo 2
-baritonal
+baritonal 1
 boomboxes 2
 boomed 1
 bandana 1
