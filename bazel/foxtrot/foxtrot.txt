@@ -6067,7 +6067,7 @@ freebooted 2
 fraternate 4
 flocculating 3
 frayn 2
-floridity 4
+floridity 5
 floriscope 4
 fetterbush 1
 faba 1
@@ -6573,7 +6573,7 @@ fo 4
 fireproofed 2
 fuciphagous 1
 foalfoots 3
-ficula 4
+ficula 5
 futurism 1
 firebrand
 forebitten 1
@@ -7744,7 +7744,7 @@ foreknowingly 2
 frere 2
 foreshaft
 forelook 1
-fauvist 1
+fauvist 2
 facer 2
 fanfaronade 1
 flower 2
