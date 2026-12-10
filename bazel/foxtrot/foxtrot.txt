@@ -5988,7 +5988,7 @@ faitour 3
 flutebird 3
 floorboard 1
 fixures 4
-flashness 3
+flashness 4
 floorcloths 2
 fumid 3
 fluidizing 2
