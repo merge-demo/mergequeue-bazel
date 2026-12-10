@@ -2874,7 +2874,7 @@ banger 1
 brushland 2
 barraging
 battologist 3
-bailer 2
+bailer 3
 braca 2
 battener 1
 bravoing
@@ -17223,7 +17223,7 @@ bebannered 3
 bullweed 3
 brulyie 6
 bromindigo 2
-bullwhipping 1
+bullwhipping 2
 bullwort 1
 bulrush 1
 boonies 2
