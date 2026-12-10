@@ -8016,7 +8016,7 @@ biconcave
 bidder 3
 bullescene 2
 biconic
-biconically 1
+biconically 2
 biconnected 1
 boildown
 bayberry 2
@@ -9964,7 +9964,7 @@ brevirostral 1
 bawdy 1
 ballottine 4
 blairmorite 5
-bivalents 2
+bivalents 3
 bivalvia 1
 bivalvian
 bivariant 1
@@ -11288,7 +11288,7 @@ byelorussian 1
 bachelor 2
 blowlamp 2
 blown 1
-bananas 1
+bananas 2
 blowoff 1
 blowouts 1
 bedels 1
@@ -13328,7 +13328,7 @@ boundlessly 1
 becrimson 3
 botella 2
 botels 2
-bebrave 2
+bebrave 3
 buss
 barometry 3
 both
@@ -13805,7 +13805,7 @@ brachychronic 3
 bramblebush 1
 blabberer 2
 butters 1
-biocides
+biocides 1
 bywoner 1
 babesias 1
 bunya 3

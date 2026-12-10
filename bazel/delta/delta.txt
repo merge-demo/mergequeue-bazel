@@ -7061,7 +7061,7 @@ doodad 3
 durst 5
 dessus 5
 destabilization 1
-doolie 1
+doolie 2
 difficultly 3
 destabilize 3
 ducting 2
@@ -7623,7 +7623,7 @@ devaul 3
 deoxygenating
 degaussed 3
 disbursements 1
-doctrinally 2
+doctrinally 3
 diathermaneity
 devel 2
 disassembling 1
@@ -9513,7 +9513,7 @@ deuterostome 4
 demonstrational 5
 dighted
 dighter 2
-donatives 5
+donatives 6
 digraphic 2
 dynamogeny 1
 dialysers
@@ -10558,7 +10558,7 @@ diplocardiac 2
 diplocarpon 2
 discoidea 1
 diplocaulescent 2
-diplocephalus 1
+diplocephalus 2
 drearisomeness 1
 dysaphia 5
 dbrn 1

@@ -7414,7 +7414,7 @@ furan 2
 forereport 5
 forceless 3
 fasciolar 3
-flagellariaceae 4
+flagellariaceae 5
 floreate 4
 fasciculation 3
 fey 2
@@ -7509,7 +7509,7 @@ fleetest 2
 freeholders 1
 faultily 2
 fergus 2
-fellatah 2
+fellatah 3
 fullface 2
 forebode 2
 frictionlessness 1
@@ -8276,7 +8276,7 @@ furacity 4
 formous 3
 forgings 2
 figgy 4
-freelances 4
+freelances 5
 forgivable 2
 fluidism 1
 fortunate 5
@@ -8499,7 +8499,7 @@ floormen 2
 fashiousness
 fondler 4
 fluidal
-formylal 1
+formylal 2
 fervorless 3
 farnovian 4
 fiuman 5

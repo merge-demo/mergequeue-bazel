@@ -8165,7 +8165,7 @@ abscised 1
 anachronous 1
 afterchrome 1
 algological
-algoman 2
+algoman 3
 algometrical 1
 approachabl 1
 algometrically 2
@@ -8994,7 +8994,7 @@ autoregulatory 3
 aureolas 2
 allosome
 allosteric 1
-allotee 2
+allotee 3
 allotelluric 2
 allothigenetically 1
 antimonarchal 1
@@ -11818,7 +11818,7 @@ arecolin
 analytique
 analyzability 3
 arnoseris
-arcuately 2
+arcuately 3
 anticynicism 2
 ajari 1
 analyze 1
@@ -22276,7 +22276,7 @@ astragalocentral 1
 adz 1
 aponia
 aurated
-alcibiades
+alcibiades 1
 antiquates 2
 astragalomancy 2
 addressees 1
@@ -23752,7 +23752,7 @@ auscultation 3
 amphicyrtic 3
 anagnorises 4
 auscultatory
-ausform
+ausform 1
 amyotrophy 2
 ausforming 2
 arrent
