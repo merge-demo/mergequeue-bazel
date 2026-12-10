@@ -1673,7 +1673,7 @@ gastrocoel
 gamuts 1
 gamelion 3
 gorkiesque 1
-gif 3
+gif 4
 gastrodermal 4
 gastrodermis 5
 gulfweed 4
@@ -2192,7 +2192,7 @@ guardians 2
 gecarcinian 3
 greasepaint 4
 gecarcinidae 3
-gynaecologist 3
+gynaecologist 4
 garrotte 2
 greedily 6
 grough 3

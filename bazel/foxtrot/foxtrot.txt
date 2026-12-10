@@ -1930,7 +1930,7 @@ friable
 fangot
 froze 5
 forebearing 2
-floccule 2
+floccule 3
 finagling 4
 fonly 3
 flanchard 4
@@ -6829,7 +6829,7 @@ florula 1
 fragmentizer 3
 foretold 1
 fructifier 3
-forger 3
+forger 4
 foliaged 2
 firetower 3
 fustigator 3
