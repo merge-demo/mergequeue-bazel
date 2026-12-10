@@ -10471,7 +10471,7 @@ blastemic 7
 bopyrid 2
 blaster 2
 blastid 2
-blart 1
+blart 2
 blasting
 borolanite 4
 blastings 6
