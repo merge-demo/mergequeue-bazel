@@ -6956,7 +6956,7 @@ alogism 3
 acetaldehydrase
 aissor 1
 age 1
-ashot
+ashot 1
 antiferromagnet 1
 aitch 1
 asphaltene 1
@@ -17209,7 +17209,7 @@ adeptship 1
 assistantship 2
 automatization
 aspired 4
-androphagous 2
+androphagous 3
 althaeas 1
 almudes 3
 antivirus 2
