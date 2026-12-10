@@ -362,7 +362,7 @@ backgame 4
 backgammon 2
 board 1
 barbarical 2
-barwares 2
+barwares 3
 breaststroke
 background
 backhand
@@ -18233,7 +18233,7 @@ bounteously 1
 bienniums
 blathering
 balistarius 3
-besweatered 1
+besweatered 2
 butterflower 3
 bleinerite
 bugproof
