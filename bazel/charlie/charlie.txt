@@ -24902,7 +24902,7 @@ charac
 caoutchouc 1
 corallium 1
 carminatives
-caterans
+caterans 1
 craniacromial 1
 cordately 1
 cephadia
