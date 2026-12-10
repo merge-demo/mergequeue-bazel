@@ -4644,7 +4644,7 @@ galvanise 3
 gorillaship 2
 goatbush 1
 gammarid 2
-gentility 1
+gentility 2
 gunlocks 4
 gaudy 2
 guerinet 2
