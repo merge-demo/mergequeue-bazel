@@ -2456,7 +2456,7 @@ acme 2
 acquiring 2
 articulata 3
 americana 1
-adipic 1
+adipic 2
 acnemia
 argumentum 1
 adiaphoral 3
@@ -3922,7 +3922,7 @@ apostrophied 2
 adjudication 1
 agglutinin 2
 adjudicative
-aerostats 1
+aerostats 2
 antistrophically
 adjudicators
 aversely
@@ -22495,7 +22495,7 @@ ammoniacum
 at
 adenohypophysial
 alangin 1
-arrestor 1
+arrestor 2
 arecaidin 1
 ata
 anoas 3
