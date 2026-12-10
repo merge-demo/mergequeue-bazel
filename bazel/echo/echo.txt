@@ -2736,7 +2736,7 @@ endways 1
 estadal 5
 enceint 1
 eleemosinar 2
-ebons 4
+ebons 5
 equipotent
 electees 3
 edentate 3
@@ -3536,7 +3536,7 @@ echelons 2
 embarras 2
 exhibit
 escorted 2
-enured 2
+enured 3
 epigonichthyidae 1
 embolectomy 2
 enicuridae 1
@@ -13201,7 +13201,7 @@ expirations 2
 extruded
 elicited 1
 elapinae 2
-emphatically 4
+emphatically 5
 embale 4
 expires 2
 earthworms 3
