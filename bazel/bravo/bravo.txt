@@ -2541,7 +2541,7 @@ bs 1
 bilamellar 1
 boerdom 3
 begster 2
-birk 2
+birk 3
 backlists 2
 bashlyk 5
 brained

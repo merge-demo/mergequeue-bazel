@@ -4100,7 +4100,7 @@ electrotonize 4
 emil 2
 entries 3
 ethmophysal
-entoilment
+entoilment 1
 emplaster
 enantiomer
 elevating
