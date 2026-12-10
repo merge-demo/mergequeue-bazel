@@ -94,7 +94,7 @@ ecotone 1
 engraffed 1
 enviableness 2
 ephydridae 2
-epithelioma 1
+epithelioma 2
 enumerate 2
 earpick 4
 elastician 6
@@ -3592,7 +3592,7 @@ emanent 2
 edifier 3
 extracellularly 3
 excelsin 1
-emydes 2
+emydes 3
 eventerate
 exhibitable 4
 euclea 2
@@ -7152,7 +7152,7 @@ everyday 2
 endocolitis 1
 engrossed 7
 established 3
-epimere
+epimere 1
 examples 1
 edriophthalmous 5
 envisioning 1
@@ -12667,7 +12667,7 @@ effusion 3
 exognathite 2
 expunges 1
 exogenetic 1
-enkolpion 2
+enkolpion 3
 exometritis 2
 elychnious
 excogitate 1
