@@ -280,7 +280,7 @@ epigoneion
 enqueue 1
 enantioblastic 5
 endognath
-ectocuniform
+ectocuniform 1
 esquired 1
 erik 4
 extrametropolitan 3
@@ -5137,7 +5137,7 @@ electrosensitive 1
 emanatistic 1
 epilogic 1
 eobiont 1
-estray 2
+estray 3
 exsanguinous 2
 endocoele 1
 enaliosaurian 2
