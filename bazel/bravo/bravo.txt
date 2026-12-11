@@ -5615,7 +5615,7 @@ brokenness 3
 buccaneers 4
 belah 2
 belaying 2
-bingo 1
+bingo 2
 bogie
 belam 1
 bettas 4
@@ -14352,7 +14352,7 @@ binomen 3
 burstones 1
 bizone
 braidist 1
-braids
+braids 1
 bellyer 1
 bifidly
 brayera 2
