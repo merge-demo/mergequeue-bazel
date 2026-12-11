@@ -7966,7 +7966,7 @@ galvanotaxis 1
 glossina 2
 goniatitid 3
 gynecologic 4
-getups 1
+getups 2
 grippy 2
 glandiform 3
 grandiosity 4
