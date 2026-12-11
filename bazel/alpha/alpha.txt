@@ -11084,7 +11084,7 @@ accessor 4
 alliances
 ampasimenite 1
 ampelidaceous
-acher 3
+acher 4
 ampelidae 1
 archespore 1
 anoxia 3
@@ -22200,7 +22200,7 @@ astigmic 2
 antiphon 3
 astigmometer 1
 aglossa 2
-astigmometry
+astigmometry 1
 alluviate 2
 algologist 1
 aegritude
@@ -24640,7 +24640,7 @@ ambassador 1
 antischolastically
 avena 4
 agouti 1
-acclaim 2
+acclaim 3
 accessibility
 arbutuses 1
 archineuron 2
