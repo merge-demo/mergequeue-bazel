@@ -8291,7 +8291,7 @@ dependancy 1
 dynamiting 2
 dagesh
 desonation 2
-digitation
+digitation 1
 doombook 4
 dialyzer 1
 diagrams 3
@@ -10137,7 +10137,7 @@ discurrent 3
 displease
 dismember 1
 daniele 2
-decertification
+decertification 1
 dawson
 disaffiliations 4
 dynes 2
@@ -18056,7 +18056,7 @@ droned 3
 deluster 4
 damnifying
 digitaria 2
-dullnesses 2
+dullnesses 3
 disgavelled 1
 deglaze 2
 deflexing 2
