@@ -7170,7 +7170,7 @@ centrarchid 1
 centrarchoid 1
 clar 1
 compare 3
-centraxonial 1
+centraxonial 2
 centre 2
 clinoaxis
 centreboard 3
@@ -30402,7 +30402,7 @@ crustalogist 1
 cyrenaic
 crustated
 cripes 1
-contesters 2
+contesters 3
 crusted
 creedlessness 1
 crusty 1
