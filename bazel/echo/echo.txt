@@ -2399,7 +2399,7 @@ exauthorize 4
 excentricity 3
 electroscopes 1
 ethnotechnics 4
-epicaridan
+epicaridan 1
 electrodeless
 exponentials 2
 ectogenetic 5
@@ -4659,7 +4659,7 @@ extratensive 2
 erythroxyline 1
 endarchies 4
 exuberantness 3
-elasticizes 4
+elasticizes 5
 epimerase 2
 epimerising 1
 eusuchian 2
@@ -6938,7 +6938,7 @@ estreats 1
 exiled 1
 eudora
 encradle 1
-enzone 1
+enzone 2
 esau 3
 entoprocta 1
 entoptic 1
@@ -9951,7 +9951,7 @@ estreat
 excogitable 1
 estrangelo 3
 eudalene 1
-eucalyptuses 3
+eucalyptuses 4
 evert 3
 ertebolle 2
 eschars 2
