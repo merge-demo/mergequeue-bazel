@@ -8780,7 +8780,7 @@ death 2
 droners 1
 dialoguer
 deuterodome
-diazins 2
+diazins 3
 dulcifying 1
 declarators 2
 defeat 2
@@ -16050,7 +16050,7 @@ doaty
 dopinesses 2
 doubters
 demi 1
-decorability 1
+decorability 2
 doubtous 6
 doubts 1
 desiderating 1
@@ -16194,7 +16194,7 @@ droseras 2
 dihydrol 2
 duodiodepentode 3
 dominic 3
-drupetum 2
+drupetum 3
 draconic 3
 dialector 1
 deerskins 2
