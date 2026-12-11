@@ -2475,7 +2475,7 @@ dipyre 4
 decision 2
 defeatists 1
 distinctly
-decisional 1
+decisional 2
 decisions 1
 decisis
 dribbled 1
@@ -12174,7 +12174,7 @@ declinations 2
 dehusk 1
 depthometer 3
 diacetine 2
-dha 2
+dha 3
 deadlily 1
 disfavoured 1
 discursion 2
@@ -15907,7 +15907,7 @@ dressings 1
 decapodiform 1
 dosser 1
 dosseret 4
-dulcian
+dulcian 1
 dempster 2
 dosses 1
 dossy 1
