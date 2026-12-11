@@ -8135,7 +8135,7 @@ farmland
 foison 2
 fire 1
 flexo 2
-flatcaps 1
+flatcaps 2
 faithful 1
 featurette
 fuchsias 7
