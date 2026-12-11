@@ -4553,7 +4553,7 @@ grandfatherish 1
 germinable 3
 gummed 3
 gainpain 1
-glabrousness 2
+glabrousness 3
 genocidal 2
 grademark 7
 gnarred 4
@@ -7966,7 +7966,7 @@ galvanotaxis 1
 glossina 2
 goniatitid 3
 gynecologic 4
-getups 1
+getups 2
 grippy 2
 glandiform 3
 grandiosity 4
