@@ -3555,7 +3555,7 @@ goth 2
 geums 6
 gangues 3
 garmentworker 1
-ganglions 1
+ganglions 2
 gymnorhina 3
 geomagnetist 1
 gluconeogenesis 1
@@ -6440,7 +6440,7 @@ giddypate 3
 girnie 3
 goburra 6
 glucidic 5
-graduates 3
+graduates 4
 gregorian 3
 grandeeship 4
 geneses 4
@@ -7719,7 +7719,7 @@ gelations 1
 gos 3
 gliomatous 3
 gyassa 1
-governors 3
+governors 4
 graduses 5
 gentium 1
 glome 5
@@ -7810,7 +7810,7 @@ garlandry
 glucase 4
 gunline 6
 globefishes 2
-gravidas 1
+gravidas 2
 gooiest 3
 garneter 3
 glagol 6
