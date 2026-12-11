@@ -9,7 +9,7 @@ baalim 3
 baalize 2
 backlogs 2
 baals 1
-browning 1
+browning 2
 bloodalley
 bryozoans
 buddhi 1
@@ -535,7 +535,7 @@ backvelder
 blastodermic 1
 baufrey 2
 belch 4
-burnooses 2
+burnooses 3
 butyl 1
 bernard 3
 blit 3
@@ -11314,7 +11314,7 @@ byroad 2
 bedrug 2
 backbearing 2
 blaugas 2
-berouged
+berouged 1
 blowziness 5
 blowzing 3
 bls 1
@@ -14164,7 +14164,7 @@ bilifaction 1
 beadleship 4
 belgophile 2
 bulbomedullary 1
-bolded 4
+bolded 5
 bivalvular
 badaud 2
 bobbiner 3
