@@ -2375,7 +2375,7 @@ glump 1
 gerrhosaurid 3
 gemaric 1
 gonopodpodia 4
-greeshoch 1
+greeshoch 2
 geb 2
 george 5
 galloots 3
@@ -5795,7 +5795,7 @@ gnatworm 5
 genupectoral 1
 goniometer 2
 globoid 3
-geobotanically 3
+geobotanically 4
 garblers 2
 gosling 2
 gratters 3
