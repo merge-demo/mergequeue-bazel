@@ -6615,7 +6615,7 @@ enterocleisis 2
 electrician 4
 enquicken 4
 equiponderant 3
-excluding
+excluding 1
 echinorhynchus 1
 esperantidist 2
 embryous
@@ -9620,7 +9620,7 @@ esotropia 4
 esp 3
 eparchial 1
 eventless 2
-eternalise 3
+eternalise 4
 espada
 ethanethial 1
 esurine 1
@@ -12817,7 +12817,7 @@ emajagua 3
 exoterical 2
 espials 3
 exotericism 2
-extenuated 1
+extenuated 2
 emboldener
 embossmen
 extraretinal 1
