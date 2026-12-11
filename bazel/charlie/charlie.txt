@@ -7805,7 +7805,7 @@ cerumens 3
 ceruminal 2
 costean 2
 chemoautotrophy 1
-charabancer 1
+charabancer 2
 clorinator
 cerussite 1
 centaurid 6
@@ -16101,7 +16101,7 @@ croakiest
 cliffhanger 3
 cliffhangers
 coextending 3
-coccogonales 1
+coccogonales 2
 crystallochemistry 5
 cliffhanging 1
 copemates 1
@@ -28112,7 +28112,7 @@ cled
 caput 2
 craniniums 1
 craniocele
-cachetic 2
+cachetic 3
 cordial
 caunus 2
 craniocerebral 2
@@ -29873,7 +29873,7 @@ crossbelt 1
 collectability 3
 crossbill 1
 crossbite 2
-capiatur
+capiatur 1
 curriculums 2
 crossbow
 crossbows 1
