@@ -1992,7 +1992,7 @@ dermatoma 1
 drover 1
 demyelinate 3
 dominated 4
-deflection
+deflection 1
 descloizite
 decadary 3
 dimethylcarbinol 2
