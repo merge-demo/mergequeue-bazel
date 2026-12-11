@@ -409,7 +409,7 @@ desiccating 1
 diversity 1
 daintiness 2
 daiquiri 4
-dingle 2
+dingle 3
 diriment 1
 diathermia 1
 dominos 5
@@ -4966,7 +4966,7 @@ demotes 2
 disomus 1
 demotions 1
 deferent 4
-dysmeromorph 2
+dysmeromorph 3
 daystar 1
 discreated 3
 demarking 2
