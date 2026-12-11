@@ -15738,7 +15738,7 @@ clinks 1
 chinche
 coagulable
 clunch 2
-clawker 3
+clawker 4
 clawless 1
 chalahs 2
 claws 1
@@ -25305,7 +25305,7 @@ cricking 1
 chromoisomerism 1
 cassoulet
 cornbinks
-comities
+comities 1
 coidentity 2
 chaplainship 1
 cornbole 2
@@ -29873,7 +29873,7 @@ crossbelt 1
 collectability 3
 crossbill 1
 crossbite 2
-capiatur 1
+capiatur 2
 curriculums 2
 crossbow
 crossbows 1
