@@ -13383,7 +13383,7 @@ conducingly
 cantico
 calindas
 crossarm 1
-cyclotome 2
+cyclotome 3
 cyclotomic
 camisias 3
 cyclotosaurus
@@ -19171,7 +19171,7 @@ colloquiquia
 cataracteg
 ctenoidian 1
 casuariidae
-colloquiums 2
+colloquiums 3
 counterquip 1
 cumulation 3
 cuittled
@@ -27998,7 +27998,7 @@ crayer 4
 cloisterliness
 commendator 1
 crayfishes
-conditory
+conditory 1
 cliquey 1
 craig 2
 careen 2
@@ -29792,7 +29792,7 @@ caliperer 3
 compoing
 cradlelike
 carbanil 1
-crooners 1
+crooners 2
 crooningly 2
 callus 1
 croons 1
