@@ -10872,7 +10872,7 @@ basis 1
 blent 2
 blattiform 3
 backpacks 1
-breechless 2
+breechless 3
 ballgames 3
 budgeters 3
 bioflavonoid 1
@@ -13357,7 +13357,7 @@ bunder 2
 bothnian
 bothnic
 batteled
-bawn 2
+bawn 3
 bulletproofs 1
 bimillenniums 3
 buffoonery
