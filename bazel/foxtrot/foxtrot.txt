@@ -1618,7 +1618,7 @@ fretize 2
 fleaseed 1
 fellmongery 1
 fawners 3
-frowned 1
+frowned 2
 facet 3
 faxed 5
 futilities 3
@@ -4021,7 +4021,7 @@ ferison 4
 flushy 1
 furrow 2
 fabricated 4
-filmlike 3
+filmlike 4
 festin 6
 fluoaluminic 1
 felicific
@@ -5804,7 +5804,7 @@ fastigium 1
 fellowess 1
 foreswearing 7
 filmer 3
-flamingly 2
+flamingly 3
 flittermouse 2
 fellowship 4
 fathmur 3
@@ -9510,7 +9510,7 @@ frappes 2
 figurers 2
 floppiness 5
 fattrels 2
-faithworthy 3
+faithworthy 4
 frontways 2
 footling 5
 finiteness 3
