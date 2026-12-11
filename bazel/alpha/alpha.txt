@@ -8242,7 +8242,7 @@ agammaglobulinemic 2
 alidads 1
 anchored
 anticoagulin
-aposporous
+aposporous 1
 android
 anonad
 archie 1
@@ -17594,7 +17594,7 @@ ancillaries 1
 appendicularia 1
 aboulias 1
 azygosperm 2
-appendiculate 2
+appendiculate 3
 alectoris 1
 autovalve
 appendorontgenography 1

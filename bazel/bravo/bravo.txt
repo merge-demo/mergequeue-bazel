@@ -763,7 +763,7 @@ badlands 4
 boation 1
 buba 7
 bat 2
-brushcut 2
+brushcut 3
 bygoing 2
 banket 3
 badmouthed
@@ -1079,7 +1079,7 @@ barbasco 3
 bayonets 1
 benefactors 2
 bifacial 1
-blksize
+blksize 1
 blepharelcosis 2
 bayong 2
 babongo 2
