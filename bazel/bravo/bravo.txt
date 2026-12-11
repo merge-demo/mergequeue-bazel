@@ -2747,7 +2747,7 @@ bukeyef 2
 barology 1
 barolong 1
 boroughship
-barometers 3
+barometers 4
 beefy
 blam 1
 brainache 3
@@ -4872,7 +4872,7 @@ botchiest
 bagobo 2
 bewrapped 2
 beekite
-bedur
+bedur 1
 brimmingly 3
 backsplicing 2
 beaded
@@ -7862,7 +7862,7 @@ backstitched
 bistipuled 1
 brambling 4
 bullation 1
-beauclerc 1
+beauclerc 2
 bibliologies
 brains 2
 bedboard 2
@@ -8843,7 +8843,7 @@ binukau
 brimmimg
 bathypelagic 2
 bioaccumulation 2
-bioactivities
+bioactivities 1
 bioassaying 3
 bioastronautics
 belcher 1
@@ -16456,7 +16456,7 @@ brushful 1
 brushier 2
 bunkoed 1
 barbouillage 1
-bluenoser
+bluenoser 1
 bloodshotten 2
 bendys 2
 beggable 3
@@ -17106,7 +17106,7 @@ bulletining
 batches 1
 bulletless
 branchiobdella 2
-basecoat 4
+basecoat 5
 bulletlike 1
 burghmote 2
 braconniere 2
