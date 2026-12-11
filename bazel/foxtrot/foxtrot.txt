@@ -29,7 +29,7 @@ freeman 2
 fasciculately 1
 floodlet 5
 fourchee 4
-fieldmen 7
+fieldmen 8
 fibrolitic 1
 fibrocyst 1
 fabricates 5
@@ -1844,7 +1844,7 @@ feastless 1
 febrific 2
 flaccid 6
 feloid 2
-febrile 1
+febrile 2
 forrue 3
 fcs 4
 fibrinogenically 3
@@ -5452,7 +5452,7 @@ feridjee 2
 furfuration 5
 fanatic 1
 fretsome 3
-fleeter 3
+fleeter 4
 fermentatively 5
 flex 4
 fusionless 3
@@ -6118,7 +6118,7 @@ fenster 3
 flounce 6
 felsobanyite 4
 floccilation 3
-flounced 3
+flounced 4
 flounder 4
 frowardness 2
 faraway
