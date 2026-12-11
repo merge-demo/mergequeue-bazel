@@ -1087,7 +1087,7 @@ dedecorate 2
 defuses
 dartling 2
 decanoyl 1
-downpour 1
+downpour 2
 defluxion 1
 datiscaceae 2
 dhyal 2
@@ -8888,7 +8888,7 @@ dicastery 1
 dichotomist 1
 dicasteries
 dicastic
-dysmenorrhea 2
+dysmenorrhea 3
 diccon 2
 depolariser 1
 daimio 3
