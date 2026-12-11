@@ -165,7 +165,7 @@ exequy 3
 earmarked 2
 eelbobber 2
 expiring 2
-expressive 4
+expressive 5
 elses 3
 escallop 2
 enticed 6
@@ -2022,7 +2022,7 @@ emulsic 2
 equisonant 1
 endodontist 4
 eradiculose 3
-elixate 2
+elixate 3
 elabrate 3
 endocrinotherapy 1
 epigaea 1
@@ -2968,7 +2968,7 @@ elicits
 engagee
 equaeval 2
 epihydrinic 1
-emaciate 2
+emaciate 3
 elides 3
 electrotropism
 europiums 1
@@ -5408,7 +5408,7 @@ evicted 2
 envolupen 2
 evocatory
 endotheliomas 3
-excercise 3
+excercise 4
 explicators
 esquiline 2
 empyreum 2
@@ -10882,7 +10882,7 @@ eyeful
 edea 2
 empair 2
 esclandre 3
-exsolve 1
+exsolve 2
 exrupeal 3
 emmetropia 2
 eutectic 2
