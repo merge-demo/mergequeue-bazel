@@ -5607,7 +5607,7 @@ diabolizing
 desmognathae
 deperdite 2
 diastrophe 1
-deperditely 1
+deperditely 2
 domain 1
 distinctest 2
 deperms 2
@@ -6319,7 +6319,7 @@ dephlegmatory 6
 dermenchysis 1
 delacrimation 2
 dermestid 2
-dermatoneural
+dermatoneural 1
 dextrogyration 3
 deject
 debit 1
@@ -11169,7 +11169,7 @@ dottily 2
 devicefulness 2
 duraplasty 1
 distressful 2
-dichromic 4
+dichromic 5
 disbanded 3
 disoppilate
 decanted

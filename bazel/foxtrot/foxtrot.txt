@@ -617,7 +617,7 @@ folly 5
 farrantly 2
 forebemoan 3
 forelimb 3
-funnies 1
+funnies 2
 frame 1
 facesaving 4
 falconelle 2
@@ -762,7 +762,7 @@ fetidness 4
 fezzan 2
 fibroangioma 2
 ferv 5
-frequently 3
+frequently 4
 fanciful 6
 fibreboard
 fanciless 2
@@ -8238,7 +8238,7 @@ forfoughten 4
 finestra 1
 faltering 1
 forgat 2
-flavines 4
+flavines 5
 footwork 5
 forgather 4
 fossulet 2
