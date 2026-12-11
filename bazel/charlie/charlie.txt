@@ -2286,7 +2286,7 @@ conceivers
 canafistola
 canafistolo 3
 canafistula
-canafistulo 1
+canafistulo 2
 chlorapatite 2
 concertgoer 2
 canaglia 1
@@ -12576,7 +12576,7 @@ chronogrammatically 1
 cheetah
 cenospecifically 2
 chronogrammic 2
-chronograph 1
+chronograph 2
 chronographer
 chronography 5
 choreas 3
@@ -15764,7 +15764,7 @@ consanguinity
 coiffeuse
 cerebellar
 chainlet 1
-couma 2
+couma 3
 cleanliest 1
 culottes 1
 clumpier
