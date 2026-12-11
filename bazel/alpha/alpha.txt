@@ -19118,7 +19118,7 @@ availers 2
 archturncoat 1
 archvampire
 archvillainy
-assuages 1
+assuages 2
 algorithm 1
 anisylidene 3
 aphoristic 1

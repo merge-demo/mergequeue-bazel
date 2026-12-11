@@ -839,7 +839,7 @@ eosinophil 6
 ectocommensal 3
 ectocondylar 2
 endophytic 2
-efficient 2
+efficient 3
 electrolyser
 excrementous 3
 enchair
@@ -3282,7 +3282,7 @@ exdividend 1
 edgiest 4
 ektene 1
 ensandal 2
-epiphyllospermous 1
+epiphyllospermous 2
 ensnaring 3
 enrages 2
 equitist 1
@@ -5405,7 +5405,7 @@ embroidered 2
 edges 3
 ethylidene 5
 evicted 2
-envolupen 1
+envolupen 2
 evocatory
 endotheliomas 3
 excercise 3
@@ -9061,7 +9061,7 @@ epicyclic 2
 europeans 1
 enbranglement 1
 exordial 5
-eyases
+eyases 1
 electrotherapeutics 2
 entergogenic 2
 extrality 4
@@ -12038,7 +12038,7 @@ excogitator 1
 extraembryonic 1
 enquere 3
 excommunication 3
-exploitage
+exploitage 1
 episcias 3
 extra 4
 entackle 2
@@ -12182,7 +12182,7 @@ econometrical 1
 ethmoturbinate 3
 excussed 1
 estranges 2
-eusol 3
+eusol 4
 epigraphically 4
 eucolite 4
 enlistee
