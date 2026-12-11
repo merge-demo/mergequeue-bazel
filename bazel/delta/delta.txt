@@ -6860,7 +6860,7 @@ drawgear 1
 dupla
 desmoncus 3
 decolonize
-dissention 1
+dissention 2
 danknesses 1
 dryobalanops
 dragnet 1
@@ -12402,7 +12402,7 @@ dendrophagous 3
 dong 1
 disheir 3
 dicynodon 4
-diplophyte 3
+diplophyte 4
 dominate
 dishelms 3
 disher 1
