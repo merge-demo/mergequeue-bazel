@@ -2258,7 +2258,7 @@ broadsheet 4
 brier 1
 bianco 3
 bysen 1
-broadbrim 3
+broadbrim 4
 bactericholia 1
 bide 3
 bathochromy
@@ -10934,7 +10934,7 @@ basta 3
 beaneries 2
 beckets
 bartonia 2
-brooms 3
+brooms 4
 beadroll 2
 blinker 2
 balancewise
