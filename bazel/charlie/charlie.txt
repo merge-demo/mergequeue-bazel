@@ -5269,7 +5269,7 @@ clavierists 1
 chromomeric
 cassegrainian
 casseroling 2
-carinule 2
+carinule 3
 cataleptic 1
 conduced 1
 cuculine 1
@@ -26428,7 +26428,7 @@ cotylosaurian 3
 connu 1
 cuprein 1
 cotingoid 2
-chancel
+chancel 1
 cotype 2
 cusparine 1
 calycophoran 1
