@@ -7993,7 +7993,7 @@ alternates
 aleurodes 3
 aleurometer 6
 aleuronat
-absi 1
+absi 2
 aleurone
 antimicrobic
 argynnis 1
