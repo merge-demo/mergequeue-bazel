@@ -14584,7 +14584,7 @@ disinfeudation 2
 discordantness 1
 dentalman 2
 duckeries 2
-deoxyribonucleoprotein
+deoxyribonucleoprotein 1
 dismemberment 1
 dwells 3
 demureness 2
