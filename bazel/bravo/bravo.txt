@@ -11971,7 +11971,7 @@ bedwarf 2
 bogomilian
 bipack
 bogong
-biod
+biod 1
 bacchical
 bogtrotting 2
 batfowler
