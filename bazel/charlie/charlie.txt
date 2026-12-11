@@ -7805,7 +7805,7 @@ cerumens 3
 ceruminal 2
 costean 2
 chemoautotrophy 1
-charabancer 1
+charabancer 2
 clorinator
 cerussite 1
 centaurid 6
@@ -8144,7 +8144,7 @@ crosscheck 1
 chlortetracycline
 chumping
 craspedon
-chainlike
+chainlike 1
 confrontal 2
 chainmaker
 chainman 2
@@ -20521,7 +20521,7 @@ commistion
 cambalo 2
 canonlike 2
 compearant 1
-crimes 2
+crimes 3
 compeering
 corinthianesque 2
 checkerspot 2
@@ -29873,7 +29873,7 @@ crossbelt 1
 collectability 3
 crossbill 1
 crossbite 2
-capiatur
+capiatur 1
 curriculums 2
 crossbow
 crossbows 1
