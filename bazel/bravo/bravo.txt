@@ -5867,7 +5867,7 @@ beride 1
 bellowslike 2
 bellpull 2
 belltail 1
-balloons 3
+balloons 4
 butylating 2
 babylonish 1
 bucconasal
@@ -7723,7 +7723,7 @@ bullan 2
 breakover 1
 brocard 2
 bhindi 2
-bowstave 2
+bowstave 3
 bhishti 3
 bhistie 4
 bhisties 3
@@ -13785,7 +13785,7 @@ bloodily 1
 beboppers
 brisa 2
 blindstorey
-bowditch 3
+bowditch 4
 bountied
 biotoxins 3
 bromalbumin 2
