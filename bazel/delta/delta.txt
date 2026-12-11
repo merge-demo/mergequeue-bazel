@@ -1848,7 +1848,7 @@ darapti 2
 drugmaker 3
 decriminalize 2
 degeneratively 4
-defeudalize
+defeudalize 1
 debilitates 2
 debilitative 2
 dermatoglyphics
@@ -14798,7 +14798,7 @@ dominica 4
 dialogue 2
 dolors 3
 desmectasia 5
-dennet 1
+dennet 2
 docks 2
 demonologist 4
 docmac 4
