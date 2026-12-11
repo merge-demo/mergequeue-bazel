@@ -11585,7 +11585,7 @@ bighorns 1
 brooklime 3
 becomma 5
 badgeman
-baggageman
+baggageman 1
 boa 1
 brushite 1
 budgeted
@@ -16944,7 +16944,7 @@ bugout 5
 bugs 2
 bugweed 2
 blacktopped 2
-bugwort
+bugwort 1
 banca 3
 biographic 5
 baganda
