@@ -6174,7 +6174,7 @@ fumiferana 3
 future 2
 funnyman 3
 factoress 1
-fluohydric 1
+fluohydric 2
 furnacemen
 flowerwork 1
 flowing 1
@@ -10619,7 +10619,7 @@ fleeting 2
 flatnesses 3
 frugalities 2
 farrandly 4
-frugalness 3
+frugalness 4
 freck 1
 fetiches 1
 frugiferous 5
