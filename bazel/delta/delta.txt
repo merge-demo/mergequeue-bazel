@@ -14798,7 +14798,7 @@ dominica 4
 dialogue 2
 dolors 3
 desmectasia 5
-dennet 1
+dennet 2
 docks 2
 demonologist 4
 docmac 4
