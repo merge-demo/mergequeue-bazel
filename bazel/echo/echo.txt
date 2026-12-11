@@ -5405,7 +5405,7 @@ embroidered 2
 edges 3
 ethylidene 5
 evicted 2
-envolupen 1
+envolupen 2
 evocatory
 endotheliomas 3
 excercise 3
@@ -9418,7 +9418,7 @@ endoss 3
 endodontologist 2
 excitabilities 2
 escarole 5
-enantobiosis 1
+enantobiosis 2
 excuseful 4
 elutriated 1
 exostosed 6
