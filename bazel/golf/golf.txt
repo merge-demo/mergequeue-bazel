@@ -3649,7 +3649,7 @@ genearch 2
 ghostdom 2
 gardenin 5
 gipsylike 1
-gaffkya 1
+gaffkya 2
 genotypicity 2
 ghettoes 4
 grubbing 1
@@ -3915,7 +3915,7 @@ gonotome 3
 grippier 1
 glarily 2
 galeoid 3
-gravidae 3
+gravidae 4
 goral
 glossem 1
 geminated 3
@@ -8640,7 +8640,7 @@ guttered 4
 grip 2
 gladdy 2
 grantee 3
-greaseproofness 5
+greaseproofness 6
 gastronomical 2
 gests 2
 grizzliness 3
