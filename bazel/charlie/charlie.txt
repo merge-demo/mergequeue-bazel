@@ -16676,7 +16676,7 @@ clapbread 1
 carpetbeater
 clote
 chayota
-clomb
+clomb 1
 cloth 1
 clothe 1
 clothed
