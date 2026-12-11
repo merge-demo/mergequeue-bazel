@@ -2851,7 +2851,7 @@ barrabora
 barrack
 borh 2
 ballers 4
-barracking
+barracking 1
 birders
 blanchi 4
 biochemistry 3
