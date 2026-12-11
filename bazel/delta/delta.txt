@@ -4319,7 +4319,7 @@ devoutness
 durning
 delimit
 duckhood 1
-dequeue 1
+dequeue 2
 dronel 2
 diversicolored 1
 daubster 2
@@ -5435,7 +5435,7 @@ dialysation
 denumerably 1
 denumerantive 1
 disestablished 3
-drumbledore
+drumbledore 1
 disinure 1
 denunciator 2
 discrownment 3
@@ -5843,7 +5843,7 @@ disestablishes 4
 desistance 1
 depots
 dasyure 2
-deprave 2
+deprave 3
 disanagrammatize 3
 doxologizing 3
 dreidel 2
@@ -8339,7 +8339,7 @@ ditrigonally 3
 dresses 2
 dockmaster 1
 dialectician 1
-dual 1
+dual 2
 decapodous 1
 droopingness 1
 diplois
@@ -12657,7 +12657,7 @@ dumplings 1
 dextroses 4
 didy 1
 dyskeratosis 2
-diskette 4
+diskette 5
 discernibleness 4
 diskindness 3
 diskography 4
@@ -13736,7 +13736,7 @@ disacryl 5
 devastatingly 1
 disproval 2
 diatoms 2
-doll 1
+doll 2
 dissolubleness 1
 dawdlingly 1
 dissolutely 1
@@ -14006,7 +14006,7 @@ distractions
 distractive 3
 defending 1
 dumpling 3
-disproportion 1
+disproportion 2
 disorb 1
 deterge
 database 3
