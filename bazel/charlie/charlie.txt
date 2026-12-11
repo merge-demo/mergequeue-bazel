@@ -6405,7 +6405,7 @@ cloudland 1
 cauterism 1
 carafe 1
 correcter
-conchfish
+conchfish 1
 cauterizer 3
 cauterizes
 caution
@@ -14069,7 +14069,7 @@ coriandrol 2
 chloritoid 1
 cleruchial 3
 circassic 2
-capivi 1
+capivi 2
 corpuscle
 circe
 circean
