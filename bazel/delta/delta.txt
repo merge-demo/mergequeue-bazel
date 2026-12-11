@@ -11493,7 +11493,7 @@ defalcations
 deads
 discolorment 2
 discolouring 2
-discolourization 3
+discolourization 4
 discourt
 discombobulate 1
 disuniform
