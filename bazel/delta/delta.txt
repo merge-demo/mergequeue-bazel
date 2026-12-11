@@ -14540,7 +14540,7 @@ dimethylketol
 diphaser 1
 directrixes 1
 downpouring 3
-divisibility 1
+divisibility 2
 divisibilities
 divisible 2
 division 1
