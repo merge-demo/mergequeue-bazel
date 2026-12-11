@@ -8110,7 +8110,7 @@ embryoscopic 1
 enthuse 4
 epiprecoracoid 3
 extrude 3
-elegant
+elegant 1
 epipterous 2
 epipubis 3
 expostulations 2
@@ -11121,7 +11121,7 @@ enactments 5
 eutexia 3
 exquisitively 2
 enwreathing
-eiderdown 3
+eiderdown 4
 ebullioscopy 2
 erotetic 5
 euthycomi 6

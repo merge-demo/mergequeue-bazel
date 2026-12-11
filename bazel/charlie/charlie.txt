@@ -8794,7 +8794,7 @@ cottering 2
 chappal
 chappy 2
 chappies 1
-cantle 1
+cantle 2
 collop 2
 chappin 2
 chartlet 1
@@ -27686,7 +27686,7 @@ ciconiae 3
 chamaesyce 1
 clockers 2
 chincloth
-cowier
+cowier 1
 copalms
 cowiest
 carnage 1
