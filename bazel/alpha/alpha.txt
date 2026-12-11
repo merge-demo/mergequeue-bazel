@@ -6355,7 +6355,7 @@ alliteratively
 asunder 5
 antisepsin 3
 aerage
-apolegamic
+apolegamic 1
 anamorphoses 1
 anacoluttha 1
 anticlassicism 1
@@ -18837,7 +18837,7 @@ ancientism
 alamodality 2
 ambush 2
 achromatophil 1
-autumnally 2
+autumnally 3
 aeriferous 2
 antimonarch
 archgod 1
@@ -19234,7 +19234,7 @@ awabi 2
 adventurish 2
 arduousness 2
 apathia 2
-astrocaryum
+astrocaryum 1
 ardurous
 amphipneust 1
 acetylglycine 1
@@ -22510,7 +22510,7 @@ atamasco 2
 aberrate 1
 alw
 arranging 1
-atamosco 4
+atamosco 5
 azafrin 1
 atar 2
 atrociousness
