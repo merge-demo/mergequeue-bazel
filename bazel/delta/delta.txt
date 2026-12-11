@@ -1718,7 +1718,7 @@ dornecks 1
 devastate
 dumetose 1
 deasil 3
-dearness 1
+dearness 2
 deaspirate 1
 dispensations 2
 decostate
@@ -1972,7 +1972,7 @@ debusing 4
 danger 1
 dedans 1
 disenact
-disavouch 1
+disavouch 2
 decumbency 2
 dacryadenitis 4
 downligging 4
@@ -8261,7 +8261,7 @@ demegoric
 diiodid 3
 dubitancy 2
 deathcup 1
-diploetic 1
+diploetic 2
 diagnostician
 diagnosticians 2
 dispopularize
@@ -12262,7 +12262,7 @@ disgavelling 2
 deorsumvergence 3
 damndest 4
 deresinate 1
-disposed
+disposed 1
 dysgenical 1
 dsect 3
 dimication 3
@@ -16359,7 +16359,7 @@ derelictions
 drainable 1
 downstate
 dolmens 1
-defilade 3
+defilade 4
 defrost 2
 downstrokes
 downtake 1
@@ -16814,7 +16814,7 @@ dey 2
 demurely 1
 decurtate 3
 daniglacial 3
-disallowances
+disallowances 1
 decapitable 1
 dissuited
 drawgate 5

@@ -36,7 +36,7 @@ globose 5
 gouty 6
 goodlike 5
 gabioned 1
-glutamate 3
+glutamate 4
 gmelina 3
 grammes
 gabions 3
@@ -230,7 +230,7 @@ guidman
 grandsir 2
 globalized 3
 gracelessness 5
-gangdom 2
+gangdom 3
 gloeocapsa 5
 gutsy 4
 glyptics 3
@@ -1396,7 +1396,7 @@ garniture 2
 gaulsh
 glycosemia 1
 germanize 4
-grecize 3
+grecize 4
 gaits 3
 ganyie 6
 gallotannin 2
@@ -1666,7 +1666,7 @@ groten 3
 gaffed 4
 granulometric 3
 goldarned 1
-gardeen 1
+gardeen 2
 gryphon 1
 grungiest 3
 gastrocoel
@@ -4402,7 +4402,7 @@ gink 1
 goles
 gorgoneia 3
 grandsonship 5
-gloss 1
+gloss 2
 gynogenetic
 gemmated 4
 grides 6
@@ -6497,7 +6497,7 @@ gibbert 5
 grutches 5
 goaltenders 5
 georgiadesite 3
-glaciologist 5
+glaciologist 6
 germinatively 3
 gonapophysial 4
 glyoxal
@@ -6749,7 +6749,7 @@ gametophore 4
 gagging 2
 grannie 1
 gripped 1
-geneticist 3
+geneticist 4
 georgic 8
 gulash 5
 graminivorous 1
@@ -7459,7 +7459,7 @@ ghbor 5
 groundswells 2
 gonococcal
 glub 2
-goldfish 4
+goldfish 5
 geologising 3
 gourded 4
 gospelist 1
