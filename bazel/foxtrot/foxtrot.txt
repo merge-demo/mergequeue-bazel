@@ -831,7 +831,7 @@ forbecause 4
 fanon 6
 fronted 4
 fantailed 5
-fingermark 5
+fingermark 6
 fermi 1
 fashioner
 faddishness
@@ -7176,7 +7176,7 @@ furnariidae 3
 fraileros 4
 fiendism 4
 fulvescent 3
-foothot 3
+foothot 4
 frowstily 2
 faraon 3
 fele 2
