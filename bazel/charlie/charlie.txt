@@ -4781,7 +4781,7 @@ cowlings 1
 carpoidea
 chalcidid
 carpolith 2
-confides 3
+confides 4
 clitellus 3
 carpology 2
 corrosibility 1
@@ -4825,7 +4825,7 @@ contrariantly 1
 coffea 1
 carr 2
 carrack 1
-cymulose 1
+cymulose 2
 cycling 2
 corallita
 carracks 1
