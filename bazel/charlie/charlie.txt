@@ -9845,7 +9845,7 @@ crinet 2
 chemisette 1
 chemism
 choosy
-chemisorb
+chemisorb 1
 coprophilic 2
 copperytailed
 chemistry
@@ -20452,7 +20452,7 @@ comparatives
 cpi
 contratabular 1
 comparativist
-cardiodysesthesia 2
+cardiodysesthesia 3
 churada
 colombier 1
 comparers
