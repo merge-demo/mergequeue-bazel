@@ -16258,7 +16258,7 @@ damaskeening 1
 draughtswomanship 1
 deforest 1
 deteriorate
-downface
+downface 1
 downstair 2
 duodenocystostomy 3
 dacryolite 2
