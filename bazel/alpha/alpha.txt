@@ -11569,7 +11569,7 @@ archhead 3
 after
 anacamptics 1
 araquaju 2
-antiperistasis
+antiperistasis 1
 anacanthine
 avourneen
 anacanthous
