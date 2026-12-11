@@ -3936,7 +3936,7 @@ bocstaff 1
 brickbats 2
 bdelloura 2
 bisected 1
-bassette
+bassette 1
 bunch 2
 bristols 4
 behelp 1
