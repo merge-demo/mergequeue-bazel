@@ -5852,7 +5852,7 @@ fitz 2
 farine 4
 fertilisable 1
 fowling 4
-factorially 2
+factorially 3
 floristic 1
 floatsmen 3
 fluff 4
