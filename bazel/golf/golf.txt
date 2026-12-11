@@ -420,7 +420,7 @@ gabion 4
 glomeration 3
 greatened 1
 greatcoated 4
-gegger 4
+gegger 5
 galbanums 3
 genophobia 4
 groomishly 3
@@ -5629,7 +5629,7 @@ gastrasthenia 5
 game 2
 gunstick 8
 glueman 3
-granma 1
+granma 2
 granadilla
 gallinago 2
 gowkedness
@@ -9319,7 +9319,7 @@ grolieresque 4
 gruffness 1
 granulative 4
 glycerole 1
-guessing 3
+guessing 4
 goldenback 3
 giggles 4
 gamesome

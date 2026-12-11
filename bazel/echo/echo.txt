@@ -827,7 +827,7 @@ extremest
 extradecretal 3
 encrust 1
 ectypography 1
-epitheton
+epitheton 1
 entrecote
 epop 3
 exulate 2
@@ -10162,7 +10162,7 @@ encroaching 3
 embroideress 6
 emeraldine 2
 etherially
-extravagances 1
+extravagances 2
 eyedropper
 exertion 3
 expressness 1
