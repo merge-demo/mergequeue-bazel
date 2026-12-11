@@ -8144,7 +8144,7 @@ crosscheck 1
 chlortetracycline
 chumping
 craspedon
-chainlike
+chainlike 1
 confrontal 2
 chainmaker
 chainman 2
