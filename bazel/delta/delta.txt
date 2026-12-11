@@ -1408,7 +1408,7 @@ deleted 1
 demilitarize 2
 dispel 1
 downdale 3
-dismain 2
+dismain 3
 demonomanie
 dorsiflexor 1
 digitals 4
@@ -3447,7 +3447,7 @@ disgarland 2
 damnosa 1
 dentagra 1
 deflowered 1
-deflowerer
+deflowerer 1
 dumpcart 1
 dipleurogenetic 1
 dormient 2
@@ -6124,7 +6124,7 @@ dropout 4
 dimission 3
 durgen
 deckedout 1
-derated 4
+derated 5
 diphtheroid 2
 derater 1
 dijudicant 1
