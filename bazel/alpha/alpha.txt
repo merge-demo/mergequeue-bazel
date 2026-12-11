@@ -12184,7 +12184,7 @@ analysable 1
 anerethisia 3
 amphibali
 aegyptilla 1
-antiflash
+antiflash 1
 anaunters 2
 aggressive 1
 ablaut 2
@@ -12326,7 +12326,7 @@ autotoxicity
 argentum
 ambay 1
 amiranha 1
-andamenta
+andamenta 1
 allopatric 2
 andantino 1
 annunciate 2
