@@ -768,7 +768,7 @@ easternizing 4
 ecoute 2
 exscinding 3
 ecphonema 2
-emotes 4
+emotes 5
 echinal 4
 euomphalid
 egger 2
@@ -6112,7 +6112,7 @@ epirrhema
 electrocardiography 6
 enochic 3
 enlightenment 1
-enticing 3
+enticing 4
 eructates 1
 excommunion 1
 england 1
