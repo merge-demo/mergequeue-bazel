@@ -5292,7 +5292,7 @@ birsy 3
 backstab 1
 beneficiaire 5
 buddy 1
-brachytic 2
+brachytic 3
 barretries 2
 boltonia 2
 beforested
