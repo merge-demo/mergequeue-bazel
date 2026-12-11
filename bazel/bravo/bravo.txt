@@ -11314,7 +11314,7 @@ byroad 2
 bedrug 2
 backbearing 2
 blaugas 2
-berouged
+berouged 1
 blowziness 5
 blowzing 3
 bls 1
@@ -14164,7 +14164,7 @@ bilifaction 1
 beadleship 4
 belgophile 2
 bulbomedullary 1
-bolded 4
+bolded 5
 bivalvular
 badaud 2
 bobbiner 3
