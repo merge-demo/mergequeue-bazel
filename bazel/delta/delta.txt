@@ -3556,7 +3556,7 @@ demoniast 3
 deoxygenizing 1
 developedness 1
 defunct
-descendence
+descendence 1
 discredence 2
 derivably 1
 dawcock 1
@@ -14584,7 +14584,7 @@ disinfeudation 2
 discordantness 1
 dentalman 2
 duckeries 2
-deoxyribonucleoprotein
+deoxyribonucleoprotein 1
 dismemberment 1
 dwells 3
 demureness 2
