@@ -18102,7 +18102,7 @@ attesters 1
 apus 1
 akinesis
 ambulia
-antechoir
+antechoir 1
 articulationes
 analogising
 aquacade
