@@ -5161,7 +5161,7 @@ cyphering 2
 caserne 1
 casernes
 costumery 2
-caserns
+caserns 1
 cases 1
 caseum 1
 cordis 2
