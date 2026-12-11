@@ -5654,7 +5654,7 @@ fluidising 3
 fireable 2
 flimsiness 3
 fairleads 3
-flinch 1
+flinch 2
 flagleaf 5
 fatted 3
 feck 2
@@ -10063,7 +10063,7 @@ foamiest 1
 forwardness 2
 fiercly 2
 footnotes 2
-fetalism 2
+fetalism 3
 flammability 7
 fellowed 1
 friskin 6
