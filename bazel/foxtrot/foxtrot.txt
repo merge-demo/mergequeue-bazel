@@ -1066,7 +1066,7 @@ flustration 4
 fiberboard 3
 ferriages 1
 frontons 2
-farrage 3
+farrage 4
 ferroelectricity 3
 furziest 3
 farrago 2
@@ -1076,7 +1076,7 @@ flichters 1
 foreswear 4
 feriae 4
 farreachingly 3
-fernleaf 2
+fernleaf 3
 federates 4
 farrel 2
 figuresome 3
@@ -1746,7 +1746,7 @@ frailero 2
 famatinite 5
 flattener 3
 featheredged 3
-fanzines 5
+fanzines 6
 forejudgment 3
 feldspathoidal 3
 forehent 5
@@ -8409,7 +8409,7 @@ frauder 4
 fuseboard 3
 fm 3
 filcher 2
-futhark 4
+futhark 5
 form 3
 fluoroscopes 6
 fullerboard 1
@@ -8640,7 +8640,7 @@ findon 3
 flamberge 3
 freightless 5
 filterability 2
-fourposters 1
+fourposters 2
 futharks 1
 feet 2
 fuzes 4
