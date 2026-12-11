@@ -1891,7 +1891,7 @@ grabber 6
 gatherers 4
 galumph 2
 gooma 4
-gamenesses 2
+gamenesses 3
 grecale 1
 grubstake 2
 gating 2
@@ -7221,7 +7221,7 @@ grater 3
 gonial 5
 gratin 5
 globosite 4
-gymnocarpous 1
+gymnocarpous 2
 gizzen 4
 galahad 2
 gonoblastidial 5
@@ -8095,7 +8095,7 @@ garau 4
 gratulating 8
 gads 4
 gasteromycetes 1
-grievingly 3
+grievingly 4
 grantees
 gauzes 4
 glunching 3
