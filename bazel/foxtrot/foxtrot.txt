@@ -8640,7 +8640,7 @@ findon 3
 flamberge 3
 freightless 5
 filterability 2
-fourposters 1
+fourposters 2
 futharks 1
 feet 2
 fuzes 4
