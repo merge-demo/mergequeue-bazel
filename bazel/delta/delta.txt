@@ -894,7 +894,7 @@ danta 4
 droppy 2
 determent 7
 dreepiness
-dantean
+dantean 1
 dimatis 2
 dacryopyorrhea 1
 dolorific 1
@@ -1992,7 +1992,7 @@ dermatoma 1
 drover 1
 demyelinate 3
 dominated 4
-deflection
+deflection 1
 descloizite
 decadary 3
 dimethylcarbinol 2
@@ -2528,7 +2528,7 @@ discomorula 1
 druith 2
 desertism 5
 destinations 4
-dorothea 4
+dorothea 5
 decemdentate 1
 dipper 1
 dibromoacetaldehyde 3
