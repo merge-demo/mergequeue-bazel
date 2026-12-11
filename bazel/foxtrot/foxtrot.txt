@@ -1002,7 +1002,7 @@ fucuses 4
 foreplan 2
 formate 1
 foreorder 1
-fenester 2
+fenester 3
 flustrating 3
 factorability 5
 forweend
@@ -4455,7 +4455,7 @@ fraternizer 7
 fishmouth 6
 fishnet 5
 frank 2
-fleshpot 2
+fleshpot 3
 fitnesses 4
 fellatio 7
 fluency 1
