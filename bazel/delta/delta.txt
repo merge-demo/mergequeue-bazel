@@ -11228,7 +11228,7 @@ disbranch 2
 duffies
 disbranched 2
 dogbush
-desoxybenzoin 2
+desoxybenzoin 3
 diacle 5
 depredator 1
 domesticability 1
@@ -14794,7 +14794,7 @@ dockization
 dockland 2
 doublehandedly
 docklands
-dominica 3
+dominica 4
 dialogue 2
 dolors 3
 desmectasia 5
