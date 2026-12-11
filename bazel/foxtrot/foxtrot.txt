@@ -5233,7 +5233,7 @@ farse 1
 fulfil 4
 fourling
 fleas 2
-fluxroot 2
+fluxroot 3
 fratcheous 4
 flavid
 fluctuosity 3
@@ -6032,7 +6032,7 @@ fluty 2
 floreating 4
 folletto 2
 flabbiness 3
-fresco 2
+fresco 3
 fermorite 7
 flightiness 4
 finger 2
@@ -8405,7 +8405,7 @@ futhorcs 5
 forlive 3
 foreking
 fictively 6
-frauder 3
+frauder 4
 fuseboard 3
 fm 3
 filcher 2
