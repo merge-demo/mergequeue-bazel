@@ -15957,7 +15957,7 @@ clericality 1
 clericals 1
 chordaceous 2
 carpometacarpus 1
-clericature
+clericature 1
 cointension
 colloquialize 1
 clericism 1
@@ -26269,7 +26269,7 @@ cothy 1
 costicartilage 3
 costicartilaginous
 costicervical 1
-caciqueship
+caciqueship 1
 crusader
 costious 1
 collagenic
@@ -30956,7 +30956,7 @@ culverkey 3
 culvers
 culverwort 1
 cum 1
-cants 1
+cants 2
 cumay 1
 currack 2
 cumal 2
