@@ -4900,7 +4900,7 @@ gastroenteric 2
 gladship
 galleylike 6
 gastrosplenic 1
-gamer 2
+gamer 3
 glairiest
 gladsomest 4
 globiocephalus 3
@@ -9322,7 +9322,7 @@ glycerole 1
 guessing 4
 goldenback 3
 giggles 4
-gamesome
+gamesome 1
 gauffre 1
 gallipot 2
 gromia 2
