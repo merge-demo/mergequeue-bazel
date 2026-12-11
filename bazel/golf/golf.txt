@@ -230,7 +230,7 @@ guidman
 grandsir 2
 globalized 3
 gracelessness 5
-gangdom 2
+gangdom 3
 gloeocapsa 5
 gutsy 4
 glyptics 3
@@ -1677,7 +1677,7 @@ gif 4
 gastrodermal 4
 gastrodermis 5
 gulfweed 4
-guayabo
+guayabo 1
 gastroduodenitis 4
 guadua 1
 gastroduodenostomy 2
