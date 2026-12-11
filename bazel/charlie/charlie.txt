@@ -18551,7 +18551,7 @@ clavers 1
 coiffeur
 coiffeurs 1
 coiffeuses 2
-coiffured 1
+coiffured 2
 ceroxylon
 coiffures 1
 coiffuring
