@@ -2665,7 +2665,7 @@ decenniad
 decompensations 1
 dasylirion 1
 doorkeeper 2
-decompiler
+decompiler 1
 decomposable 1
 diceman 1
 deviceful 4
@@ -7580,7 +7580,7 @@ distingu
 dancy 1
 debated
 diverging 1
-detersion 1
+detersion 2
 dingily
 deutoplastic 2
 diversifiability 1
@@ -15464,7 +15464,7 @@ duffing 2
 dopehead 4
 demonstratory 2
 dope 3
-divinities 1
+divinities 2
 dompteuse 2
 doms 1
 derve 1

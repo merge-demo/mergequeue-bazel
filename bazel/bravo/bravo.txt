@@ -6112,7 +6112,7 @@ buntline 2
 blepharodyschroia
 benedictinism 1
 brickfield 4
-benedictionary 1
+benedictionary 2
 bucolical
 briolet 1
 benedictions 4
@@ -13311,7 +13311,7 @@ bemat 2
 bradburya
 botaurus
 blooie 1
-beeswings 2
+beeswings 3
 birdyback 1
 beetlestone 1
 badmen 2
@@ -14010,7 +14010,7 @@ bracelet 3
 bracer 3
 barrelfuls 1
 backbenchers 3
-briquet 8
+briquet 9
 bracery 3
 blankeel 1
 belaboured 1
