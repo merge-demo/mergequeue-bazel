@@ -2110,7 +2110,7 @@ decameral 1
 daintify
 doline
 diapasm
-daunts
+daunts 1
 doab 3
 disinheritances 1
 duddies 3
