@@ -5823,7 +5823,7 @@ ephoi 3
 effluvia 3
 environing 3
 environmentalist 2
-elephant 2
+elephant 3
 electroencephalograms 1
 egyptologer 4
 embraces 1
@@ -6598,7 +6598,7 @@ emove 3
 eligenda 6
 ergothioneine 2
 exodontia 1
-eruditional
+eruditional 1
 eurygnathous 1
 elocution 4
 enwrapment 4
