@@ -3603,7 +3603,7 @@ flank 4
 filers 3
 fructification 5
 felinity 3
-floorway 4
+floorway 5
 files 1
 fiddle 3
 filesniff 1
