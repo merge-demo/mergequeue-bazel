@@ -4184,7 +4184,7 @@ emphasizing 1
 emporeutic
 enaliosaur 2
 ergotized 4
-epopt 1
+epopt 2
 extrications
 empoririums 3
 emporiums 1
@@ -5248,7 +5248,7 @@ equestrianism 3
 equinely 1
 entier 4
 erythrogen 6
-encinder 5
+encinder 6
 endoparasitica 2
 etiotropically
 endopathic 6
@@ -10053,7 +10053,7 @@ exitial
 entamoebiasis 4
 epopoeist 5
 etceteras 1
-ethanediol
+ethanediol 1
 erianthus 1
 ethanedithiol 1
 enthalpy 2
@@ -14055,7 +14055,7 @@ enchantingly 2
 euemerism 1
 emulsibility
 extravaganza
-eutectoid 1
+eutectoid 2
 extravaginal 3
 electrify 3
 exteroceptist 2
