@@ -477,7 +477,7 @@ broomier 3
 backspang 2
 betrend 2
 bushbeater 1
-bibliothecal 4
+bibliothecal 5
 besom
 betatron
 battarismus
@@ -6806,7 +6806,7 @@ bertolonia
 bioacoustics 2
 basigenous 1
 bertrum 1
-bullarium 4
+bullarium 5
 beachy 2
 broadsided 1
 ber
@@ -10624,7 +10624,7 @@ bleach 2
 branchiosaurus 1
 bullheadedly 3
 bluebutton 1
-bleachable
+bleachable 1
 bartramia
 beworrying 2
 becloud 1
@@ -13927,7 +13927,7 @@ boxcars 2
 bishopful 2
 barwing 3
 billete 1
-bostonese 2
+bostonese 3
 bowsie 4
 byerlite 1
 bacteriuria 3
