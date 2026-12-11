@@ -18189,7 +18189,7 @@ caninity 2
 coeval 2
 camorrist 2
 coevalness 1
-carboline
+carboline 1
 crisscross
 coevolution 2
 coimplicate
@@ -28423,7 +28423,7 @@ coccidia 1
 creamerymen 1
 creamy 1
 creamily
-campylodrome 2
+campylodrome 3
 cortical 1
 creaming 1
 caponization
@@ -29897,7 +29897,7 @@ crossest
 catalpas 1
 crossette
 crossfertilizable
-crossfired
+crossfired 1
 craniodidymus 3
 crossfish 1
 crossflow 1
@@ -30638,7 +30638,7 @@ coprology
 cucullate
 contravened
 chilidog 1
-crustosis 1
+crustosis 2
 cuculle
 cuculliform
 cuculoid
