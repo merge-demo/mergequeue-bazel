@@ -5161,7 +5161,7 @@ cyphering 2
 caserne 1
 casernes
 costumery 2
-caserns
+caserns 1
 cases 1
 caseum 1
 cordis 2
@@ -9780,7 +9780,7 @@ condignness
 chrematistics
 ceylon
 caudate
-cheliform 1
+cheliform 2
 crajuru
 curua
 chelingas 3
