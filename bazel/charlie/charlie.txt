@@ -11981,7 +11981,7 @@ cosmological 3
 crucified
 chorioptes 1
 chorioptic
-choripetalae
+choripetalae 1
 cleuk 3
 choripetalous 1
 chirality 1
@@ -19733,7 +19733,7 @@ cogroad
 classifiers
 contemplance
 cloudburst
-combiner 2
+combiner 3
 clackers
 combiners 2
 combines
