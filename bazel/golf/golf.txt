@@ -9626,7 +9626,7 @@ guisarme 6
 galvanomagnetic 2
 goodsire 2
 gracileness 3
-goosewinged
+goosewinged 1
 genson 3
 grozart 3
 gaeltacht 2
