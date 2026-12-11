@@ -2475,7 +2475,7 @@ dipyre 4
 decision 2
 defeatists 1
 distinctly
-decisional 1
+decisional 2
 decisions 1
 decisis
 dribbled 1
@@ -2950,7 +2950,7 @@ dedifferentiating
 developist
 dimanganion 2
 dipterans
-disalicylide 2
+disalicylide 3
 displayer
 dedit 2
 dediticiancy
@@ -12174,7 +12174,7 @@ declinations 2
 dehusk 1
 depthometer 3
 diacetine 2
-dha 2
+dha 3
 deadlily 1
 disfavoured 1
 discursion 2
