@@ -10418,7 +10418,7 @@ fronter 3
 frontoauricular 1
 frontomallar 2
 frontomental 4
-fidibus 4
+fidibus 5
 folks 4
 foraminifera 2
 flodge 2
