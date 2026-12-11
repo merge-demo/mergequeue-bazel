@@ -1657,7 +1657,7 @@ convoluta 1
 calipash
 caloyer
 calomels
-calomorphic 2
+calomorphic 3
 cynanchum
 contemporaneity 1
 cashdrawer
@@ -5765,7 +5765,7 @@ congenator 1
 chapatti 1
 cottony 1
 concinnating
-catechin
+catechin 1
 catechisable
 citharoedic 1
 catechised
@@ -18392,7 +18392,7 @@ cognises
 coarct 4
 countergambit 1
 cognised 1
-creepy 1
+creepy 2
 chatchkas 1
 chirimoya
 clypeal
