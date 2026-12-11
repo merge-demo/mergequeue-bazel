@@ -4127,7 +4127,7 @@ eighthes 2
 earlships 6
 ecardinal 1
 endosarc 2
-electrorefine
+electrorefine 1
 emplecton 2
 exuberancy 3
 employability 2
@@ -4860,7 +4860,7 @@ equitable
 encouraged 3
 estrous 5
 excellences 4
-epigne 1
+epigne 2
 ephydriad 2
 expertise 4
 emblematizing 2
