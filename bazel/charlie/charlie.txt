@@ -24997,7 +24997,7 @@ comae
 chumble
 cordelia
 cordelle
-crushableness
+crushableness 1
 cordery 1
 corders 2
 cordewane
