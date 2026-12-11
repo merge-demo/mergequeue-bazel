@@ -5452,7 +5452,7 @@ feridjee 2
 furfuration 5
 fanatic 1
 fretsome 3
-fleeter 3
+fleeter 4
 fermentatively 5
 flex 4
 fusionless 3
@@ -6118,7 +6118,7 @@ fenster 3
 flounce 6
 felsobanyite 4
 floccilation 3
-flounced 3
+flounced 4
 flounder 4
 frowardness 2
 faraway
@@ -8869,7 +8869,7 @@ freeholder 2
 folia 2
 fleuron
 fibrinoplastic 4
-filiopietistic 2
+filiopietistic 3
 fotmal 1
 folkvang 3
 forum 2

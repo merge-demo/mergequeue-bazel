@@ -1677,7 +1677,7 @@ gif 4
 gastrodermal 4
 gastrodermis 5
 gulfweed 4
-guayabo
+guayabo 1
 gastroduodenitis 4
 guadua 1
 gastroduodenostomy 2
@@ -5876,7 +5876,7 @@ goliards
 gallinaceous 2
 graphometrist 4
 ganglionary 3
-gallywasp 2
+gallywasp 3
 gyle 3
 glucosaemia 5
 glucinium 2
