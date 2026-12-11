@@ -839,7 +839,7 @@ eosinophil 6
 ectocommensal 3
 ectocondylar 2
 endophytic 2
-efficient 2
+efficient 3
 electrolyser
 excrementous 3
 enchair
@@ -9061,7 +9061,7 @@ epicyclic 2
 europeans 1
 enbranglement 1
 exordial 5
-eyases
+eyases 1
 electrotherapeutics 2
 entergogenic 2
 extrality 4
@@ -12038,7 +12038,7 @@ excogitator 1
 extraembryonic 1
 enquere 3
 excommunication 3
-exploitage
+exploitage 1
 episcias 3
 extra 4
 entackle 2
