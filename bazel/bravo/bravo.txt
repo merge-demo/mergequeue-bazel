@@ -8843,7 +8843,7 @@ binukau
 brimmimg
 bathypelagic 2
 bioaccumulation 2
-bioactivities
+bioactivities 1
 bioassaying 3
 bioastronautics
 belcher 1
@@ -16456,7 +16456,7 @@ brushful 1
 brushier 2
 bunkoed 1
 barbouillage 1
-bluenoser
+bluenoser 1
 bloodshotten 2
 bendys 2
 beggable 3
