@@ -6232,7 +6232,7 @@ bissextus 1
 battalions 2
 barndoor 1
 biuret
-bosporus
+bosporus 1
 blastogenesis 2
 bubas 1
 blatantly 3
