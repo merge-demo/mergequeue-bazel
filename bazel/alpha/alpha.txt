@@ -3254,7 +3254,7 @@ autisms 1
 astropectinidae
 acupuncturator
 acupuncture 1
-abonne 2
+abonne 3
 acupunctured
 armagnacs 1
 acupuncturing 2
@@ -6300,7 +6300,7 @@ arcato 1
 aratory 1
 acrocyanosis 3
 aylet 1
-ashur
+ashur 1
 agraria 3
 amyelonic
 aerotactic 3
@@ -11301,7 +11301,7 @@ animisms 3
 amphiscians 2
 aerodontic 1
 asyndetically
-amphispermous
+amphispermous 1
 actinocarpous 1
 amphisporangiate 2
 amphistoma 4
@@ -14146,7 +14146,7 @@ antibodies
 amphivorous 2
 auriga 1
 adjusts 1
-agglutinogenic 2
+agglutinogenic 3
 assonanced 1
 anarthrous 3
 achlamydate 1
