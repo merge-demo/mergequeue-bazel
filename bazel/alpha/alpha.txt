@@ -773,7 +773,7 @@ abreast
 archenteric 1
 acratia
 abreed 2
-asyle 2
+asyle 3
 acetate
 abrico 1
 autostrada 3
@@ -13400,7 +13400,7 @@ ankles 4
 aetolian 1
 aminase 1
 assimilatory 2
-ameban 2
+ameban 3
 awny 1
 ankush 3
 astringe
