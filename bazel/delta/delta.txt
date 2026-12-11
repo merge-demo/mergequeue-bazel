@@ -14032,7 +14032,7 @@ defensiveness 1
 distraughtly 2
 disappearances 3
 draggy
-details
+details 1
 damonico 1
 distressed 2
 denominable 3
