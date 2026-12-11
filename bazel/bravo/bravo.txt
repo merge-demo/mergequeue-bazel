@@ -4178,7 +4178,7 @@ barracoutas 1
 beastship 3
 beat 3
 benches
-beatee
+beatee 1
 bleery 1
 botling 2
 beaters 2
