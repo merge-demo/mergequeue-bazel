@@ -2293,7 +2293,7 @@ formulable 2
 flotation
 foreface 3
 fistulizing 2
-flagelliferous 4
+flagelliferous 5
 fenestrae 3
 foreword 4
 fenestrated 5
@@ -11627,7 +11627,7 @@ forehew 2
 fustigatory 1
 fumy 4
 friendship 2
-forwake 3
+forwake 4
 fetlow 3
 fineness 3
 fructoses 2
