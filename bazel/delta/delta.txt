@@ -740,7 +740,7 @@ dandie
 doubtless 1
 depeche 1
 dandier 1
-drybrained
+drybrained 1
 dreaminess
 detachs 1
 dandify 1
@@ -4568,7 +4568,7 @@ dungyard 2
 disproportionality 2
 demimondain 3
 derided 3
-dibranchiata 1
+dibranchiata 2
 disimagine 1
 dupes 2
 demimonde 1
@@ -10727,7 +10727,7 @@ diprotic 1
 dianoialogy 2
 descriptions 1
 durions 3
-driftages 3
+driftages 4
 deferrers 1
 dat 4
 decompensatory 1
