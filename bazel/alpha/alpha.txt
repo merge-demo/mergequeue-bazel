@@ -3934,7 +3934,7 @@ adjunctively 1
 adjunctly 2
 analogia 4
 admissory
-adjured 1
+adjured 2
 amygdalotome 1
 aristotelism 2
 absconding 1
@@ -4933,7 +4933,7 @@ ambodexter 1
 akaroa 2
 archdapifership 2
 auncel 4
-asexuals 4
+asexuals 5
 antimonide 1
 almsfolk
 atame 1
@@ -12246,7 +12246,7 @@ avars 2
 altingiaceae 4
 anchormen 2
 asthmatically 1
-anchoveta 2
+anchoveta 3
 anchusa 3
 aphroditous 1
 aerogenesis 3
