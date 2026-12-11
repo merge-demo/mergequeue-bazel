@@ -16359,7 +16359,7 @@ derelictions
 drainable 1
 downstate
 dolmens 1
-defilade 3
+defilade 4
 defrost 2
 downstrokes
 downtake 1
@@ -16814,7 +16814,7 @@ dey 2
 demurely 1
 decurtate 3
 daniglacial 3
-disallowances
+disallowances 1
 decapitable 1
 dissuited
 drawgate 5
