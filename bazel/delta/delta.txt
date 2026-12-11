@@ -6124,7 +6124,7 @@ dropout 4
 dimission 3
 durgen
 deckedout 1
-derated 4
+derated 5
 diphtheroid 2
 derater 1
 dijudicant 1
