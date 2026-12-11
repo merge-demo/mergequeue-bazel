@@ -4781,7 +4781,7 @@ cowlings 1
 carpoidea
 chalcidid
 carpolith 2
-confides 3
+confides 4
 clitellus 3
 carpology 2
 corrosibility 1
