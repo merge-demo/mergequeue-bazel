@@ -2399,7 +2399,7 @@ exauthorize 4
 excentricity 3
 electroscopes 1
 ethnotechnics 4
-epicaridan
+epicaridan 1
 electrodeless
 exponentials 2
 ectogenetic 5
@@ -6938,7 +6938,7 @@ estreats 1
 exiled 1
 eudora
 encradle 1
-enzone 1
+enzone 2
 esau 3
 entoprocta 1
 entoptic 1
