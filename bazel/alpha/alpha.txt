@@ -2852,7 +2852,7 @@ acrotreta 1
 arteriolith 1
 aperitif 1
 abiogeneses
-adati 2
+adati 3
 aceratherium
 acronymic
 antiliturgic
@@ -3688,7 +3688,7 @@ assurge
 adenosine 1
 abepithymia 2
 adenotyphus
-angulateness 1
+angulateness 2
 antislickens
 alphabetist
 ashier 1
@@ -7458,7 +7458,7 @@ albizzias 1
 ahold 1
 albocarbon
 ashplants
-antireligionist
+antireligionist 1
 albocinereous 3
 albococcus 2
 albocracy
@@ -13668,7 +13668,7 @@ amherstite
 anogra 2
 affronte 1
 askings 1
-anoint 2
+anoint 3
 arthritism
 aerialist 3
 attern 2
@@ -19336,7 +19336,7 @@ arest
 aretaics 1
 arete 1
 automatist 2
-alkaliferous 2
+alkaliferous 3
 abluent 1
 arethusas 1
 alk 3
@@ -20471,7 +20471,7 @@ absey
 astate 2
 alaunian 1
 axers 1
-adjectivally 4
+adjectivally 5
 agrarian
 auctary 2
 arterying

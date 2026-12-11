@@ -87,7 +87,7 @@ faces 3
 folkright 1
 flattening 2
 flowerfence
-foliobranch 2
+foliobranch 3
 fiendish 6
 flagrantness 4
 famousness 1
@@ -6096,7 +6096,7 @@ forecome 4
 floush 1
 focalisation 1
 fouls 2
-foudroyant 3
+foudroyant 4
 flossiest 2
 filibusterism 4
 flossiness 4

@@ -1972,7 +1972,7 @@ debusing 4
 danger 1
 dedans 1
 disenact
-disavouch 1
+disavouch 2
 decumbency 2
 dacryadenitis 4
 downligging 4
@@ -12262,7 +12262,7 @@ disgavelling 2
 deorsumvergence 3
 damndest 4
 deresinate 1
-disposed
+disposed 1
 dysgenical 1
 dsect 3
 dimication 3
@@ -16814,7 +16814,7 @@ dey 2
 demurely 1
 decurtate 3
 daniglacial 3
-disallowances
+disallowances 1
 decapitable 1
 dissuited
 drawgate 5
