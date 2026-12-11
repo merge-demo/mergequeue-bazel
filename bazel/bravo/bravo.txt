@@ -5292,7 +5292,7 @@ birsy 3
 backstab 1
 beneficiaire 5
 buddy 1
-brachytic 2
+brachytic 3
 barretries 2
 boltonia 2
 beforested
@@ -10027,7 +10027,7 @@ blackfoot 1
 brachycnemic 3
 badgered 1
 booklets 3
-bummock 4
+bummock 5
 blenders 1
 bairntime 1
 byzantine 3
