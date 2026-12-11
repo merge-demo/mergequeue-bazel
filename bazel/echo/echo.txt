@@ -1772,7 +1772,7 @@ entophytically 2
 eyeservant
 eyeshade 1
 exolve 3
-enticingness 2
+enticingness 3
 euglenales 1
 enterocentesis 1
 echinital 2
@@ -7070,7 +7070,7 @@ epinikian
 enzymolytic 2
 excitomuscular 1
 encompassed 2
-enumerability 4
+enumerability 5
 entry 3
 epris 3
 expansionary 1
@@ -12837,7 +12837,7 @@ eccentrics
 exothermically 4
 eloignment 2
 erythrolysis 9
-eupomatia 4
+eupomatia 5
 ern 3
 ecphorization 3
 echoic 5
