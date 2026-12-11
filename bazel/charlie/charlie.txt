@@ -29873,7 +29873,7 @@ crossbelt 1
 collectability 3
 crossbill 1
 crossbite 2
-capiatur 1
+capiatur 2
 curriculums 2
 crossbow
 crossbows 1
