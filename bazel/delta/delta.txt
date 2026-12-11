@@ -3147,7 +3147,7 @@ depauperization 2
 downfolded 2
 defaults 1
 decked
-defaulture
+defaulture 1
 dayworker 3
 dialings 3
 doat 6
