@@ -2540,7 +2540,7 @@ brancher 1
 bs 1
 bilamellar 1
 boerdom 3
-begster 2
+begster 3
 birk 2
 backlists 2
 bashlyk 5
@@ -8984,7 +8984,7 @@ busybodyish 5
 bedstands 1
 bioluminescence
 bewhite 2
-brender 1
+brender 2
 bremsstrahlung 2
 bacterioagglutinin 4
 biomathematics
