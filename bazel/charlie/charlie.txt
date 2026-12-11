@@ -9845,7 +9845,7 @@ crinet 2
 chemisette 1
 chemism
 choosy
-chemisorb
+chemisorb 1
 coprophilic 2
 copperytailed
 chemistry
