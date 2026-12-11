@@ -6394,7 +6394,7 @@ cyclopaedically 1
 car
 cribbers 2
 cilantro 1
-cautery 1
+cautery 2
 cauteries 1
 cauterisation 1
 couche 2
@@ -27676,7 +27676,7 @@ cowhides
 caravanning
 cancellability 1
 cowhiding
-cowhorn 1
+cowhorn 2
 chillers 1
 camiscia
 copartnery 2
@@ -30719,7 +30719,7 @@ cued 2
 carbolineum
 chiropterygium 1
 coeffects 2
-cheetie
+cheetie 1
 cunctatory 2
 coempts 1
 cuemen
