@@ -5569,7 +5569,7 @@ afflux 1
 afterplanting 3
 absinthium 1
 acknew 1
-afterreckoning
+afterreckoning 1
 audiotypist 2
 auxofluor 1
 andiroba 1
