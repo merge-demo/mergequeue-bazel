@@ -4976,7 +4976,7 @@ embole 3
 endowed 3
 expertly 1
 entopical 1
-epineurial 2
+epineurial 3
 enthronise 3
 exigenter 4
 entoplastron 3
@@ -8761,7 +8761,7 @@ emphractic 5
 enstrengthen 3
 equivoluminal 1
 explainers 2
-enfume
+enfume 1
 elementarist 3
 equoidean 3
 embrue 2
