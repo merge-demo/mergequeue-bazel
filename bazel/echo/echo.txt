@@ -7940,7 +7940,7 @@ entomophaga 4
 eurystomatous 3
 emitter 3
 eatery 4
-extrastapedial
+extrastapedial 1
 endosmosis 2
 exudates 3
 exptl 1
