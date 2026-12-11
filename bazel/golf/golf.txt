@@ -3555,7 +3555,7 @@ goth 2
 geums 6
 gangues 3
 garmentworker 1
-ganglions 1
+ganglions 2
 gymnorhina 3
 geomagnetist 1
 gluconeogenesis 1
@@ -7719,7 +7719,7 @@ gelations 1
 gos 3
 gliomatous 3
 gyassa 1
-governors 3
+governors 4
 graduses 5
 gentium 1
 glome 5
