@@ -3016,7 +3016,7 @@ geomancy 5
 garnered 1
 grumbled 1
 glosser 1
-gushingness 2
+gushingness 3
 gauchest 4
 gaggle 4
 glorias 1
@@ -3649,7 +3649,7 @@ genearch 2
 ghostdom 2
 gardenin 5
 gipsylike 1
-gaffkya 1
+gaffkya 2
 genotypicity 2
 ghettoes 4
 grubbing 1
@@ -3915,7 +3915,7 @@ gonotome 3
 grippier 1
 glarily 2
 galeoid 3
-gravidae 3
+gravidae 4
 goral
 glossem 1
 geminated 3
@@ -4267,7 +4267,7 @@ gubbo 2
 gnu 1
 gynecocracies 2
 goby 3
-gynecocrat 3
+gynecocrat 4
 gunshots 4
 gleamed 3
 gastroscope
@@ -8640,7 +8640,7 @@ guttered 4
 grip 2
 gladdy 2
 grantee 3
-greaseproofness 5
+greaseproofness 6
 gastronomical 2
 gests 2
 grizzliness 3
