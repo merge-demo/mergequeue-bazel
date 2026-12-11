@@ -98,7 +98,7 @@ abandonment 1
 accelerator 1
 antipriestcraft
 abaptiston 3
-acknow
+acknow 1
 annominate 1
 auditories 1
 abarticulation 2
@@ -10944,7 +10944,7 @@ amoebaeum 2
 athogen 2
 amoebalike 1
 amoebas 2
-asmolder 1
+asmolder 2
 aggregatory 2
 amperometric 3
 amoebeum 1
@@ -16375,7 +16375,7 @@ antiwear
 abiological 2
 amictus 1
 anthraconite 1
-affiliates 2
+affiliates 3
 antiwedge 3
 ariidae 1
 alyssums 2
