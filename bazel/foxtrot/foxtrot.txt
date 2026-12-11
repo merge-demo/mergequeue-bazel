@@ -1126,7 +1126,7 @@ farthings 5
 forlornness 4
 fubs 4
 footprints
-fitted 6
+fitted 7
 foreguts 3
 flog 3
 falseheartedness 3
@@ -1969,7 +1969,7 @@ fillock 4
 fernticle 3
 fibratus 3
 functionalize 3
-frigiferous
+frigiferous 1
 flchette 5
 flannelette 2
 fireball 3
