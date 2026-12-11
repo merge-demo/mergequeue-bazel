@@ -2873,7 +2873,7 @@ flouter 6
 flatlets 2
 forestair 1
 fibrillose 3
-faeries 3
+faeries 4
 forepreparation 5
 ferlies 4
 fetterlock 2
@@ -6405,7 +6405,7 @@ flathead 3
 furanoside 2
 floatmaker 1
 fireworm 1
-fatiguabilities 3
+fatiguabilities 4
 fossae 4
 fluoride 4
 fibromyositis 2
