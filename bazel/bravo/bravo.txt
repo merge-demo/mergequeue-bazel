@@ -5794,7 +5794,7 @@ bombyliidae 4
 bryozoan 3
 batfish 2
 bimetallism 2
-berengelite 4
+berengelite 5
 bonasa 4
 bellhouse 2
 belli 1
@@ -6496,7 +6496,7 @@ blowiness
 bepart 2
 beacher 1
 bepimpling 2
-bepraiser
+bepraiser 1
 benzocaine 1
 bituminizing 1
 bombyx 1
