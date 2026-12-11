@@ -1066,7 +1066,7 @@ flustration 4
 fiberboard 3
 ferriages 1
 frontons 2
-farrage 3
+farrage 4
 ferroelectricity 3
 furziest 3
 farrago 2
@@ -8640,7 +8640,7 @@ findon 3
 flamberge 3
 freightless 5
 filterability 2
-fourposters 1
+fourposters 2
 futharks 1
 feet 2
 fuzes 4
