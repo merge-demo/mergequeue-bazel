@@ -2384,7 +2384,7 @@ frondage 4
 feriation 5
 falsedad 1
 flinting 2
-flexors 3
+flexors 4
 fricandeau 2
 folksiness 4
 foredating 7
@@ -3279,7 +3279,7 @@ fifteenthly 5
 fireburn 2
 fomenting 7
 flatware 3
-feelings
+feelings 1
 ficoidal 1
 fiddlecome 1
 fracedinous
@@ -9967,7 +9967,7 @@ fumigate 2
 fadlike 4
 friendships 3
 feloniousness 5
-frigoric 1
+frigoric 2
 foun 5
 futureless 1
 fed 1
