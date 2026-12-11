@@ -7379,7 +7379,7 @@ compute 1
 cleansing 2
 cephalomere
 cyclostylar 3
-cephalometric
+cephalometric 1
 clysis
 cephalonasal 1
 cephalopathy 1
