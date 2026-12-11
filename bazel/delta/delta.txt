@@ -3822,7 +3822,7 @@ donkey 1
 dialyzator
 dienes 2
 dicier 1
-disjecting 2
+disjecting 3
 duplexed 2
 dropped 3
 despatched 1
@@ -4994,7 +4994,7 @@ discession 1
 dipsy 5
 dogcatchers 2
 druze 4
-dummies 1
+dummies 2
 diphyletic
 dunne 1
 dueness
@@ -7963,7 +7963,7 @@ dextroaural
 diacanthous 2
 dismes 1
 drupiferous
-dartos 2
+dartos 3
 dithyrambically
 durenol 3
 dextrocularity 2
@@ -14032,7 +14032,7 @@ defensiveness 1
 distraughtly 2
 disappearances 3
 draggy
-details
+details 1
 damonico 1
 distressed 2
 denominable 3

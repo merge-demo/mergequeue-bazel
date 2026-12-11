@@ -1656,7 +1656,7 @@ firoloida 1
 farmerette 3
 focalises 3
 federate
-fuddledness 2
+fuddledness 3
 fealty
 fumigates 2
 forebrace 2
@@ -6648,7 +6648,7 @@ flintily 3
 formaldehydesulphoxylate 1
 footpath 4
 fillip 4
-forevouched 1
+forevouched 2
 foehnlike 3
 foeless 3
 faulted 3
@@ -10440,7 +10440,7 @@ frontspieces 4
 fleet 4
 fwd 2
 fisted 3
-flche 4
+flche 5
 frontstall 2
 forstall
 frizes 4
@@ -11602,7 +11602,7 @@ febrifugal 1
 forlornly 1
 for 4
 fetch 3
-forcarve 3
+forcarve 4
 frough 2
 frack 3
 forewinning 3
