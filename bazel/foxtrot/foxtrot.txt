@@ -6462,7 +6462,7 @@ forsar 4
 flurn 4
 flurried 1
 futhorks 1
-fernbird
+fernbird 1
 furiosa 2
 ferried 6
 fumagine 3
