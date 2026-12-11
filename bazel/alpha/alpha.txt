@@ -4560,7 +4560,7 @@ acetaldol 3
 ampullaria 2
 advertizes 1
 atypicality 3
-advice 4
+advice 5
 advices 3
 atomatic 1
 antas
@@ -12446,7 +12446,7 @@ androphorous 1
 antipyryl
 amenty
 actinides 2
-argante 3
+argante 4
 androsphinx 2
 androsporangium 1
 arteriology
@@ -17465,7 +17465,7 @@ appanage
 arthrostraca 2
 appanaged 2
 abusage
-agreements
+agreements 1
 angustiseptate 1
 adsbud
 acinacifoliate
