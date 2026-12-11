@@ -5561,7 +5561,7 @@ bejumbling 1
 bunko 1
 blenchingly 1
 belatedness 1
-bekah
+bekah 1
 bekinkinite 2
 belgas 2
 bedframe 2
@@ -6757,7 +6757,7 @@ bloodred 1
 barongs 2
 barracudina 1
 bufonid
-bushiest 1
+bushiest 2
 berry 1
 buchnerite 1
 binturong 3
@@ -16643,7 +16643,7 @@ buccolabial 2
 bucconinae 2
 buccopharyngeal 6
 bucculae 6
-butyr
+butyr 1
 bloused 2
 bisons
 bardlet 2
