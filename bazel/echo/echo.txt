@@ -3234,7 +3234,7 @@ esotery 1
 extraschool 4
 eluctate 1
 elude 2
-equant 3
+equant 4
 eludes 1
 educive 1
 extroversively 1
@@ -3636,7 +3636,7 @@ evestar 2
 enriching 1
 expositive 2
 emotionalised 2
-eudaemonize 4
+eudaemonize 5
 elatinaceous 1
 estimators 2
 enddamaging 2
