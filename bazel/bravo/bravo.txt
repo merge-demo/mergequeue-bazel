@@ -7723,7 +7723,7 @@ bullan 2
 breakover 1
 brocard 2
 bhindi 2
-bowstave 2
+bowstave 3
 bhishti 3
 bhistie 4
 bhisties 3
