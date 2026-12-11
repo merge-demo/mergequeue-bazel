@@ -2861,7 +2861,7 @@ bursted 2
 barracouta
 brushlessness 1
 bicep 1
-blanketless 2
+blanketless 3
 barrad 2
 bridebowl 1
 boskage 1
@@ -9854,7 +9854,7 @@ belibeling
 batakan 1
 breaghe 3
 balonea 2
-brasilete 2
+brasilete 3
 barr
 bytownitite 4
 babysat 1
@@ -16620,7 +16620,7 @@ buccanning 2
 blastogeny
 bilaminated 2
 biometry 2
-bousy
+bousy 1
 blazing 2
 botryogen 1
 bessemerizing 2
