@@ -6496,7 +6496,7 @@ blowiness
 bepart 2
 beacher 1
 bepimpling 2
-bepraiser
+bepraiser 1
 benzocaine 1
 bituminizing 1
 bombyx 1
