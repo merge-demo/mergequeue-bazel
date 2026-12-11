@@ -5703,7 +5703,7 @@ deplenish
 dialup 2
 depleteable 2
 decapodan 3
-ducape
+ducape 1
 dichroite 5
 daftlike 1
 depletions 4
