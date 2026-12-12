@@ -1293,7 +1293,7 @@ fluctuous 3
 flarfishes 2
 feminophobe 4
 falconoid 5
-fatalists 3
+fatalists 4
 fop 3
 fleeced 2
 former 4
@@ -8179,7 +8179,7 @@ fingerprinted
 florulent 2
 fruitfullest 1
 fluffily 2
-fishpond 1
+fishpond 2
 ferula 1
 fantastry 4
 feverberries 9
@@ -10808,7 +10808,7 @@ fricasseed 4
 ferntickled 1
 fluxure 2
 fanegas 3
-feff
+feff 1
 fibrohemorrhagic 3
 foretopmast 3
 farcify 2
