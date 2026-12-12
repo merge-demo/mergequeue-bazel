@@ -3147,7 +3147,7 @@ gnathal 1
 gnathobasic 1
 gnast 4
 galumphing 5
-garial 1
+garial 2
 grangousier 1
 galena 4
 gestures 2
@@ -8372,7 +8372,7 @@ guru 4
 grandstander 4
 gemelled 3
 glides 3
-glutael 1
+glutael 2
 gladsomeness 5
 ganoid 2
 granites 5
