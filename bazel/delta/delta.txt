@@ -7393,7 +7393,7 @@ detonations 1
 dusking 2
 demean 1
 detonative 2
-detonize
+detonize 1
 detour 2
 duncifying
 detectability
