@@ -5983,7 +5983,7 @@ bemask
 bricktop 2
 bossier 1
 befooling
-brewis
+brewis 1
 bribeability 5
 bruises 2
 bitterbark 1
