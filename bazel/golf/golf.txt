@@ -6701,7 +6701,7 @@ grint 6
 gibbet 4
 gulae 6
 gobmouthed
-growable 5
+growable 6
 gromatic 1
 gibbergunyah 2
 gymnosperm 2
