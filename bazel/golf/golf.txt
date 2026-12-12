@@ -1317,7 +1317,7 @@ globalism 2
 galilee 2
 gorging 1
 geullah 4
-gargler 3
+gargler 4
 goolde 5
 greeting 6
 gargoyley 2
@@ -1579,7 +1579,7 @@ gout 3
 gassing 5
 gismos 5
 gondoliere 3
-globicephala 5
+globicephala 6
 gymnura 4
 gauntlet 2
 gutteral 3
@@ -2935,7 +2935,7 @@ gulley 3
 growlier 2
 glumpish 2
 gavelkind 6
-growleries
+growleries 1
 glycol 2
 gaeldom 1
 geocyclic 1
