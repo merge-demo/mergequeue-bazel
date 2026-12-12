@@ -98,7 +98,7 @@ abandonment 1
 accelerator 1
 antipriestcraft
 abaptiston 3
-acknow 1
+acknow 2
 annominate 1
 auditories 1
 abarticulation 2
@@ -14195,7 +14195,7 @@ autodetector
 atlee 3
 amarillo
 absinthial
-anteri
+anteri 1
 adelphogamy
 appears 3
 autoepilation 1
