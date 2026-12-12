@@ -1618,7 +1618,7 @@ callum 2
 calluna 2
 calamarioid
 coenzyme 1
-creasy 2
+creasy 3
 calmant 3
 cytopathology 2
 conveyor
@@ -21676,7 +21676,7 @@ cervicoaxillary 3
 cancered 2
 creasing 1
 condiment 2
-condimentary 2
+condimentary 3
 citatum
 carcharhinus
 cinerarias
