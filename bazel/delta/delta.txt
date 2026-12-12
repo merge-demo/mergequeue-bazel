@@ -2564,7 +2564,7 @@ disequality 3
 dematerialize 4
 discus
 dorsocephalic 3
-distiller 2
+distiller 3
 declensionally
 declensions 2
 decretist 2
@@ -7265,7 +7265,7 @@ dissolved 2
 diableries
 detergers 1
 diamidogen
-delph
+delph 1
 deifier 3
 dextrally
 dournesses
@@ -15869,7 +15869,7 @@ devilship 2
 deiced 2
 disrating 1
 defecated 2
-daft 3
+daft 4
 demonesses 2
 deoxidizer
 dossiers 2
