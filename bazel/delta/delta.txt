@@ -3703,7 +3703,7 @@ degusted 1
 dregginess 1
 dewlaps 1
 dehache 1
-dorsoepitrochlear 1
+dorsoepitrochlear 2
 dehypnotize
 dissonant 2
 disorganising 1
@@ -5023,7 +5023,7 @@ demurrant 4
 dually 1
 driveling 4
 demonstratedly 2
-divisibly 1
+divisibly 2
 dramaturgical 1
 dename 1
 denaries
@@ -5294,7 +5294,7 @@ degasifier 4
 dispositioned 3
 diatomaceoid 1
 denouncers 1
-detestable 1
+detestable 2
 detinue 5
 dentale 1
 dissimulate 2
@@ -5940,7 +5940,7 @@ disentraced 1
 dere 2
 defeatee 1
 depreter 2
-depriment
+depriment 1
 deprint 1
 depriorize 3
 disorderedness 1
@@ -7228,7 +7228,7 @@ darns 2
 disenchantingly 2
 detecter
 detecters 1
-decemvirate 2
+decemvirate 3
 duffels
 digitate
 decertify 2
@@ -12081,7 +12081,7 @@ dehisces
 disgorging
 discoplacentalia 2
 disenthrone 1
-dicalcic 1
+dicalcic 2
 denizened 2
 demerits 4
 disentitled 1
@@ -12349,7 +12349,7 @@ dysphrenia 2
 decker 3
 dishabituate 2
 deductively 2
-dragomen 2
+dragomen 3
 dishabituated
 dishable 1
 debitable 1
@@ -16672,7 +16672,7 @@ drageoir 3
 deponer 2
 dedifferentiate 4
 diplarthrous 2
-draintile 3
+draintile 4
 deserves 3
 debouchure 1
 draisine
