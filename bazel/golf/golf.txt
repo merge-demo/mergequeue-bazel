@@ -6733,7 +6733,7 @@ genes 3
 gauges 3
 gyrostats 6
 glomerate 4
-globulimeter 4
+globulimeter 5
 geyseral 3
 gurdfish 5
 gruine 2
@@ -9194,7 +9194,7 @@ grippiness 2
 gratulatory 5
 glycolytically 3
 guanajuatite 4
-galvanometer 2
+galvanometer 3
 greenwich 2
 gynarchies 2
 galvanization 3
