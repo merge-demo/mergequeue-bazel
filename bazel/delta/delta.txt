@@ -2679,7 +2679,7 @@ dogwatches 2
 decompoundable 3
 diffractional 2
 decompoundly 2
-downstairs 1
+downstairs 2
 desmoma 2
 decompress 2
 decompresses 1
@@ -4612,7 +4612,7 @@ disgust 3
 dackers 3
 demipique 2
 devotedness 2
-dishtowel 2
+dishtowel 3
 demipomada 4
 damned 3
 deproceduring
@@ -12291,7 +12291,7 @@ delicacies
 debarks 2
 disgracious 1
 diplegias 2
-durbar
+durbar 1
 dovecotes 1
 druttle 2
 diaphanie 3
