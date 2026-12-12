@@ -6906,7 +6906,7 @@ beshadowed 1
 beauxite 1
 briolette 3
 biplosive 4
-breediness 4
+breediness 5
 betail 2
 baselessness 1
 betta 2
@@ -9991,7 +9991,7 @@ bargainor 2
 biverb
 beblear 2
 bedfast 1
-breeched 1
+breeched 2
 bivocal 2
 bossism 1
 bivocalized 2
