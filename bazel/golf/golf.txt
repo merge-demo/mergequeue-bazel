@@ -3147,7 +3147,7 @@ gnathal 1
 gnathobasic 1
 gnast 4
 galumphing 5
-garial 1
+garial 2
 grangousier 1
 galena 4
 gestures 2
