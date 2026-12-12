@@ -3408,7 +3408,7 @@ epichorial 2
 embarkations 3
 epitomize 1
 embarkment 1
-embarks
+embarks 1
 equipage 1
 exteroceptor 4
 equilibrium 1
