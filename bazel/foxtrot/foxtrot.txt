@@ -3307,7 +3307,7 @@ fortier
 fulgency 2
 finity 3
 factitious
-flirtationless 2
+flirtationless 3
 framed 5
 fideicommissaries 4
 fungus 1
@@ -7501,7 +7501,7 @@ footpace 3
 forebay 3
 fragmentization 2
 feathering 3
-flocked 3
+flocked 4
 feuilletonist 3
 fribbles 2
 fideos 3
