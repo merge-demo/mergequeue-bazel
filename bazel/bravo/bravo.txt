@@ -8123,7 +8123,7 @@ bania 3
 boltonias 1
 boathouses 5
 bountith 5
-bidree 2
+bidree 3
 bottle 2
 bindweeds 1
 bearess 2
@@ -16629,7 +16629,7 @@ bowmaker
 blackarm
 battleship 1
 beanpole 1
-bejewelled
+bejewelled 1
 brawls 1
 butte
 bavius
