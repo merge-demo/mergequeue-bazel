@@ -7609,7 +7609,7 @@ fatalize 2
 farrier 3
 fossula 3
 felty 2
-ferroglass 1
+ferroglass 2
 fastly 3
 fees 2
 funipendulous 1
@@ -8474,7 +8474,7 @@ fortin 2
 frondesce 2
 factorized 3
 formatter 2
-father 3
+father 4
 floridans 2
 flunkeyite 4
 fuzztail 3
@@ -11594,7 +11594,7 @@ fussers 4
 faradic 2
 fargite 3
 fussing 1
-fontinal 2
+fontinal 3
 fideicommissary 5
 forced
 fraternal
