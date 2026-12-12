@@ -1346,7 +1346,7 @@ breeziness 2
 bacule 2
 baldachin 4
 bristliest
-bhaiachari
+bhaiachari 1
 bibliotherapist 1
 brauronia 2
 baldachino 2
@@ -5813,7 +5813,7 @@ billowiness 3
 bracozzo 1
 bellyaching 4
 bizarrely 2
-bromids
+bromids 1
 benevolences 2
 bemata 2
 beleaps
@@ -12083,7 +12083,7 @@ bedell 3
 bartsia
 balmacaan 2
 biglenoid 3
-bolboxalis
+bolboxalis 1
 blushingly 1
 biosatellites
 berun 1
@@ -16972,7 +16972,7 @@ buys
 beshivering
 bribe
 bukshee 2
-bul
+bul 1
 brittler 1
 brassworks 1
 babylonic
@@ -16987,7 +16987,7 @@ bidens
 buckskins 1
 bulbier 3
 batrachoid 1
-biplanar 4
+biplanar 5
 bacteriotoxin
 bulbiest 5
 buettneria 1

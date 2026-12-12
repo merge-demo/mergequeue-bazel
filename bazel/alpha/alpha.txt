@@ -2111,7 +2111,7 @@ allopatry
 antadiform 1
 achilleine 1
 antimonarchic
-abnormalness 1
+abnormalness 2
 anthropological
 aragonite
 alfin 2
@@ -6139,7 +6139,7 @@ alcyones 1
 adversaria 2
 aglitter 4
 aspartokinase 3
-actinoneuritis 1
+actinoneuritis 2
 astrolabes 2
 agitato 1
 aglossia
@@ -6937,7 +6937,7 @@ apostrophic
 aglyphous 1
 aptian 1
 aventine 1
-airview
+airview 1
 agrypnias 1
 abdicative
 airway 1
@@ -7872,7 +7872,7 @@ arrentable 1
 alectryomancy
 anaptotic 1
 alectrion 1
-aerotow 1
+aerotow 2
 animoseness 2
 antinihilism
 anthotropism
@@ -8266,7 +8266,7 @@ alchemized
 aliene 2
 auctors 1
 antisera
-antisiccative 3
+antisiccative 4
 athermous 2
 avenges
 alienigenate
@@ -15775,7 +15775,7 @@ atremble
 angiolipoma 2
 arginines
 antievolutionary 3
-abdominocentesis 1
+abdominocentesis 2
 antagonistic 2
 atonement 3
 agura
