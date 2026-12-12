@@ -5917,7 +5917,7 @@ backswordmen
 batswing
 blitzkrieg 5
 butterroot 1
-belast
+belast 1
 berber 1
 belowground 1
 brandenburgs 2

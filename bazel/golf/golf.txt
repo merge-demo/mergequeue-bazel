@@ -6367,7 +6367,7 @@ given 2
 getspace
 goldspink 2
 glimmered 4
-glucosone 1
+glucosone 2
 granolithic 3
 grouty 1
 geotectology 2
@@ -7176,7 +7176,7 @@ gestate 3
 galvayne 3
 grabbers 1
 geobotanical 2
-graphitoid 1
+graphitoid 2
 gnawable 5
 gloryful 2
 generalship 1
@@ -10717,7 +10717,7 @@ gushily 3
 gaumless
 grate 3
 gearwheel 4
-glyoxim 2
+glyoxim 3
 grumping 2
 gubernatorial 2
 gunnung 3
