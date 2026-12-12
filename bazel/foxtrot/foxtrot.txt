@@ -508,7 +508,7 @@ fertilizing 1
 frenne 2
 filicite 2
 faking 1
-fumify
+fumify 1
 figgle 3
 fassaite 2
 feodum 2
@@ -3984,7 +3984,7 @@ fono 2
 florissant 5
 freehanded 3
 falkland 2
-friendlier 1
+friendlier 2
 finalizes 3
 fibrinemia 1
 fiscal 3
@@ -6274,7 +6274,7 @@ ferroconcrete 1
 firers 3
 flared 2
 fissiparation 6
-fortissimos 2
+fortissimos 3
 footlock
 fluidmeter 3
 fearnought 3
