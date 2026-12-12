@@ -10276,7 +10276,7 @@ doggonedest 4
 dusts
 deconcentrating 1
 disaccustom 3
-doornail
+doornail 1
 deifiers 2
 dioctahedral
 dioctophyme 1
@@ -16795,7 +16795,7 @@ dissenters
 dreeing 1
 disconsonant 1
 difficult 2
-devaluated 2
+devaluated 3
 drawcut 1
 drawee
 disboscation 1
