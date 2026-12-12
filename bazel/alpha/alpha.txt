@@ -4064,7 +4064,7 @@ admissive 1
 automan 1
 astrophotometrical 2
 amaracus
-acromion
+acromion 1
 agamoid 1
 asarotum
 areometric 1
