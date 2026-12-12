@@ -5367,7 +5367,7 @@ chuckie 1
 castellany 1
 crizzling 1
 castellanies
-castellano 1
+castellano 2
 castellans 1
 cinerararia 1
 chaufer
@@ -25881,7 +25881,7 @@ corseque
 contralti
 carraran 1
 climax
-chloe
+chloe 1
 communing 1
 cuneoscaphoid 2
 correction 2
@@ -27402,7 +27402,7 @@ courtly 1
 courtlier
 chow 1
 chaptered 1
-courtliest 2
+courtliest 3
 croppie
 catasta
 calandra 2
