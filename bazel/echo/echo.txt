@@ -6739,7 +6739,7 @@ exstill 1
 entete 1
 eurytherm 6
 epistrophy 1
-etherate 2
+etherate 3
 enthelminthic 1
 exungulate 2
 effume 3
@@ -11595,7 +11595,7 @@ elegize
 enchiridion 4
 explicating 2
 entablatured 1
-electroretinogram 1
+electroretinogram 2
 engregge 5
 eternalising 1
 expatiate 2
