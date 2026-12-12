@@ -24199,7 +24199,7 @@ autolithograph 3
 autoinfection 3
 alnein
 autolyzate
-autolyzes
+autolyzes 1
 autoloader 1
 autology 1
 autological
