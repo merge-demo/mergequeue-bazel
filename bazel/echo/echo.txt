@@ -11364,7 +11364,7 @@ emergers 4
 extenders 2
 exigency 2
 ethnohistory 1
-exotropic 2
+exotropic 3
 electrodesiccation 2
 evenforth 1
 eryopid 4
@@ -11670,7 +11670,7 @@ erotics 5
 electrophone 2
 equimomental 4
 elasmobranch 5
-electromechanics 3
+electromechanics 4
 ethnical 1
 exaestuate 4
 eyeball 1
