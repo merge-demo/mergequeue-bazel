@@ -9839,7 +9839,7 @@ chemiotactic 4
 chemiotaxic
 carvone
 chemiotaxis
-chemiotropic 1
+chemiotropic 2
 chemiotropism 1
 crinet 2
 chemisette 1
