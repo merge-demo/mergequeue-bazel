@@ -1173,7 +1173,7 @@ dade 3
 detrited 4
 decrementing 1
 dasyuridae 1
-dasyurine 2
+dasyurine 3
 dactylopatagium
 docimastic 2
 delineatory 3
@@ -7573,7 +7573,7 @@ discreetness 3
 depoliticize 2
 dilute
 djellaba 3
-deuton 1
+deuton 2
 deutonymph 2
 danli 2
 distingu
@@ -18053,7 +18053,7 @@ desiccates
 dullity 2
 disgaveling 2
 droned 3
-deluster 4
+deluster 5
 damnifying
 digitaria 2
 dullnesses 3
