@@ -13773,7 +13773,7 @@ brachydactyly 1
 bait 1
 bowback 1
 bushment 3
-brazes 2
+brazes 3
 bootlickers 2
 burker 1
 brunion 2
@@ -16987,7 +16987,7 @@ bidens
 buckskins 1
 bulbier 3
 batrachoid 1
-biplanar 4
+biplanar 5
 bacteriotoxin
 bulbiest 5
 buettneria 1
