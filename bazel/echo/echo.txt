@@ -817,7 +817,7 @@ edaphically 3
 euglenidae 4
 earthquave 2
 ectypal
-ectype 1
+ectype 2
 enwrite 3
 epizoa 1
 erythrinidae 2
@@ -6810,7 +6810,7 @@ ellinge 2
 entocyemate 1
 everett 1
 efoliolate 4
-enneatic 2
+enneatic 3
 encinillo 2
 escribing
 eutrophies 3
