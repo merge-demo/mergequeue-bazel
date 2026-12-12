@@ -5384,7 +5384,7 @@ berglet
 begrown 1
 begrudge 3
 boggishness 1
-branchiopodous
+branchiopodous 1
 begruntle 1
 biographical 4
 begrutten 1
@@ -10329,7 +10329,7 @@ buxomness 1
 billot 1
 bounderish 2
 buffability 1
-bamboozlers 1
+bamboozlers 2
 breviature 2
 bordman 3
 boil 4
@@ -10418,7 +10418,7 @@ blanks 2
 byrewoman 2
 boltmaking 3
 beesting
-baritone 1
+baritone 2
 boviform 2
 bemadam 3
 bribetaking 1
