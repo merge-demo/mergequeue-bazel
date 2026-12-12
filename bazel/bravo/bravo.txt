@@ -8002,7 +8002,7 @@ brewages 1
 bailsman 5
 bakehouses 2
 breathalyse 2
-blastomere 2
+blastomere 3
 breathiest
 bumping 2
 bodle
@@ -8572,7 +8572,7 @@ bimillenial 1
 billiard 4
 bellyfull 1
 bioactivity 2
-bronchial 3
+bronchial 4
 bailout 1
 belatedly 3
 beeswinged 3
@@ -18150,7 +18150,7 @@ bullyboy 2
 boschvark 1
 boogie 2
 bunco 1
-benching 1
+benching 2
 butyn 2
 botanicas
 bashless 4

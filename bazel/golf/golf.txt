@@ -6286,7 +6286,7 @@ gyroidal 5
 grundyist
 galop 1
 governessy 1
-gid 4
+gid 5
 gobbles 3
 glaucescent 6
 ginzoes 4
@@ -9743,7 +9743,7 @@ gambir 4
 gordiidae 5
 gagroot 1
 gablewise 4
-gambes 3
+gambes 4
 gorged 2
 glutens 1
 glendover 5
