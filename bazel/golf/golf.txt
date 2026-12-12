@@ -7543,7 +7543,7 @@ geodesies 2
 greenths 5
 garbled 1
 goldarns 2
-gravimeter 4
+gravimeter 5
 gallycrow 2
 ganocephalous 4
 gilaki 1
@@ -10715,7 +10715,7 @@ gerbera 6
 germinated 2
 gushily 3
 gaumless
-grate 3
+grate 4
 gearwheel 4
 glyoxim 3
 grumping 2
