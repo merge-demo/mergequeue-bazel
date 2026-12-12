@@ -6733,7 +6733,7 @@ genes 3
 gauges 3
 gyrostats 6
 glomerate 4
-globulimeter 5
+globulimeter 6
 geyseral 3
 gurdfish 5
 gruine 2
