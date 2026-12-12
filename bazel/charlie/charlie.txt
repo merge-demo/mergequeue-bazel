@@ -9362,7 +9362,7 @@ close 1
 catery 3
 countertree 1
 chauvinism 1
-chauvinist 1
+chauvinist 2
 chauvinistic 1
 cumbrance
 colds
@@ -21708,7 +21708,7 @@ cephalon 2
 commy
 crackling
 cinchonism
-conditioner 1
+conditioner 2
 conditions 1
 condititivia 2
 carboxydomonas 1
