@@ -3255,7 +3255,7 @@ genuses 3
 goldminer 4
 graywacke 1
 gruellers 2
-glucemia 4
+glucemia 5
 geometrising 2
 geosynclines 4
 goetical 4
