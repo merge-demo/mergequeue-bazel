@@ -2520,7 +2520,7 @@ curryfavel
 candyweed 1
 candle
 coehorn
-candleball
+candleball 1
 candleberries
 candlebomb
 candlefish 2
