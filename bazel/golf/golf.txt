@@ -2507,7 +2507,7 @@ gigacycle 2
 garlanding 7
 gittith 3
 genderer 6
-geniohyoglossus 4
+geniohyoglossus 5
 grenado 1
 guiled 2
 giffgaff 4
@@ -6733,7 +6733,7 @@ genes 3
 gauges 3
 gyrostats 6
 glomerate 4
-globulimeter 5
+globulimeter 6
 geyseral 3
 gurdfish 5
 gruine 2
