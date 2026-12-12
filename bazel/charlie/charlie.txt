@@ -4068,7 +4068,7 @@ cleronomy
 caliginous
 cardiacle 3
 cardiagra 1
-celiolymph 1
+celiolymph 2
 cardiagram
 cardiagraph 2
 cardiagraphy
@@ -30571,7 +30571,7 @@ cholerrhagia
 commonition
 cubmaster 1
 cyrtoceratite 2
-chipyard 1
+chipyard 2
 cubocalcaneal 1
 cuboctahedron
 cubocube 1
