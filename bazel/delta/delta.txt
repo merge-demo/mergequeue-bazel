@@ -2858,7 +2858,7 @@ deculturate 2
 driverless 3
 decuman
 deperm
-dihydronicotine 1
+dihydronicotine 2
 desensitizations 1
 dramatizations 2
 donors 4
@@ -6654,7 +6654,7 @@ dianisidine
 deplump 4
 draughtswoman 2
 desertification 4
-dodecahedric 3
+dodecahedric 4
 deserting
 drabs 5
 diastimeter
@@ -12439,7 +12439,7 @@ doctrinairism
 deresinize
 dishonoring 1
 detestability 4
-discontentful 3
+discontentful 4
 dishonors 1
 decerned 2
 desulfurate 3
