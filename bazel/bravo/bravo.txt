@@ -8605,7 +8605,7 @@ brightsomeness
 bowling 2
 bryales 2
 bespurred
-billman 3
+billman 4
 blechnum 3
 basigenic
 baraza 2
@@ -13834,7 +13834,7 @@ bedplates 6
 bowerlet 3
 begins 1
 bighearted 1
-bagreef
+bagreef 1
 bergsonian 1
 baptizes 1
 belittles
