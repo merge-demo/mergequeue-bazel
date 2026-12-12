@@ -5865,7 +5865,7 @@ agenesis 2
 agenetic 3
 agenize
 agenized
-akamatsu 1
+akamatsu 2
 agenizing 1
 agennesis 3
 agential
@@ -7849,7 +7849,7 @@ aburst 1
 americomania 2
 adenology 2
 antimonopolist 2
-affecter 1
+affecter 2
 archimandrite 2
 accorders 1
 alecost
@@ -10743,7 +10743,7 @@ amyris
 abattis
 amyrol 1
 amyroot 1
-allodiaries 1
+allodiaries 2
 alodiary 2
 amirs 1
 appalled 1
@@ -13493,7 +13493,7 @@ annihilationistic 2
 arrobas 2
 airproofs
 aerophilatelist
-annihilationistical
+annihilationistical 1
 apophony 2
 autocremation 2
 annihilative
@@ -14564,7 +14564,7 @@ aestival
 antireality
 anthropopathically 1
 anteclassical 1
-anthropopathism
+anthropopathism 1
 anthropophagy 1
 antipoetically 2
 aphelilia 2
@@ -20183,7 +20183,7 @@ assiduously 3
 arrearage 4
 aromaticity 1
 arterious
-alphabetise
+alphabetise 1
 aphanesite 2
 argentometric 1
 arrenotoky 5
