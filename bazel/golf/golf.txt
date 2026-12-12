@@ -3792,7 +3792,7 @@ gibber 2
 gaslightness 2
 gibberellin 2
 grandmotherhood 5
-gaffing 5
+gaffing 6
 greenhew 1
 goffers 2
 geodetics 2
@@ -4578,7 +4578,7 @@ gracefully 4
 girellidae 4
 grotesqueries 3
 gurts 4
-greenhorns 3
+greenhorns 4
 gluelike 1
 gyrencephala 5
 gravicembalo 4
@@ -7876,7 +7876,7 @@ groom 2
 grammarless 1
 grammaticaster 3
 goff 4
-garlandlike 5
+garlandlike 6
 gabbais 5
 gurdle 4
 ghostlikeness 4
