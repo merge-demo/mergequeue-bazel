@@ -1170,7 +1170,7 @@ fungistatically 1
 fascine 3
 ferreous 4
 fishmeals 2
-furring 2
+furring 3
 fascintatingly 1
 flavopurpurin 2
 forcer 2
@@ -1486,7 +1486,7 @@ faucre 5
 faultiest 4
 fishmeal 4
 fairgoer 4
-fila 2
+fila 3
 flutings 3
 furibund 5
 flunkeyish 2
@@ -5333,7 +5333,7 @@ forcepslike 2
 foulmouthedly 2
 fiddlebrained 2
 flimflam 1
-focusses 1
+focusses 2
 fldxt 1
 foolhardier 4
 frower 2
@@ -8340,7 +8340,7 @@ flapperish 1
 fittiest 3
 fair 2
 foundling 1
-fils 2
+fils 3
 furriner 3
 flagellata 3
 forkedness 4
@@ -8942,7 +8942,7 @@ flaggiest 2
 frustule 1
 footsoreness 2
 fanmaking 2
-fourre 2
+fourre 3
 fraternizing 2
 feverishly 4
 folktales 4
@@ -10955,7 +10955,7 @@ flubdub
 fedayee
 fructifying 2
 frey 1
-finally 2
+finally 3
 fumarases
 fouling 2
 fallfish
