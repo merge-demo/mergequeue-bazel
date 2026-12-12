@@ -503,7 +503,7 @@ fakery 2
 flaxweed 3
 foreconsider 1
 funbre 3
-friz 5
+friz 6
 fertilizing 1
 frenne 2
 filicite 2
@@ -3076,7 +3076,7 @@ freend 1
 flopping 2
 fibrillating 1
 flirters 2
-forches 3
+forches 4
 flowerfly 3
 fatstock 2
 finances 5
@@ -8850,7 +8850,7 @@ fossulae 4
 faltche 1
 flatfishes 3
 featureless 4
-fostered 1
+fostered 2
 fator
 figeter 2
 fluidities 2
@@ -8872,7 +8872,7 @@ fibrinoplastic 4
 filiopietistic 3
 fotmal 1
 folkvang 3
-forum 2
+forum 3
 furbelow 4
 flambage 4
 froghopper 2

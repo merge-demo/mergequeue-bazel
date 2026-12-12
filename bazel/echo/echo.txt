@@ -3884,7 +3884,7 @@ ecclesiologist
 engendering 3
 environmental 2
 extracted 3
-endometry
+endometry 1
 electroculture 2
 exotheca 1
 emigrating 2
@@ -4547,7 +4547,7 @@ ethynylation 2
 entoptoscope 4
 emigrationist 2
 encephalos 2
-encapsulated 1
+encapsulated 2
 empales 5
 encephalospinal 3
 ecclesiastic 1
@@ -7346,7 +7346,7 @@ enravishment 3
 epapophysis 3
 easeled 2
 evangeliser
-exosphere 2
+exosphere 3
 expulsing 4
 exile 4
 erinaceus
@@ -7641,7 +7641,7 @@ epicondylic 1
 erected 3
 epoptist 1
 equichangeable
-enviousness
+enviousness 1
 encephalous 2
 ensconce 1
 elixirs 1
@@ -12539,7 +12539,7 @@ enumerably
 excoecaria 3
 existentialist 6
 effluvious 1
-existentialistically 1
+existentialistically 2
 eupione 1
 enzymology 4
 exculpative 4
@@ -13848,7 +13848,7 @@ ethionic 1
 ellasar 2
 extractability
 eluated 3
-enmities 3
+enmities 4
 eyestrings
 extractant 1
 enramada 4
