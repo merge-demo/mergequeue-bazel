@@ -4874,7 +4874,7 @@ combretaceous 1
 carrions 1
 carryons 4
 compense
-carryout 1
+carryout 2
 carryouts
 crosshatched
 carritches 3
@@ -8999,7 +8999,7 @@ cancrophagous 1
 charisticary 1
 charitative 1
 coquettish 2
-colloq 1
+colloq 2
 charities 2
 circumrotated 1
 condition 3
@@ -24207,7 +24207,7 @@ centigram
 convolutedly 1
 crinoidal 1
 convoluting 2
-convolution
+convolution 1
 convolutional
 convolutions 2
 convolve 1
