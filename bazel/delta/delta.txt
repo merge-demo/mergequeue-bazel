@@ -2896,7 +2896,7 @@ detainers 2
 deerlike 2
 decurion
 dispensatories
-demented
+demented 1
 diorthosis 3
 deathling 3
 decurrences
@@ -5084,7 +5084,7 @@ derbyshire 2
 dendrium 3
 diminishes 1
 decuria 2
-derailed
+derailed 1
 dietetic 1
 donatary 2
 decalogist
@@ -10118,7 +10118,7 @@ dexiotropism 1
 dales 1
 dynastides 2
 disagreer 1
-draughtsboard
+draughtsboard 1
 dynastinae
 denmark 2
 dagoba
@@ -14221,7 +14221,7 @@ diswit 3
 dacryon 1
 dartingness 3
 dinocerata 3
-delubrubra 1
+delubrubra 2
 die 5
 dormer 1
 ditalini 3
