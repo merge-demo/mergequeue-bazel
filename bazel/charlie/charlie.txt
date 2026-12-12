@@ -4121,7 +4121,7 @@ cancans
 cardinalfishes 1
 casuist
 capitate 2
-chughole
+chughole 1
 cardinalis
 closehearted
 cichlids
@@ -9526,7 +9526,7 @@ congruencies 1
 checkmate 2
 chirosophist 1
 cautioning 1
-circumferences 1
+circumferences 2
 cultriform
 checkpointed 2
 chemitypies
@@ -13295,7 +13295,7 @@ cyclone
 cyclonic 2
 cyclonite 1
 cyclonology 2
-cycloolefin 1
+cycloolefin 2
 consertal 1
 chirred 4
 colob
@@ -23815,7 +23815,7 @@ contreface 2
 coryphees
 contrefort 3
 contrepartie
-catalyzed 1
+catalyzed 2
 charpoy 2
 chewink 1
 cannonades 1
@@ -25129,7 +25129,7 @@ convento 1
 chincher 1
 corespect 1
 corespondent 1
-cystoflagellate 1
+cystoflagellate 2
 corespondents 1
 coretomy 1
 chrysalidian 1
@@ -27721,7 +27721,7 @@ convected 2
 chivage
 couhage
 cowpats 1
-compliable
+compliable 1
 cowpen 2
 cowper
 complexively 1
@@ -28540,7 +28540,7 @@ credenza 1
 credere 3
 credible
 concealers
-crimogenic 1
+crimogenic 2
 credibly 2
 creditable 2
 coinfinite 1
