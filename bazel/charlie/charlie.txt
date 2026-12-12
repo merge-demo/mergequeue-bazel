@@ -6771,7 +6771,7 @@ celestite
 celestitude 1
 clivias 1
 celiadelphus
-celibacy
+celibacy 1
 costard 2
 celibatic
 conducent 2
@@ -12093,7 +12093,7 @@ crabbiness
 clubmonger
 chout 1
 culturist 1
-chowanoc
+chowanoc 1
 chowchows 3
 clockwork 2
 chowhound 2
