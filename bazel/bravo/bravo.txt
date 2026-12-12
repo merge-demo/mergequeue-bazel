@@ -8109,7 +8109,7 @@ beltmaker 2
 botonn 3
 besieging 3
 bloodhound 4
-bidiagonal
+bidiagonal 1
 balsamodendron 4
 bidimensional 3
 binucleate 1
