@@ -4710,7 +4710,7 @@ compatibles
 cyathi 3
 costalgia 4
 chapmen 1
-chugalugging
+chugalugging 1
 carpetbaggism 1
 commuter
 commas
