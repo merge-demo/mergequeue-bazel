@@ -7692,7 +7692,7 @@ adaw 1
 alcoholize 1
 alcoholmeter 2
 airmass 1
-anemogram 3
+anemogram 4
 alcoholmetric
 acroter
 abaissed 2
@@ -22387,7 +22387,7 @@ agenda
 asteriskless 2
 ans
 armourers
-anteriorness 2
+anteriorness 3
 astrogony 3
 aspartyl
 abohm 1
