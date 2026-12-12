@@ -480,7 +480,7 @@ bushbeater 1
 bibliothecal 5
 besom
 betatron
-battarismus
+battarismus 1
 bioplast 1
 blady 1
 balaenoidea 3
@@ -3861,7 +3861,7 @@ bawcocks 1
 branniest 3
 bawdier 3
 bawdies 1
-bestrow 2
+bestrow 3
 bricklaying 1
 backaches 4
 belvidere 1
@@ -9188,7 +9188,7 @@ businesswoman 1
 blackboard 2
 bushelmen 1
 bunolophodont 3
-bobbinwork 1
+bobbinwork 2
 bipartisanship
 bipartitely
 buffer 2
@@ -11543,7 +11543,7 @@ blurbist 1
 bananist 1
 balladries 3
 budless
-bordellos
+bordellos 1
 blurredly 1
 beatifying 1
 basotho 3

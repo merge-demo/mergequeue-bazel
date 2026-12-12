@@ -655,7 +655,7 @@ givey 3
 gravimetry 2
 glower 3
 gantryman 6
-genecologically 1
+genecologically 2
 galeated 4
 gunkhole 3
 grihyasutra 4
@@ -1929,7 +1929,7 @@ geal 3
 garnetwork 6
 garnet
 gynecocratic 1
-gnomesque 2
+gnomesque 3
 gravewards 3
 guideship 7
 galactosuria 3
