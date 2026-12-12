@@ -9987,7 +9987,7 @@ divinable
 dinothere 1
 dimly 1
 dimmer 2
-defensor 3
+defensor 4
 dasyatidae 3
 dimness
 decisiveness 1
