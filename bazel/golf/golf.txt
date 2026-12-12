@@ -5031,7 +5031,7 @@ goofed 2
 ganders 4
 gallingness 1
 grovels 4
-garibaldi 2
+garibaldi 3
 glider 1
 gonocheme 2
 genesiology 2
@@ -5970,7 +5970,7 @@ gastroparesis 6
 garreted 1
 groucho 1
 gimmicked
-gurneys 1
+gurneys 2
 glutaminic 5
 galliambus 1
 gimbri 1
@@ -7543,7 +7543,7 @@ geodesies 2
 greenths 5
 garbled 1
 goldarns 2
-gravimeter 4
+gravimeter 5
 gallycrow 2
 ganocephalous 4
 gilaki 1
@@ -10715,7 +10715,7 @@ gerbera 6
 germinated 2
 gushily 3
 gaumless
-grate 3
+grate 4
 gearwheel 4
 glyoxim 3
 grumping 2
