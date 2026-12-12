@@ -6418,7 +6418,7 @@ copsing 1
 compurgatorial 2
 collocationable 1
 condemningly 2
-cautioner 1
+cautioner 2
 cautioners
 caff 1
 cornutus 3
@@ -18192,7 +18192,7 @@ coevalness 1
 carboline 1
 crisscross
 coevolution 2
-coimplicate
+coimplicate 1
 calumniousness
 cryochoric
 collectiveness 1

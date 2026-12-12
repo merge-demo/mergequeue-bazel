@@ -3574,7 +3574,7 @@ broodsac 3
 bereaven 3
 basion 1
 bathmism 1
-banker 1
+banker 2
 befathered 2
 boozer 3
 bathoflore
@@ -9077,7 +9077,7 @@ befits 2
 blankminded 5
 buzzwigs
 boylikeness 3
-bioscopy 5
+bioscopy 6
 bioscopic 2
 bioastronautical 1
 bedecorate 4
