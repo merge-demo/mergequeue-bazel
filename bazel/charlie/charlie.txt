@@ -7059,7 +7059,7 @@ caribes
 caisson 1
 chisedec 1
 centerable
-cutup
+cutup 1
 chumpivilca 2
 centerboard 1
 centerer 1
