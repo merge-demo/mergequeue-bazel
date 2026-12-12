@@ -20379,7 +20379,7 @@ ca
 coolants
 compacter 1
 chirked
-colibertus 1
+colibertus 2
 compactible 1
 crampedness 2
 categorizations 1
@@ -27448,7 +27448,7 @@ centricalness 2
 coustumier 2
 combativity 1
 couters 1
-coequally
+coequally 1
 coromandel 1
 coutet
 carotids
