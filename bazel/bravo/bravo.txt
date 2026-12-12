@@ -11526,7 +11526,7 @@ boswellism 2
 buckaroos 2
 blunket 3
 blunnen 3
-blunt 1
+blunt 2
 befuddlements 3
 blunthearted 4
 botanized 3
@@ -12711,7 +12711,7 @@ bloodhounds 1
 bookings 2
 belamcanda 1
 blah 2
-bareboat
+bareboat 1
 bryon 1
 botryoidally 1
 breadthriders
@@ -13536,7 +13536,7 @@ bepainted 1
 besnowed 2
 beatermen 1
 bouffancy 3
-beggarlice 2
+beggarlice 3
 brunel 3
 biennale 2
 biquarterly 2
