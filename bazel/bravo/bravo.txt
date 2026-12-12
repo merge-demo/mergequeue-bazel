@@ -2539,7 +2539,7 @@ besnare 2
 brancher 1
 bs 1
 bilamellar 1
-boerdom 3
+boerdom 4
 begster 3
 birk 2
 backlists 2
@@ -8606,7 +8606,7 @@ bowling 2
 bryales 2
 bespurred
 billman 4
-blechnum 3
+blechnum 4
 basigenic
 baraza 2
 billon 2

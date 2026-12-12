@@ -612,7 +612,7 @@ flavorless 1
 fragaria 2
 floodways 1
 fleshes 1
-forehand 5
+forehand 6
 folly 5
 farrantly 2
 forebemoan 3
@@ -7269,7 +7269,7 @@ footwarmer 2
 focalized 3
 frater
 footiest 1
-ferbam 4
+ferbam 5
 fenestrate 2
 failance 1
 furazan
