@@ -17362,7 +17362,7 @@ coastlines 1
 cutleress 1
 channeled 1
 condensible 1
-churchmaster
+churchmaster 1
 coastward
 coatdress
 coated 3
