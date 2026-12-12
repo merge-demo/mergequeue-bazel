@@ -8242,7 +8242,7 @@ agammaglobulinemic 2
 alidads 1
 anchored
 anticoagulin
-aposporous 1
+aposporous 2
 android
 anonad
 archie 1
@@ -13815,7 +13815,7 @@ anorexics 1
 adonidin 1
 anorganology
 appartement 2
-acetylate 1
+acetylate 2
 anorn 1
 anorogenic
 anthropologies 2
@@ -24371,7 +24371,7 @@ awiggle
 armrack
 appanagist
 agisting 2
-autoschediastic 2
+autoschediastic 3
 antialexin
 ankylomele
 arksutite
