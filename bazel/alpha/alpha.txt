@@ -7001,7 +7001,7 @@ aivers 4
 adenodiastasis
 aiwan
 annamitic 1
-adobo
+adobo 1
 aspirata
 aywhere 1
 aizoon 2
@@ -10946,7 +10946,7 @@ amoebalike 1
 amoebas 2
 asmolder 2
 aggregatory 2
-amperometric 3
+amperometric 4
 amoebeum 1
 abusion 1
 apologize
