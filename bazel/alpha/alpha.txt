@@ -3756,7 +3756,7 @@ addiment 4
 aquashow
 adherent 2
 adherents 1
-archetypally 1
+archetypally 2
 adherers 1
 antiphonon 2
 abbozzo 2
@@ -5964,7 +5964,7 @@ amaranthaceous 1
 aggregative 2
 aggregatively
 aggregator 4
-alepole 1
+alepole 2
 ackman 1
 amatol
 antiroll
@@ -13607,7 +13607,7 @@ amasthenic
 atiptoe 2
 amebic 1
 annunciations 4
-asininity 1
+asininity 2
 ansated 2
 airliner
 appendixes 2
@@ -14998,7 +14998,7 @@ antivaccinationist 1
 anapophyses 2
 anterior 4
 arilli 1
-arrests
+arrests 1
 aweband 1
 agamospermy 1
 algology 3

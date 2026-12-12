@@ -3320,7 +3320,7 @@ balao 2
 besotment 2
 basitting 1
 basiventral 2
-beudantite
+beudantite 1
 basked 3
 basketballer 3
 bison 3
@@ -10255,7 +10255,7 @@ biochemy 1
 beastdom
 botargo
 boyang 1
-biflorous 1
+biflorous 2
 beehead 2
 beforehandedness 1
 brutalising
@@ -15836,7 +15836,7 @@ bitonality 1
 beamishly 2
 bromacetone 1
 bromamide
-brininess 3
+brininess 4
 barrows
 besomer 3
 blite 1

@@ -1170,7 +1170,7 @@ fungistatically 1
 fascine 3
 ferreous 4
 fishmeals 2
-furring 2
+furring 3
 fascintatingly 1
 flavopurpurin 2
 forcer 2
@@ -8340,7 +8340,7 @@ flapperish 1
 fittiest 3
 fair 2
 foundling 1
-fils 2
+fils 3
 furriner 3
 flagellata 3
 forkedness 4
@@ -10955,7 +10955,7 @@ flubdub
 fedayee
 fructifying 2
 frey 1
-finally 2
+finally 3
 fumarases
 fouling 2
 fallfish
