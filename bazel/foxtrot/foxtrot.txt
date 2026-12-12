@@ -2293,7 +2293,7 @@ formulable 2
 flotation
 foreface 3
 fistulizing 2
-flagelliferous 5
+flagelliferous 6
 fenestrae 3
 foreword 4
 fenestrated 5
@@ -4868,7 +4868,7 @@ fasting 5
 frabbit 2
 forearm
 froglet 5
-flagellatory
+flagellatory 1
 ferocities 2
 formalness 4
 followable 2
