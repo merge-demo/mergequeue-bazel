@@ -18367,7 +18367,7 @@ aramid 1
 appledrane 1
 antiecclesiastically 1
 aramids
-appendical
+appendical 1
 aramina 2
 afflictedness 1
 aficionado 1
@@ -24199,7 +24199,7 @@ autolithograph 3
 autoinfection 3
 alnein
 autolyzate
-autolyzes
+autolyzes 1
 autoloader 1
 autology 1
 autological
