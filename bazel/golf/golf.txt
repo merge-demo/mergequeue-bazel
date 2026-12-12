@@ -5274,7 +5274,7 @@ genomes 2
 grouted 5
 garnets 4
 guitarfish 2
-gliadine 2
+gliadine 3
 galvanism 3
 geomedicine 2
 gymnogenous 2
@@ -8139,7 +8139,7 @@ gynaeolater 4
 gulfed 4
 gloat 2
 glowflies 3
-granulators
+granulators 1
 gripper 1
 gynaecocracy 1
 guanidins 3
