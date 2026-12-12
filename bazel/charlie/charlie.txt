@@ -18192,7 +18192,7 @@ coevalness 1
 carboline 1
 crisscross
 coevolution 2
-coimplicate
+coimplicate 1
 calumniousness
 cryochoric
 collectiveness 1
