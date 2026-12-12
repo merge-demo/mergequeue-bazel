@@ -16629,7 +16629,7 @@ bowmaker
 blackarm
 battleship 1
 beanpole 1
-bejewelled
+bejewelled 1
 brawls 1
 butte
 bavius
