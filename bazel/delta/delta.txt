@@ -10114,7 +10114,7 @@ deliciae 1
 dieticians 4
 dutiable 2
 disamis 1
-dexiotropism
+dexiotropism 1
 dales 1
 dynastides 2
 disagreer 1
@@ -11403,7 +11403,7 @@ distrouser 1
 decarbonate
 disciplinatory 1
 datchas 3
-disciples 3
+disciples 4
 discipling 4
 disciplining 3
 depopulator 1
