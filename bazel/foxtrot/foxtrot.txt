@@ -2754,7 +2754,7 @@ faliscan 3
 frizer 2
 friedelite 3
 foreparts 5
-fights 1
+fights 2
 festerment 4
 footway 1
 feis 3
