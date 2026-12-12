@@ -1579,7 +1579,7 @@ gout 3
 gassing 5
 gismos 5
 gondoliere 3
-globicephala 5
+globicephala 6
 gymnura 4
 gauntlet 2
 gutteral 3
