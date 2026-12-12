@@ -22578,7 +22578,7 @@ connectibly
 chamferer
 connecticut 1
 chieftainships
-cairba
+cairba 1
 cogenial 1
 connection
 connectival 1
@@ -28357,7 +28357,7 @@ crawdad
 crawdads 2
 collector 2
 crawfishing 1
-crawfoots 1
+crawfoots 2
 corviform 1
 crawl 1
 crawled
