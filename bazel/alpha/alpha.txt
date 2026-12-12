@@ -4064,7 +4064,7 @@ admissive 1
 automan 1
 astrophotometrical 2
 amaracus
-acromion
+acromion 1
 agamoid 1
 asarotum
 areometric 1
@@ -5893,7 +5893,7 @@ agger 1
 aleukaemic 3
 autostoper
 archdepredator 2
-aggiornamenti
+aggiornamenti 1
 antidicomarianite 2
 acrogenous
 agglomerate 2
