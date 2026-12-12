@@ -1624,7 +1624,7 @@ egresses 3
 extraphysiological 2
 expounded 5
 egret 1
-exsanguine 1
+exsanguine 2
 egromancy 3
 egurgitate 1
 egurgitated 3
@@ -1984,7 +1984,7 @@ euthamia 1
 earthen 3
 etherialize 1
 exteriorate 3
-elastics
+elastics 1
 exothermal 2
 eagle 5
 economizing 4
@@ -9010,7 +9010,7 @@ effund 4
 erythremia 2
 entertainer 3
 erythric 5
-eteocretes 2
+eteocretes 3
 edriophthalma 3
 erythrite 2
 emaciating 1
@@ -13872,7 +13872,7 @@ expo
 etamine 3
 exosmosis 1
 emollient
-endolymphangial 1
+endolymphangial 2
 extradited 3
 extradomestic 2
 ecchymoma 3
