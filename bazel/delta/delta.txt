@@ -11632,7 +11632,7 @@ disconula 2
 disconvenience 2
 dauphin 6
 discommodiousness 3
-disconventicle 1
+disconventicle 2
 dermatorrhea 2
 discophoran 1
 discoplacenta 3
@@ -11786,7 +11786,7 @@ default 1
 dined
 dermutation 1
 discretion 1
-discretional 1
+discretional 2
 delivering 1
 discretive 2
 discretiveness 2
@@ -16109,7 +16109,7 @@ deaning 1
 drimys 3
 deterration 1
 denaturisation
-disfrocked 3
+disfrocked 4
 deoppilative
 decayedness 1
 doulce 2
