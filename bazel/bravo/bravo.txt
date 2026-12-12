@@ -3320,7 +3320,7 @@ balao 2
 besotment 2
 basitting 1
 basiventral 2
-beudantite
+beudantite 1
 basked 3
 basketballer 3
 bison 3
@@ -15836,7 +15836,7 @@ bitonality 1
 beamishly 2
 bromacetone 1
 bromamide
-brininess 3
+brininess 4
 barrows
 besomer 3
 blite 1
