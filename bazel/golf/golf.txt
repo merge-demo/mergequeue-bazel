@@ -3749,7 +3749,7 @@ glinse 6
 goonie 2
 graveldiver 3
 geometdecrne 3
-getatable 1
+getatable 2
 ginnery 1
 goldfield 2
 generator 5
