@@ -4551,7 +4551,7 @@ appertise
 advertisers
 attunes 1
 albication 2
-assuagable
+assuagable 1
 adjuvant 1
 allobars
 antirationalistic
@@ -14903,7 +14903,7 @@ almsgiving 1
 alphorn 1
 autohemolysin 1
 acceptilate 4
-anticker 4
+anticker 5
 anticking
 asseth 1
 abrosias 2

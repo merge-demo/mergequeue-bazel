@@ -13181,7 +13181,7 @@ chromometer 2
 cyclades
 clavichordist
 cyclamen 2
-campshot 2
+campshot 3
 cyclamens 1
 cyclamine 1
 cyclane 1
@@ -25303,7 +25303,7 @@ cornbind 3
 checkerboards 1
 cricking 1
 chromoisomerism 1
-cassoulet
+cassoulet 1
 cornbinks
 comities 1
 coidentity 2
