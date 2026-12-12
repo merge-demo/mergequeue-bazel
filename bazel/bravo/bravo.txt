@@ -7928,7 +7928,7 @@ bowlders
 buoyed 1
 blockwood 2
 bushido 3
-buibui 4
+buibui 5
 biblus 2
 boanbura 1
 balistraria 2
@@ -11870,7 +11870,7 @@ barming 5
 bodrage 4
 boysenberries 1
 bodiliness 1
-baalite 4
+baalite 5
 bortzes 5
 battleplane 2
 bouillons 2
