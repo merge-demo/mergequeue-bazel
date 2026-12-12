@@ -1315,7 +1315,7 @@ groomers 2
 gas
 globalism 2
 galilee 2
-gorging 1
+gorging 2
 geullah 4
 gargler 4
 goolde 5
@@ -3255,7 +3255,7 @@ genuses 3
 goldminer 4
 graywacke 1
 gruellers 2
-glucemia 4
+glucemia 5
 geometrising 2
 geosynclines 4
 goetical 4
@@ -5399,7 +5399,7 @@ giusto 4
 girdle 1
 gynandromorphic 1
 goodtemperedness 5
-glimmer 6
+glimmer 7
 graphometry 4
 groundswell 1
 generall 1
