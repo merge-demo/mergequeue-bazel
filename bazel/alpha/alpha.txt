@@ -570,7 +570,7 @@ abluvion
 assai
 abmodalities 1
 airscrew 2
-acusector
+acusector 1
 actinulae
 apioidal 1
 advowry 2
@@ -17196,7 +17196,7 @@ azulite 2
 artillerymen 3
 apomixes
 anthropomorphotheist
-acescent
+acescent 1
 ankylosing 1
 almira 1
 apomixis 2
