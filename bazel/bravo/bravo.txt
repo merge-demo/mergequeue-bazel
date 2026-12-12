@@ -14875,7 +14875,7 @@ brokers 1
 breakable 2
 breakaxe 1
 bitterless 3
-burning 1
+burning 2
 baja
 breakers 1
 breakfast 1
