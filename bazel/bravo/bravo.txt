@@ -5813,7 +5813,7 @@ billowiness 3
 bracozzo 1
 bellyaching 4
 bizarrely 2
-bromids
+bromids 1
 benevolences 2
 bemata 2
 beleaps
@@ -16987,7 +16987,7 @@ bidens
 buckskins 1
 bulbier 3
 batrachoid 1
-biplanar 4
+biplanar 5
 bacteriotoxin
 bulbiest 5
 buettneria 1
