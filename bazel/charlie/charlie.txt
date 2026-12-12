@@ -17716,7 +17716,7 @@ chasing 1
 cocoawood 4
 churchgoing 2
 cocobola 2
-cocobolas
+cocobolas 1
 comeupance 2
 cocobolos
 cocoyam
@@ -24305,7 +24305,7 @@ cooghneiorvlt
 colalgia 1
 cooing 4
 cyclovertebral
-cooingly
+cooingly 1
 cottonpicking 2
 cooja
 cook 1
