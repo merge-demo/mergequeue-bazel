@@ -9538,7 +9538,7 @@ disemboweled 3
 disinfestation 3
 digitising 3
 desulphurise 5
-digitizes
+digitizes 1
 digitizing 2
 desorbed 3
 decimosexto 2
@@ -9659,7 +9659,7 @@ diverting 2
 diiodoform 2
 debiting 1
 debauching 2
-dipteron 3
+dipteron 4
 dimidiating 1
 drinkables 4
 daidling 2
