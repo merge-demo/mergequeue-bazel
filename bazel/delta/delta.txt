@@ -5940,7 +5940,7 @@ disentraced 1
 dere 2
 defeatee 1
 depreter 2
-depriment
+depriment 1
 deprint 1
 depriorize 3
 disorderedness 1
