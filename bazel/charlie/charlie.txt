@@ -20693,7 +20693,7 @@ criance 1
 communes
 celative 2
 completory
-chooser
+chooser 1
 complex
 complexation 1
 complexedness 4
