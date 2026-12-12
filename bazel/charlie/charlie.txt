@@ -1260,7 +1260,7 @@ counterpoise
 calendaring 1
 cyprine
 coilability 1
-calendarist
+calendarist 1
 calendas 1
 cribble
 cocainism
@@ -1924,7 +1924,7 @@ cauliflorous 1
 cameline 1
 camelish
 cardigans
-camellia
+camellia 1
 characteries 3
 camellike
 cornwallises 2
@@ -27360,7 +27360,7 @@ coursing 1
 court
 courtage 1
 climacterics
-courtal
+courtal 1
 courtbred
 chattelization
 courtcraft 1
