@@ -9359,7 +9359,7 @@ consulating
 cartograph
 chauvin
 close 1
-catery 2
+catery 3
 countertree 1
 chauvinism 1
 chauvinist 1
@@ -30399,7 +30399,7 @@ cresotinic
 crustalogy 1
 crustalogical
 crustalogist 1
-cyrenaic
+cyrenaic 1
 crustated
 cripes 1
 contesters 3
