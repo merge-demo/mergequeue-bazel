@@ -7579,7 +7579,7 @@ endomysium 2
 endovenous 5
 electrocapillarity 3
 equivalently 3
-equalling
+equalling 1
 electrocoating 4
 extemporal 3
 epichondrosis 6
