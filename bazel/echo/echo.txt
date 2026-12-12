@@ -3256,7 +3256,7 @@ esophagospasm
 eelgrasses 3
 embuia 2
 elute 2
-elution 1
+elution 2
 esthesiometric 3
 enzymatically 1
 effuso 1
@@ -7645,7 +7645,7 @@ enviousness 1
 encephalous 2
 ensconce 1
 elixirs 1
-enhungered 1
+enhungered 2
 euphemious 5
 extrabold 2
 electrophoridae 1
