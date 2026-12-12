@@ -24049,7 +24049,7 @@ chemoceptor
 converges
 converging
 conversable 4
-conversableness
+conversableness 1
 conversancy 1
 camarillas 1
 cosmonautic
@@ -28901,7 +28901,7 @@ calendarer 1
 cradlefellow
 canular 1
 crewman 2
-crewmanship 2
+crewmanship 3
 crewmen 2
 crewneck
 capsheaf 2
