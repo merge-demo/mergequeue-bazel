@@ -5283,7 +5283,7 @@ cassicus 1
 cassidid 3
 cassididae
 cotsetla 1
-cassidulina 5
+cassidulina 6
 cassiduloid 2
 charterage 2
 cassiepeia 1
@@ -30070,7 +30070,7 @@ croute 1
 cotice 1
 commandress 1
 crouth 1
-cellule 1
+cellule 2
 conversational 3
 chattanoogan 2
 crowbait
