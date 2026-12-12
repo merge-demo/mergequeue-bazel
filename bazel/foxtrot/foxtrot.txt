@@ -421,7 +421,7 @@ festive 3
 familiariser 1
 flints 3
 fibrotic
-festae 1
+festae 2
 fibroligamentous 4
 fauchards 1
 fur 3
@@ -3246,7 +3246,7 @@ forewarnings 2
 flinthearted 2
 flameholder 6
 fictioner 2
-furbisher 1
+furbisher 2
 forestay 3
 forestish 2
 fictionized 3
@@ -3680,7 +3680,7 @@ friskers 3
 fertilised 3
 foreglow
 finedrawing 2
-fluxweed 2
+fluxweed 3
 fungible 7
 federalize 6
 freeboots 2
