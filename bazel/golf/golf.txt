@@ -2309,7 +2309,7 @@ ganta 2
 granulation 2
 gelatinating 3
 greyfish 1
-geognosis 4
+geognosis 5
 guaranis 2
 gelatine 3
 gerastian 2
@@ -6276,7 +6276,7 @@ gospelly 2
 gainable 3
 gobble 3
 gowpen 4
-gierfalcon 5
+gierfalcon 6
 gobbled 3
 gothicizer 6
 gobbledygook 3
