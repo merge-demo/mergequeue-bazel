@@ -3600,7 +3600,7 @@ antimonite
 adelphian 1
 adelphic
 adelphous
-adipsous 1
+adipsous 2
 azole 1
 assedat
 arabicize 1
@@ -15867,7 +15867,7 @@ antipolar 2
 afibrinogenemia
 acanthus 1
 antipolygamy 2
-antipolitical 4
+antipolitical 5
 assureds 1
 azureous
 acridian
