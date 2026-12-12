@@ -1335,7 +1335,7 @@ agnized 1
 accelerate 2
 anilide
 acceleratedly
-assidean
+assidean 1
 annealers
 alabamians
 accelerates
@@ -4856,7 +4856,7 @@ armlet 3
 andric 1
 aneared 1
 avoset
-adoptionism 1
+adoptionism 2
 aerocraft 1
 arbutes 1
 aspheterize
@@ -5282,7 +5282,7 @@ affirmable 2
 asiaticism 1
 affirmably
 aplysia
-achaetous 2
+achaetous 3
 anchor 1
 arnica 3
 assisan 3
@@ -10766,7 +10766,7 @@ amitate 4
 antighostism 2
 abandonments
 anteinitial 2
-amities
+amities 1
 amitotic 2
 azotizes
 anormality
@@ -13437,7 +13437,7 @@ arvicolous
 adverseness 1
 annapolis
 annas 2
-alations 1
+alations 2
 anthroposcopy 6
 anne 2
 alod 1
@@ -14701,7 +14701,7 @@ afrogaea 1
 apepsia 3
 avos 5
 archetypic 1
-armholes 2
+armholes 3
 ageism 3
 antibacchii 1
 antibacchius 1
