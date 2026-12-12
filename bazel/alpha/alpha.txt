@@ -2111,7 +2111,7 @@ allopatry
 antadiform 1
 achilleine 1
 antimonarchic
-abnormalness 1
+abnormalness 2
 anthropological
 aragonite
 alfin 2
@@ -6937,7 +6937,7 @@ apostrophic
 aglyphous 1
 aptian 1
 aventine 1
-airview
+airview 1
 agrypnias 1
 abdicative
 airway 1
@@ -8266,7 +8266,7 @@ alchemized
 aliene 2
 auctors 1
 antisera
-antisiccative 3
+antisiccative 4
 athermous 2
 avenges
 alienigenate
