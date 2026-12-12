@@ -20968,7 +20968,7 @@ antirust 3
 athreptic
 autotroph 2
 ascendancy
-ascendantly
+ascendantly 1
 ankyloproctia 1
 ascorbic 1
 ascendence 2
