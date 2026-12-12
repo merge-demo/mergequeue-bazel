@@ -6826,7 +6826,7 @@ airfoils 2
 airglows
 airgraphics 1
 anisometropia
-androcyte 1
+androcyte 2
 airhead 2
 ascula 2
 aquiculturist 1
