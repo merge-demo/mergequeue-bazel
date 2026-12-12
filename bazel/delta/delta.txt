@@ -6125,7 +6125,7 @@ dimission 3
 durgen
 deckedout 1
 derated 5
-diphtheroid 2
+diphtheroid 3
 derater 1
 dijudicant 1
 disilane 2
@@ -11546,7 +11546,7 @@ dearsenicator 1
 discommodities 1
 disubstituted 1
 defassa 5
-discommoned 3
+discommoned 4
 dextrinase 5
 detective
 dcolletage 2
@@ -13665,7 +13665,7 @@ degender 1
 dampy
 devises 3
 disturbances 2
-demisemitone 2
+demisemitone 3
 dissymmetrically
 danseurs
 discoursive
