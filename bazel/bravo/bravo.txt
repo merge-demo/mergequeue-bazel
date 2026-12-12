@@ -2891,7 +2891,7 @@ bullseye 1
 blazonries 2
 bracero 1
 bacchanalianism 1
-barramundies
+barramundies 1
 bilocation 5
 bottleful 2
 broadcasts 2
@@ -4172,7 +4172,7 @@ bradypus 2
 beastling 2
 bullswool 4
 beastlings 3
-bulgy
+bulgy 1
 beastman
 barracoutas 1
 beastship 3
@@ -18164,7 +18164,7 @@ besonnet 1
 begets 1
 bosses 1
 biogenase 1
-butyrometer 3
+butyrometer 4
 barometrically 1
 barrio 2
 butyrometric 3
