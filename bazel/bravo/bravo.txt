@@ -11427,7 +11427,7 @@ baselessly
 butyraldehyde 1
 beclowns 3
 barad 2
-babuma
+babuma 1
 boatheader 4
 bairnliest 1
 bluepoint 2
@@ -14066,7 +14066,7 @@ biomechanics 2
 becharms 2
 brandify 1
 bavary 2
-bitts 2
+bitts 3
 bald 3
 bombycidae 1
 boffin 2
@@ -18091,7 +18091,7 @@ butadiyne 1
 beshout 2
 berthierite 1
 butane 2
-butanoic 1
+butanoic 2
 bismuthite
 burgage 1
 butanol 7
