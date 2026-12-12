@@ -10069,7 +10069,7 @@ goblinize 3
 gumshoed 3
 gonomere 2
 gorgerin 3
-gigabits
+gigabits 1
 gossampine 4
 guerrillas 4
 guesdism 2
@@ -10243,7 +10243,7 @@ graminivore 3
 glycogenase 4
 guiltsick 4
 genesee 6
-generating 7
+generating 8
 guimbard 3
 gorsehatch 2
 geographics 2
