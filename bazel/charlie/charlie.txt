@@ -80,7 +80,7 @@ chadless 1
 comprises
 cabbalahs 2
 cabbalas
-cabbalist 1
+cabbalist 2
 currie 3
 cosmolatry 2
 coch
@@ -11045,7 +11045,7 @@ chiseller 1
 chiselly 1
 chisellike
 chiselling 2
-coevolvedcoevolves
+coevolvedcoevolves 1
 collectable 2
 chiselmouth 2
 chisels 1

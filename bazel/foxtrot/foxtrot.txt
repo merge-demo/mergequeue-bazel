@@ -4405,7 +4405,7 @@ fenian 3
 fertiliser 3
 foretop 1
 froward 2
-formulaic 1
+formulaic 2
 frumpily 1
 factually 4
 fearers 3
@@ -5651,7 +5651,7 @@ fud 3
 forethinking 2
 fulguration
 fluidising 3
-fireable 2
+fireable 3
 flimsiness 3
 fairleads 3
 flinch 2
