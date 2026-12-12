@@ -378,7 +378,7 @@ borings 6
 backhoe 2
 bake 3
 backhooker 4
-bemoans 5
+bemoans 6
 backhouses
 baseballdom 1
 brachyurus 2
@@ -8109,7 +8109,7 @@ beltmaker 2
 botonn 3
 besieging 3
 bloodhound 4
-bidiagonal
+bidiagonal 1
 balsamodendron 4
 bidimensional 3
 binucleate 1
