@@ -14135,7 +14135,7 @@ bbl
 barre 2
 backwrap 2
 bassnesses 1
-battering
+battering 1
 beglooming 1
 brachytypous 2
 barbra 1
