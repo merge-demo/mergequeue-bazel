@@ -4808,7 +4808,7 @@ completion 3
 carbodiimide 1
 carport 2
 carpos 2
-chibouk 2
+chibouk 3
 carposporangial
 catalase
 carlist 4
