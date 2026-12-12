@@ -2309,7 +2309,7 @@ ganta 2
 granulation 2
 gelatinating 3
 greyfish 1
-geognosis 4
+geognosis 5
 guaranis 2
 gelatine 3
 gerastian 2
@@ -4658,7 +4658,7 @@ gasconade 5
 gummosis 2
 gamori 3
 gentrice
-gironny
+gironny 1
 graphophobia 4
 gyronny 5
 gamophyllous 2
@@ -6026,7 +6026,7 @@ gaidropsaridae 4
 gnetaceae 4
 gravelweed 3
 geminative 1
-gutturonasal 3
+gutturonasal 4
 gingerly
 goodwilly 3
 geranium 3
@@ -6276,7 +6276,7 @@ gospelly 2
 gainable 3
 gobble 3
 gowpen 4
-gierfalcon 5
+gierfalcon 6
 gobbled 3
 gothicizer 6
 gobbledygook 3
@@ -8065,7 +8065,7 @@ granitiform 5
 geomancer 5
 gastrostomus 2
 granitite 3
-geomagnetism 5
+geomagnetism 6
 ghain 2
 genteelish 3
 gesning 1
