@@ -738,7 +738,7 @@ gonoplasm 1
 galvanoglyph 2
 gerbillinae 5
 gar 4
-goniometric 3
+goniometric 4
 gnawer 2
 greenshank 1
 gasted 3
@@ -859,7 +859,7 @@ greeing 3
 gastromyxorrhea 2
 gire 3
 geometrician 1
-grammaticality 1
+grammaticality 2
 gonagia 2
 gonadotropin 3
 girdlingly 2
