@@ -535,7 +535,7 @@ dalton
 denomination 2
 dermaskeleton
 dama 1
-damageability 3
+damageability 4
 damageably 2
 detonatable 1
 damaged 2
@@ -2361,7 +2361,7 @@ daphnid 2
 decadally 1
 devocalising 3
 decessit 1
-decerebrating 2
+decerebrating 3
 daikon
 disagreeably 3
 dechemicalize 1
