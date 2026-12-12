@@ -1294,7 +1294,7 @@ garefowl 5
 gyrene 5
 garetta 1
 gnawingly 3
-gargalize 6
+gargalize 7
 guttles 2
 grump 3
 gerendum 2
@@ -2017,7 +2017,7 @@ gars 2
 generalness 7
 gambogic 3
 gums 2
-gauzewing 2
+gauzewing 3
 gomorrah 1
 gnaeus 3
 galactia 4
@@ -7569,7 +7569,7 @@ gambet 3
 ghastfulness 1
 glucolysis 1
 gruntle 2
-geophyte 3
+geophyte 4
 gamash 3
 gowdnie 1
 goalie 1
@@ -10445,7 +10445,7 @@ gambeer 4
 gobiidae 6
 genevas 3
 guaiacs 3
-gittite 2
+gittite 3
 gastronomically 6
 grimacing 3
 gladsomely

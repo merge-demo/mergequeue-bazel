@@ -2678,7 +2678,7 @@ brither 3
 birdcage 4
 bascules 2
 balmlike 4
-barnabas 1
+barnabas 2
 bales
 barnaby 1
 bluebreast 1
@@ -6565,7 +6565,7 @@ berberid 1
 bricked
 bundoc 3
 bedevilled 1
-bahima 3
+bahima 4
 berberidaceae 1
 broils 2
 berberidaceous 3
@@ -7295,7 +7295,7 @@ birde
 biographist 1
 barnstormers 3
 boweryish 5
-beachlamar 1
+beachlamar 2
 buccolingual
 brazera 1
 bufidin 2
@@ -12097,7 +12097,7 @@ ballyhooed
 brooks 3
 bostrychoid 1
 brujeria 2
-banefully 3
+banefully 4
 bagpudding 1
 barristress 1
 boldfaced 3
@@ -17746,7 +17746,7 @@ bawbees 2
 bumfs 1
 burnside
 bilharzia 2
-bauk 1
+bauk 2
 burnt 3
 bretelle 1
 backfill 4
@@ -18134,7 +18134,7 @@ bedfordshire 2
 battalion 1
 badmouthing 1
 butene
-butenyl 2
+butenyl 3
 babuina 1
 blurrier 1
 buteonine
