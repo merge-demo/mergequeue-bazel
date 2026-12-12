@@ -4855,7 +4855,7 @@ archisupreme 1
 armlet 3
 andric 1
 aneared 1
-avoset
+avoset 1
 adoptionism 2
 aerocraft 1
 arbutes 1
@@ -13012,7 +13012,7 @@ ataraxics 1
 anhalonin 2
 anhalonine 1
 antioptimistic 1
-anhalouidine 1
+anhalouidine 2
 antisimoniacal 1
 annihilable 2
 anharmonic 1
@@ -16459,7 +16459,7 @@ ambulatio 1
 apionol
 antwise
 anunder 2
-anesthetically 1
+anesthetically 2
 aphelinus 1
 acrochordidae
 adulterize
@@ -18893,7 +18893,7 @@ automatons 1
 actification 1
 aboiteaus 3
 abridge
-archigastrula 1
+archigastrula 2
 archigonic 3
 astalk
 autotomising
@@ -19164,7 +19164,7 @@ adjiger
 allentiac 6
 arthropoda 1
 accessorized 1
-arctan
+arctan 1
 attendances 2
 abusable 1
 antepretonic 1
