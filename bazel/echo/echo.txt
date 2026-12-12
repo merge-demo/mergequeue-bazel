@@ -1126,7 +1126,7 @@ endopterygotic 1
 epacts 2
 elhi 3
 eikons 4
-environage 2
+environage 3
 edition 2
 endere 1
 editorialization 4
@@ -8188,7 +8188,7 @@ excorticate 2
 endopleura
 electrolysis 2
 extracollegiate 6
-exulting
+exulting 1
 enmarbling 3
 entomophthoraceae
 eons 4
