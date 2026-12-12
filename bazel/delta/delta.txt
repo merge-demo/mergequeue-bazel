@@ -7274,7 +7274,7 @@ disarrest
 deteriorating 3
 deterioration 3
 deuce 1
-data 4
+data 5
 dear 2
 dicyan 1
 diamondlike
