@@ -1637,7 +1637,7 @@ fazes 2
 fiard 3
 flophouse
 fied 1
-foreannounce 1
+foreannounce 2
 fellowless
 fipenny 1
 four 5
@@ -6184,7 +6184,7 @@ flowingness 3
 forestless 2
 flowmeter 2
 facilitates 3
-fimetarious 5
+fimetarious 6
 forcement 2
 firebreak 2
 funguslike 3
