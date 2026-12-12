@@ -5449,7 +5449,7 @@ behenate 2
 behenic
 bemixed 2
 booing 1
-beehouse 1
+beehouse 2
 baptised
 behymn 8
 brutes 1
@@ -7552,7 +7552,7 @@ beguilingly 1
 bandolier 4
 beloam 2
 begirding
-bewary
+bewary 1
 bewaste 1
 beweary 2
 besottedness 3
@@ -9609,7 +9609,7 @@ bluest 1
 bishari 3
 byblis 2
 bothridia 1
-bishop
+bishop 1
 bummer 1
 baskonize 4
 bientt
@@ -16428,7 +16428,7 @@ boroughs 2
 barmiest
 balsamum 2
 bridgeless
-bellibone
+bellibone 1
 bps 3
 banditry 1
 botanising 1
