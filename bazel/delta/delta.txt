@@ -8168,7 +8168,7 @@ dipleurule 1
 daer
 darger 1
 diachronically
-dicranum 2
+dicranum 3
 diacid 4
 detachment 1
 duellists 3
@@ -8878,7 +8878,7 @@ domiciliating 1
 dicacity 1
 deodorising 1
 dicaeidae 1
-dwarfed
+dwarfed 1
 dinergate 1
 direr
 dicalcium 1
@@ -12658,7 +12658,7 @@ dextroses 4
 didy 1
 dyskeratosis 2
 diskette 5
-discernibleness 4
+discernibleness 5
 diskindness 3
 diskography 4
 dvandva 2
@@ -15709,7 +15709,7 @@ doralium 2
 discovers 1
 diabetical 2
 downbye 3
-dorask 3
+dorask 4
 dorbeetle 2
 deflectors
 dissava
