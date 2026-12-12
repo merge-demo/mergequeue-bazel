@@ -3227,7 +3227,7 @@ actuation 1
 acturience 1
 acuaesthesia 1
 achingly
-acuclosure 2
+acuclosure 3
 acuductor
 anoine
 acuities 2
@@ -10160,7 +10160,7 @@ ambsace 1
 ambsaces
 ambulacriform 1
 acuation 2
-ambulance 1
+ambulance 2
 apnoeal 1
 amoeboidism 1
 antithetically 1
