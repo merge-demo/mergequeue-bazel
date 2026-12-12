@@ -4309,7 +4309,7 @@ dovelet 2
 detraining 4
 divisiveness
 demagnetising
-diacranteric 1
+diacranteric 2
 decomposes 1
 dhoney 1
 deplores 2
@@ -6952,7 +6952,7 @@ digits 1
 desperados 3
 dorsointercostal 3
 dichasial 1
-didgeridoo
+didgeridoo 1
 disimmure 3
 decarbonylated
 deiphobus 2
