@@ -4996,7 +4996,7 @@ cartulary
 cartularies 2
 carapache 1
 cabbagelike 1
-collaring 1
+collaring 2
 cartware
 cabossed 2
 confervoid 1
@@ -8767,7 +8767,7 @@ clinicians
 chapiter 2
 chloranaemia
 chapitral 1
-chaplain 1
+chaplain 2
 chaplaincies
 chaplains
 curiboca 2
