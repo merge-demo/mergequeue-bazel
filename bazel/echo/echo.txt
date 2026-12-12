@@ -8851,7 +8851,7 @@ euploidy 5
 ecuelling
 epitheloid 1
 enkernel 1
-ecospecifically 1
+ecospecifically 2
 esthesiometer 3
 earshots 2
 eremuri 2
@@ -10407,7 +10407,7 @@ ethoxide 3
 ethoxyethane
 enchiriridia 3
 earthshaking 4
-eiresione
+eiresione 1
 eleolite 1
 exorbitance 2
 entresalle 5
