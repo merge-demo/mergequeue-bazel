@@ -429,7 +429,7 @@ backrush
 backscatter
 backscattered 2
 backscattering 1
-bandobust 2
+bandobust 3
 borecole 2
 backscraper 1
 backset 2
@@ -3355,7 +3355,7 @@ breast 4
 blowfish 2
 bellote 1
 buoyant 1
-bren
+bren 1
 bethanks 4
 bringed 2
 balanoplasty 3
@@ -14399,7 +14399,7 @@ basoga 1
 braining 1
 blobbing 1
 baken 2
-brothellike 1
+brothellike 2
 bacteroides 3
 bicyclo 1
 babbittian
@@ -17040,7 +17040,7 @@ binoxide 1
 bishoping 1
 bulkage 3
 boldfaces 1
-burt 6
+burt 7
 bulkhead 2
 bulkheading 2
 bulky

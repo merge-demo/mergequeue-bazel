@@ -7151,7 +7151,7 @@ coelosperm 3
 centrality
 canthi 1
 conusable 3
-centralities 2
+centralities 3
 croupy
 chaeta 3
 cyancarbonic 2
@@ -14943,7 +14943,7 @@ careys
 cinquain
 cycler
 cytozzoa 2
-coelacanthoid
+coelacanthoid 1
 citraconate 2
 citral 1
 cambaye
