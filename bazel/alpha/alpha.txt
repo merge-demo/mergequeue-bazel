@@ -5428,7 +5428,7 @@ afray
 athrocytosis 3
 antisymmetrical 1
 anticensoriousness 2
-arcosolia
+arcosolia 1
 aspirator 1
 anguine
 aeonial 1
@@ -15444,7 +15444,7 @@ argenton 1
 adjurations
 airliners 1
 alogical 2
-antimechanism
+antimechanism 1
 antimechanistic
 apocopic 3
 aureolae
@@ -16674,7 +16674,7 @@ aberrance 1
 apertures 3
 assisa 2
 apes 1
-apesthetic 1
+apesthetic 2
 arachnitis 2
 affiche 2
 acariatre 1
