@@ -480,7 +480,7 @@ bushbeater 1
 bibliothecal 5
 besom
 betatron
-battarismus
+battarismus 1
 bioplast 1
 blady 1
 balaenoidea 3
@@ -3861,7 +3861,7 @@ bawcocks 1
 branniest 3
 bawdier 3
 bawdies 1
-bestrow 2
+bestrow 3
 bricklaying 1
 backaches 4
 belvidere 1
@@ -5449,7 +5449,7 @@ behenate 2
 behenic
 bemixed 2
 booing 1
-beehouse 1
+beehouse 2
 baptised
 behymn 8
 brutes 1
@@ -7552,7 +7552,7 @@ beguilingly 1
 bandolier 4
 beloam 2
 begirding
-bewary
+bewary 1
 bewaste 1
 beweary 2
 besottedness 3
@@ -9188,7 +9188,7 @@ businesswoman 1
 blackboard 2
 bushelmen 1
 bunolophodont 3
-bobbinwork 1
+bobbinwork 2
 bipartisanship
 bipartitely
 buffer 2
@@ -9609,7 +9609,7 @@ bluest 1
 bishari 3
 byblis 2
 bothridia 1
-bishop
+bishop 1
 bummer 1
 baskonize 4
 bientt
@@ -11543,7 +11543,7 @@ blurbist 1
 bananist 1
 balladries 3
 budless
-bordellos
+bordellos 1
 blurredly 1
 beatifying 1
 basotho 3
@@ -13353,7 +13353,7 @@ beholds 1
 baggers 1
 batons 2
 bellicosity 3
-bunder 2
+bunder 3
 bothnian
 bothnic
 batteled
@@ -16428,7 +16428,7 @@ boroughs 2
 barmiest
 balsamum 2
 bridgeless
-bellibone
+bellibone 1
 bps 3
 banditry 1
 botanising 1
@@ -16809,7 +16809,7 @@ bharti 2
 brookie 1
 budmash 1
 biorythmic 2
-bridegrooms 1
+bridegrooms 2
 barranco 4
 ballate 5
 babungera 3
@@ -18233,7 +18233,7 @@ bounteously 1
 bienniums
 blathering
 balistarius 3
-besweatered 2
+besweatered 3
 butterflower 3
 bleinerite
 bugproof

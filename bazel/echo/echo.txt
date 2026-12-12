@@ -5364,7 +5364,7 @@ endosteoma 3
 essentialism 1
 exerts 2
 exosepsis 2
-evilspeaking 3
+evilspeaking 4
 expatriations 3
 evzones 1
 endocline 2
@@ -7395,7 +7395,7 @@ exuviate 7
 encloses 2
 exonship 3
 epithetical 3
-extollment 2
+extollment 3
 everywhither 1
 earthmoving 2
 epembryonic 3
@@ -11406,7 +11406,7 @@ embanking 1
 evangelising 4
 eventualize 2
 eventually 1
-expansional
+expansional 1
 eventuating 3
 evictors 2
 epithelioglandular 1
@@ -11541,7 +11541,7 @@ epiphytical 3
 eviting 2
 evangeline 3
 emprize 3
-endosteitis 2
+endosteitis 3
 edital 2
 evocating 2
 ensign 4
@@ -13862,7 +13862,7 @@ emandibulate 1
 equitably 2
 extraparental 2
 extroverts 3
-encyst 1
+encyst 2
 endgame 7
 extraneity 2
 ethiop 4
