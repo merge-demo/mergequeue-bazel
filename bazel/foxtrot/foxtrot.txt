@@ -1029,7 +1029,7 @@ farinose 2
 founce 4
 flannelly 1
 firesafety 1
-flourishing 3
+flourishing 4
 farinosel 2
 foussa 2
 fulfill 1
@@ -4847,7 +4847,7 @@ fodder 2
 foliums 3
 froebelism 4
 footfall 1
-fustigate 1
+fustigate 2
 floor 5
 fickleness 5
 fooless 4
@@ -5217,7 +5217,7 @@ flautino 1
 fisherman 7
 foulmouthedness 1
 focoids 2
-flautist 1
+flautist 2
 fuse 3
 flav 3
 flavanilin 2
@@ -7435,7 +7435,7 @@ firefall 2
 floperoo 3
 forevalue 2
 firstship 3
-forcibility 4
+forcibility 5
 forcibleness 3
 filosa 3
 furnacite 3
@@ -8073,7 +8073,7 @@ forestial 1
 forepost 1
 fessing 3
 falbala 3
-forestral 6
+forestral 7
 forestries 3
 firebrats 4
 furnitures
@@ -9484,7 +9484,7 @@ fideicommissumissa 2
 friseur 2
 financed 3
 fishwoman 1
-facinorous 4
+facinorous 5
 ffa 4
 frauleins 2
 formaliter 7
@@ -11617,7 +11617,7 @@ forint 3
 facsimile
 frolicsomely 2
 fortissimi 3
-farci 3
+farci 4
 fibrous 2
 fylgja 3
 fosite 2
