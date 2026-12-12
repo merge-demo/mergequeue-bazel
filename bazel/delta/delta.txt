@@ -2382,7 +2382,7 @@ dechristianize 2
 differentiated 1
 deciare
 dionise
-drugget 1
+drugget 2
 debilitated 1
 deciceronize 1
 dino 1
@@ -7274,7 +7274,7 @@ disarrest
 deteriorating 3
 deterioration 3
 deuce 1
-data 4
+data 5
 dear 2
 dicyan 1
 diamondlike
