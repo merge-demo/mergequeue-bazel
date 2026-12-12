@@ -5198,7 +5198,7 @@ affected 3
 adorners
 affectibility 2
 affecting 2
-aerophore
+aerophore 1
 archinformer 1
 antitangent 2
 autopoint 1
@@ -21515,7 +21515,7 @@ antityrosinase
 asphalter 2
 aceituna
 acridinium 3
-akund
+akund 1
 ambiances 3
 adds 1
 asphyxia 3
