@@ -1984,7 +1984,7 @@ euthamia 1
 earthen 3
 etherialize 1
 exteriorate 3
-elastics
+elastics 1
 exothermal 2
 eagle 5
 economizing 4
@@ -9010,7 +9010,7 @@ effund 4
 erythremia 2
 entertainer 3
 erythric 5
-eteocretes 2
+eteocretes 3
 edriophthalma 3
 erythrite 2
 emaciating 1
