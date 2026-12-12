@@ -2962,7 +2962,7 @@ barricadoes
 brainsick 1
 blayk
 bemazed 1
-boltsmith
+boltsmith 1
 bicentral
 basiation 1
 bolthole 1
@@ -16465,7 +16465,7 @@ besmell 2
 brevetting 1
 brumal 2
 baldoquin 2
-bises 1
+bises 2
 bullhorn 1
 bellwood 1
 bronchopathy 1
