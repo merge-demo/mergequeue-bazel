@@ -4477,7 +4477,7 @@ deists
 dyspareunia 1
 deradelphus 1
 deerstalker 2
-demibob
+demibob 1
 dendrological 3
 demibuckram
 dysprosium 3
@@ -12836,7 +12836,7 @@ dunnages 1
 dicotyledon
 devotionally
 dominial 1
-destructor 2
+destructor 3
 dam
 dribblets
 democratization 3
