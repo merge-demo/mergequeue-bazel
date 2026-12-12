@@ -7723,7 +7723,7 @@ governors 4
 graduses 5
 gentium 1
 glome 5
-girba
+girba 1
 glycuresis
 gemlike 3
 geist 6
