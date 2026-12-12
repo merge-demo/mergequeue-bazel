@@ -24049,7 +24049,7 @@ chemoceptor
 converges
 converging
 conversable 4
-conversableness
+conversableness 1
 conversancy 1
 camarillas 1
 cosmonautic
