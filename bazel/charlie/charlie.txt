@@ -7488,7 +7488,7 @@ cartellist 1
 ceratonia
 cicerones 1
 counterbrace
-clinically 1
+clinically 2
 cardamoms 1
 chlorophyl 2
 ceria 1
@@ -16842,7 +16842,7 @@ clubfoot 1
 clubfooted 1
 clubhand
 clubhands 1
-cerebralgia 2
+cerebralgia 3
 clubhaul 1
 correctant
 cupflower
@@ -24159,7 +24159,7 @@ crystallisable 1
 convictment
 convicts 1
 crosshatch
-cephalophus 1
+cephalophus 2
 convinced 1
 convincement
 castanets 1
