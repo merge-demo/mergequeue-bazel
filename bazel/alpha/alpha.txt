@@ -8778,7 +8778,7 @@ arbinose
 allying
 abecedarius 1
 astatine
-allylation
+allylation 1
 allylthiourea
 allineation 2
 alloplasmatic 2
@@ -12666,7 +12666,7 @@ abanet 1
 aeronomist
 arpeggiation 1
 annus 2
-arcticward
+arcticward 1
 angareb 3
 angel 1
 angela
