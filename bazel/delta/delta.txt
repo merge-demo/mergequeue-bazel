@@ -10090,7 +10090,7 @@ dirls 3
 dogfight 1
 dilatable 1
 dynamomorphic 3
-dislustring 2
+dislustring 3
 dynamophone
 decentralised 2
 dynamos 1
