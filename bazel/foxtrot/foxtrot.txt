@@ -3448,7 +3448,7 @@ flerried 3
 frontals 3
 feminising 3
 fulmines 2
-forewarmer
+forewarmer 1
 forepointer 1
 furfurans 2
 forthward 4
@@ -3861,7 +3861,7 @@ firewoods
 fisticuffer 2
 furthermore 2
 fineless 1
-fract 6
+fract 7
 fiberglas 6
 formicary 2
 fiberscope 4
