@@ -10657,7 +10657,7 @@ bevel 1
 blindly 2
 brotulid 4
 begarnish
-blearing 1
+blearing 2
 blearness
 balarao
 bleated 2
