@@ -22539,7 +22539,7 @@ conked 2
 conker 1
 conservative 1
 concredit 2
-conkers
+conkers 1
 coking
 corpulency 2
 commonness 2
@@ -23720,7 +23720,7 @@ cyclomyarian 1
 condensance 2
 converted
 contraltos
-cera
+cera 1
 contraoctave
 caste 1
 cacophonist 1
