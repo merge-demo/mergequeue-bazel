@@ -2079,7 +2079,7 @@ bannocks 5
 boilinglike 1
 bivittate 1
 banovina
-banquet 1
+banquet 2
 blindish 1
 bardiest 3
 banqueting 3
@@ -13587,7 +13587,7 @@ byssi
 boulderhead 3
 bandanna 1
 bilskirnir 2
-brairo
+brairo 1
 bahaism 3
 boulework 1
 berggylt 2
