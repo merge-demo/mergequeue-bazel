@@ -8206,7 +8206,7 @@ antarctalia 1
 alias
 aleutians 1
 assassins 2
-amora 1
+amora 2
 alibied 1
 ambiverts
 anhemolytic
@@ -9363,7 +9363,7 @@ arbitratorship
 alectoridine 3
 amphicarpus 1
 alphyls 1
-agpaite
+agpaite 1
 anticonfederationism 2
 acarinosis
 autoscience 1
@@ -14555,7 +14555,7 @@ arthrozoan 2
 abner
 anthroponomics
 anthroponomist 1
-antipathies
+antipathies 1
 alveolitis 1
 areas
 aquaplaned 1
@@ -16334,7 +16334,7 @@ affray 1
 amphoriloquy 1
 anchistea
 autonomist
-archheretic 1
+archheretic 2
 admittable
 aperitive 1
 antiuratic 1
@@ -19399,7 +19399,7 @@ albespine 1
 avouchment 1
 assortedness 1
 aseptify
-anagogically 2
+anagogically 3
 argenteous 1
 argentic 2
 amphorophony
@@ -19636,7 +19636,7 @@ arillus
 ampere
 aecioteliospore 2
 arils
-acmesthesia 4
+acmesthesia 5
 albizias 2
 acylal 2
 acetylsalol 2

@@ -4712,7 +4712,7 @@ fancify 2
 fizziest 6
 friand 3
 fluidram 1
-forefeels 1
+forefeels 2
 forlese 3
 fucales 3
 fathomless 1
@@ -7486,7 +7486,7 @@ freakiest 6
 florally 2
 faultlessness 3
 faltered 1
-flatuses 6
+flatuses 7
 fluor 6
 fourbagger 3
 fluellin 2
@@ -8814,7 +8814,7 @@ feoffing 3
 flunks
 favorably 4
 falcinellus
-frailes 4
+frailes 5
 fetchers 2
 flotillas 4
 fossage 1

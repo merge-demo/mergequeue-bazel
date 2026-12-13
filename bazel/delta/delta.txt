@@ -4869,7 +4869,7 @@ denicotinize 2
 demagnetized 3
 devotionary 1
 dyspeptically 1
-diphenylacetylene 1
+diphenylacetylene 2
 demonishness 2
 disozonize 3
 dismaying 1
@@ -7608,7 +7608,7 @@ devaluates
 droppingly
 durandarte 5
 devalues 2
-devas 2
+devas 3
 duole
 dird 4
 ditch 4
@@ -12003,7 +12003,7 @@ decoic 3
 disenabled
 duplicates
 differen
-disenchant 1
+disenchant 2
 dowd 2
 disenchantments
 disenchantress

@@ -1021,7 +1021,7 @@ epilabra 1
 edemata 4
 equable 2
 energised 2
-electrohorticulture 4
+electrohorticulture 5
 expansionists 1
 epigonation
 egilops 2
@@ -1923,7 +1923,7 @@ emptional 3
 electropneumatically 2
 eisteddfod
 eluting
-exemplary 1
+exemplary 2
 endearance 1
 euhemerized 5
 excite 1
@@ -5791,7 +5791,7 @@ enshrines 1
 exchangeability 1
 extranidal 5
 exhilarating 6
-exterritoriality 2
+exterritoriality 3
 eolipiles 1
 eucharistical 1
 excl 4
@@ -6482,7 +6482,7 @@ ensorrow 3
 encumberment 1
 ectodactylism 2
 endometriosis 2
-embolismus
+embolismus 1
 eurypteroidea 2
 ensoul 3
 ensouled 1
@@ -9356,7 +9356,7 @@ effecter 3
 enveigle 3
 epilimnionia 2
 educable 2
-escalades
+escalades 1
 escalating 3
 escalations 1
 enkindle
@@ -9765,7 +9765,7 @@ essentially 2
 easterner 3
 exigencies 1
 expeditation 3
-easinesses 1
+easinesses 2
 eightballs 1
 eumelanin 1
 enneagon
@@ -10954,7 +10954,7 @@ eupnoea 2
 extenuatory 1
 excreting 4
 ectrodactyly 4
-embrowns 2
+embrowns 3
 eupolidean 2
 esopus 2
 envoy 5
@@ -14120,7 +14120,7 @@ extrospect 2
 endarch 1
 evokes
 equivorous 5
-existentialize 1
+existentialize 2
 eutrophy 3
 epithamia 2
 electrooptic
