@@ -3137,7 +3137,7 @@ fundic 4
 firewarden
 furioso 1
 franciscans 3
-facile 2
+facile 3
 finca 3
 flip 1
 fences 8
@@ -6229,7 +6229,7 @@ focusable 2
 fascinative 3
 formwork 1
 fermentitious 3
-foundationary 2
+foundationary 3
 ferrimagnetic 2
 fractionating 2
 fluffiness 4
