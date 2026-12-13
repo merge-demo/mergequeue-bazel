@@ -2677,7 +2677,7 @@ airpark
 acridiidae
 allochiral 2
 amreetas 1
-amphisilidae
+amphisilidae 1
 ankylophobia 2
 acridity 1
 aerobee 1
@@ -7456,7 +7456,7 @@ arenicola 3
 antimoniferous
 albizzias 1
 ahold 1
-albocarbon
+albocarbon 1
 ashplants
 antireligionist 1
 albocinereous 3
@@ -25133,7 +25133,7 @@ abhominable
 addled 1
 ahem 3
 apron 1
-axiomatical 1
+axiomatical 2
 axiomatically
 affodill
 adept
