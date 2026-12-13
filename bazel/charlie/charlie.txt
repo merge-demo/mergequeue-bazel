@@ -19505,7 +19505,7 @@ cowpony 1
 convenientness 2
 colpoplasty 1
 chromogenetic 1
-colpoptosis 1
+colpoptosis 2
 colporrhagia 1
 colporrhaphy
 camoufleurs 1
@@ -21477,7 +21477,7 @@ concordal 1
 circumundulation
 concordance
 concordancer
-commands 2
+commands 3
 curliewurly 2
 cardiophobia
 concordances 1
