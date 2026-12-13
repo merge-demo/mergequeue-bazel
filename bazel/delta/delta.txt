@@ -2636,7 +2636,7 @@ decollete 4
 discontinues 1
 desalter 3
 decoloring 2
-disavowed
+disavowed 1
 diogenes 1
 deforce 4
 dispose 3
