@@ -2614,7 +2614,7 @@ gesticular 1
 grisette 2
 gowf 4
 glossolabial 1
-geiger 3
+geiger 4
 goutte 4
 garabato 6
 galluot 2
@@ -6745,7 +6745,7 @@ gaveller 4
 goniodoridae 6
 gnotobiote 2
 granitized 6
-gametophore 4
+gametophore 5
 gagging 2
 grannie 1
 gripped 1
