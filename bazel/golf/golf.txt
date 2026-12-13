@@ -4187,7 +4187,7 @@ geographical 3
 gaggles 3
 gundogs 3
 gauds 1
-gnathites 2
+gnathites 3
 gastroplication 1
 glaswegian 4
 gibbeted 3
@@ -4777,7 +4777,7 @@ gederite 2
 gelidly 1
 gametophyll 6
 glene 2
-gaullist 3
+gaullist 4
 gotta 3
 gomeril 4
 galleta 2
@@ -10242,7 +10242,7 @@ gossypin 5
 graminivore 3
 glycogenase 4
 guiltsick 4
-genesee 6
+genesee 7
 generating 8
 guimbard 3
 gorsehatch 2
