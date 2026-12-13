@@ -12355,7 +12355,7 @@ beautifies 1
 buttoned 1
 benzoxyphenanthrene 1
 broguery
-bonkers 3
+bonkers 4
 beplaided
 bab
 berime 1
@@ -15771,7 +15771,7 @@ biotin 1
 brogueries 1
 beneficence 3
 becaps 2
-bove
+bove 1
 bedecks 3
 beauing 1
 billethead 2
@@ -17644,7 +17644,7 @@ basipterygoid 3
 breadless
 bino
 buriers 2
-bogginess 4
+bogginess 5
 bellovaci 3
 boff 3
 blockish 1
