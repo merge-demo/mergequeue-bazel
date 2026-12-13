@@ -16457,7 +16457,7 @@ clocker 1
 clockhouse 1
 clockless 1
 cuon
-clockmaking
+clockmaking 1
 crewer
 clockwatcher 3
 clockwise 2
@@ -18770,7 +18770,7 @@ cloddishness
 coldproof
 ceras 1
 curchy
-controversies 3
+controversies 4
 cleistogamy
 calvinistically 3
 coleader 1
@@ -19060,7 +19060,7 @@ colliery
 crises 2
 callable 2
 camb
-colliflower 1
+colliflower 2
 cruset 1
 colligate 1
 colligating 1
