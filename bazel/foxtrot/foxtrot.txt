@@ -5350,7 +5350,7 @@ fireclay
 fluorites 4
 feoffee 4
 fleadock 4
-fleahopper 1
+fleahopper 2
 fructuously
 familyish 2
 fimbrilla
@@ -9125,7 +9125,7 @@ floozies
 fr 5
 flintlike 3
 furdle 2
-funambulated 2
+funambulated 3
 faulkner 2
 frizzers 1
 forepoint 2
@@ -10819,7 +10819,7 @@ ferrocalcite 2
 florimania 2
 ferniest 4
 fulciment 3
-fs 3
+fs 4
 failures 4
 fulcrumed 4
 formicarioid 4
