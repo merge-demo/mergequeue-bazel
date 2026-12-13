@@ -6153,7 +6153,7 @@ chatellany
 chinpiece
 creakier 1
 cicely
-cancan 2
+cancan 3
 cattleyak 1
 cattleman 1
 conhydrin 1
@@ -10896,7 +10896,7 @@ clerids
 cardstock 2
 contortioned 1
 chiralgia 2
-contiguousness
+contiguousness 1
 chirapsia 1
 causson
 counteradvise 1
@@ -23318,7 +23318,7 @@ consumingly 1
 consummated 1
 consummating
 calamaroid
-consummative 1
+consummative 2
 checklists 5
 consumo
 cynosarges 3
