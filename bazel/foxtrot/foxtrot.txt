@@ -637,7 +637,7 @@ faltboat 4
 flugelmen 2
 faltere 3
 flavored 3
-frequenter 1
+frequenter 2
 frithsoken 2
 falx 3
 further 2
@@ -10721,7 +10721,7 @@ faenus 2
 flam 1
 flotsams 2
 fideisms
-frumps 3
+frumps 4
 foldboat 2
 forcedly 3
 fimbria 3
