@@ -6229,7 +6229,7 @@ enolizable 1
 explicableness 3
 etiologic 1
 enological 4
-enterclose 3
+enterclose 4
 execs 2
 ellipsoid
 erasure
@@ -8334,7 +8334,7 @@ elev 1
 expressibly
 endured 3
 enchannel 2
-exercised 1
+exercised 2
 emulating 3
 eagling
 epitheme 7
