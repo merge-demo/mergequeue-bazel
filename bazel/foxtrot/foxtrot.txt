@@ -77,7 +77,7 @@ furthers 3
 flysch 2
 fordeal 5
 fullfaces
-facundity 2
+facundity 3
 facemark 2
 flunkeyhood 1
 flocklike 2
@@ -1408,7 +1408,7 @@ fancying 1
 fermiums 3
 fusilly 4
 frequentage 4
-fatsos 1
+fatsos 2
 fossils 4
 fightwite
 femorofibular 4
@@ -3482,7 +3482,7 @@ fanfares 3
 fingerable 2
 frostfishes 4
 foreseason 2
-fallback 3
+fallback 4
 fighteress 3
 fatigation 2
 fighting 2
@@ -10190,7 +10190,7 @@ frazing 3
 faros 2
 flaskful 1
 frog 1
-filazer 1
+filazer 2
 freudianism 1
 flopovers 1
 frogbit 2

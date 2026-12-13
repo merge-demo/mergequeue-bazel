@@ -5220,7 +5220,7 @@ eleme 1
 existibility 2
 eagled 4
 embossment 2
-epigastrial 4
+epigastrial 5
 endointoxication 5
 euryalida 1
 endorser 3
@@ -10970,7 +10970,7 @@ echinus 2
 embosk 3
 eperva 3
 euproctis 2
-endophasia 2
+endophasia 3
 excluder 2
 eoan 5
 emydea 2
@@ -13849,7 +13849,7 @@ ellasar 2
 extractability
 eluated 3
 enmities 4
-eyestrings
+eyestrings 1
 extractant 1
 enramada 4
 epicly 2
