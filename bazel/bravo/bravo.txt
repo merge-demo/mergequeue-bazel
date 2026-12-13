@@ -2184,7 +2184,7 @@ bestove
 baramin
 bertat 2
 bromocyanid 1
-backflash 4
+backflash 5
 briscola 1
 bararite 3
 barathea 5
@@ -6181,7 +6181,7 @@ befinger 1
 biliary 1
 boarishly 4
 buttinsky 2
-breedbate 5
+breedbate 6
 blackleggery 2
 bedraggles 3
 beetle 1
@@ -8208,7 +8208,7 @@ bifluoride 2
 bifocal 1
 balanocele 1
 berith 1
-bb 1
+bb 2
 bobstay 1
 balagan
 bullfist
@@ -10657,7 +10657,7 @@ bevel 1
 blindly 2
 brotulid 4
 begarnish
-blearing 1
+blearing 2
 blearness
 balarao
 bleated 2
@@ -14409,7 +14409,7 @@ brainpan 2
 brainpans
 bandaid 2
 bisley
-blastulas 1
+blastulas 2
 blighting 1
 barnstorm
 belieffulness
