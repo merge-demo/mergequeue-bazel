@@ -4205,7 +4205,7 @@ felonries 7
 featherstitch 3
 foothold 1
 flittermmice 3
-featurish
+featurish 1
 froe 2
 fidicinales 3
 fetus 1
@@ -11583,7 +11583,7 @@ foretalking 1
 fthm
 fusionist 2
 fusions 1
-freity 2
+freity 3
 floscular 4
 fissional 3
 foregallery 7
