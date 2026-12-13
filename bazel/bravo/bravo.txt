@@ -11338,7 +11338,7 @@ bluchers 1
 bludge 3
 belouke
 bludgeon 3
-bludgeons 2
+bludgeons 3
 bludger
 besoothe 3
 bambusa 4
@@ -15308,7 +15308,7 @@ burseraceous 4
 bohawn 3
 bechalk 2
 booth 2
-boarship 6
+boarship 7
 bisbeeite 1
 bighead 1
 bordarius 2
