@@ -1166,7 +1166,7 @@ gnetums 3
 guffin 1
 gaol 2
 gulls 2
-grinners 5
+grinners 6
 galliney
 grogs 1
 graftdom 2
@@ -5189,7 +5189,7 @@ grandioseness 3
 gaussbergite 4
 gleamy 1
 gorer
-gangliglions 2
+gangliglions 3
 gumboots 2
 gonystylaceous 1
 guativere 1
@@ -8013,7 +8013,7 @@ glaucine 3
 gunstocking 3
 gastronomy 5
 gastronomics 3
-gata 5
+gata 6
 gunstock 2
 gossiper 3
 grandpapa 3
@@ -10787,7 +10787,7 @@ gaincall 4
 guttated 1
 gorki 3
 gazelles 4
-gawky 2
+gawky 3
 gesellschaften 2
 glycocoll 3
 gutterspout 3
