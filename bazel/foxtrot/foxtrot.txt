@@ -2539,7 +2539,7 @@ freeboot 2
 fem 5
 functionalistic 1
 foresightful 5
-falerno 5
+falerno 6
 foreconceive 2
 fairyhood 3
 funduck 3
@@ -11704,7 +11704,7 @@ friarhood 3
 far 8
 foretellableness 3
 flugelhorn 1
-fasciola 3
+fasciola 4
 furphy 2
 fernsick 1
 frameless 2
