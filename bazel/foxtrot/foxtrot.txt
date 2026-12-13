@@ -77,7 +77,7 @@ furthers 3
 flysch 2
 fordeal 5
 fullfaces
-facundity 2
+facundity 3
 facemark 2
 flunkeyhood 1
 flocklike 2

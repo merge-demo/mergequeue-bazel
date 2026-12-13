@@ -7553,7 +7553,7 @@ bandolier 4
 beloam 2
 begirding
 bewary 1
-bewaste 1
+bewaste 2
 beweary 2
 besottedness 3
 botflies 1
