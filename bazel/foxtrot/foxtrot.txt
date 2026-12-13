@@ -4729,7 +4729,7 @@ feathermonger 1
 fobbing 2
 fijian 4
 fulgor 2
-ferrugineous 2
+ferrugineous 3
 flabella 2
 frises 2
 facy 2
@@ -5335,7 +5335,7 @@ fiddlebrained 2
 flimflam 1
 focusses 2
 fldxt 1
-foolhardier 4
+foolhardier 5
 frower 2
 frugalism 6
 featherweight 4
@@ -8626,7 +8626,7 @@ flukeless 1
 functionate 3
 fingerfishes 2
 faddishly 3
-feelers 1
+feelers 2
 felt 2
 fearfully 2
 fibromucous 3
