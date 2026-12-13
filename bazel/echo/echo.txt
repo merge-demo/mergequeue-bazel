@@ -3846,7 +3846,7 @@ estamene 1
 emery 1
 evitate 4
 europa
-emerying 3
+emerying 4
 estatesmen 2
 emeril 2
 exarticulate 5
@@ -7065,7 +7065,7 @@ evidencive
 endotropic 1
 environment 3
 embolic 3
-entwines 1
+entwines 2
 epinikian
 enzymolytic 2
 excitomuscular 1
@@ -13343,7 +13343,7 @@ enough 2
 erithacus 3
 entitled 1
 exceedingly 4
-enrough
+enrough 1
 entreated 1
 epicotyleal 1
 encyclopaedias 1
