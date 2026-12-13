@@ -12943,7 +12943,7 @@ angiopoietic 2
 achievement
 agrope
 afraid 1
-algicide
+algicide 1
 ammeos
 actaeonidae 2
 ahsan 1
@@ -24167,7 +24167,7 @@ autoindexing 3
 artificers 2
 autoinfusion 3
 autoinoculable 1
-antiritualism 1
+antiritualism 2
 aldermanries 1
 abrus 1
 anquera 1
