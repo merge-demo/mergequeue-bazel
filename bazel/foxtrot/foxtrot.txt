@@ -3482,7 +3482,7 @@ fanfares 3
 fingerable 2
 frostfishes 4
 foreseason 2
-fallback 3
+fallback 4
 fighteress 3
 fatigation 2
 fighting 2

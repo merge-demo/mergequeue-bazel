@@ -10896,7 +10896,7 @@ clerids
 cardstock 2
 contortioned 1
 chiralgia 2
-contiguousness
+contiguousness 1
 chirapsia 1
 causson
 counteradvise 1
