@@ -2807,7 +2807,7 @@ crispening
 chebeck 1
 cannulae 1
 cannulate 2
-circumscribe
+circumscribe 1
 carajura
 cursitor 1
 cannulating 2
@@ -10510,7 +10510,7 @@ chiliast
 commuting 2
 comprehend 1
 chakar 1
-chiliastic 3
+chiliastic 4
 chiliasts 1
 chilidogs 1
 coropo
@@ -11802,7 +11802,7 @@ choora
 contents 2
 cacomixl
 concausal 2
-chatelet 1
+chatelet 2
 catamountain 1
 chazzen 2
 cycloidal
@@ -24964,7 +24964,7 @@ condurango 1
 colloped
 corblimey
 centralists 1
-corblimy
+corblimy 1
 corbovinum 1
 chymosin 1
 circumstantially 1
