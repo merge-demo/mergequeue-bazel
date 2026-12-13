@@ -1008,7 +1008,7 @@ glossed 2
 gordunite 3
 ganga 4
 gangamopteris 1
-givers 2
+givers 3
 gangava 3
 groundward 5
 gynobase 5
@@ -3268,7 +3268,7 @@ galagala 2
 gaut 1
 guarantor 2
 gossypol 4
-gyral 1
+gyral 2
 gaelicist 1
 gulo 3
 galvanical 2
@@ -3300,7 +3300,7 @@ gadso 1
 gorgonian 4
 grimmia 3
 gregaritic 2
-glancer 1
+glancer 2
 glycosin 2
 gelotoscopy 1
 glent 4
@@ -5778,7 +5778,7 @@ glycogenolysis 2
 goorals 3
 guzzler 3
 guyandot
-goldbird
+goldbird 1
 gestio 2
 goosecap 3
 groovers 3
@@ -8005,7 +8005,7 @@ grabbots
 gratitude 4
 geste 3
 gemse 1
-ghosthood 3
+ghosthood 4
 gangsman 3
 gouvernante
 grapnels
@@ -9913,7 +9913,7 @@ gaveling 2
 greith 4
 gormandized 2
 gravelly 2
-grander 4
+grander 5
 grainsick 2
 gallop 4
 galiots 2
