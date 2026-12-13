@@ -8956,7 +8956,7 @@ bobo 1
 bentwoods
 blankety 3
 bunchbacked 2
-bacterium
+bacterium 1
 biographers
 bossisms 1
 biographies 2
@@ -12474,7 +12474,7 @@ bondsmen 2
 bonify
 bdls 3
 betaines
-brawniness 1
+brawniness 2
 bondstone
 burntness 2
 bather
