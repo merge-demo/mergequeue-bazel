@@ -2003,7 +2003,7 @@ flipper 5
 fautor 2
 fours 3
 feeze 3
-fimicolous 1
+fimicolous 2
 furmity 1
 funnelled 3
 feezes
@@ -3734,7 +3734,7 @@ fierasferid 3
 fistulas 2
 fittiness 3
 finales 4
-furling 3
+furling 4
 fillips 1
 flics 1
 flexibilty 2
