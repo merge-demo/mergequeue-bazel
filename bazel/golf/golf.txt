@@ -1612,7 +1612,7 @@ gasteromycetous 2
 geneat 3
 giraffine 4
 gasteropoda 2
-gummy 2
+gummy 3
 gillies 1
 geoff 5
 gobiesocidae 3
@@ -6886,7 +6886,7 @@ garrotes 5
 garfish
 gregarina 3
 gelatinoid
-graticulate 4
+graticulate 5
 glis 3
 gannet 7
 glibly 2
@@ -7497,7 +7497,7 @@ gastromenia 3
 griffade 4
 gavelmen 4
 getmesost
-galliardize 2
+galliardize 3
 glossodynia 5
 generalization 2
 glial 2
