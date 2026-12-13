@@ -808,7 +808,7 @@ cay 1
 caquetoires
 cayapo
 criticisable
-caid
+caid 1
 caids 1
 cayenne 2
 cucurbits 2
@@ -5599,7 +5599,7 @@ catalo
 cataloes
 cataloged
 character 1
-cariousness 1
+cariousness 2
 centi
 crochet
 catalogia 2
@@ -26436,7 +26436,7 @@ crackpot
 cotised 2
 cotising
 cajuns
-candroys 1
+candroys 2
 cotitular 1
 cotland 1
 chowk 2
