@@ -9582,7 +9582,7 @@ bisectors 5
 bisectrices
 busybodyness
 bullheadedness 2
-bisects
+bisects 1
 bottleflower
 banalize
 bosky 1
