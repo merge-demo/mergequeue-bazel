@@ -1444,7 +1444,7 @@ calyptoblastea
 chapiters 2
 calyptoblastic 3
 criticize
-calyptorhynchus
+calyptorhynchus 1
 calyptraea 3
 cradleman
 calyptranthes 1
@@ -3905,7 +3905,7 @@ carbonous 2
 carbons
 carbonuria 1
 calcined
-clarity 1
+clarity 2
 contradistinguish 2
 celibacies
 cowheel 1
@@ -26655,7 +26655,7 @@ consensus 2
 contracapitalist 2
 clinopyramid
 counterabut 2
-counteracted 2
+counteracted 3
 colada 1
 counteracter 2
 costrels 1
