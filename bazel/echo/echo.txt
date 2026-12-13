@@ -4387,7 +4387,7 @@ evisite 1
 endoplastule 8
 euornithes 1
 enapt
-ethnog 3
+ethnog 4
 elemi 5
 encages 2
 evilsayer 5
@@ -5791,7 +5791,7 @@ enshrines 1
 exchangeability 1
 extranidal 5
 exhilarating 6
-exterritoriality 3
+exterritoriality 4
 eolipiles 1
 eucharistical 1
 excl 4
