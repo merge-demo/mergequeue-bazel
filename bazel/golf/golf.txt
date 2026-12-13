@@ -2349,7 +2349,7 @@ gadinic 4
 glassy 3
 greengrocer 5
 gutturalisation 5
-grubbiness 2
+grubbiness 3
 gainturn 2
 guavaberry 4
 ghazal 5
@@ -7394,7 +7394,7 @@ geometroid 5
 gothamite 6
 germiparous 4
 glassblower 3
-gummiest 3
+gummiest 4
 ghedda 4
 greenfish 4
 gunflints 2
