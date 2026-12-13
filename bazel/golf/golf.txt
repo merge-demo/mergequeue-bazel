@@ -1909,7 +1909,7 @@ gamelote 3
 germaniums 3
 groundable
 gowd 1
-grails 3
+grails 4
 golland 1
 grelot 2
 gaudiest 1
@@ -10597,7 +10597,7 @@ gonzalo 2
 gigmanity
 gigging 5
 gallbladder 4
-grandame 2
+grandame 3
 glossmeter 3
 gadidae 5
 geohydrologist
