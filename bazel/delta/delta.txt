@@ -12773,7 +12773,7 @@ drawfiling 2
 donative 3
 disloyalist 2
 disloyally 3
-disloyalty 1
+disloyalty 2
 decrepity
 doored 1
 disloyalties 3
