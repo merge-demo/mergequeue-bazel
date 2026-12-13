@@ -9953,7 +9953,7 @@ frumentum
 flatlanders 1
 flanche 3
 frantic
-frigiddaria 2
+frigiddaria 3
 favor
 frigidly 3
 foundation 1
@@ -11327,7 +11327,7 @@ faujasite
 formals 3
 fuseplug 3
 frailejon 6
-foalhood 4
+foalhood 5
 fashioners 6
 fallacy 4
 fricandel 2
