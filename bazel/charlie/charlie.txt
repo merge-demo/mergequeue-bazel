@@ -288,7 +288,7 @@ conchoid
 cachinnating
 cachinnatory
 caustify 1
-conchiform
+conchiform 1
 cachous 2
 cachrys
 cachua 1
@@ -2807,7 +2807,7 @@ crispening
 chebeck 1
 cannulae 1
 cannulate 2
-circumscribe
+circumscribe 1
 carajura
 cursitor 1
 cannulating 2
