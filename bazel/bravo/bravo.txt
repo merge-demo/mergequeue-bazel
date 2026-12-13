@@ -8074,7 +8074,7 @@ brast
 burrobrush 2
 bid 3
 bidactylous 3
-biddability 3
+biddability 4
 biddably
 benedict 3
 boread 3
