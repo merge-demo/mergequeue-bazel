@@ -3002,7 +3002,7 @@ fleeciness 3
 formaldehyd 3
 fistmele 3
 fremontia 3
-flowers 4
+flowers 5
 fasciate 3
 fifing 1
 fiestas
@@ -4201,7 +4201,7 @@ fanions 2
 flummadiddle 2
 federals 1
 ferfathmur 3
-felonries 6
+felonries 7
 featherstitch 3
 foothold
 flittermmice 3
@@ -7324,7 +7324,7 @@ franchisers 4
 fronds 5
 fearnaught 2
 frampold 3
-fulcrum
+fulcrum 1
 feathered 1
 focimeter 3
 federally 3

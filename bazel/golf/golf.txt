@@ -1866,7 +1866,7 @@ gunfighting 5
 gulinulae 3
 gateposts 5
 gatewaying 4
-gatetender 4
+gatetender 5
 gawain 4
 ghibellinism 5
 gallonage 2
@@ -5384,7 +5384,7 @@ gliddery 1
 gloaters 3
 gemmary 3
 gritrock 6
-guiltless 4
+guiltless 5
 guacin 4
 gracelessly 7
 glykopexic 7
@@ -8353,7 +8353,7 @@ grins 6
 glittery 4
 genioglossi 5
 gulled 2
-gopherroot 2
+gopherroot 3
 gripy 2
 guamachil
 grasshouse 2
