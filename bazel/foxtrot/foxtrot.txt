@@ -300,7 +300,7 @@ flambeed 4
 floosies 3
 frappeing 1
 fiddlesticks 2
-faeryland 2
+faeryland 3
 fleabitten 1
 fertilization 1
 forehall 2
@@ -3786,7 +3786,7 @@ futilous 3
 foreflipper 2
 filmet 1
 filmgoers 3
-filmic 2
+filmic 3
 fenagle 2
 flightiest 3
 firstlings 2
@@ -7276,7 +7276,7 @@ furazan
 freesheet 1
 figuring 4
 fiants 2
-freshment 1
+freshment 2
 femereil 2
 fibrilations 5
 fossilism 2
