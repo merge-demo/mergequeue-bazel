@@ -8994,7 +8994,7 @@ eristically 1
 employer 2
 exophthalmos 4
 erythema 1
-evene 1
+evene 2
 erythemal
 elenchical 1
 enterokinesia 4
@@ -12725,7 +12725,7 @@ emboweling 3
 engramma 1
 exopod 1
 epigraphist 4
-embus 1
+embus 2
 exopterygotism 1
 eurypygae 1
 epha 3
