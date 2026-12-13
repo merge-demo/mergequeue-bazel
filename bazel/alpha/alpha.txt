@@ -6447,7 +6447,7 @@ agudist
 arsonite 1
 acolous 1
 agueweeds
-alphitomancy 1
+alphitomancy 2
 aguglia
 arachnidan 1
 aguilt
@@ -20567,7 +20567,7 @@ afterswarm
 affrontingness 1
 arthritically
 abseiling 1
-allophytoid 2
+allophytoid 3
 attritus 2
 anguishing 1
 auriculariales 1
