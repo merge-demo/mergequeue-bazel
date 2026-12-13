@@ -2856,7 +2856,7 @@ diaclasis 1
 decubiti 1
 deculturate 2
 driverless 3
-decuman
+decuman 1
 deperm
 dihydronicotine 2
 desensitizations 1
@@ -6377,7 +6377,7 @@ dysidrosis 1
 demeritoriously 2
 dosinia
 destoolment 1
-dustmen 2
+dustmen 3
 diplotene 2
 disassociation 2
 dorsiventral 8

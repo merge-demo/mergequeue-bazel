@@ -1166,7 +1166,7 @@ azimuths 3
 advancing 4
 acana 3
 antilopine
-anemophily 2
+anemophily 3
 acanonical 2
 antisupernaturalistic 1
 acanthaceous 1
@@ -21138,7 +21138,7 @@ annexal
 ase 3
 asearch
 alhet
-asecretory 1
+asecretory 2
 amenableness 2
 appositeness 1
 airth
