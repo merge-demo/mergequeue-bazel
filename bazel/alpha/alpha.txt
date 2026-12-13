@@ -2677,7 +2677,7 @@ airpark
 acridiidae
 allochiral 2
 amreetas 1
-amphisilidae
+amphisilidae 1
 ankylophobia 2
 acridity 1
 aerobee 1
@@ -23809,7 +23809,7 @@ allicit 3
 amatorious
 allelomorphism 3
 apostatic 1
-acicular 3
+acicular 4
 austrianize
 arsenoferratin
 aldermanry
@@ -25133,7 +25133,7 @@ abhominable
 addled 1
 ahem 3
 apron 1
-axiomatical 1
+axiomatical 2
 axiomatically
 affodill
 adept
