@@ -16664,7 +16664,7 @@ autoelevation 2
 apertural 1
 affrighter
 antichorus 2
-adiaphorous
+adiaphorous 1
 antihumanism 2
 alioth
 antimosquito 2
