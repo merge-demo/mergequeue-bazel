@@ -808,7 +808,7 @@ cay 1
 caquetoires
 cayapo
 criticisable
-caid
+caid 1
 caids 1
 cayenne 2
 cucurbits 2
@@ -5055,7 +5055,7 @@ carwash 1
 clamatorial 1
 carwashes 1
 chider
-carzey
+carzey 1
 casablanca
 casalty
 citywards 1
@@ -5599,7 +5599,7 @@ catalo
 cataloes
 cataloged
 character 1
-cariousness 1
+cariousness 2
 centi
 crochet
 catalogia 2
@@ -8030,7 +8030,7 @@ chacte 2
 chad
 chadarim
 chadelle
-colloquy
+colloquy 1
 catsup 1
 civilianization
 caryophyllaceous 1
@@ -16348,7 +16348,7 @@ clysma
 cribral
 covenants 1
 cacophonies
-clyssus 1
+clyssus 2
 cisele
 clyster
 candors 2
@@ -26436,7 +26436,7 @@ crackpot
 cotised 2
 cotising
 cajuns
-candroys 1
+candroys 2
 cotitular 1
 cotland 1
 chowk 2
