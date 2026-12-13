@@ -1008,7 +1008,7 @@ glossed 2
 gordunite 3
 ganga 4
 gangamopteris 1
-givers 2
+givers 3
 gangava 3
 groundward 5
 gynobase 5
@@ -3300,7 +3300,7 @@ gadso 1
 gorgonian 4
 grimmia 3
 gregaritic 2
-glancer 1
+glancer 2
 glycosin 2
 gelotoscopy 1
 glent 4
