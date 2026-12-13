@@ -11413,7 +11413,7 @@ bestrut 3
 boxthorn
 bagplant 5
 bluejacket 2
-bluejacks
+bluejacks 1
 blueline 1
 blennophthalmia 1
 bluelines 2
