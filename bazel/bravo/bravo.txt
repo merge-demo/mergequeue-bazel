@@ -3880,7 +3880,7 @@ bawl 1
 bawled 1
 bawler 1
 bawly 1
-brutalitarian 2
+brutalitarian 3
 bezels 1
 bodyhood 3
 bidding 3
@@ -12571,7 +12571,7 @@ bagie 1
 bonnetiere 5
 bonnetlike 1
 bonnibel
-blurts 1
+blurts 2
 bibbers 1
 blottesque 2
 batter
