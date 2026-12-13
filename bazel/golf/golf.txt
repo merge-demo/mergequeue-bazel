@@ -2123,7 +2123,7 @@ gaining 3
 gazabo 1
 guarantors 4
 galidia 3
-ganodus 1
+ganodus 2
 gormaw 3
 guarabu 2
 gazebo 7
@@ -4710,7 +4710,7 @@ gise 5
 granges 3
 gooder 4
 gibbsite 3
-gauping 2
+gauping 3
 geisothermal 4
 glycerate 3
 gigged 2
