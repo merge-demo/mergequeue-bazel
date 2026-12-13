@@ -1870,7 +1870,7 @@ bevies 1
 batukite 1
 bishoplike 2
 backy 1
-biostatics
+biostatics 1
 bougeron 2
 bandit 1
 beshrew 2
@@ -4269,7 +4269,7 @@ bishophood
 branded 2
 beaverteen
 braidings 1
-bebay 1
+bebay 2
 bogotana 1
 bestialism 2
 beballed 1
@@ -8888,7 +8888,7 @@ blabber 5
 bussed 1
 bioclimatologically 1
 bioclimatologist 1
-blowflies 1
+blowflies 2
 bouchons
 bowser 2
 blissfulness 2
