@@ -12789,7 +12789,7 @@ explicative 2
 erotize 2
 edaphosaurid 3
 ensembles 3
-encounterable
+encounterable 1
 emancipative 2
 exospore 2
 endrumpf
@@ -13612,7 +13612,7 @@ expurgates 1
 empedoclean
 effossion 3
 elinvar 5
-epsilon 2
+epsilon 3
 epiphytically 4
 eremurus
 enfeeble 2
