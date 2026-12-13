@@ -1370,7 +1370,7 @@ enopla 2
 exemplupla 2
 eucalyptol 2
 echelon 2
-examinative 6
+examinative 7
 efficacy 2
 envying 2
 ethene 3
@@ -3774,7 +3774,7 @@ embubble 2
 exflagellation
 eschatology
 embulk 1
-evehood 3
+evehood 4
 engulfing 3
 embull 4
 embush 2
@@ -6695,7 +6695,7 @@ enchelycephali 2
 enterosepsis 1
 enterotome 3
 encharged 1
-enright 3
+enright 4
 enterotoxemia 4
 enterotoxication 1
 evenmindedness 2
