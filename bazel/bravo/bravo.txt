@@ -4238,7 +4238,7 @@ beautydom 1
 butylic 3
 bedung 1
 begaud 3
-begat 1
+begat 2
 beardless
 beautified 2
 bathomania 1
@@ -11872,7 +11872,7 @@ boysenberries 1
 bodiliness 1
 baalite 5
 bortzes 5
-battleplane 2
+battleplane 3
 bouillons 2
 boedromion 4
 bovovaccine 1
@@ -17804,7 +17804,7 @@ bursae 2
 bursary 2
 bassine 4
 backstroked 1
-bacterizing
+bacterizing 1
 brave 3
 banghy 1
 begani 2
