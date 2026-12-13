@@ -2636,7 +2636,7 @@ decollete 4
 discontinues 1
 desalter 3
 decoloring 2
-disavowed
+disavowed 1
 diogenes 1
 deforce 4
 dispose 3
@@ -4611,7 +4611,7 @@ disavows 2
 disgust 3
 dackers 3
 demipique 2
-devotedness 2
+devotedness 3
 dishtowel 3
 demipomada 4
 damned 3
