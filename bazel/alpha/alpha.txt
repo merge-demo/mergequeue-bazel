@@ -23981,7 +23981,7 @@ aminolysis 2
 antiprohibition 3
 archipelagos 1
 autoboating 2
-autobuses
+autobuses 1
 autobusses 2
 ariettes
 autocall 1
