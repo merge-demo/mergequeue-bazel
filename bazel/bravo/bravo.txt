@@ -2897,7 +2897,7 @@ bottleful 2
 broadcasts 2
 broadthroat 1
 biverbal 2
-beclatter 5
+beclatter 6
 bestride 1
 badinage
 barrater
@@ -4144,7 +4144,7 @@ bearwort
 boanthropy
 bravadoing 2
 beasthood 1
-bacons 2
+bacons 3
 biomedical
 blenched 2
 boroglyceride 1
@@ -8369,7 +8369,7 @@ biomass 2
 beryllia 1
 babu 3
 brachygraphic
-baronetized 1
+baronetized 2
 byhand 2
 bicarpellate
 bija 3
