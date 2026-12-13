@@ -6701,7 +6701,7 @@ freshwater 3
 flaughtbred 5
 frequent
 finableness 5
-forecontrive 3
+forecontrive 4
 fenner 5
 flingers 8
 flaggily 3
@@ -9695,7 +9695,7 @@ faying 4
 foeship 1
 fremontodendron
 foreigns 3
-fideicommissum
+fideicommissum 1
 firmly 3
 firebrat 3
 frenatae 1
