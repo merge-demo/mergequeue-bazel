@@ -5696,7 +5696,7 @@ denominational 2
 deozonize 2
 delegacies
 demigods 1
-desterilized
+desterilized 1
 dialysed 2
 disposit 1
 deplenish
@@ -15249,7 +15249,7 @@ dehull
 dollia
 deuteranopic 1
 dissociate 4
-dingmaul 1
+dingmaul 2
 disbursal 4
 demipriest
 depressanth 3
