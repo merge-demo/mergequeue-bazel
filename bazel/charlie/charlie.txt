@@ -16447,7 +16447,7 @@ condominiiums 1
 creamcup 1
 cloamen 1
 christliness 3
-clobber
+clobber 1
 clobbers
 clochette
 clockbird
