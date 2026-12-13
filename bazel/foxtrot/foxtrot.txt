@@ -1429,7 +1429,7 @@ finickin
 floorer 1
 follow 2
 fanwork 3
-fall 3
+fall 4
 fiddled 3
 funis 5
 fattishness
@@ -9626,7 +9626,7 @@ frons 3
 freeloaded 2
 florate 3
 freemasonic 3
-floriform 4
+floriform 5
 freemasonical 1
 finitesimal 3
 flatfootedness 3
