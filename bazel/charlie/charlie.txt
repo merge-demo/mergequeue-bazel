@@ -2606,7 +2606,7 @@ castile 1
 caned 1
 canela 3
 canelas 1
-canellaceous 1
+canellaceous 2
 cuttlefish 1
 canellas 1
 codified 2
@@ -3068,7 +3068,7 @@ causata
 canvasser 1
 canzona
 crickety 2
-canzones 1
+canzones 2
 canzonet 1
 caodaism 1
 caodaist 1
@@ -7544,7 +7544,7 @@ cercises 2
 cercocebus
 cercolabes
 cercomonad 5
-cercomonadidae
+cercomonadidae 1
 cercopid 2
 cercopithecid 1
 contracting 1
