@@ -11285,7 +11285,7 @@ enwrapped
 ectoplasy 2
 extraversive 4
 eutaxy 2
-eikonogen 3
+eikonogen 4
 evaporates 3
 edp 2
 eimer 5
@@ -14171,7 +14171,7 @@ ethane
 equalled 4
 envenomization 2
 exulcerating 4
-euciliate 1
+euciliate 2
 exulding
 electrifies 1
 eviction 1
