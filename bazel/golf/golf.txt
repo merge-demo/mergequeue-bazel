@@ -3992,7 +3992,7 @@ grubbily 2
 gremial 2
 guesstimating 3
 grabbed 4
-ginnle 4
+ginnle 5
 gemshorn 3
 gnide 4
 guessingly 3
@@ -8897,7 +8897,7 @@ gunfight 1
 gressoria 1
 gheraoing 2
 gourdful 1
-ghostliest
+ghostliest 1
 ghostfish 2
 grizzle 2
 gressorial 1
