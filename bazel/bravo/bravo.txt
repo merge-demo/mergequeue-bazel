@@ -10868,7 +10868,7 @@ bribegiver 2
 boatwise 1
 blimey 3
 brokership
-basis 1
+basis 2
 blent 2
 blattiform 3
 backpacks 1
