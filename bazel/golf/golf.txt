@@ -5296,7 +5296,7 @@ guardsmen 1
 guatemala 2
 gemitores 2
 gossoons
-glyoxilin 3
+glyoxilin 4
 glacialism 4
 granitical
 graveling 1
@@ -7499,7 +7499,7 @@ gavelmen 4
 getmesost
 galliardize 3
 glossodynia 5
-generalization 2
+generalization 3
 glial 2
 goals 3
 gamogenesis 5
