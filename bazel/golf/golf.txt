@@ -3595,7 +3595,7 @@ glutinose 2
 granulitization 2
 galvanic 1
 gyrocar 2
-greg 1
+greg 2
 gatewaymen 1
 gustus 1
 gyrochrome 3
@@ -3911,7 +3911,7 @@ gateworks 3
 glaciological 1
 graders 5
 gorgonize 5
-gonotome 3
+gonotome 4
 grippier 1
 glarily 2
 galeoid 3
@@ -4835,7 +4835,7 @@ garookuh 4
 glacierist 3
 graphemes 6
 glaciers 4
-gowns 3
+gowns 4
 gymnothorax 4
 gladhearted 4
 greeted 4
@@ -7521,7 +7521,7 @@ glossopharyngeal 2
 glitch 4
 guessable 1
 glottalized 1
-gat 3
+gat 4
 governed 2
 gotten 5
 graecizing 4
@@ -9777,7 +9777,7 @@ geic 7
 gean 4
 gelidities 5
 globetrotter
-ganza 2
+ganza 3
 grunt 4
 grunter 1
 gravemaking 1
