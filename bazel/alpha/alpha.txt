@@ -2569,7 +2569,7 @@ aljamiah
 ancestrial
 arctomys 2
 acouometer 3
-azocoralline
+azocoralline 1
 antihelminthic 3
 adjacently 2
 acoup
@@ -12586,7 +12586,7 @@ anankes 3
 autochthonously 1
 anergias 2
 artlet
-antitrust
+antitrust 1
 alants
 anergies 2
 agley 2
