@@ -6895,7 +6895,7 @@ enfeoffed 1
 estruses 3
 extremism 3
 epaulets 3
-evitable
+evitable 1
 entomosporium 3
 ethically 3
 ellipsoidal 4
