@@ -2137,7 +2137,7 @@ eleusine
 externat 4
 emperish 3
 equilibrio 3
-epipubes 2
+epipubes 3
 equiangle 1
 elastomers
 elastose
@@ -10906,7 +10906,7 @@ electromuscular 2
 eastlander 1
 eanlings
 eudemian 3
-easternize 3
+easternize 4
 enterokinase 1
 enfin 2
 encephalocoele 7
