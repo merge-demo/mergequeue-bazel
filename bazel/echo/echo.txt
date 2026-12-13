@@ -6235,7 +6235,7 @@ ellipsoid
 erasure
 exodist 1
 enophthalmus 3
-enorm 2
+enorm 3
 explorement 1
 exhalations 5
 endopericarditis 4
@@ -9663,7 +9663,7 @@ ensearcher 2
 espingole 2
 execrative 1
 equaling 2
-editchar
+editchar 1
 espino 2
 erythroplastid 4
 esplanade 2
