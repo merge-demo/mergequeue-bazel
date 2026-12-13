@@ -2330,7 +2330,7 @@ giornatate 4
 gadbee 2
 gavials 4
 guaiacols 10
-goloe 3
+goloe 4
 gibbartas 3
 galopin 1
 geldings 1
@@ -5607,7 +5607,7 @@ grime 3
 girdlecake 2
 grossular 2
 grabman 2
-groundwall 2
+groundwall 3
 goldseed 5
 grisping 3
 guayroto 1
@@ -5912,7 +5912,7 @@ guereba 1
 gymnospermous 4
 goitrous 3
 gasogene 1
-goliardeys 6
+goliardeys 7
 groveless 2
 goldarn 4
 gilgames 5
