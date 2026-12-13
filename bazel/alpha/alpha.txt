@@ -5611,7 +5611,7 @@ apastron 3
 armil 1
 anchoritically
 absorptivity 2
-aphototaxis 1
+aphototaxis 2
 aftervision 1
 actinomycoma 1
 afterwale 3
@@ -23981,7 +23981,7 @@ aminolysis 2
 antiprohibition 3
 archipelagos 1
 autoboating 2
-autobuses
+autobuses 1
 autobusses 2
 ariettes
 autocall 1
