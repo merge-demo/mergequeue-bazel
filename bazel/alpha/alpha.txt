@@ -4011,7 +4011,7 @@ apokatastasis
 adminicula 1
 akolouthia 3
 anergy
-adminicular
+adminicular 1
 accounted 1
 adminiculation 1
 attical 2
@@ -7171,7 +7171,7 @@ atellan 2
 aphizog
 alabastrian
 alabastrine 1
-aortographic 2
+aortographic 3
 ascenders 1
 awane 3
 apogees 2
