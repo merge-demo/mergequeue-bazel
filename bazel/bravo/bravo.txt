@@ -464,7 +464,7 @@ backspacer 4
 bundist 2
 blockades 3
 bacillogenic 2
-burree 2
+burree 3
 battik 1
 benzoates 3
 backspaces 2
@@ -8309,7 +8309,7 @@ biggie 2
 blepharoceridae 2
 beribboned 2
 bradyauxetic 1
-bepuff 3
+bepuff 4
 bronchoscope 1
 biggies 3
 bise 4
@@ -16394,7 +16394,7 @@ brumous 1
 brumstane 1
 brunch 1
 brunched 2
-brunching 1
+brunching 2
 bemeaning 4
 bedazed 1
 breathier 4
