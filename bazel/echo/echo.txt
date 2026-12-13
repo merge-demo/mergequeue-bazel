@@ -2086,7 +2086,7 @@ euthyneural 4
 elapine 2
 endysis 2
 eutectics 2
-edictal 2
+edictal 3
 entraps 2
 enchainements 1
 ecphractic 2
@@ -3620,7 +3620,7 @@ embracement 2
 enquiry 2
 epicauta 3
 erythraean 1
-earspool 7
+earspool 8
 embraceries 3
 evangelized 5
 embracingly 3
@@ -9696,7 +9696,7 @@ existence 1
 exurbs 1
 evacue 5
 euselachii 3
-esquisse 1
+esquisse 2
 exship 2
 eversible 2
 extima 2
