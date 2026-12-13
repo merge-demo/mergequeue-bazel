@@ -1275,7 +1275,7 @@ danthonia 2
 discal 1
 dusted 3
 diazoic 2
-denari
+denari 1
 demitasses 3
 datives
 deplane 1
@@ -3405,7 +3405,7 @@ deflecting
 deflectionize
 dampnesses 1
 daphnaceae 2
-diamante 1
+diamante 2
 diacetyl 1
 disassociable 3
 dyscrasia 2
@@ -10825,7 +10825,7 @@ directorships 3
 desugared 3
 dysphrasia 1
 dapples 2
-deposable 3
+deposable 4
 devex 1
 deificatory
 direful 3
@@ -17840,7 +17840,7 @@ disenthrallment 1
 dunkirk
 dude
 dyophysitical 4
-diverb 1
+diverb 2
 devoutless 4
 dismark
 denervate 2
