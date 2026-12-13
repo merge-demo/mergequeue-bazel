@@ -9587,7 +9587,7 @@ accountableness 1
 alture
 altus 2
 algivorous 1
-alpaca 1
+alpaca 2
 amazia 1
 antirennet 5
 antiepiscopist
@@ -20272,7 +20272,7 @@ allotriuria 1
 amateurish
 afocal 1
 anthropomorphization
-alkalify
+alkalify 1
 arrogates
 amphiboly 2
 attitudinizing
