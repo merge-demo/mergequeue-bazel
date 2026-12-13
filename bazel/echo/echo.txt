@@ -7145,7 +7145,7 @@ epicyesis
 eild 1
 exclusions 1
 echar 1
-elan 1
+elan 2
 estanciero 3
 eudaemonism 2
 everyday 2
