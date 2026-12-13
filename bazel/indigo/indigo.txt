@@ -5791,7 +5791,7 @@ iiopkb 2
 iioptsyb 1
 iioqi 2
 iior 2
-iiosmy 1
+iiosmy 2
 iiou 2
 iiovcs 2
 iiovoq 1
