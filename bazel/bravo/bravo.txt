@@ -1834,7 +1834,7 @@ bindings 3
 brigading
 banders
 broadlings 1
-befogging
+befogging 1
 barkinji 4
 bandfile 1
 bandh 2
