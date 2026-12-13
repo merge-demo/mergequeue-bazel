@@ -6871,7 +6871,7 @@ globosities 1
 galaxies 5
 gymsia 3
 gluteoinguinal 1
-gauntlets 3
+gauntlets 4
 glucoprotein 3
 geaster 1
 galeas 3
@@ -9666,7 +9666,7 @@ guipures 4
 gamogony 5
 gibuses 5
 gowdie
-gastroscopy 2
+gastroscopy 3
 gascons 4
 gowaned 3
 gorgonaceous 3
