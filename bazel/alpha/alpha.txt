@@ -55,7 +55,7 @@ arcella 2
 arcaded 2
 arguitively 3
 acanthotic 1
-alkylene 2
+alkylene 3
 aridly 1
 acineta 1
 acrocephalous
@@ -4991,7 +4991,7 @@ argentate
 auriculate
 admissibleness 1
 aeropathy
-arthritides
+arthritides 1
 aerope 2
 acinetae 1
 aeroperitoneum 3
@@ -17931,7 +17931,7 @@ aliesterase 2
 alcoholist 1
 accubitus 2
 approaching 3
-anemometer
+anemometer 1
 approbated 1
 anachronist 1
 adorner 2
