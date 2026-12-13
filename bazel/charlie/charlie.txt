@@ -10972,7 +10972,7 @@ cheekish
 comitatus
 chiropodial
 chiropodic 2
-chiropodical 1
+chiropodical 2
 caphite 2
 cavascope
 canvaslike 2
@@ -24804,7 +24804,7 @@ clausum
 costers
 chromic 2
 coquetry
-coquets 1
+coquets 2
 chloragogen 1
 coquette
 cleome 1
