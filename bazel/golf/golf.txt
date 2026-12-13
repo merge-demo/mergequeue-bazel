@@ -6044,7 +6044,7 @@ girr 5
 gluma 6
 gigantical 2
 graymalkin 2
-grindal 1
+grindal 2
 gyppers 3
 gnathitis 4
 gragers 3
@@ -6385,7 +6385,7 @@ glossophaga 4
 gulmohar 4
 galloped
 gamesomeness 3
-grieve 2
+grieve 3
 gigget 6
 gummites 3
 gipsiologist 3
@@ -7531,7 +7531,7 @@ greathead 6
 guideless 8
 gatelike 6
 goliardery 1
-greenbone 3
+greenbone 4
 gorbellies 4
 gymnast 3
 governmental 4
@@ -8205,7 +8205,7 @@ gabbed 4
 gracilaria 3
 geopositive 5
 glutethimide 3
-gravid 2
+gravid 3
 gladlier 2
 gigabit 1
 glycerolyses 1
