@@ -83,7 +83,7 @@ babels
 belinda 3
 botrytis
 bulwarks
-bori
+bori 1
 baldachins 2
 babhan
 balafo 2
@@ -17847,7 +17847,7 @@ bacteriaceous 1
 burthens 2
 burthensome 3
 burtonization 2
-blockheadedly 3
+blockheadedly 4
 burundians 1
 burushaski 1
 ballistocardiogram
