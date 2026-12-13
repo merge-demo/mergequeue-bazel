@@ -6447,7 +6447,7 @@ agudist
 arsonite 1
 acolous 1
 agueweeds
-alphitomancy 1
+alphitomancy 2
 aguglia
 arachnidan 1
 aguilt
@@ -10813,7 +10813,7 @@ abides 1
 apparentement
 activizing
 assized 3
-aits 2
+aits 3
 apprised 1
 anywise
 affricates 2
@@ -13996,7 +13996,7 @@ austenitized 1
 aerosiderite 4
 aryepiglottic 1
 ablatively 1
-antarctogaea
+antarctogaea 1
 amphitropal 3
 alencon 1
 anticlassical
@@ -20567,7 +20567,7 @@ afterswarm
 affrontingness 1
 arthritically
 abseiling 1
-allophytoid 2
+allophytoid 3
 attritus 2
 anguishing 1
 auriculariales 1
