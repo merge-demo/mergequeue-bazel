@@ -4563,7 +4563,7 @@ carnied 4
 carniferrin 1
 colorcast 1
 carnifex 1
-carnifexes 2
+carnifexes 3
 cationic
 carnification
 carnificial 2
@@ -16220,7 +16220,7 @@ clinkant
 clinkerer 2
 clinkery
 clinkering 1
-clinking 1
+clinking 2
 chields 2
 concessionaries
 concrfsce 4
@@ -17446,7 +17446,7 @@ cobber 2
 crosstrees 1
 cobbin
 cobbing 1
-cumulite
+cumulite 1
 causeries 2
 cobble 1
 capax 1
