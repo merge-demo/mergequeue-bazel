@@ -532,7 +532,7 @@ blasthole 1
 bafflingness 3
 barometrical 2
 backvelder
-blastodermic 1
+blastodermic 2
 baufrey 2
 belch 4
 burnooses 3
@@ -2259,7 +2259,7 @@ brier 1
 bianco 3
 bysen 1
 broadbrim 4
-bactericholia 1
+bactericholia 2
 bide 3
 bathochromy
 bellman 2
@@ -17582,7 +17582,7 @@ bugle 1
 burgau 1
 braconidae 1
 benzidins
-barons 3
+barons 4
 brightwork
 bervie 2
 brushball 1
