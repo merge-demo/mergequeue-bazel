@@ -4003,7 +4003,7 @@ acronymize 2
 advect
 aphaeresis 3
 admerveylle
-admi 3
+admi 4
 anhydrously 1
 apopemptic 5
 anticontagious
@@ -10813,7 +10813,7 @@ abides 1
 apparentement
 activizing
 assized 3
-aits 2
+aits 3
 apprised 1
 anywise
 affricates 2
