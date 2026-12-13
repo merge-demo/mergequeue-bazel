@@ -6386,7 +6386,7 @@ episcopize 2
 eprouvette 3
 enshrined 1
 enshrinement 1
-embars 1
+embars 2
 enshrinements 2
 endovaccination 1
 electrotyper
@@ -6879,7 +6879,7 @@ entrap 3
 entomologized 3
 enstatolite 1
 exaugurate 2
-euryalidan 2
+euryalidan 3
 expectative 2
 engle 1
 entomophila 1
@@ -9720,7 +9720,7 @@ esse
 evangelizing
 elementarism 6
 embryol 2
-escopette 4
+escopette 5
 external 1
 epicoelar 3
 extraterritorial 1
