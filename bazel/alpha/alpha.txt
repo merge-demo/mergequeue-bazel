@@ -10081,7 +10081,7 @@ agarita 3
 amblygonal 2
 allergology
 amblygonite 3
-attractant
+attractant 1
 absinthic
 amblyomma 1
 abrupt 1
@@ -14244,7 +14244,7 @@ ancipitous
 afflatuses 1
 acerathere
 asepticize 2
-argilliferous
+argilliferous 1
 acephal 3
 aptitudinal 1
 anterosuperior 4
