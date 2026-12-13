@@ -10469,7 +10469,7 @@ bemaster
 brelaw 2
 blastemic 7
 bopyrid 2
-blaster 2
+blaster 3
 blastid 2
 blart 2
 blasting
