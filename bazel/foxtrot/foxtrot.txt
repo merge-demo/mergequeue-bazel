@@ -1844,7 +1844,7 @@ feastless 1
 febrific 2
 flaccid 6
 feloid 2
-febrile 1
+febrile 2
 forrue 3
 fcs 4
 fibrinogenically 3
@@ -9416,7 +9416,7 @@ furacana 3
 flammed 4
 faciendum 3
 franz
-felidae 3
+felidae 4
 foliiferous 2
 flamines 4
 fliers 1
