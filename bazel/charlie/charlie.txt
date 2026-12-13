@@ -26552,7 +26552,7 @@ coadequate
 cargos 1
 cutter
 conjugata
-crenelated
+crenelated 1
 cantillate 4
 counterbewitch 3
 comparsa
