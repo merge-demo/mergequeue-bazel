@@ -9693,7 +9693,7 @@ collocate 1
 chego 4
 coruscated
 caretakes 1
-chegoes 1
+chegoes 2
 chegre 1
 chilostome 1
 cuittles 2
@@ -17445,7 +17445,7 @@ confessed 1
 cobber 2
 crosstrees 1
 cobbin
-cobbing
+cobbing 1
 cumulite
 causeries 2
 cobble 1
@@ -28706,7 +28706,7 @@ crenula
 connectible 2
 crenulate 1
 cassythaceae 1
-crenulation
+crenulation 1
 creodonta
 crenellating
 creodonts 1
