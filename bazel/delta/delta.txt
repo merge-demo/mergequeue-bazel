@@ -3095,7 +3095,7 @@ defaces 4
 disennoble 5
 defacing 2
 defacto 1
-defade 2
+defade 3
 dichlamydeous 2
 defaillance 1
 defaitiste
