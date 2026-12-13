@@ -2644,7 +2644,7 @@ falanaka 2
 freshes 4
 fluocerite 4
 frumpling 1
-ferrumination 2
+ferrumination 3
 fluviatic 2
 fraters 2
 feedings 6
@@ -4753,7 +4753,7 @@ freethinkers 2
 farcies
 feuillage 4
 fulldo 3
-flag 3
+flag 4
 forestalment 2
 flammiferous 1
 furloughing 4
