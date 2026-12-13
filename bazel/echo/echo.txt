@@ -7944,7 +7944,7 @@ extrastapedial 1
 endosmosis 2
 exudates 4
 exptl 1
-exordia 2
+exordia 3
 epimandibular 1
 enthrone 2
 epimanikia 3
