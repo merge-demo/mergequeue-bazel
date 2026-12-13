@@ -14839,7 +14839,7 @@ cytolist
 cytolytic 2
 chian 2
 cytologic
-cytologically
+cytologically 1
 cussedness 1
 coranoch 1
 caperdewsie 1
