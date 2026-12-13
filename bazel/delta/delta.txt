@@ -5146,7 +5146,7 @@ downgrading
 deletion
 drills 1
 dasyurid 1
-dendrophilous 2
+dendrophilous 3
 densation 2
 dadoed
 doggiest 1
@@ -6730,7 +6730,7 @@ designable 1
 doughfoot 1
 dhutis 2
 dissolutions 1
-designates 1
+designates 2
 dacron 1
 dimedone 2
 dispeopled 3
@@ -14545,7 +14545,7 @@ divisibilities
 divisible 2
 division 1
 dollop 3
-degomme 2
+degomme 3
 distill 1
 divisional 3
 diachronicness 1
