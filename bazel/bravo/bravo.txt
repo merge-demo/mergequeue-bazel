@@ -6697,7 +6697,7 @@ broomstaff 2
 blitter 1
 balaamitical 2
 beeishness 2
-bathmotropic 1
+bathmotropic 2
 brontosaurus
 berloque 2
 berm
@@ -10406,7 +10406,7 @@ blankets 1
 bhoot 3
 blobbiness 2
 brisement 1
-blankish 3
+blankish 4
 blankly 3
 boneless 1
 bagmen 3
@@ -17897,7 +17897,7 @@ bushelers 2
 bescurvy 1
 bushelfuls 2
 belabour 4
-bonytail 1
+bonytail 2
 buginese 1
 bushelling 1
 boopis 3
