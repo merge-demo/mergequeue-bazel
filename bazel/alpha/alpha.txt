@@ -4497,7 +4497,7 @@ agyrate
 aprocta 2
 adventuresomes 2
 adventuress
-adventuresses 2
+adventuresses 3
 avidiously
 acidimetrically 1
 alternation 1
@@ -22330,7 +22330,7 @@ astrobiologies
 adret 1
 alrighty 1
 afterdrops 1
-astrobotany 2
+astrobotany 3
 astrochemistry 1
 aurignacian 1
 astrocytic 1
