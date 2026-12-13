@@ -1772,7 +1772,7 @@ bowmen 2
 balanops 3
 balloonet 1
 bedsprings 1
-bambute 1
+bambute 2
 blackheart 3
 becombed 3
 baserunning 4
