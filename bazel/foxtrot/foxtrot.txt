@@ -4729,7 +4729,7 @@ feathermonger 1
 fobbing 2
 fijian 4
 fulgor 2
-ferrugineous 2
+ferrugineous 3
 flabella 2
 frises 2
 facy 2
@@ -5725,7 +5725,7 @@ freshness 1
 ferrary 1
 fetor 1
 flirty 3
-feculent 4
+feculent 5
 ferulas 2
 frontis
 farced 2
@@ -8626,7 +8626,7 @@ flukeless 1
 functionate 3
 fingerfishes 2
 faddishly 3
-feelers 1
+feelers 2
 felt 2
 fearfully 2
 fibromucous 3
