@@ -2079,7 +2079,7 @@ bannocks 5
 boilinglike 1
 bivittate 1
 banovina
-banquet 1
+banquet 2
 blindish 1
 bardiest 3
 banqueting 3
@@ -4152,7 +4152,7 @@ backbend 1
 beastily 3
 brenda 2
 beastish 3
-bowbells 4
+bowbells 5
 beastlier 1
 barkening
 brawled 1
@@ -4209,7 +4209,7 @@ bonged 3
 beatuti 1
 brachet 2
 blockiness 2
-bowls 2
+bowls 3
 boudoir 3
 beaucoup 2
 beaued 2
@@ -13587,7 +13587,7 @@ byssi
 boulderhead 3
 bandanna 1
 bilskirnir 2
-brairo
+brairo 1
 bahaism 3
 boulework 1
 berggylt 2
