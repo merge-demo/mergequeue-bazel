@@ -4505,7 +4505,7 @@ ferrovanadium 2
 flour 1
 fisnoga 3
 flouncing 4
-flogging 5
+flogging 6
 felinae 3
 flattop 2
 forblow 1
@@ -4684,7 +4684,7 @@ fumariaceae 1
 fragrantly 2
 foreby 5
 fructescence 1
-frivolizing 1
+frivolizing 2
 fibroreticulate 2
 fortitudes
 fixer 3
@@ -9906,7 +9906,7 @@ filamentose 4
 fogeater 2
 fevercup 1
 fenestrone 2
-formalin 3
+formalin 4
 formalizes 2
 foretells 2
 fistfuls
@@ -10943,7 +10943,7 @@ forgetness 4
 feuded 7
 furfuran 5
 forewit 2
-foreseing 1
+foreseing 2
 facsimiles 4
 fooled 5
 fulzie 5
@@ -11108,7 +11108,7 @@ fastland 4
 formality 2
 firecrackers
 fins 3
-factionate 4
+factionate 5
 fundatrices 4
 forhoo 4
 frizzed 7
