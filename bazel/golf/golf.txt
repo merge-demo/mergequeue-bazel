@@ -5138,7 +5138,7 @@ gnatflower 2
 gaumed 7
 gallweed 1
 glomera 2
-goblinesque 4
+goblinesque 5
 gutturine 2
 gentlehearted 5
 goldylocks 2
@@ -6359,7 +6359,7 @@ gloriosa
 gippo 3
 gollywobbler 1
 gambelli 2
-ganoblast 3
+ganoblast 4
 garnitures 4
 gustables 4
 gofer 3
