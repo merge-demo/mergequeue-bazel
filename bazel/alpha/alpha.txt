@@ -10676,7 +10676,7 @@ autogenously
 amphistylar
 amino 2
 aminoacetic 3
-anatomicosurgical
+anatomicosurgical 1
 academie 3
 arrhythmy 1
 acetylized
