@@ -11293,7 +11293,7 @@ accordable
 amphisbaenoid 2
 abri
 arts 1
-apronless
+apronless 1
 aleck 2
 aik 1
 antimasks 1
@@ -17183,7 +17183,7 @@ ankerites 2
 apolusis 2
 anatosaurus
 amoebiasis 4
-archgunner
+archgunner 1
 apomecometer 2
 apomictical
 animism
