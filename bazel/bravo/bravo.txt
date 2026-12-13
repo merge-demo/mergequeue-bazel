@@ -553,7 +553,7 @@ bandies 3
 bib 4
 backwind 3
 backwinded 3
-balladmongering 1
+balladmongering 2
 burdens 3
 bucco 1
 backcasts 2
@@ -2027,7 +2027,7 @@ brasserie 1
 bedeguar 1
 buffoonesque
 bicollaterality 2
-bankrolled 1
+bankrolled 2
 bankrolling 1
 bankrupt 2
 bosporan
@@ -4135,7 +4135,7 @@ broths 2
 beastishness
 brockages 3
 bearishly 3
-bearm 5
+bearm 6
 barbastel 2
 bagwigs 1
 baddishness
@@ -6181,7 +6181,7 @@ befinger 1
 biliary 1
 boarishly 4
 buttinsky 2
-breedbate 5
+breedbate 6
 blackleggery 2
 bedraggles 3
 beetle 1
@@ -7553,7 +7553,7 @@ bandolier 4
 beloam 2
 begirding
 bewary 1
-bewaste 1
+bewaste 2
 beweary 2
 besottedness 3
 botflies 1
@@ -14409,7 +14409,7 @@ brainpan 2
 brainpans
 bandaid 2
 bisley
-blastulas 1
+blastulas 2
 blighting 1
 barnstorm
 belieffulness

@@ -749,7 +749,7 @@ accersitor 1
 aswail 2
 admetus 2
 abrash
-abrasing 1
+abrasing 2
 aeromechanics 1
 abashment 1
 autogyro 1
@@ -8553,7 +8553,7 @@ allagostemonous 2
 affettuosos 1
 alkaid 2
 anamneses 2
-alumina 1
+alumina 2
 allah 1
 absurdist 3
 austafrican 2
@@ -9926,7 +9926,7 @@ alveolodental 1
 airers
 ascolichenes 1
 adminiculate 1
-abducens
+abducens 1
 anticlastic
 auricled 1
 amativeness 1
@@ -11338,7 +11338,7 @@ antipeptone
 anticodon
 alloquy 3
 anticreeper
-amphitrichate 1
+amphitrichate 2
 amphitropous 1
 anargyros 2
 amphiumidae 3
@@ -16664,7 +16664,7 @@ autoelevation 2
 apertural 1
 affrighter
 antichorus 2
-adiaphorous
+adiaphorous 1
 antihumanism 2
 alioth
 antimosquito 2
@@ -19031,7 +19031,7 @@ arosaguntacook 1
 archonships 1
 archontia 1
 archoplasmic 2
-archorrhagia 3
+archorrhagia 4
 aerohydropathy
 aerobes
 antipersonnel 1
@@ -24279,7 +24279,7 @@ airsickness 1
 aussies 1
 amphotericin 2
 autocar
-abnormalising
+abnormalising 1
 autopelagic 1
 abulomania 1
 autopepsia

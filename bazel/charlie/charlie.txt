@@ -6153,7 +6153,7 @@ chatellany
 chinpiece
 creakier 1
 cicely
-cancan 2
+cancan 3
 cattleyak 1
 cattleman 1
 conhydrin 1
@@ -9693,7 +9693,7 @@ collocate 1
 chego 4
 coruscated
 caretakes 1
-chegoes 1
+chegoes 2
 chegre 1
 chilostome 1
 cuittles 2
@@ -10896,7 +10896,7 @@ clerids
 cardstock 2
 contortioned 1
 chiralgia 2
-contiguousness
+contiguousness 1
 chirapsia 1
 causson
 counteradvise 1
@@ -17445,7 +17445,7 @@ confessed 1
 cobber 2
 crosstrees 1
 cobbin
-cobbing
+cobbing 1
 cumulite
 causeries 2
 cobble 1
@@ -23318,7 +23318,7 @@ consumingly 1
 consummated 1
 consummating
 calamaroid
-consummative 1
+consummative 2
 checklists 5
 consumo
 cynosarges 3
@@ -28706,7 +28706,7 @@ crenula
 connectible 2
 crenulate 1
 cassythaceae 1
-crenulation
+crenulation 1
 creodonta
 crenellating
 creodonts 1
