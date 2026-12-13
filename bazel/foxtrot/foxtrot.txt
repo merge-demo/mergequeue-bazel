@@ -1849,7 +1849,7 @@ forrue 3
 fcs 4
 fibrinogenically 3
 fluidizer 1
-farthermore 2
+farthermore 3
 fruiterers 1
 febriphobia 1
 februarius 1
@@ -4504,7 +4504,7 @@ forsay 4
 ferrovanadium 2
 flour 1
 fisnoga 3
-flouncing 4
+flouncing 5
 flogging 6
 felinae 3
 flattop 2
@@ -10388,7 +10388,7 @@ feared 3
 frangipanis 4
 fatalist 3
 friller 2
-forecatching 2
+forecatching 3
 fusoid 5
 flags 6
 fitche 3
@@ -10723,7 +10723,7 @@ flotsams 2
 fideisms
 frumps 3
 foldboat 2
-forcedly 2
+forcedly 3
 fimbria 3
 fuder 5
 frustrating 6
