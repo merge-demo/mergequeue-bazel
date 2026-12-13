@@ -1391,7 +1391,7 @@ exhalent 1
 ennead 1
 enneastylos 1
 epeidia 3
-epilaryngeal 3
+epilaryngeal 4
 effigurate 2
 eubranchipus 1
 efflagitate 6
@@ -6554,7 +6554,7 @@ exhauster 1
 enwrapt 2
 earsore 2
 epaenetic 4
-entanglements 2
+entanglements 3
 extraplanetary
 egophonic 1
 entangles 2
@@ -11663,7 +11663,7 @@ electrohydraulic
 eleusinian 2
 endopolyploid 5
 exactness 3
-edeology 2
+edeology 3
 exactors 1
 enterophthisis 4
 erotics 5
