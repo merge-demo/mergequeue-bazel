@@ -5379,7 +5379,7 @@ circumposition 4
 copulates 1
 chamberfellow 1
 castellum
-caster 1
+caster 2
 crinicultural 1
 cinemograph 1
 corncob 3
@@ -11990,7 +11990,7 @@ chorisis
 chlorins
 chorist 3
 cyanuret 1
-characetum 1
+characetum 2
 choristate 1
 chorister 4
 centralization 1
