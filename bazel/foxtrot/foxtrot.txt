@@ -5577,7 +5577,7 @@ fiendlike 1
 flaxlike 1
 folkvangr 3
 flockowner 2
-fossicking 5
+fossicking 6
 firefight 2
 forgette 3
 fader 2
