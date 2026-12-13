@@ -5577,7 +5577,7 @@ fiendlike 1
 flaxlike 1
 folkvangr 3
 flockowner 2
-fossicking 5
+fossicking 6
 firefight 2
 forgette 3
 fader 2
@@ -11437,7 +11437,7 @@ frizers 6
 frigidarium 2
 firebase 9
 fiducially 2
-fluviose 1
+fluviose 2
 falteringly 3
 furrily
 firefly 4
