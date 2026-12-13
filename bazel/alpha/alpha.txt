@@ -11432,7 +11432,7 @@ amrit
 ajugas
 attendants 3
 anywheres 5
-assets 1
+assets 2
 aneroids 2
 arthogram 1
 apiphobia
@@ -11675,7 +11675,7 @@ althing 1
 anthropomorph 1
 arrage 1
 abastard 4
-assuror 1
+assuror 2
 anaemotropy 2
 adrad
 anaeretic
@@ -24776,7 +24776,7 @@ adamine 1
 avidity 1
 arithmetized 2
 autologous 2
-anticonstitutionalism 1
+anticonstitutionalism 2
 anitrogenous 3
 avifauna 5
 alethea 1
