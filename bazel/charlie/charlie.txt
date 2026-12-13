@@ -13368,7 +13368,7 @@ croshabell 1
 cyclostomatous 1
 concurrency 2
 cyclostomes 2
-cyclostomi 1
+cyclostomi 2
 cedent 1
 cyclothymiac 2
 cocci 1
@@ -16447,7 +16447,7 @@ condominiiums 1
 creamcup 1
 cloamen 1
 christliness 3
-clobber
+clobber 1
 clobbers
 clochette
 clockbird
