@@ -13612,7 +13612,7 @@ expurgates 1
 empedoclean
 effossion 3
 elinvar 5
-epsilon 2
+epsilon 3
 epiphytically 4
 eremurus
 enfeeble 2
