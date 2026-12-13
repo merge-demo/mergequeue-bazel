@@ -4388,7 +4388,7 @@ bonairness
 brolly 2
 boordly 4
 bagne 1
-bounties 1
+bounties 2
 breakwater 2
 behoney 1
 bullshit 1
@@ -14639,7 +14639,7 @@ brash
 bucklering 1
 brasher 1
 brashiest
-babylonians
+babylonians 1
 bunches 2
 benegro 1
 brashiness 1
