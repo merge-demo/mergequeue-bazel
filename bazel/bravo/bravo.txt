@@ -3525,7 +3525,7 @@ bassists 3
 batfowls 2
 bestore 1
 bulbocavernosus 3
-brookites
+brookites 1
 blackroot 7
 bathed 1
 bellower 2
