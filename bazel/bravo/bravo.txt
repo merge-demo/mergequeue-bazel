@@ -669,7 +669,7 @@ bungey
 biannual 2
 begall 2
 bronchiolitis 5
-bathyesthesia 1
+bathyesthesia 2
 baculine 3
 boiseries 2
 baculoid 1
@@ -14805,7 +14805,7 @@ broadhearted
 bloodweed
 becall 1
 bobization 2
-breached
+breached 1
 breacher 1
 beanfeaster
 breachers 1

@@ -1294,7 +1294,7 @@ flarfishes 2
 feminophobe 4
 falconoid 5
 fatalists 4
-fop 3
+fop 4
 fleeced 2
 former 4
 foxtails 1
@@ -1480,7 +1480,7 @@ fissidentaceous 2
 fibry 4
 frizzes 4
 flunkyhood 3
-floatability 4
+floatability 5
 fungillus 1
 faucre 5
 faultiest 4
@@ -3975,7 +3975,7 @@ fossil 2
 footsteps 3
 founders 2
 focalise 2
-forfends 1
+forfends 2
 fingerer 1
 flaunch 5
 fingerers 3
@@ -5401,7 +5401,7 @@ fruittime 3
 forthbringer 1
 formable 5
 flecking 4
-firehouses 2
+firehouses 3
 fusarole 4
 fennel 1
 friending 2
