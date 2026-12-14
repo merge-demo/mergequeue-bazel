@@ -7401,7 +7401,7 @@ earthmoving 2
 epembryonic 3
 equipollency 1
 eyres 1
-epencephala 1
+epencephala 2
 embittering 2
 emprise 2
 ethidene
@@ -7862,7 +7862,7 @@ endopsychic 2
 electrion 5
 emancipating 1
 epigrammatic 1
-electrifiable 2
+electrifiable 3
 epigrammatically 2
 epigamic 2
 ecca 1
@@ -9893,7 +9893,7 @@ ectophloic 2
 estimable 1
 empiricists 1
 electrobiologically
-electrologist 1
+electrologist 2
 endothrix 1
 estimate 6
 eerily 5
@@ -10701,7 +10701,7 @@ evenworthy 3
 ecossaise 3
 egosyntonic 3
 etiquet 1
-endfile 4
+endfile 5
 excusable 1
 eugonic 4
 eggheaded 4
