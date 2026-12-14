@@ -2263,7 +2263,7 @@ glasswort
 gipons 5
 glarry 7
 gospeller 4
-gangrel 4
+gangrel 5
 grandpaternal 4
 glamoury 2
 gigantoblast 2
@@ -4882,7 +4882,7 @@ guttersnipe 3
 guessed 1
 gorgonizing 1
 giinwale 2
-gladiatrix 3
+gladiatrix 4
 goyim 4
 girderage 5
 gladier 1
@@ -5518,7 +5518,7 @@ granadillo 4
 glutinously 4
 grudgeons 4
 greencoat 4
-glob 3
+glob 4
 gestured 2
 gnetum 2
 graduand 4
@@ -7049,7 +7049,7 @@ genealogist 4
 gooseboy 1
 goschen 4
 gliffing 3
-galenic 1
+galenic 2
 glassworkers 2
 gastropathic 3
 gladrags 4
