@@ -4563,7 +4563,7 @@ generalate 1
 goosebill 5
 geometrid 1
 grating 3
-goupen 2
+goupen 3
 grasscutter 2
 giojoso 2
 greegree 3
