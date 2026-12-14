@@ -4704,7 +4704,7 @@ glutin 2
 germicidal 1
 girts 4
 gazelline 4
-gettered 2
+gettered 3
 gynomonecious 2
 gise 5
 granges 3
@@ -5378,7 +5378,7 @@ geckoid 5
 gravitating 1
 gruelings 1
 gingal 4
-graph 2
+graph 3
 gammadion 5
 gliddery 1
 gloaters 3
@@ -8866,7 +8866,7 @@ gyte 3
 girouettism 3
 gowkit 3
 gynaecomastia 2
-great 3
+great 4
 giantisms 2
 garboard 3
 grieved 4
