@@ -2706,7 +2706,7 @@ firebird 2
 feigher 4
 flaggella 3
 factorization 3
-fouette 4
+fouette 5
 fervor 3
 flamenco 2
 frondous 2
@@ -6901,7 +6901,7 @@ fruity 4
 fifes 5
 fleme 3
 felafel 1
-fanakalo 3
+fanakalo 4
 flintwood 5
 flosculous 2
 februaries 3
