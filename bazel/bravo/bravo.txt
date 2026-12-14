@@ -167,7 +167,7 @@ besweeten 1
 bombastic
 babudom 1
 butternut
-baburd
+baburd 1
 bac 1
 bacca 3
 backfield
@@ -14978,7 +14978,7 @@ breathless 3
 beaufet 2
 breathseller 2
 breba 4
-brewmaster
+brewmaster 1
 boatfalls 2
 breccial 1
 boatly 2
@@ -16638,7 +16638,7 @@ bachelors 1
 buccogingival
 boother 3
 brember 1
-balza 1
+balza 2
 buccolabial 2
 bucconinae 2
 buccopharyngeal 6

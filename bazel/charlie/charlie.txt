@@ -13481,7 +13481,7 @@ catalogued 2
 comedia 1
 caseating
 cilicism
-ciliella
+ciliella 1
 cistern 2
 ciliform 3
 ciliiferous
@@ -22927,7 +22927,7 @@ cantorous 1
 countersalient 1
 chob 1
 consignificant 1
-consignification 1
+consignification 2
 consignificative
 consignificator 1
 cylindroidal 2
@@ -23243,7 +23243,7 @@ ciceroning 2
 constuctor 3
 circumstantiated 1
 caprifoil 2
-constupration
+constupration 1
 cadaverousness 1
 clasps 3
 consubstantialist 3
@@ -30428,7 +30428,7 @@ cowhands 3
 crabhole
 crux
 cruxes
-chorizontes 3
+chorizontes 4
 cruzado
 chelicere 3
 cruzieros 4
