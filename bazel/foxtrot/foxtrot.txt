@@ -5528,7 +5528,7 @@ faked 7
 filionymic 9
 forbearingness 1
 frowzy 4
-furbelowing
+furbelowing 1
 fankle 4
 feticides 3
 feynesses 1
@@ -6365,7 +6365,7 @@ fluoran 1
 fennish 3
 fluorane 4
 francois 3
-florentium 2
+florentium 3
 fishtailing 3
 fluorboric 2
 frugiferousness 3
@@ -11063,7 +11063,7 @@ funambuloes 4
 filled 1
 fixups
 functionated 3
-fogbow 5
+fogbow 6
 fructed 4
 frowner 2
 frameae 4
