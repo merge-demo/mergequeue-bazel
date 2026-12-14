@@ -11768,7 +11768,7 @@ cissoids 1
 chukkas 1
 chondromyxosarcoma 1
 chondromucoid 1
-chondropharyngeus 1
+chondropharyngeus 2
 carpale
 chondroplast
 chondroplasty 1
@@ -14650,7 +14650,7 @@ cistori
 cystosarcoma
 conforbably
 chayote
-cowbyre 1
+cowbyre 2
 cyanogenetic 1
 cystoschisis
 cariole 2
