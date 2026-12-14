@@ -9440,7 +9440,7 @@ apicad 1
 angiosclerotic
 autocinesis
 alterable 2
-acatery 1
+acatery 2
 alterably
 anchylose
 archaeocyte 1
@@ -10884,7 +10884,7 @@ ammonolitic 2
 assemblage 1
 archeological 1
 ammonolytic
-aitches 3
+aitches 4
 anticult 3
 allonymously 2
 amphib 1
