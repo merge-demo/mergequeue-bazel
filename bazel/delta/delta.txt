@@ -1604,7 +1604,7 @@ dawe 3
 dicyanid
 destruct 2
 dunkirker 5
-deafly 1
+deafly 2
 deafmuteness 1
 disembrace 1
 digression 2
@@ -3347,7 +3347,7 @@ definitions 1
 dormant
 dilatant
 deliriate 1
-diastem 1
+diastem 2
 demitting
 desisted 2
 duddery
@@ -16694,7 +16694,7 @@ dynamitist
 dramaticle 1
 detractor 1
 dramatiser 2
-duret
+duret 1
 divisionistic 2
 dabble 4
 deliberalize 2
