@@ -17856,7 +17856,7 @@ busaos
 bloodleaf 3
 bine 4
 busbar
-busbars
+busbars 1
 barotse 1
 bibliopegic 3
 biscanism 3
