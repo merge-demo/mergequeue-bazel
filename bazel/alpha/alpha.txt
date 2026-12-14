@@ -5459,7 +5459,7 @@ assegai 1
 afrikanderdom 2
 ascher 1
 afrit 3
-attacher 2
+attacher 3
 armary 4
 acetotoluidine 1
 adored 1
@@ -12823,7 +12823,7 @@ ammocoetid 2
 angioscope 1
 angiosymphysis
 anopia
-antiatoms
+antiatoms 1
 ailantine 2
 aficionados 2
 assistant 2
