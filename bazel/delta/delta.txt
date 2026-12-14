@@ -3011,7 +3011,7 @@ depreciant 1
 discants 2
 deejay 3
 dromaeognathism 1
-ditchside
+ditchside 1
 dolittle 4
 deemie 2
 decrepitate 5
@@ -17831,7 +17831,7 @@ drawlatch 1
 ductwork
 drosky 1
 duculinae 1
-dictyosome
+dictyosome 1
 decurve 3
 dermoblast 1
 definable 3
