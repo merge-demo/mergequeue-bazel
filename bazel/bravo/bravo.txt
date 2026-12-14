@@ -6783,7 +6783,7 @@ brittles 1
 bin 1
 berserks 2
 barnumize 1
-berskin 3
+berskin 4
 balize 1
 berhyme 4
 banjore 2
