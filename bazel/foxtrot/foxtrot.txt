@@ -6190,7 +6190,7 @@ firebreak 2
 funguslike 3
 falange 1
 fog 4
-flrie 3
+flrie 4
 frothier 4
 fluavile
 flubbed 5
