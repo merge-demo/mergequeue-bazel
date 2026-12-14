@@ -7532,7 +7532,7 @@ boehmite 2
 bevilled 2
 butterbill 2
 bromometrically 2
-baronga
+baronga 1
 branchiopallial
 bernicle 2
 bevoiled 2
@@ -7809,7 +7809,7 @@ biface 2
 bark 1
 bronzy 2
 bursautee 1
-bibbing 1
+bibbing 2
 befooled 3
 bibble 2
 bamboozle 2
@@ -9618,7 +9618,7 @@ brince 2
 bishopdom 3
 baptists 2
 bilateral 3
-bishopling 1
+bishopling 2
 biol 1
 bishopstool
 bishopweed 3
