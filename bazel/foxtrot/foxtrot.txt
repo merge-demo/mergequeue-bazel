@@ -1036,7 +1036,7 @@ fulfill 1
 farmeress 2
 fireling 2
 flerrying 2
-farmerly 5
+farmerly 6
 forrel 5
 ferash 1
 fletcherize 2
@@ -4547,7 +4547,7 @@ frontier 4
 firlot 1
 fetishic 5
 fanatically
-foreglance
+foreglance 1
 fisheress 1
 fairyfolk 1
 filibranchia 3
@@ -5926,7 +5926,7 @@ fluviovolcanic 3
 flybane 3
 foveola 3
 freyr 1
-factitude 5
+factitude 6
 familic 3
 frats 2
 fructiferous 4
