@@ -4796,7 +4796,7 @@ carpool
 craning 2
 carpopedal 1
 cladoniaceous 1
-couteau 1
+couteau 2
 carpophyte
 covariables 2
 carpopodite 2
@@ -18110,7 +18110,7 @@ causing 1
 craneman 2
 coenomonoecism 1
 coenospecies 1
-coenospecifically 1
+coenospecifically 2
 chicory 3
 coenosteum 2
 cacopharyngia 1
