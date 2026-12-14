@@ -1410,7 +1410,7 @@ dispel 1
 downdale 3
 dismain 3
 demonomanie
-dorsiflexor 1
+dorsiflexor 2
 digitals 4
 delis 2
 drapability 1
