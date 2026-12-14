@@ -2669,7 +2669,7 @@ decompiler 1
 decomposable 1
 diceman 1
 deviceful 4
-decomposer 4
+decomposer 5
 debrief 2
 decomposers 2
 daddocky 1
@@ -2703,7 +2703,7 @@ decongestant 3
 deltoidei
 deconsecrate
 duels 1
-dareful 4
+dareful 5
 deconsecrated 1
 detailedness 4
 demitrain
