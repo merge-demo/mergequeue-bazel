@@ -18936,7 +18936,7 @@ clypeaster 3
 carpuspi
 coupelet
 cochal
-conjugate
+conjugate 1
 cryptoclimatology 1
 coadaptation 1
 collarless 1
@@ -20598,7 +20598,7 @@ cascol
 competitors 1
 challengee
 competitrix
-compilable 2
+compilable 3
 cofounded
 curvilinearly 2
 compilations 2
@@ -21191,7 +21191,7 @@ concentricate 3
 crouching 2
 conceptualizer 2
 concents 2
-concentual 4
+concentual 5
 conceptacle 1
 conceptible 1
 cohanims
