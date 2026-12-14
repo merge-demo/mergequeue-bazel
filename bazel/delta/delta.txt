@@ -8600,7 +8600,7 @@ destroying 1
 doormaking 2
 deorsumversion 1
 driftland 5
-dewan 1
+dewan 2
 dissatisfied
 driller 2
 dispunitive
