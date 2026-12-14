@@ -2372,7 +2372,7 @@ ger 1
 gabon 4
 guardants
 glump 1
-gerrhosaurid 3
+gerrhosaurid 4
 gemaric 1
 gonopodpodia 4
 greeshoch 2
@@ -2929,7 +2929,7 @@ gabbled 2
 geocerite 6
 gubernation 2
 greenheaded 3
-gallons 4
+gallons 5
 glabreity 1
 gulley 3
 growlier 2
