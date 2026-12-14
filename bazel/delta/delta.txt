@@ -6554,7 +6554,7 @@ descript 1
 descriptionist 2
 dogsled 2
 descriptionless 1
-dangleberry 1
+dangleberry 2
 distensile 2
 dysnomy 1
 designator 3
@@ -12718,7 +12718,7 @@ dialysing 1
 decodings
 dolabriform 3
 dikamali
-disliking 2
+disliking 3
 doubleness 2
 daut 2
 depreciating 2
@@ -15404,7 +15404,7 @@ decarburization 4
 disserviceably 3
 derisions 1
 desperacy 2
-digestedness
+digestedness 1
 deforestation 4
 detoxify 2
 dragonet 2
@@ -18388,7 +18388,7 @@ dimorphite 3
 damsons 4
 deepfreezing
 dorrs
-divulgers 1
+divulgers 2
 detracting
 duogravure 1
 decelerations 1
