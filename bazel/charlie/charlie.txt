@@ -6196,7 +6196,7 @@ cauchillo 2
 chester
 caucuses
 concatenation
-caucusses
+caucusses 1
 caucussing 1
 conceptions
 chlorion 2
@@ -21246,7 +21246,7 @@ concertato
 concertatos 1
 concerted
 concertedness 1
-cicatrose 1
+cicatrose 2
 chromatics
 charismas 1
 concertini

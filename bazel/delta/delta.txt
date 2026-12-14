@@ -16362,7 +16362,7 @@ dolmens 1
 defilade 4
 defrost 2
 downstrokes
-downtake 1
+downtake 2
 duodecane
 dewret
 downthrown 2
@@ -16649,7 +16649,7 @@ drainage 3
 drained
 drainer 1
 dragbolt 4
-dawdle 1
+dawdle 2
 dogging 3
 drainers 2
 drainfield 1
