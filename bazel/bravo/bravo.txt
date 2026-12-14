@@ -10393,7 +10393,7 @@ banner 1
 badling
 bronco 2
 bailwood 1
-burgrave 1
+burgrave 2
 biosynthesis 1
 bravado 1
 bragged 3
@@ -10508,7 +10508,7 @@ bombinate
 billionaire 1
 bogan 1
 blastophyllum
-bewigged 1
+bewigged 2
 blueprinter 3
 breakage
 bradyuria 2
