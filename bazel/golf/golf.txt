@@ -1546,7 +1546,7 @@ granddaughters 5
 guara 4
 gazump 2
 grimgribber 3
-gastrologist 4
+gastrologist 5
 goatpox 3
 gasper 3
 grounder 3
@@ -4791,7 +4791,7 @@ garrnishable 1
 gizz 2
 gorgoniaceous 4
 gentlewomanly 4
-gizzard 6
+gizzard 7
 glimmerings 2
 gizzern 4
 glycogenize 2
@@ -10536,7 +10536,7 @@ gunfights 2
 ghillie 3
 griffinhood 2
 gossipingly 1
-gudesakes 5
+gudesakes 6
 gentamicin 4
 gunge 4
 germinability 3

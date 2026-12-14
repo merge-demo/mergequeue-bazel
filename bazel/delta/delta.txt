@@ -1596,7 +1596,7 @@ deadwork 1
 deaerated 2
 dorsum 1
 deaf 5
-dynamogenous 2
+dynamogenous 3
 deafened 2
 doorjambs 1
 dummered 4
@@ -9294,7 +9294,7 @@ dismarketed
 dulcimore 2
 displode 2
 dietetics 2
-defilading 2
+defilading 3
 dog 1
 diethylstilboestrol 1
 dekaliters 3
@@ -11210,7 +11210,7 @@ decarbonylation 1
 doxologically
 dispair 1
 digitigrada 2
-doubtlessness
+doubtlessness 1
 doggone 3
 dentinocemental 1
 disboard 1
