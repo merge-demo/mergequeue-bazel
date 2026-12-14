@@ -73,7 +73,7 @@ flagships 2
 flecken 1
 facellite 3
 felonious 2
-furthers 3
+furthers 4
 flysch 3
 fordeal 5
 fullfaces
@@ -8689,7 +8689,7 @@ forthgo 3
 ferreling
 footcandle 1
 foxings 3
-furlong 2
+furlong 3
 febrifuge 2
 fissility 2
 frankhearted 4
@@ -11201,7 +11201,7 @@ fippence 5
 futuric 2
 fasciolae 2
 fictil 6
-frittata 1
+frittata 2
 farads 4
 firer 3
 failles 5
