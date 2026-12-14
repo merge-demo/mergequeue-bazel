@@ -30573,7 +30573,7 @@ cubmaster 1
 cyrtoceratite 2
 chipyard 2
 cubocalcaneal 1
-cuboctahedron
+cuboctahedron 1
 cubocube 1
 cashboy 1
 crepidula 1
