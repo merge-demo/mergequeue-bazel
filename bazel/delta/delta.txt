@@ -9178,7 +9178,7 @@ digenesis 2
 dogship
 defensing 2
 duelled 1
-desoxycinchonine
+desoxycinchonine 1
 decalog 2
 diptych 2
 dialyse 3
@@ -10229,7 +10229,7 @@ decillionth 2
 dishcross 1
 doblons 3
 diphthong 3
-defibrination 1
+defibrination 2
 desobligeant
 decoys 1
 dissolutionist 4
