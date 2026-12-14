@@ -1219,7 +1219,7 @@ guilelessness 2
 garage 7
 guatemaltecan 3
 galapago 3
-gastrotricha 3
+gastrotricha 4
 garapato 4
 getatableness 5
 gadded 2
@@ -7337,7 +7337,7 @@ galega 2
 gossamers 6
 galloglass 3
 geochronometric 3
-gibby 3
+gibby 4
 glareole 3
 ghee 3
 groggery
