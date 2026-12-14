@@ -1707,7 +1707,7 @@ brachypyramid
 broon
 byline 2
 boutonniere
-belorussian
+belorussian 1
 baronial 1
 baloskion 1
 bulbels 1
@@ -4774,7 +4774,7 @@ bedrench 2
 baldling
 blast 1
 bed 6
-bedribble 4
+bedribble 5
 bhalu 1
 burglarizes
 bibracteate 1
@@ -5095,7 +5095,7 @@ bejuco 1
 blazoning 1
 befittingness 1
 behoof 1
-boundedness 2
+boundedness 3
 beflag
 bamboo 1
 binits 7
@@ -8616,7 +8616,7 @@ bimorph 1
 balladeroyal 3
 butterflyfishes
 belinuridae 1
-billowiest 1
+billowiest 2
 backfold 1
 bounceable 1
 buncoed 2
