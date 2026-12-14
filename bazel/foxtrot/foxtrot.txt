@@ -1464,7 +1464,7 @@ fasciculite 5
 flittern
 flix 2
 felicitators 6
-font 4
+font 5
 flavorings
 fruiter 1
 favourable 2
@@ -10713,7 +10713,7 @@ frumpishly 2
 fanciness 2
 foreyear 3
 follyer 1
-fructified 3
+fructified 4
 fascistize 3
 filagree 2
 fringelike 3
