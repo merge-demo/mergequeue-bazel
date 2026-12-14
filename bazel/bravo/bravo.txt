@@ -2114,7 +2114,7 @@ buckshots 2
 bidstand 1
 bantam 4
 bantamize 1
-bismar
+bismar 1
 burette
 banteng 1
 beglerbegship 2
