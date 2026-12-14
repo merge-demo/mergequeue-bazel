@@ -3543,7 +3543,7 @@ floundering
 figuriste 3
 flicked 1
 fyke 3
-fains 3
+fains 4
 fitweed 1
 forehearth 6
 featherhead 1
@@ -6867,7 +6867,7 @@ forthby
 ferritungstite 1
 fattiest 2
 farewell 2
-fiery 1
+fiery 2
 flasks 1
 friability 3
 flourished 1
@@ -10401,7 +10401,7 @@ flyspecked
 firstling 1
 forcaria 5
 fertilizer 3
-filesmith 4
+filesmith 5
 feudalistic 1
 fringeflower 2
 fossified 2
