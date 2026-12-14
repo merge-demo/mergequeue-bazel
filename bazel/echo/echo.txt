@@ -961,7 +961,7 @@ embalming 4
 entailments 4
 emanator 2
 euchrone 2
-effronteries 4
+effronteries 5
 epencephalic 1
 erythroblastotic 2
 enhearse 5
@@ -5638,7 +5638,7 @@ epistemology 2
 enteroscopy 2
 elysium 3
 esophoria 5
-enforceable 2
+enforceable 3
 ectocarpous 1
 encitadel 2
 enlisters 1
