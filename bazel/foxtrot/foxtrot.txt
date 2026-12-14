@@ -3091,7 +3091,7 @@ flitter 1
 flakeboard 5
 foreboot 1
 fillmass 4
-fibrinose 2
+fibrinose 3
 fibrinosis 1
 feringi 2
 felineness 1
