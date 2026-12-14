@@ -4402,7 +4402,7 @@ demeanor 1
 doit 2
 disallowableness
 disembark 1
-demeanored 1
+demeanored 2
 dissidents
 diphtheritis 1
 douper 2
