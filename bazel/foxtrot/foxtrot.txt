@@ -830,7 +830,7 @@ fannia 5
 forbecause 4
 fanon 6
 fronted 4
-fantailed 5
+fantailed 6
 fingermark 6
 fermi 1
 fashioner
@@ -4911,7 +4911,7 @@ fruitfulness
 fireworkless 6
 fulgural 7
 flourescent 1
-fino 1
+fino 2
 fourscore 3
 flakiest 4
 forged 3
@@ -6140,7 +6140,7 @@ fishlines 5
 fabrique 1
 footblower 3
 feely 3
-fecials 1
+fecials 2
 flouted 6
 fulminations 1
 fretish 1
@@ -7224,7 +7224,7 @@ fimbrillose 1
 fiend 4
 fiver 1
 foreground 2
-footpad 2
+footpad 3
 farfetchedness 4
 fatidically 3
 favellidia
@@ -11382,7 +11382,7 @@ ferromagneticism 1
 flashlamp 4
 furnariides 2
 flect 4
-facies
+facies 1
 furnish 5
 fluorindine 6
 furnishable 5

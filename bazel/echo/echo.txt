@@ -961,7 +961,7 @@ embalming 4
 entailments 4
 emanator 2
 euchrone 2
-effronteries 4
+effronteries 5
 epencephalic 1
 erythroblastotic 2
 enhearse 5
@@ -5638,7 +5638,7 @@ epistemology 2
 enteroscopy 2
 elysium 3
 esophoria 5
-enforceable 2
+enforceable 3
 ectocarpous 1
 encitadel 2
 enlisters 1
@@ -11649,7 +11649,7 @@ epileptogenic 2
 elephanticide 1
 exacter 4
 equianchorate
-epitaphical 1
+epitaphical 2
 exacting 3
 electroirrigation 3
 eruca 2
@@ -12905,7 +12905,7 @@ enthused 3
 enwinds 8
 electroneutrality
 echea 2
-euryaleae 2
+euryaleae 3
 erythropenia 2
 engr 5
 eosaurus 2
