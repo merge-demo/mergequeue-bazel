@@ -6330,7 +6330,7 @@ ejusd 1
 enrolls 3
 eumycetes 2
 equijacent 2
-embowed 2
+embowed 3
 enrut 2
 euclidean 2
 ens 1
