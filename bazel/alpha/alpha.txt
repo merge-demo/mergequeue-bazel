@@ -8961,7 +8961,7 @@ accrescendi 1
 arrowhead 2
 accesses
 angelocracy 1
-auxiliatory 1
+auxiliatory 2
 allophanamid 3
 allophanate
 allophanates 1
@@ -21678,7 +21678,7 @@ astrospectroscopic 2
 antiquer
 assaulter 1
 attainably 1
-aldolases
+aldolases 1
 archibald 1
 assausive 1
 arrhinia
