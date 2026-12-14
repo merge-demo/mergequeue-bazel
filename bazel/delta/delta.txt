@@ -7235,7 +7235,7 @@ decertify 2
 dolorous 2
 damnified 2
 detectible 5
-detection 4
+detection 5
 diamantiferous 2
 deadlight 1
 disparatum
@@ -10746,7 +10746,7 @@ drad
 dun 2
 delocalisation 4
 donship 4
-disarranged 1
+disarranged 2
 disinfects 1
 dhoon 1
 decessor 1
@@ -12186,7 +12186,7 @@ depressible 2
 dejections 2
 disfigure 1
 draughter 5
-defencelessness
+defencelessness 1
 disfigurer 1
 demarcated
 didactician 5
