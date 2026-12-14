@@ -1301,7 +1301,7 @@ acates
 acatholic 2
 attemptless 1
 aromatic 1
-aggregant 2
+aggregant 3
 acaudate 1
 aberdonian 1
 aluminaphone
@@ -5157,7 +5157,7 @@ airbag 2
 antisemite 2
 appreciation 1
 aetiologue 2
-agrammatica
+agrammatica 1
 affreux 1
 anatomizing 1
 aetobatidae 1
@@ -16976,7 +16976,7 @@ amends 1
 aplome 1
 arrie 2
 administrable 1
-ascidicolous 1
+ascidicolous 2
 alphabetization 3
 aplotaxene 3
 aliened 1
