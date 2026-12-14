@@ -6874,7 +6874,7 @@ exults 3
 epidermoidal 1
 educability 2
 entomologist 2
-entomologize 2
+entomologize 3
 entrap 3
 entomologized 3
 enstatolite 1
@@ -8101,7 +8101,7 @@ extraordinaries 3
 expressable 2
 epiplasmic 3
 epiplectic 2
-exhausting 4
+exhausting 5
 epiploce 1
 exacum 2
 epiplocele
