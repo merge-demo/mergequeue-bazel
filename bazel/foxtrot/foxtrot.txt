@@ -830,7 +830,7 @@ fannia 5
 forbecause 4
 fanon 6
 fronted 4
-fantailed 5
+fantailed 6
 fingermark 6
 fermi 1
 fashioner
@@ -7224,7 +7224,7 @@ fimbrillose 1
 fiend 4
 fiver 1
 foreground 2
-footpad 2
+footpad 3
 farfetchedness 4
 fatidically 3
 favellidia
