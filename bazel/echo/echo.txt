@@ -3305,7 +3305,7 @@ ectopic 5
 ethnos 2
 exegetically 1
 eridanid 4
-enraged 3
+enraged 4
 envisions 4
 enclose 2
 euplastic 1
@@ -7427,7 +7427,7 @@ encolumn 2
 etruria 5
 etalon 5
 encheat 2
-escarpment 1
+escarpment 2
 eternalizing 1
 eperua
 embitters 2
@@ -12607,7 +12607,7 @@ electrostatics 2
 exocoelum 2
 epifascial 1
 empresa 3
-epistylis 8
+epistylis 9
 eustathian 3
 eyeserver 5
 exocrines 2
@@ -13175,7 +13175,7 @@ eurhodol 2
 expertness 2
 equiconvex 1
 erythea 4
-erotisms
+erotisms 1
 enfeature 2
 episcotister 3
 expiable 4
