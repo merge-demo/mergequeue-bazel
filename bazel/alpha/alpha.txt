@@ -2970,7 +2970,7 @@ actinic 2
 akene 3
 antitropical 1
 archenteron 1
-axtree 1
+axtree 2
 aulostomi 1
 actiniomorpha 1
 addisoniana 2
@@ -9792,7 +9792,7 @@ amalic 1
 argosine
 aircrews
 audacity
-ambery
+ambery 1
 accommodationist 2
 amamau 1
 ancyloceras 3
