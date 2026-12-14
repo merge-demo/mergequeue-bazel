@@ -8340,7 +8340,7 @@ dresses 2
 dockmaster 1
 dialectician 1
 dual 2
-decapodous 1
+decapodous 2
 droopingness 1
 diplois
 dejerate 1
@@ -11376,7 +11376,7 @@ decays 2
 dittany
 disciform 2
 diplopods
-discigerous 1
+discigerous 2
 discinct 2
 discing 1
 drisk 1
@@ -11976,7 +11976,7 @@ disemboweling 1
 delundung 3
 disaffirm 2
 disembowelments 2
-dermatalgia 2
+dermatalgia 3
 disparition 4
 dismission 1
 denominated 2

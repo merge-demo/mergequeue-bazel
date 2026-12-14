@@ -2851,7 +2851,7 @@ acronym
 acrotreta 1
 arteriolith 1
 aperitif 1
-abiogeneses
+abiogeneses 1
 adati 3
 aceratherium
 acronymic
@@ -21071,7 +21071,7 @@ anticeremonialist 4
 airports 1
 autophony 1
 apohyal 1
-anteposthumous 2
+anteposthumous 3
 architectures
 acalypha 1
 auricularia 1
