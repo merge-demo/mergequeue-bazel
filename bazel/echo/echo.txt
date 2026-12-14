@@ -2157,7 +2157,7 @@ exterminatress 2
 enanthematous 1
 epoxy 2
 esophagostenosis 2
-eyestring 3
+eyestring 4
 ensorceling 2
 explicandum 6
 electropult 3
@@ -4614,7 +4614,7 @@ embryophagous 4
 eeriest 2
 epicerastic 1
 estradas 2
-ensigned 2
+ensigned 3
 ethologically 2
 eucryphiaceae 3
 epistolean 2
@@ -5659,7 +5659,7 @@ enforest 4
 epacme 1
 enform
 ergometric 2
-enfort 3
+enfort 4
 embarrasses 3
 epicritic 2
 enforth 1
@@ -7401,7 +7401,7 @@ earthmoving 2
 epembryonic 3
 equipollency 1
 eyres 1
-epencephala 1
+epencephala 2
 embittering 2
 emprise 2
 ethidene
@@ -7862,7 +7862,7 @@ endopsychic 2
 electrion 5
 emancipating 1
 epigrammatic 1
-electrifiable 2
+electrifiable 3
 epigrammatically 2
 epigamic 2
 ecca 1
@@ -9893,7 +9893,7 @@ ectophloic 2
 estimable 1
 empiricists 1
 electrobiologically
-electrologist 1
+electrologist 2
 endothrix 1
 estimate 6
 eerily 5
