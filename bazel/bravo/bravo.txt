@@ -1507,7 +1507,7 @@ brutalization 4
 bichromated 2
 bezel 1
 basted 2
-batterdock 3
+batterdock 4
 ballads 3
 balete 2
 baralipton 2
@@ -3146,7 +3146,7 @@ bleat
 briskly 5
 brachiating 2
 basenjis 4
-biphase 1
+biphase 2
 baseplug 3
 basepoint 3
 behavers 1
@@ -10630,7 +10630,7 @@ beworrying 2
 becloud 2
 bleacherite 2
 bleachfield 1
-braye 3
+braye 4
 boardy
 bleachworks 5
 bearableness 3
@@ -13130,7 +13130,7 @@ boroglycerine 3
 bilgy
 branchiopulmonata
 blebby 1
-borophenylic 3
+borophenylic 4
 bororoan 1
 beadman
 bube 2
