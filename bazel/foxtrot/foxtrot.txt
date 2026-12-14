@@ -2488,7 +2488,7 @@ fernyear 3
 furison 6
 funs 4
 fernshaw 2
-fordo 3
+fordo 4
 forehatch 2
 flavic 2
 freightage 4
@@ -2624,7 +2624,7 @@ foraminated 2
 folkfree 2
 frowzier 1
 ferruginating
-fulful 1
+fulful 2
 flashly 2
 framesmith 2
 fibrinogenic 4
