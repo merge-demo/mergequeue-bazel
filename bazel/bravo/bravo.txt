@@ -1466,7 +1466,7 @@ budgy 5
 backbiter 1
 boyarisms
 blighter 2
-balkish 1
+balkish 2
 bodaciously 1
 bahadurs 3
 beggar 1
@@ -13205,7 +13205,7 @@ bosjesman 1
 blazonry 3
 blushless 3
 bizen 2
-boustrophedonic 1
+boustrophedonic 2
 boskier
 boasters 2
 bosn 1
@@ -13847,7 +13847,7 @@ baas 4
 burettes
 besaiel 3
 bottomrying
-barleybird 4
+barleybird 5
 beaveries
 brooch 1
 biduous
