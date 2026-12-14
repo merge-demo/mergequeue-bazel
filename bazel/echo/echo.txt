@@ -7614,7 +7614,7 @@ endamoebic 1
 edelweiss 1
 epiclinal 2
 ecstaticize 3
-enteric
+enteric 1
 epicoele 1
 elkesaite 1
 extolment 2
