@@ -911,7 +911,7 @@ fadaise 4
 fleabug 3
 fallouts 2
 ferrate 4
-faquir 2
+faquir 3
 farad 4
 faradaic 5
 filleted 1
@@ -1104,7 +1104,7 @@ farsighted 5
 fleabites 3
 flatiron 1
 foretime 4
-farsightedness 1
+farsightedness 2
 flooring 1
 forkedly 2
 faciocervical 2
@@ -9059,7 +9059,7 @@ frap 3
 feruling 2
 frasco 2
 foxbane 1
-foxberry
+foxberry 1
 falcular 2
 fribbleism 2
 fractionation 2
