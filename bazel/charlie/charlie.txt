@@ -5068,7 +5068,7 @@ coevolve
 colisepsis
 cerianthus
 casate 1
-closemouthed
+closemouthed 1
 casava 1
 cuber
 cellepora 1
