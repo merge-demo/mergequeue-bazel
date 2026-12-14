@@ -6703,7 +6703,7 @@ berloque 2
 berm
 berme 1
 bossiest
-bathe
+bathe 1
 bologna 4
 bermensch 1
 brith
