@@ -77,7 +77,7 @@ graticule 4
 geotical 4
 gay 4
 gabunese
-governeress 1
+governeress 2
 goop 5
 gluey 3
 guidelines 2
@@ -1000,7 +1000,7 @@ gandharva 1
 gemmed 4
 grumblingly 2
 gurian 2
-galenoid 4
+galenoid 5
 gabgab 4
 generously 2
 glissette 2
@@ -5056,7 +5056,7 @@ grizzlers 6
 gandering 1
 gisarmes 5
 gassy 2
-gapped 3
+gapped 4
 groused 3
 goalkeeper 2
 golconda 1
