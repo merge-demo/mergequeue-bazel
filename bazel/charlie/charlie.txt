@@ -14747,7 +14747,7 @@ choroiditis 3
 curatel
 chiarooscuros 1
 cityness 1
-cotyle
+cotyle 1
 citynesses 1
 chinantecs
 chaffed
@@ -27744,7 +27744,7 @@ cowry 1
 cowrie 1
 cowries 2
 calina
-crescentic 2
+crescentic 3
 catbrier 3
 corkscrews
 connecters
