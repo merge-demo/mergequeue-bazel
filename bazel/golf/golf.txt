@@ -4128,7 +4128,7 @@ glosts 1
 genetor 1
 grimoire 2
 geoglossum 2
-gyropilot 8
+gyropilot 9
 galaxiidae 3
 gemological 3
 geggee 2
@@ -5880,7 +5880,7 @@ gallywasp 3
 gyle 3
 glucosaemia 5
 glucinium 2
-genteelest 2
+genteelest 3
 gadder 4
 guadalcazarite 1
 goldfinch 2
@@ -6326,7 +6326,7 @@ gruneritization 3
 grubstaker 2
 goblins 5
 goldenpert 3
-gallivanters 3
+gallivanters 4
 gebang
 gobo 5
 gaybine 4
