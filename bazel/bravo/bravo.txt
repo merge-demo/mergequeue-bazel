@@ -889,7 +889,7 @@ babishness 4
 biacromial
 bechanced 4
 bagmaker 3
-bagnes 2
+bagnes 3
 bastnaesite 2
 breakaway
 burdies 2
@@ -8969,7 +8969,7 @@ bioherm 1
 besotting 1
 baybush 3
 bronzen 1
-bioinstrument 1
+bioinstrument 2
 biolinguistics 4
 belted 2
 biolyses
