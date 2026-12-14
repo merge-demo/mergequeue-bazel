@@ -20449,7 +20449,7 @@ antigod 1
 augments
 arteria
 averia
-associating 1
+associating 2
 amplifications 3
 aftaba 3
 arteriac
@@ -23937,7 +23937,7 @@ archvestryman 2
 authorizer
 alluvions 1
 agostadero 2
-authorizes 1
+authorizes 2
 authorless 2
 authors
 aeries 1
