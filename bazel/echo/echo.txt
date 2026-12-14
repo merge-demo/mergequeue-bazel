@@ -2509,7 +2509,7 @@ electrokinetics
 elasticum
 electroless 3
 exsecants 1
-educables
+educables 1
 expansivity 4
 embryopathology 1
 emender 2
