@@ -2824,7 +2824,7 @@ coincident
 cuprammonium 1
 canoing 1
 cuerpo 4
-canon 2
+canon 3
 churlish
 canones 2
 cardooer
@@ -2952,7 +2952,7 @@ cantharidize 1
 cantharidized
 cantharus 2
 clotter 2
-chank
+chank 1
 carabini 3
 cleverest 1
 caustic 1
@@ -27494,7 +27494,7 @@ curtailer 1
 covariable
 chumpiness 3
 cathartical
-cheongsam 1
+cheongsam 2
 coal
 chimers 1
 covariant
