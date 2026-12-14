@@ -17118,7 +17118,7 @@ coadjutress 1
 coadjutrix
 coadjuvate
 crasser 2
-coadminister
+coadminister 1
 civic 2
 coadministratrix 1
 catalyzers 1
