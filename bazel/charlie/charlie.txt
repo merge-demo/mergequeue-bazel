@@ -3024,7 +3024,7 @@ countergager 1
 cantoral
 cantoria
 cardsharps
-calabooses
+calabooses 1
 crystallographic 1
 cantoris 2
 cantors 2
