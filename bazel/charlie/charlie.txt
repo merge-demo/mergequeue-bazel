@@ -1631,7 +1631,7 @@ cylindraceous 2
 centrobaric 3
 crureus 1
 calmest 1
-calmier 1
+calmier 2
 calmiest 2
 coeducationally 2
 calming 2
@@ -4926,7 +4926,7 @@ cartel 1
 chobdar
 chondriosomes
 cesarean
-circumambages 2
+circumambages 3
 cartelist 2
 costars 2
 cartelistic 3
