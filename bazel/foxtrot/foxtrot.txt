@@ -8867,7 +8867,7 @@ foreshorten 4
 fictious 3
 freeholder 2
 folia 2
-fleuron
+fleuron 1
 fibrinoplastic 4
 filiopietistic 3
 fotmal 1
@@ -11382,7 +11382,7 @@ ferromagneticism 1
 flashlamp 4
 furnariides 2
 flect 4
-facies
+facies 1
 furnish 5
 fluorindine 6
 furnishable 5
