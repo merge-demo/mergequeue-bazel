@@ -8620,7 +8620,7 @@ fir 3
 fittings 1
 ferretto 6
 flamefishes 2
-fuzzed 4
+fuzzed 5
 finnochio 1
 flukeless 1
 functionate 3
@@ -9577,7 +9577,7 @@ freebooter
 freebootery 3
 forestiera 1
 freebooting 2
-freed 3
+freed 4
 feltwork 6
 facete 2
 forensic 3
@@ -9628,7 +9628,7 @@ florate 3
 freemasonic 3
 floriform 5
 freemasonical 1
-finitesimal 3
+finitesimal 4
 flatfootedness 3
 freen 3
 featherfoil 4
