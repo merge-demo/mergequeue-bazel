@@ -2405,7 +2405,7 @@ artistdom
 acipenseroidei
 archpapist 1
 asmile 2
-adfix 1
+adfix 2
 anthrapyridine 1
 antilipase 5
 aphrite 1
@@ -10431,7 +10431,7 @@ accidents
 ametallous
 apa 2
 autogenetic
-alkanna 1
+alkanna 2
 abbeys 2
 axonic
 acceptances 3
@@ -24900,7 +24900,7 @@ awayness 3
 awaynesses 1
 accommodatively
 angeronalia 2
-afforestable 3
+afforestable 4
 abeyancies 2
 accoladed 2
 atavisms
