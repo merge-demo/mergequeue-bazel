@@ -10830,7 +10830,7 @@ eupatrids 2
 eluent 2
 exemplars 2
 enoptromancy 2
-explodes 2
+explodes 3
 engine 1
 electrocuting 2
 execrates 1
@@ -11664,7 +11664,7 @@ eleusinian 2
 endopolyploid 5
 exactness 3
 edeology 3
-exactors 1
+exactors 2
 enterophthisis 4
 erotics 5
 electrophone 2
