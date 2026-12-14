@@ -1645,7 +1645,7 @@ anatomism 2
 attribute
 accrual 4
 actualities 2
-accrued
+accrued 1
 accruement 2
 accruer
 anatta 2
