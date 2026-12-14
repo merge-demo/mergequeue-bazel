@@ -73,7 +73,7 @@ flagships 2
 flecken 1
 facellite 3
 felonious 2
-furthers 3
+furthers 4
 flysch 3
 fordeal 5
 fullfaces
