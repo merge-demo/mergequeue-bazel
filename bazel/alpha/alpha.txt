@@ -7696,7 +7696,7 @@ anemogram 4
 alcoholmetric
 acroter
 abaissed 2
-alcoholometer 2
+alcoholometer 3
 acidic 1
 apterygial 2
 averroistic
@@ -11641,7 +11641,7 @@ archurger 1
 anacreontically
 athens 2
 anacrogynae 4
-amba 1
+amba 2
 anacrogynous
 accents 4
 anacrotic 2
@@ -24554,7 +24554,7 @@ auxoamylase
 autofecundation 3
 auxocardia 1
 aneurismally
-auxochrome 2
+auxochrome 3
 antistimulation 1
 auxochromous 2
 attitudinise
