@@ -2901,7 +2901,7 @@ globulite 4
 gaincope 4
 gomphoses 3
 gastrorrhagia 4
-gruesomeness 3
+gruesomeness 4
 gratulant 6
 gayety 1
 gadders 1
@@ -3336,7 +3336,7 @@ grooverhead 3
 glossologies 3
 gerundial
 growers 3
-gentlewomanlike 5
+gentlewomanlike 6
 germier 2
 goatsfoot 5
 gaetulian 5
@@ -4804,7 +4804,7 @@ glorifies 2
 gibbosity 4
 governorship 2
 galgal 6
-gweducks 2
+gweducks 3
 gargoylishly
 gobiiform 2
 glucogenic 1
@@ -6824,7 +6824,7 @@ gratuitous 4
 gregarinida 2
 gonococcocci 2
 gonopore 1
-gonocoele 4
+gonocoele 5
 gerontologist 7
 gt 3
 gonof 3
