@@ -5918,7 +5918,7 @@ batswing
 blitzkrieg 5
 butterroot 1
 belast 1
-berber 1
+berber 2
 belowground 1
 brandenburgs 2
 biggety 1
@@ -10886,7 +10886,7 @@ blindball 2
 bindable 2
 befingered 4
 bangers 1
-boxball
+boxball 1
 barracker 2
 blooddrops
 buttals 2
@@ -17048,7 +17048,7 @@ bulkier 2
 bulkily 3
 bitterweed
 befavour 3
-bihydrazine 1
+bihydrazine 2
 bulkish 2
 belittlers 1
 bull
