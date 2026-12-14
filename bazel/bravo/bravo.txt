@@ -8787,7 +8787,7 @@ bounden
 besets 2
 bini 1
 beraking 3
-bettering
+bettering 1
 berakoth 4
 biniou
 binitarianism 2
@@ -9991,7 +9991,7 @@ bargainor 2
 biverb
 beblear 2
 bedfast 1
-breeched 2
+breeched 3
 bivocal 2
 bossism 1
 bivocalized 2
@@ -15549,7 +15549,7 @@ belyingly 1
 brique 1
 bilbos
 brisances 3
-bination 2
+bination 3
 barometer
 beavers
 brewsterite 1
