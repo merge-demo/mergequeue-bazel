@@ -16680,7 +16680,7 @@ clomb 1
 cloth 1
 clothe 1
 clothed
-confusional 1
+confusional 2
 calathian
 clothesbag 3
 clothesyard
