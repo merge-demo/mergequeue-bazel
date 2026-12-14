@@ -7696,7 +7696,7 @@ anemogram 4
 alcoholmetric
 acroter
 abaissed 2
-alcoholometer 2
+alcoholometer 3
 acidic 1
 apterygial 2
 averroistic
@@ -11589,7 +11589,7 @@ arriver
 abilities 1
 alps 1
 apodes 2
-andorra 1
+andorra 2
 autosite 2
 acicularly 2
 algebras 1
@@ -12751,7 +12751,7 @@ abnormalised 4
 adaize 2
 angrily
 accountants 6
-ashpit 1
+ashpit 2
 anginose 2
 anginous 4
 adenectomies 1
