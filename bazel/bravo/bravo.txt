@@ -3920,7 +3920,7 @@ bch 1
 borsholder 3
 bchs 4
 ballotage 1
-bd
+bd 1
 boracium 3
 buttonholes 1
 butternose 2
