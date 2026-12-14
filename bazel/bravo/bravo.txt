@@ -3409,7 +3409,7 @@ burghership 1
 byrrus 1
 bedsores 2
 blushing 1
-bulletmaker 1
+bulletmaker 2
 bastardism 1
 blather
 bastardized
@@ -16562,7 +16562,7 @@ blockheadism 1
 bandster 1
 bruzz 1
 bsf 3
-burghalpenny 1
+burghalpenny 2
 becurse 1
 bedsit 2
 blepharophthalmia 1
@@ -16897,7 +16897,7 @@ barvell 1
 bufotalin 3
 bufotoxin 1
 biconcavity 1
-buzukia 1
+buzukia 2
 bugaboo 3
 bugan 4
 brahm 5
