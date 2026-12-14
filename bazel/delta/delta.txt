@@ -3165,7 +3165,7 @@ drouths 1
 dryness 2
 defeats 4
 deathroot 1
-defeature 3
+defeature 4
 debted 2
 daribah 1
 discharges
@@ -13203,7 +13203,7 @@ dilations 1
 displicence 2
 drawsheet 2
 desaurine 2
-dendrobe
+dendrobe 1
 displosion 2
 dronte 1
 deportable 2
@@ -16548,7 +16548,7 @@ duos 5
 daza 3
 disingenuity 1
 draft 3
-dragee 3
+dragee 4
 disputed 1
 dimensible 2
 dragger 2
