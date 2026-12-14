@@ -192,7 +192,7 @@ exclamatively
 earthquaken 3
 excurvature
 ethylthioether 4
-evicting
+evicting 1
 expediting 1
 equinoctially
 eten 1
@@ -8646,7 +8646,7 @@ ethanols 1
 erelong
 extractor 5
 enervous 3
-exceptionable 1
+exceptionable 2
 expels 3
 emphyteuta 5
 elutriating 1
@@ -8858,7 +8858,7 @@ eremuri 2
 ethnoflora 4
 enerve 3
 escharoid 2
-englue 6
+englue 7
 euorthoptera
 exiler 3
 epilegomenon 3
@@ -10763,7 +10763,7 @@ ephemeran 2
 eternalness 2
 extramoralist 3
 eigenvector 2
-emer 3
+emer 4
 endogalvanism 1
 eucnemidae 6
 excursions 3
