@@ -6476,7 +6476,7 @@ beleaguer 3
 backdown 1
 bepepper 3
 ballat 5
-booting 1
+booting 2
 bephilter 4
 booley 3
 boltropes 1
