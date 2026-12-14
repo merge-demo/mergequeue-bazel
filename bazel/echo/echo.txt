@@ -9208,7 +9208,7 @@ embound 2
 episcopes 1
 epikleses 2
 empannel 1
-epiderm
+epiderm 1
 erotylidae 1
 enlarges 3
 extremer 3
@@ -10525,7 +10525,7 @@ explosions 1
 entohyal
 everymen 4
 endogastritis 1
-extraplacental 3
+extraplacental 4
 epilachnides 3
 estop 3
 eucharistial 1
