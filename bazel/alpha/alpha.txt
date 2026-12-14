@@ -4464,7 +4464,7 @@ adunc 1
 archimperial 2
 amplest
 advancive
-answerer
+answerer 1
 agaricus 1
 allothogenous 1
 advantageously 1
@@ -14602,7 +14602,7 @@ antonyms
 alhandal 1
 anthoceros 4
 antidiphtherin 1
-anticline 3
+anticline 4
 aliency 3
 aviational 2
 antidepressants
