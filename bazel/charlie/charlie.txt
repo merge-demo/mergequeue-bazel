@@ -4140,7 +4140,7 @@ cardiocele
 chevronelly 1
 cardiocirrhosis
 cacuminate 2
-consubsistency
+consubsistency 1
 contrarieties
 cardiodilator 1
 conformable 1
@@ -27136,7 +27136,7 @@ chesboll
 countrywide
 countersinks 1
 countersleight 2
-countersnarl 1
+countersnarl 2
 cataclysmatic 3
 counterspy 1
 counterspies 1
