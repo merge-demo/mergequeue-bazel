@@ -9179,7 +9179,7 @@ chirruped 2
 constipating 1
 chass 1
 chasse
-cauliculus
+cauliculus 1
 chassed 2
 chromatopathic 2
 chasseing 1
@@ -30808,7 +30808,7 @@ culicoides
 culinarian 1
 condenser 1
 cull 3
-contemnible
+contemnible 1
 consarned 2
 cullage 2
 cullays 1
