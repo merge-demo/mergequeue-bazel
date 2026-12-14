@@ -8183,7 +8183,7 @@ goos 4
 gazers 4
 grapelike 4
 gazingstock 3
-galeodes 1
+galeodes 2
 grapery 5
 goaded 4
 geniohyoid 2
@@ -10309,7 +10309,7 @@ gullygut 5
 gonorrheal 3
 gilling 2
 gildsman 2
-goralog 4
+goralog 5
 gleaner 5
 guichet 5
 gnathions 1
