@@ -2038,7 +2038,7 @@ dichloramin 3
 decagram 1
 dourness 1
 decagrams 2
-declasse 2
+declasse 3
 despised 3
 diverberate 6
 decahedron 1
@@ -2137,7 +2137,7 @@ decanes 2
 diabolify 2
 decangular 1
 daedalus 4
-decently 3
+decently 4
 decanonize 2
 dynamitish 2
 decanting 1
@@ -3165,7 +3165,7 @@ drouths 1
 dryness 2
 defeats 4
 deathroot 1
-defeature 3
+defeature 4
 debted 2
 daribah 1
 discharges
@@ -13203,7 +13203,7 @@ dilations 1
 displicence 2
 drawsheet 2
 desaurine 2
-dendrobe
+dendrobe 1
 displosion 2
 dronte 1
 deportable 2
@@ -16548,7 +16548,7 @@ duos 5
 daza 3
 disingenuity 1
 draft 3
-dragee 3
+dragee 4
 disputed 1
 dimensible 2
 dragger 2

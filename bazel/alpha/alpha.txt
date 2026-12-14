@@ -8451,7 +8451,7 @@ apotheosizing 1
 aristolochiaceae 2
 amebous 2
 alkalise
-alkalised
+alkalised 1
 affrayed 1
 alkaliser
 adjoint 1
@@ -11641,7 +11641,7 @@ archurger 1
 anacreontically
 athens 2
 anacrogynae 4
-amba 1
+amba 2
 anacrogynous
 accents 4
 anacrotic 2
@@ -17402,7 +17402,7 @@ adonized 2
 antitrope
 aphidophagous 2
 archdioceses
-arbitrement 1
+arbitrement 2
 applot 1
 airship 1
 adiate 2
@@ -24554,7 +24554,7 @@ auxoamylase
 autofecundation 3
 auxocardia 1
 aneurismally
-auxochrome 2
+auxochrome 3
 antistimulation 1
 auxochromous 2
 attitudinise
