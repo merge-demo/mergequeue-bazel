@@ -12823,7 +12823,7 @@ ammocoetid 2
 angioscope 1
 angiosymphysis
 anopia
-antiatoms
+antiatoms 1
 ailantine 2
 aficionados 2
 assistant 2
