@@ -1307,7 +1307,7 @@ aberdonian 1
 aluminaphone
 antarchism
 adtevac
-activators
+activators 1
 agamous 1
 arginase
 anangular 3
@@ -4849,7 +4849,7 @@ aleut
 antipopery
 affirmativeness 2
 anatolic 1
-aspidobranchia
+aspidobranchia 1
 asideness 2
 archisupreme 1
 armlet 3
@@ -22900,7 +22900,7 @@ atones 1
 antinomies
 adnations 3
 argilloid 2
-anocarpous 2
+anocarpous 3
 agacella
 assegaied 1
 atony 1
