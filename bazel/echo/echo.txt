@@ -6416,7 +6416,7 @@ espaliered 2
 expugn 2
 ethinyls 3
 ensiled
-embezzler 3
+embezzler 4
 endopod 1
 engineering 1
 electrocutes 3
@@ -8394,7 +8394,7 @@ emissile
 epitrachelia
 estrum 2
 exceedable
-englory 1
+englory 2
 earplug 1
 espontoon 5
 enwreathe
@@ -14089,7 +14089,7 @@ evils 1
 epimerised
 exhaustless 2
 excubittoria 5
-etyma 1
+etyma 2
 entour
 extremuma 4
 ectozoa 1
