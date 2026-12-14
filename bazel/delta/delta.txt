@@ -1410,7 +1410,7 @@ dispel 1
 downdale 3
 dismain 3
 demonomanie
-dorsiflexor 1
+dorsiflexor 2
 digitals 4
 delis 2
 drapability 1
@@ -18542,7 +18542,7 @@ diphthonged 1
 dekalitre 1
 durmast 2
 dirging 1
-durndest 5
+durndest 6
 deraignment 2
 disharmonizing 2
 deviltries 1
