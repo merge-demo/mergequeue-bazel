@@ -17042,7 +17042,7 @@ bulkage 3
 boldfaces 1
 burt 7
 bulkhead 2
-bulkheading 2
+bulkheading 3
 bulky
 bulkier 2
 bulkily 3
