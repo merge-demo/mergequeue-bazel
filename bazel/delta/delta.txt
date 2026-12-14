@@ -7556,7 +7556,7 @@ doyly 2
 debits
 deuteroproteose
 drawout 1
-derner
+derner 1
 dunziekte 1
 desilverization
 deuterosy 1
@@ -9713,7 +9713,7 @@ decremented
 discutient
 dilatative 1
 demimentoniere 1
-dodecahedron 1
+dodecahedron 2
 distillations 4
 durometer 3
 duffles
