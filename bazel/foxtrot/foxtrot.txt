@@ -2863,7 +2863,7 @@ foresails 4
 figworm 3
 flurry 1
 fungid 6
-familistery 2
+familistery 3
 fortuned 5
 fameflower 3
 fettered 2
