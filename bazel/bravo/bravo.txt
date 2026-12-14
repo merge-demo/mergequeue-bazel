@@ -3920,7 +3920,7 @@ bch 1
 borsholder 3
 bchs 4
 ballotage 1
-bd
+bd 1
 boracium 3
 buttonholes 1
 butternose 2
@@ -15326,7 +15326,7 @@ bridgework 2
 bridie
 broughta 3
 bridle 3
-bridled 2
+bridled 3
 blackpot 3
 bridlers 1
 boredom 2
