@@ -3086,7 +3086,7 @@ capable 2
 capableness 2
 clayoquot
 challengingly
-cirque
+cirque 1
 capabler 2
 capably 1
 cerecloth 2
@@ -11156,7 +11156,7 @@ chlamydate 2
 chlamydobacteriaceous 2
 cantion
 chlamydobacteriales
-clamours 1
+clamours 2
 castrations 2
 chlamydosaurus
 chlamydoselachidae 2
@@ -16003,7 +16003,7 @@ cleruchy
 connach 2
 crossbirth
 cracked 3
-cluppe
+cluppe 1
 cleruchies
 cardroom 1
 clerum 1
@@ -30673,7 +30673,7 @@ collis 7
 cuddy
 cuddie 1
 chuppoth 1
-coprocessing 1
+coprocessing 2
 cuddies 2
 cuddyhole
 cheero 1
