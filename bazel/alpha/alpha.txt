@@ -11454,7 +11454,7 @@ adonic 2
 amygdalae 1
 asphodeline 3
 amu
-arteriae
+arteriae 1
 amuchco 1
 amuck 2
 amueixa
@@ -15979,7 +15979,7 @@ arcadianly
 antiquation 1
 adnex 1
 accomplishing 1
-autoloading 1
+autoloading 2
 amphispore 1
 antirabies 2
 aponeurositis
@@ -15989,7 +15989,7 @@ acubens 2
 arecolidine 3
 albumenise
 asterwort
-autophonous 2
+autophonous 3
 aromatiser 2
 advisable 2
 arariba
