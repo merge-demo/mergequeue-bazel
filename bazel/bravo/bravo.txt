@@ -3418,7 +3418,7 @@ bastardliness 1
 birimose 1
 bullfoot 2
 biophysically 1
-boatshop 1
+boatshop 2
 bleaching
 bagani 2
 belzebuth
@@ -7532,7 +7532,7 @@ boehmite 2
 bevilled 2
 butterbill 2
 bromometrically 2
-baronga
+baronga 1
 branchiopallial
 bernicle 2
 bevoiled 2
@@ -7809,7 +7809,7 @@ biface 2
 bark 1
 bronzy 2
 bursautee 1
-bibbing 1
+bibbing 2
 befooled 3
 bibble 2
 bamboozle 2
@@ -9618,7 +9618,7 @@ brince 2
 bishopdom 3
 baptists 2
 bilateral 3
-bishopling 1
+bishopling 2
 biol 1
 bishopstool
 bishopweed 3
@@ -11010,7 +11010,7 @@ beweeping 2
 botryopterid 1
 blitzkrieging 3
 brache 2
-backstairs 4
+backstairs 5
 bladelike 3
 bargello 1
 bullyrags
@@ -18020,7 +18020,7 @@ busket 2
 baseness 1
 buskined 1
 beadmen 2
-bellmouthed 3
+bellmouthed 4
 beautied 1
 busload 3
 busman 2

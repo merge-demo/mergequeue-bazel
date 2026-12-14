@@ -14381,7 +14381,7 @@ citrus 1
 clicky 2
 circumvest 2
 circumvoisin
-contrapletal 1
+contrapletal 2
 circumvolution
 curdler 1
 circumvolve 1
@@ -17118,7 +17118,7 @@ coadjutress 1
 coadjutrix
 coadjuvate
 crasser 2
-coadminister
+coadminister 1
 civic 2
 coadministratrix 1
 catalyzers 1
@@ -20598,7 +20598,7 @@ cascol
 competitors 1
 challengee
 competitrix
-compilable 2
+compilable 3
 cofounded
 curvilinearly 2
 compilations 2
@@ -21191,7 +21191,7 @@ concentricate 3
 crouching 2
 conceptualizer 2
 concents 2
-concentual 4
+concentual 5
 conceptacle 1
 conceptible 1
 cohanims

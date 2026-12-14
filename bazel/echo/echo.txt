@@ -177,7 +177,7 @@ exacts 3
 ejidal 2
 enchantingness
 eugenetic 1
-ergogram 2
+ergogram 3
 exploration 1
 elaps 2
 electromotion 2
@@ -192,7 +192,7 @@ exclamatively
 earthquaken 3
 excurvature
 ethylthioether 4
-evicting
+evicting 1
 expediting 1
 equinoctially
 eten 1
@@ -1824,7 +1824,7 @@ ergatogyny 2
 ectepicondylar 1
 elbow 4
 exopodite 2
-eigenvalues 4
+eigenvalues 5
 eudemony 2
 evaginated 2
 effervescive 1
@@ -4042,7 +4042,7 @@ empyemic 2
 empiercement 2
 evirato 2
 extensibleness 1
-epirogenetic 2
+epirogenetic 3
 evaporative 3
 exedent 5
 evidenced 2
@@ -7561,7 +7561,7 @@ electronics 4
 eastward
 epicedian 3
 epicedium 4
-entropies 2
+entropies 3
 eburine 2
 exogastrically 2
 eduardo 2
@@ -8646,7 +8646,7 @@ ethanols 1
 erelong
 extractor 5
 enervous 3
-exceptionable 1
+exceptionable 2
 expels 3
 emphyteuta 5
 elutriating 1
@@ -8858,7 +8858,7 @@ eremuri 2
 ethnoflora 4
 enerve 3
 escharoid 2
-englue 6
+englue 7
 euorthoptera
 exiler 3
 epilegomenon 3
@@ -10763,7 +10763,7 @@ ephemeran 2
 eternalness 2
 extramoralist 3
 eigenvector 2
-emer 3
+emer 4
 endogalvanism 1
 eucnemidae 6
 excursions 3
@@ -12079,7 +12079,7 @@ enfolder 3
 excrescency 2
 eriophyid
 eccentric 4
-eris
+eris 1
 enfoldment 3
 excuseless 1
 endemisms 4
@@ -13685,7 +13685,7 @@ ewelease 1
 equalizes 2
 externalistic 5
 euphorbium
-explorativeness 3
+explorativeness 4
 externalities 3
 externalization 4
 eupractic 2

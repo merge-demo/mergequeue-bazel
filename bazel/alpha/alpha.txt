@@ -283,7 +283,7 @@ anolian 1
 abdominalian
 appurtenances
 accuracy 2
-autotropism 1
+autotropism 2
 abdominally
 aeroacoustic 7
 aguamas 1
@@ -4464,7 +4464,7 @@ adunc 1
 archimperial 2
 amplest
 advancive
-answerer
+answerer 1
 agaricus 1
 allothogenous 1
 advantageously 1
@@ -11454,7 +11454,7 @@ adonic 2
 amygdalae 1
 asphodeline 3
 amu
-arteriae
+arteriae 1
 amuchco 1
 amuck 2
 amueixa
@@ -14602,7 +14602,7 @@ antonyms
 alhandal 1
 anthoceros 4
 antidiphtherin 1
-anticline 3
+anticline 4
 aliency 3
 aviational 2
 antidepressants
@@ -15979,7 +15979,7 @@ arcadianly
 antiquation 1
 adnex 1
 accomplishing 1
-autoloading 1
+autoloading 2
 amphispore 1
 antirabies 2
 aponeurositis
@@ -15989,7 +15989,7 @@ acubens 2
 arecolidine 3
 albumenise
 asterwort
-autophonous 2
+autophonous 3
 aromatiser 2
 advisable 2
 arariba

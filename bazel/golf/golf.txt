@@ -5174,7 +5174,7 @@ glb 5
 gastratrophia 3
 geckotian 6
 gossipred 4
-gesticulator 3
+gesticulator 4
 glossocomon 4
 guavas 4
 genipap 1
@@ -8522,7 +8522,7 @@ gulden 4
 gyromitra 1
 grecian
 grues 2
-gressorious 3
+gressorious 4
 glycin 4
 geisha 2
 graveolent 2
@@ -9270,7 +9270,7 @@ gizzened 5
 gayly 6
 gastrectasia 5
 grotesqueness 4
-greenhearted 2
+greenhearted 3
 grobian 2
 gesithcund 1
 gravies 2
@@ -9474,7 +9474,7 @@ gabled
 glandulosity 3
 genitalial 3
 glycose 6
-gladiate 5
+gladiate 6
 glossy
 ganser 2
 glossographical 3
@@ -10244,7 +10244,7 @@ glycogenase 4
 guiltsick 4
 genesee 7
 generating 8
-guimbard 3
+guimbard 4
 gorsehatch 2
 geographics 2
 gershom 4
