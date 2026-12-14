@@ -17831,7 +17831,7 @@ drawlatch 1
 ductwork
 drosky 1
 duculinae 1
-dictyosome
+dictyosome 1
 decurve 3
 dermoblast 1
 definable 3
