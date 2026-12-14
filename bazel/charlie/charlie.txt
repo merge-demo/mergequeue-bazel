@@ -7161,7 +7161,7 @@ capuches 2
 cytherella 1
 centralizing 1
 centrally 1
-carburettor
+carburettor 1
 centralness
 cacodaemonic 2
 caracas 2
@@ -21786,7 +21786,7 @@ culmy 1
 concentive 2
 corresponsive
 conductometric
-conductor 1
+conductor 2
 conductorial
 commoners 1
 crossbearer 3
