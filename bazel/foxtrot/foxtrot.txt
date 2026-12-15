@@ -355,7 +355,7 @@ famulative 2
 flaggelate 3
 fivish 1
 factions 1
-forfeiture 4
+forfeiture 5
 flyingly 3
 fellers 4
 flattering 2
@@ -10380,7 +10380,7 @@ fertilizable 2
 frontignan 4
 fucate 1
 fronting
-fizzle 2
+fizzle 3
 focus 2
 furoid 3
 feedable
