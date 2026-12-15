@@ -28,7 +28,7 @@ arrogations
 ab 2
 accumulativeness 1
 assurate 1
-artemon
+artemon 1
 avernus 1
 assort 3
 abac 1
@@ -295,7 +295,7 @@ appunctuation 1
 asphyxiates 2
 abdominogenital 1
 aurata
-axiomatic 1
+axiomatic 2
 affiant 2
 addleplot
 abnormals 2
@@ -5736,7 +5736,7 @@ avoucher 1
 agrostographies 1
 augusta 1
 aminoacetone 1
-ambrosia 1
+ambrosia 2
 amentiferous 2
 arteriostrepsis 2
 ascrive 1
@@ -9221,7 +9221,7 @@ alnaschar 1
 aposiopestic 3
 astracism
 awest 1
-alethic 1
+alethic 2
 authenticating 1
 alnicoes
 alnilam
@@ -9366,7 +9366,7 @@ alphyls 1
 agpaite 1
 anticonfederationism 3
 acarinosis
-autoscience 1
+autoscience 2
 alphitomorphous 2
 acetolytic
 ateliosis 2
@@ -22348,7 +22348,7 @@ autoreduction 2
 amplect
 atmologist 2
 astrocompass 1
-astrodiagnosis
+astrodiagnosis 1
 astrodynamic 1
 androphyll 2
 afterbodies 1
@@ -24715,7 +24715,7 @@ abbotnullius
 anecdysis
 acrobacies
 arised 2
-aristida 2
+aristida 3
 artisans 2
 amalfian 1
 aveugle 1

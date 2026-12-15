@@ -3272,7 +3272,7 @@ compenetrate 2
 corns
 capito 1
 canulated 1
-capitol
+capitol 1
 clingier 1
 crayfishing 1
 corregimiento 2
@@ -3933,7 +3933,7 @@ ceratopsidae
 cicindela 1
 caraguata 1
 coadventurer 1
-corpuscular 1
+corpuscular 2
 carburetant 1
 carbureted 2
 carburetest
@@ -14946,7 +14946,7 @@ cytozzoa 2
 coelacanthoid 1
 citraconate 2
 citral 1
-cambaye
+cambaye 1
 citramontane
 cothurns
 citrangeade 1
@@ -29161,7 +29161,7 @@ cheque
 cranioscopist
 cotillons
 cryoconite 3
-cryogeny 2
+cryogeny 3
 callidity
 cradleside 3
 cryogenics 1

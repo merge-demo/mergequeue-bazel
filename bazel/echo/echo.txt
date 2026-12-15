@@ -341,7 +341,7 @@ eastre 6
 extents 2
 enturret 2
 empresse 4
-embleming 3
+embleming 4
 epirogenic 3
 eagerer
 expatiater
@@ -1354,7 +1354,7 @@ earthiest 4
 effendis 1
 empty 3
 efferently 1
-efferents 1
+efferents 2
 effervescency 2
 eights 1
 epode 2
@@ -1467,7 +1467,7 @@ epanorthotic 2
 emunct 2
 exenteritis 6
 epipleural 1
-envelop 2
+envelop 3
 enfarce 5
 euxanthate 4
 euhemerism 1
@@ -6348,7 +6348,7 @@ ensphered
 eyespot 4
 enseal 4
 estancias
-esophoric 2
+esophoric 3
 extrovertish 2
 epuloid 4
 enseated 1
@@ -8955,7 +8955,7 @@ erika 2
 erikite
 erinaceidae 5
 ephebes
-eclairissement 1
+eclairissement 2
 ectotherm 3
 expropriation 2
 eryngos 1
