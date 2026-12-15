@@ -1200,7 +1200,7 @@ gynandrism 3
 gappier 1
 genesiacal 1
 griot 2
-gradations 2
+gradations 3
 globular 4
 guestive 1
 guttate 2
@@ -5751,7 +5751,7 @@ gobos 4
 glossolalia 3
 gabbroid 2
 glossolysis 2
-goldweed 7
+goldweed 8
 grecizes 2
 geometrical 3
 gunfighter 2
@@ -9441,7 +9441,7 @@ greekery 5
 groundedly 3
 gimmeringly 2
 grounden 4
-gallybeggar 2
+gallybeggar 3
 gorgeous 1
 guacharos 6
 gigues 2
