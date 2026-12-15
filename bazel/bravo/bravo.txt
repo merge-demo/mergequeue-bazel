@@ -2237,7 +2237,7 @@ barbarising 1
 bragless 1
 barbarities 2
 barbarization 2
-boucle 1
+boucle 2
 begoggled 4
 brigid 2
 bijective
@@ -11866,7 +11866,7 @@ bakshished
 biotaxy
 bodonid 4
 bromic 2
-barming 5
+barming 6
 bodrage 4
 boysenberries 1
 bodiliness 1
@@ -13497,7 +13497,7 @@ bottu 3
 billable 3
 botulinuses 2
 boggles 1
-botulism
+botulism 1
 bags 2
 bigamistic 4
 bourre
