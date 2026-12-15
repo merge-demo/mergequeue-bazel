@@ -3576,7 +3576,7 @@ drawbeam 2
 dissheathe
 dehwar 3
 defuze 1
-dolman 1
+dolman 2
 dakoities 4
 dissociative 3
 degage 4
