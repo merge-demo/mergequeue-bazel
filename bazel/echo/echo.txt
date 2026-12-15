@@ -12214,7 +12214,7 @@ ephemera 3
 execute 2
 executed 1
 exceptor 2
-extravagancies
+extravagancies 1
 eras 4
 epitrichium 1
 elachistaceae 1
