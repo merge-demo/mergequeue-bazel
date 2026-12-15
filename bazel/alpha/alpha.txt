@@ -435,7 +435,7 @@ abying 3
 arendalite 2
 abilao 2
 abilitable 1
-ability
+ability 1
 abilla 2
 anicular 2
 abilo 1
@@ -24882,7 +24882,7 @@ amphithect
 astronavigation
 autocoherer 3
 acknown 2
-antinoness 1
+antinoness 2
 aponeurotome
 anarchosocialist
 avuncular
