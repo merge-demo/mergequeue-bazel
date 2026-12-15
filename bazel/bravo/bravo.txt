@@ -6686,7 +6686,7 @@ bepimple 2
 brilliantine 1
 berkeleianism 3
 berkelium 1
-berkovets 3
+berkovets 4
 berkovtsi 2
 bedull
 bayesian 2
@@ -8140,7 +8140,7 @@ bivalencies 1
 bloodbird 3
 bateaux 5
 bieldy
-brawlier 1
+brawlier 2
 bossa 2
 bellicoseness 3
 bielding 2
@@ -14466,7 +14466,7 @@ bagh 3
 babying 2
 brakeless 2
 brakeload 3
-bemotto 1
+bemotto 2
 brakemaker 3
 brakeman 4
 builtin 2
@@ -15352,7 +15352,7 @@ bierstuben
 boggiest 1
 buddhistical 5
 blaeness
-buggiest 2
+buggiest 3
 briered 3
 brandless 1
 brainwasher 1
