@@ -6816,7 +6816,7 @@ airedales 1
 asseverations 2
 avowant 4
 augment 1
-airfare 1
+airfare 2
 amyctic 1
 airflow 3
 antimoralist
