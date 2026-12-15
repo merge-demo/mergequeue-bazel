@@ -3256,7 +3256,7 @@ foutre 1
 forcene 1
 fireballs 1
 fictitiousness 4
-fistularioid 4
+fistularioid 5
 fable 2
 fortieths 1
 ftnerr 2
@@ -5939,7 +5939,7 @@ fabiform 4
 flowerpots 4
 flooder 4
 fowlpoxes
-freakiness 1
+freakiness 2
 fichtean 6
 foggers 4
 falstaffian 6
