@@ -13504,7 +13504,7 @@ epigrapher 1
 expanses 2
 elinor 4
 equipollence 4
-ensnares 2
+ensnares 3
 embroiderers
 ectosteal 2
 examine 1
