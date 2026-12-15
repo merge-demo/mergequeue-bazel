@@ -8048,7 +8048,7 @@ forestation 5
 faceup 2
 fructiculture 2
 foresteep 5
-flockmaster 4
+flockmaster 5
 feyest 1
 flowerist 1
 frontward 2
@@ -11173,7 +11173,7 @@ fungicolous 2
 frampler 3
 fridila 5
 fraughted 4
-fibronuclear
+fibronuclear 1
 farm 2
 forktail
 fundungi 2
