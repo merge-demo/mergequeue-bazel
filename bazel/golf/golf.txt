@@ -6361,7 +6361,7 @@ gollywobbler 2
 gambelli 2
 ganoblast 4
 garnitures 4
-gustables 4
+gustables 5
 gofer 3
 given 2
 getspace
