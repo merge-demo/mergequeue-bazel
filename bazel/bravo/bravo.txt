@@ -11818,7 +11818,7 @@ buttonless 1
 bodhisattwa 1
 barfly 2
 bodybending 2
-bodybuilder 4
+bodybuilder 5
 betrinket
 birthing 2
 bard 3
@@ -14252,7 +14252,7 @@ benzaldoxime 2
 blites 1
 biographize 1
 brads 1
-brainsickness
+brainsickness 1
 butyne
 byword
 boarding 3
