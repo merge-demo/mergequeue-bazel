@@ -17876,7 +17876,7 @@ dayflowers 1
 docible 3
 duelling 1
 duellist 3
-diplomata
+diplomata 1
 debromination 1
 disgrace
 disburser 4
