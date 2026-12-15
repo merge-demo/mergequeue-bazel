@@ -2108,7 +2108,7 @@ blanca 3
 bosch 1
 brouillon
 barring 2
-borofluoride 2
+borofluoride 3
 bantayan 2
 buckshots 2
 bidstand 1
@@ -2833,7 +2833,7 @@ bravest 2
 barotraumas 1
 barotropic 1
 barouchette 1
-bioecologic
+bioecologic 1
 barouni 1
 begrain 2
 baroxyton
@@ -7082,7 +7082,7 @@ bathyscaphes 1
 bespeckle 5
 bethylid 2
 bespeckled 1
-benzoyls 1
+benzoyls 2
 blindman
 beefless 2
 beaugregories 1
