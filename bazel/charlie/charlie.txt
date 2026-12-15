@@ -15736,7 +15736,7 @@ calcicole 1
 cyproheptadine
 clinks 1
 chinche
-coagulable
+coagulable 1
 clunch 2
 clawker 4
 clawless 1
