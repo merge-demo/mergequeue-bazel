@@ -1790,7 +1790,7 @@ commutators
 comdr 1
 controlment 2
 calvinism 2
-colorimetrical
+colorimetrical 1
 cockneity 1
 calvinistic
 calvinistical 2
@@ -17144,7 +17144,7 @@ chummer 1
 cryptogenetic
 coadunite
 coadventure 2
-coadventured 2
+coadventured 3
 coadventuring 2
 coadvice
 coaffirmation
