@@ -514,7 +514,7 @@ backstroke 1
 beckoners 3
 bicentennial 2
 backstromite 3
-boart
+boart 1
 bu 1
 backtender 4
 ballyhooing 4
@@ -5085,7 +5085,7 @@ berberia
 bespotted 2
 beneficiary 4
 befitted 3
-beyship
+beyship 1
 befittingly 2
 blacklead
 bitubercular 1
