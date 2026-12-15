@@ -1828,7 +1828,7 @@ firebreaks 2
 feudalize 1
 fractured
 flabellum 3
-fating 3
+fating 4
 feedbags 2
 flexographic 6
 frostnipped 4
@@ -7202,7 +7202,7 @@ frisesomorum
 filthless 2
 frecked 2
 fortnight 2
-falseheartedly 7
+falseheartedly 8
 fustily 3
 fibrocarcinoma 1
 footlockers 3
