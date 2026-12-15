@@ -16593,7 +16593,7 @@ clonking
 clonorchiasis 1
 crypt 1
 clonorchis 4
-cardinality 1
+cardinality 2
 chapeaus 1
 catacomb 1
 circumoesophagal 2
@@ -21228,7 +21228,7 @@ chibchan 1
 concernancy 2
 concerned 1
 cumbersome 2
-concerning
+concerning 1
 chubsucker 1
 concerningly 2
 checked 1
@@ -30852,7 +30852,7 @@ coeliorrhea 1
 culmination
 caryopteris 1
 covalence 2
-culming
+culming 1
 culms 1
 coolidge 1
 corneocalcareous
