@@ -13438,7 +13438,7 @@ countergage 1
 camerawork 2
 cig 3
 cigarette
-cystenchyma 1
+cystenchyma 2
 cigarfish
 counterconversion
 craspedum 1
