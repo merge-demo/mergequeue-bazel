@@ -6969,7 +6969,7 @@ besluit
 bespread 2
 besmile 2
 besmiled
-bobtailing 2
+bobtailing 3
 bathhouse
 bunns 2
 betroth 3
