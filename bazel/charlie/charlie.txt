@@ -8138,7 +8138,7 @@ chay
 coordain
 comrogue
 crepuscule
-chainless
+chainless 1
 counteractions 1
 crosscheck 1
 chlortetracycline
