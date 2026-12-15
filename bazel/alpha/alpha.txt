@@ -295,7 +295,7 @@ appunctuation 1
 asphyxiates 2
 abdominogenital 1
 aurata
-axiomatic 1
+axiomatic 2
 affiant 2
 addleplot
 abnormals 2
@@ -5736,7 +5736,7 @@ avoucher 1
 agrostographies 1
 augusta 1
 aminoacetone 1
-ambrosia 1
+ambrosia 2
 amentiferous 2
 arteriostrepsis 2
 ascrive 1
@@ -11292,7 +11292,7 @@ amphisbaenas 1
 accordable
 amphisbaenoid 2
 abri
-arts 1
+arts 2
 apronless 1
 aleck 2
 aik 1
