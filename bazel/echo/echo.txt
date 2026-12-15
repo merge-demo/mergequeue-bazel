@@ -3444,7 +3444,7 @@ enfiladed 3
 extradoses 2
 exteriors 1
 enteropneustan 2
-embed 4
+embed 5
 expenditures 3
 electrosynthetic 2
 equaled 1
