@@ -1112,7 +1112,7 @@ flatwoods 4
 foes 4
 forbade
 familiarizing 3
-fervidness
+fervidness 1
 fusileer 3
 frizzling 2
 farthing 1
@@ -11079,7 +11079,7 @@ flew
 falconet 4
 flangeless 3
 fracturs 1
-forbidder 1
+forbidder 2
 foreknowableness 4
 functionation 2
 fane 3

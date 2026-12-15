@@ -1089,7 +1089,7 @@ gegenion 3
 glares 4
 guarding 4
 gainfully 2
-graphicness
+graphicness 1
 gowdy 1
 goularo 3
 gormandizers 3
