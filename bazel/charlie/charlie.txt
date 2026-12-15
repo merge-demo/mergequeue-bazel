@@ -3133,7 +3133,7 @@ chequerboard 2
 capeadores 2
 capelan 1
 capelans
-chromid 1
+chromid 2
 capelin 1
 cornette
 capeline 1
@@ -16568,7 +16568,7 @@ casthouse 2
 clomiphene 1
 clomp
 clomps 2
-clonal 2
+clonal 3
 cloned 2
 cloner
 clanning 1
@@ -21277,7 +21277,7 @@ communally
 cleveland 2
 concerts 2
 concessible
-conopodium 2
+conopodium 3
 concession 1
 concessionaire
 concessional
