@@ -3717,7 +3717,7 @@ autere 1
 alcoothionic
 agillawood 5
 adversative
-annihilating
+annihilating 1
 awfully
 asystematic 1
 acknowledges 2
@@ -12412,7 +12412,7 @@ agendums 1
 addulce
 amberina 1
 anticomplex 1
-afflictions 1
+afflictions 2
 androgynal
 alterity 2
 arillode 1
@@ -23456,7 +23456,7 @@ accentuation
 anguishous 1
 auftakt 3
 antidictionary 4
-apomict 4
+apomict 5
 augend 1
 adversity 1
 antiantidote 1
