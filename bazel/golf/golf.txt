@@ -5170,7 +5170,7 @@ glazes 1
 gemmy 2
 glycan 1
 glyceride 3
-glb 5
+glb 6
 gastratrophia 3
 geckotian 6
 gossipred 4
@@ -7603,7 +7603,7 @@ gopherman 2
 gravimetrically 2
 greengroceries 5
 gloeosporium 7
-goodyness 2
+goodyness 3
 gemmula 1
 grus 5
 grabhook 2
