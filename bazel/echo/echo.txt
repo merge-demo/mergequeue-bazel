@@ -558,7 +558,7 @@ echinoid 1
 exequial 3
 ethiopians 2
 eavesdropper 5
-equatorially 2
+equatorially 3
 excommunicatory 2
 encrimson 1
 echinomys 1
@@ -11272,7 +11272,7 @@ ergometrine 3
 expirable 3
 evanishes 1
 enterostenosis
-exsolved 2
+exsolved 3
 extrapoetical 3
 estrogens 2
 eyeleteer 3
@@ -13500,7 +13500,7 @@ evaporite 3
 eristic 3
 endangeitis 4
 epitomic 2
-epigrapher 1
+epigrapher 2
 expanses 2
 elinor 4
 equipollence 4
@@ -13661,7 +13661,7 @@ elizabethanism 1
 exteriorisation 2
 exteriorised 3
 ecrus 2
-entapophysis
+entapophysis 1
 epithem
 elfic 4
 encomiendas
