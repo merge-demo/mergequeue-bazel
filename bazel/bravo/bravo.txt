@@ -2403,7 +2403,7 @@ brotherhood 1
 bards 1
 bardship 1
 backaching 1
-biocoenoses 1
+biocoenoses 2
 butter 5
 boobies 1
 bardulph 2
@@ -3682,7 +3682,7 @@ brigantinebrigantines
 basiophthalmite 1
 baste 3
 bucketful 3
-bally 1
+bally 2
 belfather
 batteaux 1
 bonnering
@@ -13048,7 +13048,7 @@ bowgrace 4
 balneae 2
 borofluoric 1
 bedrop 1
-braggartry 1
+braggartry 2
 bulder 2
 bordroom
 botchier 4
