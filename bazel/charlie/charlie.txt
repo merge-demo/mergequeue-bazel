@@ -4479,7 +4479,7 @@ clairaudient
 carlo
 courages
 carloading
-chinner
+chinner 1
 combatants
 carlock
 cogways
@@ -29016,7 +29016,7 @@ crozzly
 crimeproof 2
 chickasaws 2
 charlatanship 1
-charlemagne 2
+charlemagne 3
 ceorlish
 codiscoverer 2
 criminalism 1
