@@ -10034,7 +10034,7 @@ endogamous 2
 eterne 2
 endangerment 2
 escargots 2
-eternisation 1
+eternisation 2
 elegious 2
 extradural 4
 eternish 2
@@ -13504,7 +13504,7 @@ epigrapher 1
 expanses 2
 elinor 4
 equipollence 4
-ensnares 2
+ensnares 3
 embroiderers
 ectosteal 2
 examine 1
