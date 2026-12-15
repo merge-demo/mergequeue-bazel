@@ -3272,7 +3272,7 @@ compenetrate 2
 corns
 capito 1
 canulated 1
-capitol
+capitol 1
 clingier 1
 crayfishing 1
 corregimiento 2
@@ -14946,7 +14946,7 @@ cytozzoa 2
 coelacanthoid 1
 citraconate 2
 citral 1
-cambaye
+cambaye 1
 citramontane
 cothurns
 citrangeade 1
@@ -16430,7 +16430,7 @@ corsned
 conjecturer 3
 cloaklet 3
 culbert
-cowichan
+cowichan 1
 citrange 2
 costumist 2
 chaunt 2
@@ -29161,7 +29161,7 @@ cheque
 cranioscopist
 cotillons
 cryoconite 3
-cryogeny 2
+cryogeny 3
 callidity
 cradleside 3
 cryogenics 1
