@@ -121,7 +121,7 @@ eparch 3
 euphonised 4
 echinoderma 4
 earthboard 1
-exanthemata 1
+exanthemata 2
 enantiomorphous 3
 engaol 2
 enigmatized 1
@@ -1638,7 +1638,7 @@ env 5
 entrez 2
 enterobacterium 4
 eyah 3
-embliss 1
+embliss 2
 equating 2
 earthpea 4
 eschaufe
