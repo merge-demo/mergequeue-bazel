@@ -7363,7 +7363,7 @@ alberge 1
 alternating 3
 additively 2
 angledozer 2
-apometabolic 2
+apometabolic 3
 ariosos
 alberghi 2
 albergo 1
@@ -12575,7 +12575,7 @@ algae 2
 amorists 3
 anepithymia 1
 awnlike 1
-ardennite 1
+ardennite 2
 antidoron 1
 appenditious 1
 aligns 1
