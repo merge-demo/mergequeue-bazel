@@ -6644,7 +6644,7 @@ enzymologies 2
 enterohydrocele 2
 evictee 2
 emetocathartic
-elevation 2
+elevation 3
 embryoctonic 3
 eched 4
 eyeing 1
@@ -9501,7 +9501,7 @@ eschatologically 2
 embryoferous 5
 epiphanising 3
 escript 2
-everness 2
+everness 3
 excerpta 4
 escritoire 3
 eleutherarch 2

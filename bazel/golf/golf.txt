@@ -1145,7 +1145,7 @@ genion 2
 granddam 2
 gypsologist 2
 gander 3
-gravamens 2
+gravamens 3
 guava 2
 goners 2
 gantelope 1
@@ -3659,7 +3659,7 @@ glaver 5
 ghi 1
 gallegan 2
 gamomania 2
-ghibli 1
+ghibli 2
 gobline 5
 ghiblis 7
 guided 4
@@ -5918,7 +5918,7 @@ goldarn 4
 gilgames 5
 gewgawish 4
 grackle 5
-grogshops 5
+grogshops 6
 goofs 2
 gambirs 5
 glamourizer 2
@@ -10627,7 +10627,7 @@ gulches
 gunsmithing 3
 grossification 1
 grank 4
-gunstocker 2
+gunstocker 3
 geronto 2
 girns 4
 grillades 4
