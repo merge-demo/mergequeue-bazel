@@ -1966,7 +1966,7 @@ gulonic 4
 grossing 4
 gaultherin 1
 gaunch 3
-gangers 2
+gangers 3
 gruelly 3
 gaunty 10
 gypsite 2
@@ -3030,7 +3030,7 @@ geogenic 2
 gorily
 gyrally 2
 grudgekin 1
-garboil 5
+garboil 6
 gallicolous 5
 gymnodinium 2
 gulinula 2
@@ -5692,7 +5692,7 @@ glossalgy 2
 glossarize 3
 grieffully 1
 gnathonize 4
-gahrwali 3
+gahrwali 4
 guggling 3
 gumflower 1
 gillyflower 3
