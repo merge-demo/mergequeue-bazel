@@ -6544,7 +6544,7 @@ banisters 3
 ballader
 birdshot 4
 besprizorni 1
-brustled
+brustled 1
 becolor 1
 berated 1
 bushful
@@ -11361,7 +11361,7 @@ bluebell 2
 belve 3
 besmokes 1
 breadthways 2
-bluebelled 4
+bluebelled 5
 bluebells 1
 bepistoled
 brimstonewort
