@@ -24593,7 +24593,7 @@ copyfitter 1
 comvia 3
 copyfitting 1
 copygraph
-choring
+choring 1
 contemporised
 cosmati 1
 chancily 1
