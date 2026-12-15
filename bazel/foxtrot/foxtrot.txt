@@ -568,7 +568,7 @@ falling 2
 flichtering 2
 faradized 2
 famine 2
-fussed 2
+fussed 3
 folklorism 1
 forjudger 4
 falloff 4
@@ -9693,7 +9693,7 @@ foamingly 4
 feoffor 6
 faying 4
 foeship 1
-fremontodendron
+fremontodendron 1
 foreigns 3
 fideicommissum 1
 firmly 3

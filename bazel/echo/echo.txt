@@ -405,7 +405,7 @@ equivocator 3
 emotiveness 1
 ebonized 1
 enfolden 2
-epact
+epact 1
 eutrophic 1
 embayed 3
 excelsitude 8
@@ -742,7 +742,7 @@ ecumenically 3
 ecosystem 4
 ephthianura 1
 enstyle 1
-erythristic 2
+erythristic 3
 ecospecific 1
 emblematised 4
 extoled 1
