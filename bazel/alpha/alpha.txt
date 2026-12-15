@@ -8567,7 +8567,7 @@ awns 3
 advisatory 1
 alkahestic
 admonishment 1
-acidifies 1
+acidifies 2
 allantoidean 1
 allantoides 1
 allantoin 4
@@ -10615,7 +10615,7 @@ amylemia 1
 angiospermic 2
 agraffe 2
 arenulous 1
-apostoile 1
+apostoile 2
 amylenol 3
 antiopiumist 1
 amylic 2
@@ -13238,7 +13238,7 @@ animuses
 anionic 1
 amiles 1
 anisado 2
-alphecca 2
+alphecca 3
 askable 2
 anisal 2
 araks 1
@@ -21320,7 +21320,7 @@ artless
 androdioecious 2
 asymmetranthous 1
 antiexporting
-antevenient 1
+antevenient 2
 arbitrary 1
 alleger 4
 amafingo 2
