@@ -8362,7 +8362,7 @@ alipin 1
 abbie 1
 apophylaxis 4
 antecloset 1
-afforestment
+afforestment 1
 alipterion 3
 amoebidae 2
 alypum 1
@@ -20820,7 +20820,7 @@ arugulas 1
 arui 1
 aroynt
 av 1
-asia 1
+asia 2
 anhydroxime 2
 aquintocubitalism
 acetosity 1
