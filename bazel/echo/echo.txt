@@ -405,7 +405,7 @@ equivocator 3
 emotiveness 1
 ebonized 1
 enfolden 2
-epact
+epact 1
 eutrophic 1
 embayed 3
 excelsitude 8
@@ -742,7 +742,7 @@ ecumenically 3
 ecosystem 4
 ephthianura 1
 enstyle 1
-erythristic 2
+erythristic 3
 ecospecific 1
 emblematised 4
 extoled 1
@@ -4248,7 +4248,7 @@ eosinophilous 5
 eerie 3
 empirically 3
 epicurism 2
-euascomycetes 1
+euascomycetes 2
 estradiot 2
 emulant 3
 earwiggy 1
@@ -12747,7 +12747,7 @@ eloah 2
 epidemiologically
 epispinal 5
 emulatively 2
-ethers 2
+ethers 3
 emmenagogic 4
 equivoque 5
 enterococcal
