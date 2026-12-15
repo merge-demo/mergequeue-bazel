@@ -3218,7 +3218,7 @@ bodiless 4
 bedights 1
 bonnyvis 3
 bathtub 1
-blatters 2
+blatters 3
 barkpeel 2
 biltong 2
 basigynium
@@ -11911,7 +11911,7 @@ becrush 3
 berth 2
 bushelwoman 2
 bruins 6
-barographs 2
+barographs 3
 betutor 5
 bimeby
 bourns 1
