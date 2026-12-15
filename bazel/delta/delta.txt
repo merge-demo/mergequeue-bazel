@@ -6567,7 +6567,7 @@ descrive 2
 descure
 dabchick 2
 desecrater 1
-duckfooted 2
+duckfooted 3
 duet 2
 dermol 4
 danburite 3
@@ -10410,7 +10410,7 @@ djibouti 2
 demeritorious 1
 dioxime 1
 diverges 2
-dioxindole
+dioxindole 1
 decoyers 1
 dipartite
 dipartition 3
