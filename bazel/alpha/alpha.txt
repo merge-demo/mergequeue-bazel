@@ -22762,7 +22762,7 @@ arras
 antispast 3
 atimon 2
 asthenobiotic
-advantageousness
+advantageousness 1
 attainture 3
 atypy 1
 ashame
