@@ -6686,7 +6686,7 @@ bepimple 2
 brilliantine 1
 berkeleianism 3
 berkelium 1
-berkovets 3
+berkovets 4
 berkovtsi 2
 bedull
 bayesian 2
@@ -14466,7 +14466,7 @@ bagh 3
 babying 2
 brakeless 2
 brakeload 3
-bemotto 1
+bemotto 2
 brakemaker 3
 brakeman 4
 builtin 2
