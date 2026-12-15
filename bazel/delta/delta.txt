@@ -1687,7 +1687,7 @@ dyne
 deposition 2
 deadeners
 dottel 2
-dephysicalization 2
+dephysicalization 3
 decrementless 1
 dehumanisation 3
 delineator 4
