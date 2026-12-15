@@ -3272,7 +3272,7 @@ gyral 2
 gaelicist 1
 gulo 3
 galvanical 2
-gustatory
+gustatory 1
 giddiest 4
 grades 5
 gashest 4
@@ -3299,7 +3299,7 @@ germanification 3
 gadso 1
 gorgonian 4
 grimmia 3
-gregaritic 2
+gregaritic 3
 glancer 2
 glycosin 2
 gelotoscopy 1
@@ -4394,7 +4394,7 @@ gyron 5
 gallanilide 4
 gyniatries 2
 gambias 4
-glottitis 3
+glottitis 4
 gowdnook 4
 grindings 2
 groundhog 5
@@ -5979,7 +5979,7 @@ glutelins 4
 greaten 2
 guerrillaship 4
 grossulariaceous 2
-gluemaker 2
+gluemaker 3
 glutinative 3
 gigantomachy 3
 granuloadipose 4
