@@ -10141,7 +10141,7 @@ barysilite 1
 blackcod 2
 batidaceae 2
 blackcods 1
-bathochrome 2
+bathochrome 3
 blues 1
 blackdamp 2
 bellhanger 3
@@ -10798,7 +10798,7 @@ bullbeggar 1
 bugbeardom
 blepharomelasma 2
 blepharoncosis 5
-beplumed 2
+beplumed 3
 broses 3
 blepharoplastic 2
 bassan 1
