@@ -7256,7 +7256,7 @@ centrosphere
 crevassed
 cylinderer 2
 cancrizans 2
-centum 1
+centum 2
 colorcaster
 cancellate 1
 copopsia 1
@@ -18542,7 +18542,7 @@ cankerflower 1
 cataphyllary
 contingents 1
 considerateness
-clypeole 2
+clypeole 3
 coif
 coiffe 1
 coiffed
@@ -30125,7 +30125,7 @@ cadua 1
 crownet
 cantilevering 2
 crownets
-caprinic 1
+caprinic 2
 crownless
 crownlike
 crownment 2
