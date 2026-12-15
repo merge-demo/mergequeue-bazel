@@ -7066,7 +7066,7 @@ genericalness 4
 grayly 1
 gliocyte 3
 gutturopalatal 3
-gastrosoph 3
+gastrosoph 4
 gelidity 2
 groundplot 2
 ganglioneure 3
@@ -9983,7 +9983,7 @@ guaza 6
 glycerinated 4
 gendarmerie 3
 goodbys 3
-glycolide 2
+glycolide 3
 guillevat 3
 guggled 2
 gelsemiumia 4
