@@ -1842,7 +1842,7 @@ frictions 2
 fore 3
 feastless 1
 febrific 2
-flaccid 6
+flaccid 7
 feloid 2
 febrile 2
 forrue 3
@@ -3356,7 +3356,7 @@ faultage 2
 foilsmen 3
 floorers 4
 frowsiest 1
-flotsam 2
+flotsam 3
 fluorescer 6
 fulmined 1
 foreheaded 4
@@ -9227,7 +9227,7 @@ foraneous 4
 facts 4
 frayedness 2
 fabulize 3
-fidging 3
+fidging 4
 flagmaking 5
 flashier 9
 finnac 4
