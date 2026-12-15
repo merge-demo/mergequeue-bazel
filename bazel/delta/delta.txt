@@ -16369,7 +16369,7 @@ downthrown 2
 denaturation 3
 douppioni 2
 delayage 1
-downtown 2
+downtown 3
 debar 1
 downtrampling 1
 downtreading 2
@@ -17707,7 +17707,7 @@ disinvestiture 1
 dubber 2
 drabnesses 2
 dampener 2
-dubbin 5
+dubbin 6
 disused 4
 demipauldron 2
 discriminable
