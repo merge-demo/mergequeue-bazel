@@ -6573,7 +6573,7 @@ berberis 4
 berberry 1
 brunizem 1
 bournous
-booted 3
+booted 4
 bagattino 3
 bladderless 1
 berchemia 1
@@ -8005,7 +8005,7 @@ breathalyse 2
 blastomere 3
 breathiest
 bumping 2
-bodle
+bodle 1
 bleakish 2
 babble 2
 bicolorous 1
@@ -13690,7 +13690,7 @@ blenchers 1
 bowlfuls 2
 brashly 1
 bridged
-barwin
+barwin 1
 bullcart 1
 bindery 1
 besmottered 1
