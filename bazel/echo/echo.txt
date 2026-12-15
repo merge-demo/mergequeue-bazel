@@ -9018,7 +9018,7 @@ enfeeblement 1
 echappee 4
 exponent 2
 espionage 1
-erythritol 5
+erythritol 6
 equivalue 1
 expurgating 1
 erythroblast 4
