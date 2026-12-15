@@ -124,7 +124,7 @@ gypsyhood
 girdled 1
 guerdoned 4
 gyros 1
-gangrening 4
+gangrening 5
 gadroonage 2
 gadrooning 5
 gersum 5
@@ -3840,7 +3840,7 @@ grasps 1
 gentlemanhood 7
 gonadal 1
 galled 2
-gryphons 1
+gryphons 2
 gameball 4
 gastroenterotomy 3
 grimsir 2
