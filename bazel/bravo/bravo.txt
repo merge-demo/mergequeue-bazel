@@ -908,7 +908,7 @@ belowdecks 4
 bunions 2
 bookland
 bdellotomy 1
-bowstaff
+bowstaff 1
 bagpipers 2
 bandyball 2
 bardiglio 2
