@@ -2915,7 +2915,7 @@ elevons 1
 eurydice 1
 elf 2
 elfenfolk 5
-endogeny 3
+endogeny 4
 elfinwood
 exfoliating 5
 extremity 1
