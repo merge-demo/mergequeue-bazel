@@ -5734,7 +5734,7 @@ duals 3
 deplorableness
 disrepair 2
 deplore 2
-deplorer 1
+deplorer 2
 deplumated
 disposes 5
 deemer 1
@@ -7627,7 +7627,7 @@ doctrinally 3
 diathermaneity
 devel 2
 disassembling 1
-develing 1
+develing 2
 differentiations
 develop
 dehydroffroze 2
@@ -8297,7 +8297,7 @@ dialyzer 1
 diagrams 3
 dentin 2
 db
-dracontian 1
+dracontian 2
 demivolts 1
 dispossess 2
 droob
@@ -11444,7 +11444,7 @@ documentation 1
 diallages 5
 deedeed 2
 drungar 3
-devaluations 1
+devaluations 2
 deadeye 1
 duodenogram 2
 dehaites 1
