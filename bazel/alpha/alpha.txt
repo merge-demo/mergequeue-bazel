@@ -4646,7 +4646,7 @@ attractivity
 aedeagi 1
 assyriologist 2
 aedeagus 1
-aviculture
+aviculture 1
 aedicule
 attraction 3
 autem
@@ -9184,7 +9184,7 @@ arrha 3
 autoallogamous 2
 anstoss
 aetobatus 2
-almohades 2
+almohades 3
 almon 1
 atheisms 2
 anga
@@ -14325,7 +14325,7 @@ amercements 1
 anthills
 anthinae 1
 anthine 1
-amnesic 1
+amnesic 2
 anthypnotic 1
 albanensian
 anthocarp
