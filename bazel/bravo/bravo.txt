@@ -2322,7 +2322,7 @@ busyish 1
 blatancies 1
 bromite
 briber 3
-barbita 1
+barbita 2
 barbital 1
 brighteners 1
 barbiton
@@ -2382,7 +2382,7 @@ branchling 1
 bobtails
 bardess 2
 bikinis 3
-balantidiasis 3
+balantidiasis 4
 bulliest 1
 byblidaceae 1
 bowdlerised 1
@@ -2757,7 +2757,7 @@ borromean 5
 bibliolater 2
 backspringing 1
 bethorned 2
-bristlewort 1
+bristlewort 2
 baroness
 bewrapping
 bordello
@@ -7049,7 +7049,7 @@ barbute 1
 billiardist 2
 besouth 2
 blaming 3
-bedazzlement
+bedazzlement 1
 bespangle 2
 bespangling
 bespate
@@ -16105,7 +16105,7 @@ bedrape 2
 brumalia
 baluster
 boskiest
-brookier 3
+brookier 4
 bluffers 1
 brookite 2
 beneficient 2
