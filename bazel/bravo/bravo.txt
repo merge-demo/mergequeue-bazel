@@ -10701,7 +10701,7 @@ bullweeds 3
 blenching 2
 blend 2
 bestill 3
-blendwater 3
+blendwater 4
 broadish 2
 bowhead 1
 blenheim
@@ -11444,7 +11444,7 @@ bluesmen 1
 bluestems 1
 beguiles 2
 bigeneric 1
-bananalander 2
+bananalander 3
 bivious 2
 barytones 3
 bolthead
