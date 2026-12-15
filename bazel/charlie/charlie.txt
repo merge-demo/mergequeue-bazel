@@ -5750,7 +5750,7 @@ catchpoled 1
 commation 1
 catchpoll
 catchpolling 2
-copperheads
+copperheads 1
 contribute
 catchweight 1
 catchword
@@ -29986,7 +29986,7 @@ cecidiologist
 connivances
 crotalo
 crotalum 1
-crotaphic 2
+crotaphic 3
 crotaphion
 calydon
 craniotomies 1
