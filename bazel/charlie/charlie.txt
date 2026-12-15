@@ -3210,7 +3210,7 @@ clunks 1
 cosmoid
 caducicorn 1
 cattle 1
-coquet 2
+coquet 3
 concatenations
 cellvibrio 3
 carpodacus
@@ -3781,7 +3781,7 @@ chlorpikrin
 cheerios 1
 civilist
 carbazole 1
-carbeen 1
+carbeen 2
 carbene 1
 cantorian
 carbide 1
@@ -17684,7 +17684,7 @@ colour 1
 colonisation
 christianization
 connecting 1
-cockades 2
+cockades 3
 canorously 1
 camelina 3
 curviform 2
