@@ -966,7 +966,7 @@ hatfofelldxn
 hatfs 1
 hatfvsny 4
 hatgc 5
-hatgl 2
+hatgl 3
 hatgre 1
 hath 3
 hathkzxols
