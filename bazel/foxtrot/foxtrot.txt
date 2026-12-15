@@ -4475,7 +4475,7 @@ fazed 1
 fishponds 5
 fishtailed 2
 fibrilled 6
-fishpotter 1
+fishpotter 2
 finicism 2
 forerigging 1
 footstool 3
@@ -5839,7 +5839,7 @@ fayal 2
 feverously 3
 fluochloride 1
 fattening 3
-fervidly
+fervidly 1
 fierasfer 2
 fodders 2
 flounders 6
@@ -8745,7 +8745,7 @@ furrieries 1
 flote 1
 faussebraie 3
 fala 5
-frizzled 2
+frizzled 3
 featheriest 4
 fortunes 2
 faintise 3
@@ -11588,7 +11588,7 @@ floscular 4
 fissional 3
 foregallery 7
 fussbudgety 1
-fevers 3
+fevers 4
 filtrates 5
 fussers 4
 faradic 3

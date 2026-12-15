@@ -8691,7 +8691,7 @@ chaology
 chaori 3
 campholide 2
 credibilities
-chaotic 1
+chaotic 2
 coccoid 1
 chaoua
 catastaltic 1
@@ -17155,7 +17155,7 @@ coagel
 contractibleness 1
 counterdemonstration
 chrysopee 1
-coeloms
+coeloms 1
 caftan
 customary 2
 countermount
@@ -18504,7 +18504,7 @@ cribber 1
 collat 2
 cohibit
 cohibition
-cohibitor 1
+cohibitor 2
 cohitre
 chandlering 1
 collieries
@@ -18524,7 +18524,7 @@ cohosh 1
 circumdiction 1
 cephalalgia 2
 crownlet 1
-consigner 2
+consigner 3
 coenenchymata 1
 chilinidae 1
 chronosemic
@@ -18662,7 +18662,7 @@ cointensity 2
 cointer 1
 cointerest 1
 cointerred
-cointerring 2
+cointerring 3
 cointersecting
 cointreau 1
 coinvolve
