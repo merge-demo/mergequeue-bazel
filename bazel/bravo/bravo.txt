@@ -7329,7 +7329,7 @@ beneplacit 2
 biangular
 boatels
 babirussa 1
-bootstrap
+bootstrap 1
 bignoniaceous 2
 bethink 1
 boatswain 3
@@ -17426,7 +17426,7 @@ blindest 2
 bestriding 1
 bassoon 1
 berserker 3
-bluebird 1
+bluebird 2
 bunkerage 1
 bedtimes 2
 bandbox 1
