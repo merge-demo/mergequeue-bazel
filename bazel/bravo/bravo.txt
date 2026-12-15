@@ -12304,7 +12304,7 @@ bacteriophagic 3
 bathycurrent 3
 bullwhacker 1
 betrayer 4
-bombardments 3
+bombardments 4
 bombline
 bowdrill 3
 bombast 2
