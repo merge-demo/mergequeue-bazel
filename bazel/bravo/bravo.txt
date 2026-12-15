@@ -1575,7 +1575,7 @@ ballistician 1
 brachioganoidei 3
 ballflower 2
 bifurcate 1
-ballywack
+ballywack 1
 basalt 2
 brooder 2
 benzanilide 2
@@ -11297,7 +11297,7 @@ blows 3
 bleachability 4
 barograms 7
 boneyard
-biologism 1
+biologism 2
 bipunctate 2
 blowse
 bargeman 5
