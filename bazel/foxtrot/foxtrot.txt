@@ -1842,7 +1842,7 @@ frictions 2
 fore 3
 feastless 1
 febrific 2
-flaccid 6
+flaccid 7
 feloid 2
 febrile 2
 forrue 3
