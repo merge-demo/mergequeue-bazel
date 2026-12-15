@@ -341,7 +341,7 @@ eastre 6
 extents 2
 enturret 2
 empresse 4
-embleming 3
+embleming 4
 epirogenic 3
 eagerer
 expatiater
