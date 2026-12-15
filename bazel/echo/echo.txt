@@ -3905,7 +3905,7 @@ extraboldface 1
 eminencies 3
 evendown
 exterminating 4
-eminent 1
+eminent 2
 easternized 3
 esperance 2
 eminently 1
