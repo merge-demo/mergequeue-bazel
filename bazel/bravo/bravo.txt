@@ -6982,7 +6982,7 @@ besmirchers 3
 bactris 1
 bankfull
 besmooth
-besmooths 3
+besmooths 4
 betrust 3
 bleeders 1
 barricades 2
