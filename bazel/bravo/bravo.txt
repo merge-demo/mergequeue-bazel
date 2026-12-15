@@ -2085,7 +2085,7 @@ bardiest 3
 banqueting 3
 beseem 2
 buddhistic 2
-besteer 3
+besteer 4
 bladeless 2
 boguing 1
 bulker
@@ -6982,7 +6982,7 @@ besmirchers 3
 bactris 1
 bankfull
 besmooth
-besmooths 3
+besmooths 4
 betrust 3
 bleeders 1
 barricades 2
@@ -7467,7 +7467,7 @@ blackmailer 1
 babushkas 1
 basebred 4
 betulinic 1
-bipyramidal 2
+bipyramidal 3
 betumbled 4
 blitheful 2
 balconied 2
@@ -8125,7 +8125,7 @@ boathouses 5
 bountith 5
 bidree 3
 bottle 2
-bindweeds 1
+bindweeds 2
 bearess 2
 bidri 1
 brutelike
