@@ -15554,7 +15554,7 @@ barometer
 beavers
 brewsterite 1
 barbacan
-brises
+brises 1
 brisker
 buttonmould 3
 broadcasted 1
