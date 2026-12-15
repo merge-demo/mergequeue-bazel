@@ -1139,7 +1139,7 @@ geneura 2
 gerontocracies 2
 gallnut 5
 galyac 4
-groupment 3
+groupment 4
 gunpowder 1
 genion 2
 granddam 2
@@ -5498,7 +5498,7 @@ gimmer 1
 goods 3
 gentlemen 1
 goodyera 3
-goldilocks 2
+goldilocks 3
 glisten 5
 guttering 7
 glimmery 3
@@ -6416,7 +6416,7 @@ grieshoch 2
 grimm 3
 glycogenetic
 girlchild 5
-goitral 4
+goitral 5
 guam 2
 gamboges 4
 galuth 3
@@ -8823,7 +8823,7 @@ glaciologic 1
 grazed 2
 geranomorphae 6
 grossularia 2
-grossest 2
+grossest 3
 gauntleting 5
 germain 4
 generalize 3
