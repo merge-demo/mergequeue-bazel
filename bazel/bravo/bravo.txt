@@ -13497,7 +13497,7 @@ bottu 3
 billable 3
 botulinuses 2
 boggles 1
-botulism
+botulism 1
 bags 2
 bigamistic 4
 bourre
