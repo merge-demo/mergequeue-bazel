@@ -1687,7 +1687,7 @@ dyne
 deposition 2
 deadeners
 dottel 2
-dephysicalization 2
+dephysicalization 3
 decrementless 1
 dehumanisation 3
 delineator 4
@@ -14851,7 +14851,7 @@ doctrines 1
 delinition 1
 disgraces
 decumbently 3
-docudramas 1
+docudramas 2
 document 2
 documentable 3
 documental 2
