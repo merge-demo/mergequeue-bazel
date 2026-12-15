@@ -2685,7 +2685,7 @@ decompress 2
 decompresses 2
 detectaphone
 demiplacate 1
-dogies 3
+dogies 4
 duckies 1
 dcollet 2
 deconcentrate 2
@@ -9107,7 +9107,7 @@ doundake
 dryish 5
 didal 1
 didascalic 2
-dogface 1
+dogface 2
 dobbing 1
 dormins 2
 didder
