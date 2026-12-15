@@ -9535,7 +9535,7 @@ fermenter
 freckle 2
 furnace 1
 fieldmouse
-fruitfullness 5
+fruitfullness 6
 financier 5
 favouress 3
 flyted 4
