@@ -572,7 +572,7 @@ gitoxigenin 2
 gluneamie 1
 gorgerins 2
 gormandiser 3
-gagership 5
+gagership 6
 goldflower 2
 galut 4
 geohydrology 4
@@ -1200,7 +1200,7 @@ gynandrism 3
 gappier 1
 genesiacal 1
 griot 2
-gradations 2
+gradations 3
 globular 4
 guestive 1
 guttate 2
@@ -10141,7 +10141,7 @@ gazolyte
 guller 2
 glareless 2
 greenier 4
-grudges 2
+grudges 3
 granophyric 5
 gideonite 4
 gymslip 3
