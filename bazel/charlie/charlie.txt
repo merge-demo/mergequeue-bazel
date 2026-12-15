@@ -18470,7 +18470,7 @@ cessations 1
 cursor
 coheiress
 cepheus 2
-clericalize 1
+clericalize 2
 crosslet
 circlet
 champac 2
@@ -26496,7 +26496,7 @@ cottars 1
 cahuy
 cottas 3
 cotte 2
-cotted 2
+cotted 3
 cotter 1
 cottered
 cottid
@@ -26947,7 +26947,7 @@ countermarriage
 countermessage 2
 craggily 2
 countermigration 1
-chaudfroid 1
+chaudfroid 2
 celiomyomotomy
 countermine
 castellated 1
