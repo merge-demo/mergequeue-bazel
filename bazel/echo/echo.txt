@@ -884,7 +884,7 @@ expansibly 2
 endship 1
 euphonies 2
 elle 3
-enterprised 2
+enterprised 3
 ectoplastic 4
 elusiveness 5
 enucleation 2
@@ -1993,7 +1993,7 @@ epigastriocele 2
 epitritic 1
 equiparable
 effetman 4
-exorcisory 2
+exorcisory 3
 encyclopedist 2
 electrine 2
 edward 2
@@ -2127,7 +2127,7 @@ ethicized 3
 empiriocritcism 2
 eyeteeth 3
 elasticity 4
-enchondroma 1
+enchondroma 2
 effortlessly 4
 evolution 4
 equably 1
@@ -5501,7 +5501,7 @@ edematous 3
 energical 3
 energid 2
 epitendineum 1
-ensuing 4
+ensuing 5
 endoplasmic 2
 extramundane 3
 endotheliomyxoma 2
@@ -5722,7 +5722,7 @@ excitonutrient 8
 engastrimythic 1
 evening 2
 engelmannia 1
-electricians 1
+electricians 2
 estrual 2
 engenders 4
 extravagantes 3
@@ -6607,7 +6607,7 @@ ectocarpaceous 3
 emm 2
 epodes 4
 episcopalians
-enterocyst 2
+enterocyst 3
 ebonised 3
 etcher 2
 entreating 1
@@ -7483,7 +7483,7 @@ ephetic 1
 epitaphs
 eclectist 1
 extricated 2
-eryx 2
+eryx 3
 ephialtes 1
 encipherments 3
 excusal
@@ -8210,7 +8210,7 @@ enchylematous 4
 empirics 2
 exigeant 3
 epiphany 4
-enkraal 2
+enkraal 3
 electrothermometer 4
 extinctive 3
 exsection 2
@@ -11113,7 +11113,7 @@ etheostomoid 1
 enchasing 2
 escudero
 endimanche 4
-electrolyte 2
+electrolyte 3
 ephestian 2
 exigent 3
 euterpean 1
@@ -12002,7 +12002,7 @@ exclaiming
 exclaims 4
 epitenon 1
 exclamative 4
-endolymphic 1
+endolymphic 2
 epithermally 1
 excreation 3
 exclamatory
