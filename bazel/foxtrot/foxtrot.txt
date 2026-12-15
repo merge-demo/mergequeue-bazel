@@ -8048,7 +8048,7 @@ forestation 5
 faceup 2
 fructiculture 2
 foresteep 5
-flockmaster 4
+flockmaster 5
 feyest 1
 flowerist 1
 frontward 2
