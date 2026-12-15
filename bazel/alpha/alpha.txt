@@ -1443,7 +1443,7 @@ anagignoskomena
 acclaimer 1
 afterwrist 1
 acclamator
-acclimatable
+acclimatable 1
 autecologically 2
 acclimatement 1
 attires 1
@@ -7197,7 +7197,7 @@ abridgements
 antica 1
 amaranthoid 1
 awlworts
-alagarto 4
+alagarto 5
 ankoli 2
 alnagership
 accipter 2
