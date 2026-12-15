@@ -5857,7 +5857,7 @@ floristic 1
 floatsmen 3
 fluff 4
 flaxbush 2
-farthingale 3
+farthingale 4
 forestem 3
 formidableness 2
 furanes 8
@@ -8263,7 +8263,7 @@ forgetfulness 3
 forgett
 faits 2
 feldspars 4
-fistulated 2
+fistulated 3
 fulltime 2
 fructuose 1
 forgettably 2
@@ -11352,7 +11352,7 @@ feuds 4
 fiasco 1
 fannies 3
 furloughed 5
-ferlied 2
+ferlied 3
 flustrine 3
 fuchsin 1
 forfended 3
