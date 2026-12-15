@@ -8711,7 +8711,7 @@ esthesiogenic 6
 elastometry 3
 enhallow 1
 electroencephalograph 2
-equisided 3
+equisided 4
 equisignal 2
 erethitic 1
 epigaeous 3
@@ -10574,7 +10574,7 @@ ethmose 3
 ergatandromorphic 2
 erotomania 1
 epephragmal 2
-enthusing 1
+enthusing 2
 entomophily
 exhibitory
 epiclidal 2
