@@ -4500,7 +4500,7 @@ ginning 1
 garvance 5
 giraffe 5
 gynocardic 1
-gypsyism 5
+gypsyism 6
 gowk 2
 glossokinesthetic 3
 gypsywise 3
@@ -5244,7 +5244,7 @@ gourding 2
 genethlialogy 2
 goldin 2
 guardianships 2
-girouette 2
+girouette 3
 gleys 3
 gynecopathic 4
 grindery 3
@@ -6361,7 +6361,7 @@ gollywobbler 2
 gambelli 2
 ganoblast 4
 garnitures 4
-gustables 4
+gustables 5
 gofer 3
 given 2
 getspace
