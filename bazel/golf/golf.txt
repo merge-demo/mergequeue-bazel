@@ -3272,7 +3272,7 @@ gyral 2
 gaelicist 1
 gulo 3
 galvanical 2
-gustatory
+gustatory 1
 giddiest 4
 grades 5
 gashest 4
@@ -3299,7 +3299,7 @@ germanification 3
 gadso 1
 gorgonian 4
 grimmia 3
-gregaritic 2
+gregaritic 3
 glancer 2
 glycosin 2
 gelotoscopy 1
@@ -3862,7 +3862,7 @@ gonococcic 2
 gigelira 4
 gaolerness 2
 gold 3
-granthi 4
+granthi 5
 gell
 galanas 2
 giftwrapping 1
@@ -7829,7 +7829,7 @@ gala 1
 grallae 2
 gaj 2
 geophone 1
-gegg 3
+gegg 4
 groaners 2
 glutter 4
 guillotines 2
@@ -9900,7 +9900,7 @@ geometric 3
 gracias 2
 genethliacon 1
 guarand 3
-gimlety 4
+gimlety 5
 gradiometer 2
 gonytheca 3
 girleen
