@@ -126,7 +126,7 @@ guerdoned 4
 gyros 1
 gangrening 5
 gadroonage 2
-gadrooning 5
+gadrooning 6
 gersum 5
 glacises 1
 granulize 2
@@ -5717,7 +5717,7 @@ gerres 6
 gloveress 3
 gimmaled 3
 gpad 2
-ganglioneuron 3
+ganglioneuron 4
 gestning 5
 gelts 3
 guardeen 6
@@ -6977,7 +6977,7 @@ germander 4
 garrigue 2
 garhwali 3
 groundsman 1
-gastroepiploic 4
+gastroepiploic 5
 geswarp 1
 generalism 3
 goof 6
