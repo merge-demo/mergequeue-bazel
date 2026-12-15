@@ -5526,7 +5526,7 @@ catacombs
 cyanamide
 catacorner 1
 catacorolla 1
-ceaselessly 2
+ceaselessly 3
 clacked
 catacoustics 1
 cwms 1
@@ -11748,7 +11748,7 @@ circuitous
 chondrodystrophy 1
 chondrodystrophia 2
 chondroditic
-couthest 2
+couthest 3
 connubiate 2
 chondrofibroma 3
 campaigned

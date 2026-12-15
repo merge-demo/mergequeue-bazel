@@ -5830,7 +5830,7 @@ boxcar 1
 bullsnake 2
 berseem 4
 bittock 2
-bribeworthy 2
+bribeworthy 3
 baigneuse 4
 bengaline 1
 bellyful 3
@@ -6865,7 +6865,7 @@ beggarman 2
 barrelhead 3
 beseige 4
 biliverdic 2
-botchers 2
+botchers 3
 bescutcheon 3
 bondservant 5
 basalia 3
