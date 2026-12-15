@@ -12413,7 +12413,7 @@ defibrillator 4
 deamidize
 deplantation 2
 drybrush 4
-desecate
+desecate 1
 disheriting 5
 deforms 3
 declivate 5
