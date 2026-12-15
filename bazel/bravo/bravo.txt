@@ -12650,7 +12650,7 @@ boodled 1
 braccia 1
 bestowable 2
 boogeymen 1
-bane
+bane 1
 bellical 1
 buhrs 3
 bec 5
