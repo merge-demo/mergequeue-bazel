@@ -8291,7 +8291,7 @@ chalice 1
 chancelry
 chaliced
 chalicosis 1
-chalicothere 1
+chalicothere 2
 chalicotheriid 1
 carlism 1
 crummable
@@ -21084,7 +21084,7 @@ conable 2
 conal
 castorin 3
 carcerating 1
-couchette
+couchette 1
 consociated 1
 conalbumin 1
 conamarin 2
@@ -21742,7 +21742,7 @@ collarbones 1
 condominiums
 condoms 2
 cyanoethylate
-condonable
+condonable 1
 clayed
 condonance 1
 condonation 1

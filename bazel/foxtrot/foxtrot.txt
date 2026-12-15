@@ -890,7 +890,7 @@ fatheads 4
 featural 3
 flatheads 3
 fortake 3
-fishhook 5
+fishhook 6
 forcive 3
 fistulatous 5
 fissipedial 4
@@ -7328,7 +7328,7 @@ fulcrum 1
 feathered 1
 focimeter 3
 federally 3
-fiddleheaded
+fiddleheaded 1
 forechamber 4
 foraminiferal 6
 fogs 7

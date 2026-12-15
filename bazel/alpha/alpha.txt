@@ -5307,7 +5307,7 @@ affixation
 amortization
 affixed 1
 apophantic 1
-andantinos 2
+andantinos 3
 androsin
 affixers 1
 affixes
@@ -8533,7 +8533,7 @@ anthologize
 alkyne 1
 alkitran
 argufy 1
-alkool 3
+alkool 4
 antagonize
 acervately 2
 antipodagric 1
@@ -9497,7 +9497,7 @@ alternatively 2
 alternativeness
 acaleph 1
 alternatives 2
-angioblast 1
+angioblast 2
 alternifoliate 2
 afrikaans
 alternipetalous 1
@@ -18940,7 +18940,7 @@ autocatheterism
 alibi
 adown 1
 anaerobies
-autoactive 2
+autoactive 3
 androginous
 archipin 1
 aguada 2
