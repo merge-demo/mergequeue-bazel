@@ -6136,7 +6136,7 @@ fetterers 2
 flagilate
 fangled 1
 farthingless 5
-fishlines 5
+fishlines 6
 fabrique 1
 footblower 3
 feely 3
@@ -9039,7 +9039,7 @@ fowlfoot 1
 fared 3
 faultful 2
 fowlings 1
-fluvious
+fluvious 1
 fountained 4
 flashguns 2
 flies 2
