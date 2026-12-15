@@ -28156,7 +28156,7 @@ craniopharyngeal 3
 code 2
 craniorhachischisis 1
 countercheck 2
-cranioschisis
+cranioschisis 1
 cranioscopy
 chimerism
 cameos
