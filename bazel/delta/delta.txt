@@ -14525,7 +14525,7 @@ dyadic 3
 divinister 2
 deallocating 3
 dissimuler 1
-discoverers
+discoverers 1
 divinized 2
 divinizes 1
 demarche 2
