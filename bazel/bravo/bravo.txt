@@ -13951,7 +13951,7 @@ boxing 1
 boxmaker 4
 boxman 1
 boxroom 3
-bromatium 2
+bromatium 3
 barwise 1
 bacteriofluorescin 1
 backstage 3
