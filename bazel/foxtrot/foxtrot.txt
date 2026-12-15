@@ -901,7 +901,7 @@ foreperiod 3
 farawayness 2
 firmland 2
 fennelflower 2
-fanums 1
+fanums 2
 ferine 3
 fenberry 2
 fanwise 3
@@ -3153,7 +3153,7 @@ formerly 3
 fibromyitis 2
 frugged 2
 forfication 3
-folies 2
+folies 3
 fibromyoma 4
 forehill 5
 fakir 1
@@ -6517,7 +6517,7 @@ farweltered 2
 fip 2
 failsoft 3
 frotted
-forspread
+forspread 1
 furcular 2
 fluther 7
 foldskirt 2

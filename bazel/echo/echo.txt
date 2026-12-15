@@ -5751,7 +5751,7 @@ embrace 2
 eau 1
 educabilia 2
 etherolate 2
-engirdle 1
+engirdle 2
 ebullient 4
 engrege 3
 engirdled 3
@@ -10428,7 +10428,7 @@ earlduck 4
 echinate 1
 ethrogim 3
 ehatisaht 1
-etymic 3
+etymic 4
 ergosterin 3
 endomyces 5
 electrochronometer 2
