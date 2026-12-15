@@ -9844,7 +9844,7 @@ deviancies 4
 dissected 3
 diamicton 1
 deadlines 2
-defacers
+defacers 1
 darnings 2
 dactylosternal 1
 dissertation 4
@@ -11164,7 +11164,7 @@ dyeline 1
 djins 2
 disavower
 derringers 3
-depletes 3
+depletes 4
 dottily 2
 devicefulness 2
 duraplasty 1
@@ -15545,7 +15545,7 @@ draegerman
 dessert 2
 directness 1
 duggler 1
-donkeywork 3
+donkeywork 4
 dilator 5
 diascord 4
 demodulator 2
