@@ -10420,7 +10420,7 @@ boltmaking 3
 beesting
 baritone 2
 boviform 2
-bemadam 3
+bemadam 4
 bribetaking 1
 biune
 beachboy 2
@@ -11460,7 +11460,7 @@ berths 3
 burgware 3
 bravos 1
 bundlers 1
-bandsmen
+bandsmen 1
 basophilia 2
 begemming 1
 bedoctor 1
