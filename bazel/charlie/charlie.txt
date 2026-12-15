@@ -13438,7 +13438,7 @@ countergage 1
 camerawork 2
 cig 3
 cigarette
-cystenchyma 1
+cystenchyma 2
 cigarfish
 counterconversion
 craspedum 1
@@ -19821,7 +19821,7 @@ cyclostrophic 1
 charade 2
 comestion 1
 cometary
-cryobiology
+cryobiology 1
 cometaria 1
 cabulla 1
 closh
@@ -21845,7 +21845,7 @@ caravanist 2
 confabulatory
 caracul 1
 counterdecree
-confact 1
+confact 2
 cartelizing 1
 cigarito
 considerativeness 2
