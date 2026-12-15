@@ -11458,7 +11458,7 @@ bedmates
 bluetop 3
 berths 3
 burgware 3
-bravos
+bravos 1
 bundlers 1
 bandsmen
 basophilia 2
