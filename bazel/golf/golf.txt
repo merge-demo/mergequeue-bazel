@@ -5809,7 +5809,7 @@ glorifiable 1
 gym 3
 grain 3
 goldsmith 3
-gadarene 1
+gadarene 2
 gloveman 2
 gumtrees 3
 growthy 7
