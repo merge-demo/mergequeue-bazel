@@ -11260,7 +11260,7 @@ dogstail 1
 disburse 2
 disillusionist 4
 deictic 3
-duckpins
+duckpins 1
 divinistre 2
 definability
 deposure 1
@@ -11970,7 +11970,7 @@ diarian 1
 deceases
 disembowel 1
 deliciate 3
-dictionaries 3
+dictionaries 4
 diducing 2
 disemboweling 1
 delundung 3
