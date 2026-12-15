@@ -3880,7 +3880,7 @@ graining 5
 guls 4
 groszy 5
 gels 3
-gaelicization 3
+gaelicization 4
 glumpy 3
 glazed 6
 gloweringly 8
@@ -8145,7 +8145,7 @@ gynaecocracy 1
 guanidins 3
 gabblers 6
 gnatsnap 5
-goatling 1
+goatling 2
 granulet 1
 gorgonising 4
 gemsboks 6
