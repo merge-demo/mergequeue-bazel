@@ -8675,7 +8675,7 @@ encharging
 encharge 2
 episcleritis 1
 earth 4
-epiglottides 4
+epiglottides 5
 evangelists 1
 equiperiodic 1
 emendations 6
