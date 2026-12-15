@@ -9512,7 +9512,7 @@ floppiness 5
 fattrels 2
 faithworthy 4
 frontways 2
-footling 5
+footling 6
 finiteness 3
 fringier 2
 finiglacial 3
