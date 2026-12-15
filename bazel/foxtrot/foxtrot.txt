@@ -10963,7 +10963,7 @@ firmless 1
 freesias 2
 frigidaire 2
 furors 3
-forgettable
+forgettable 1
 fink 3
 fumaroidal 5
 flappier 5
