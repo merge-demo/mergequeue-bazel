@@ -10462,7 +10462,7 @@ etypic 3
 ensheath 1
 equiponderation 4
 elytrtra 1
-enoplan 3
+enoplan 4
 ethicalness 4
 effluviums
 ericius
