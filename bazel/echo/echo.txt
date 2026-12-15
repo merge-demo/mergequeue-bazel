@@ -3420,7 +3420,7 @@ elementoid
 ethnarchy 2
 enosises 1
 emetophobia 3
-ephoral 3
+ephoral 4
 erinize 3
 embassadress 2
 exumbral 1
@@ -5187,7 +5187,7 @@ epitrochoid 2
 entresol 3
 elytrorrhaphy 2
 earbob 1
-epicarp 1
+epicarp 2
 encyclic 4
 eurystheus 3
 erava 2
@@ -6644,7 +6644,7 @@ enzymologies 2
 enterohydrocele 2
 evictee 2
 emetocathartic
-elevation 2
+elevation 3
 embryoctonic 3
 eched 4
 eyeing 1
