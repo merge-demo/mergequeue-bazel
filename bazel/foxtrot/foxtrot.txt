@@ -3714,7 +3714,7 @@ flannelboard 1
 folder 1
 fillable 3
 frownless 3
-fiercen 3
+fiercen 4
 flavorlessness 1
 featherers 1
 frail 4
