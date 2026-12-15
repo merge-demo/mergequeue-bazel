@@ -3285,7 +3285,7 @@ defibrillated 2
 dominants 1
 dalles
 doty 2
-deteriority
+deteriority 1
 deterging
 dragoons
 drostden 1
@@ -6277,7 +6277,7 @@ dustuck 2
 disprize 1
 doggier 1
 devolve 3
-deprecates 3
+deprecates 4
 diradiation
 didymolite 2
 daughters 2
