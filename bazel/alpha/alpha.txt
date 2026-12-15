@@ -295,7 +295,7 @@ appunctuation 1
 asphyxiates 2
 abdominogenital 1
 aurata
-axiomatic 1
+axiomatic 2
 affiant 2
 addleplot
 abnormals 2
@@ -11292,7 +11292,7 @@ amphisbaenas 1
 accordable
 amphisbaenoid 2
 abri
-arts 1
+arts 2
 apronless 1
 aleck 2
 aik 1
