@@ -3246,7 +3246,7 @@ eluents 1
 elul 1
 epidemic 3
 erects 1
-enclitical 2
+enclitical 3
 encephalotomy 4
 eyesore 4
 entrench 1
@@ -8587,7 +8587,7 @@ endemial
 electrotherapeutic 2
 encompassing 3
 epigrammatism 2
-egall 2
+egall 3
 ergatomorph 6
 equidimensional 2
 equidist 3
@@ -10159,7 +10159,7 @@ emmove 7
 earlyish 2
 exhausts 2
 encroaching 3
-embroideress 6
+embroideress 7
 emeraldine 2
 etherially
 extravagances 2
@@ -11632,7 +11632,7 @@ exacerbates 3
 empaneled 5
 enhances 2
 enforcibility 3
-embordering
+embordering 1
 epulosis 5
 economics 3
 ew 2
