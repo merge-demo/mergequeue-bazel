@@ -7998,7 +7998,7 @@ endostea 2
 eczematization 3
 eupraxia 1
 equalizers 4
-epingle
+epingle 1
 epinicia 2
 ernie 8
 extrusion 3
@@ -13895,7 +13895,7 @@ epilimnial 1
 empanada 2
 extirpates 3
 extramatrical 4
-exculpating 2
+exculpating 3
 elations 2
 eledoisin
 ephymnium 2
