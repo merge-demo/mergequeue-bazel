@@ -3638,7 +3638,7 @@ blackball 1
 budded 1
 bumbleberry 1
 betacism 2
-brazenfacedly 1
+brazenfacedly 2
 botchery 1
 billheads 3
 bioplasm 1
@@ -6591,7 +6591,7 @@ blastular 3
 bere 1
 butterbox 3
 brotula 1
-beetlers 4
+beetlers 5
 bacharach 3
 bukh 3
 bodyplate 1
@@ -7572,7 +7572,7 @@ biplicate 5
 bleater 2
 burele
 bywalker 1
-brakeages 1
+brakeages 2
 bibliophage 1
 bewhiten 2
 bifocals 1

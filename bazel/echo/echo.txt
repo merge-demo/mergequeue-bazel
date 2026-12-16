@@ -3963,7 +3963,7 @@ emirate 2
 euxanthin 2
 euskara 1
 extremistic 1
-encephalic 3
+encephalic 4
 emotioned
 emotionize
 eugregarinida 2
@@ -5988,7 +5988,7 @@ enigmatist 1
 enigmatizing 3
 enigmatographer 4
 emotionality 2
-exempts
+exempts 1
 erogenic
 encoronet 4
 enisled 2
@@ -13434,7 +13434,7 @@ eponymous 6
 electrotechnical 2
 expurge 1
 etas 2
-expressway 1
+expressway 2
 existentialists 1
 exencephalous 2
 epoch 3
