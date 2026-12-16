@@ -6384,7 +6384,7 @@ endostitis 6
 ebbed 1
 episcopize 2
 eprouvette 3
-enshrined 1
+enshrined 2
 enshrinement 1
 embars 2
 enshrinements 2
@@ -14120,7 +14120,7 @@ extrospect 2
 endarch 2
 evokes
 equivorous 5
-existentialize 2
+existentialize 3
 eutrophy 3
 epithamia 2
 electrooptic
