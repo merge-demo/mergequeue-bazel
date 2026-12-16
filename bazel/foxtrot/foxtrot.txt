@@ -4747,7 +4747,7 @@ fablemongering 3
 forestry 1
 flo 4
 fertil 2
-furtherest
+furtherest 1
 fiddleneck 1
 freethinkers 2
 farcies
