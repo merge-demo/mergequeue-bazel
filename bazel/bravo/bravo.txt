@@ -13959,7 +13959,7 @@ borghese 1
 barathron 2
 brooders 4
 bassi 3
-broadening
+broadening 1
 boxtop 4
 brager 2
 brutalizing 2
@@ -16837,7 +16837,7 @@ bissextile 3
 bohemians 2
 brachyprism 2
 buffeted
-brotchen 1
+brotchen 2
 botchiness
 borderless 2
 buffeters 2
