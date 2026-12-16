@@ -9220,7 +9220,7 @@ bobbinet
 besting 2
 biphenylene 5
 biphenol 1
-bashfulness 1
+bashfulness 2
 bipinnariae 1
 bastnasite 4
 biordinal 1
@@ -10503,7 +10503,7 @@ bainie 3
 blastomycete 1
 benignities 2
 beadsmen 2
-blastoneuropore 2
+blastoneuropore 3
 bombinate
 billionaire 1
 bogan 1
@@ -16718,7 +16718,7 @@ baronetise 1
 biguanide 2
 balaam 4
 basilicae 1
-blowcase 4
+blowcase 5
 breithauptite 3
 biospheres 2
 bolyaian

@@ -104,7 +104,7 @@ enmarble 3
 earreach 3
 engineership 2
 extraught 5
-enamoured
+enamoured 1
 eusteles
 earrings 5
 eaves 2
@@ -1109,7 +1109,7 @@ exploders 1
 extermined 1
 exhibitorship 3
 erinite 2
-edwina 3
+edwina 4
 extempory 3
 epeisodion 4
 esterification 3
@@ -2362,7 +2362,7 @@ espaliering 3
 encore 2
 encomia 1
 evenlong 2
-electrocataphoresis 4
+electrocataphoresis 5
 equison 4
 ephedrine 1
 electrochronometric 1
@@ -3935,7 +3935,7 @@ endplates 4
 enanthem 4
 emmett 1
 existentialism 2
-ethnic 1
+ethnic 2
 explicitly
 emmy 1
 epilabrum 1
@@ -4806,7 +4806,7 @@ ensnarements 2
 encoding 3
 effectivity 2
 embrocate 2
-ergasterion 1
+ergasterion 2
 enbusshe 3
 epicrisis 1
 edwardsia 4
