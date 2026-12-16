@@ -1109,7 +1109,7 @@ exploders 1
 extermined 1
 exhibitorship 3
 erinite 2
-edwina 3
+edwina 4
 extempory 3
 epeisodion 4
 esterification 3
@@ -1568,7 +1568,7 @@ eupeptically 3
 ensconces
 enervates 4
 erosible 2
-extraversion 2
+extraversion 3
 encampment 4
 epinasty 3
 envigor 1
@@ -2069,7 +2069,7 @@ episcope 1
 electrophorese 1
 evilly 2
 eudialyte 3
-elanet
+elanet 1
 elanus 3
 enantiopathia 2
 extravenate 1
