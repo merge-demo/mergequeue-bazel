@@ -5699,7 +5699,7 @@ demigods 1
 desterilized 1
 dialysed 2
 disposit 1
-deplenish
+deplenish 1
 dialup 2
 depleteable 2
 decapodan 3
@@ -14466,7 +14466,7 @@ dissolveability
 demoralization 2
 drabbet 2
 dawdler 2
-daemones 2
+daemones 3
 disproof 1
 divertisement
 dextrogyrous 3
