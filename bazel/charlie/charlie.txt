@@ -11537,7 +11537,7 @@ catagenesis
 chola 1
 costoxiphoid 1
 cholaemia
-cholagogic 1
+cholagogic 2
 cholalic 1
 comments 2
 coquimbite
@@ -28005,7 +28005,7 @@ careen 2
 caprid 2
 crined
 craniopuncture 2
-cachexia
+cachexia 1
 craigmontite 2
 colossi
 craik
