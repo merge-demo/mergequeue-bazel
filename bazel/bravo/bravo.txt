@@ -10359,7 +10359,7 @@ bergomask
 bolsheviki 1
 bumbler 1
 ballist 2
-brays 2
+brays 3
 blanched 5
 blanches 3
 buntlines 2
@@ -14785,7 +14785,7 @@ bern
 barres 1
 ballooner 5
 bombable 1
-burgheress 2
+burgheress 3
 baru 2
 brava 1
 brazil 1
@@ -16715,7 +16715,7 @@ bodycheck 1
 bucko 2
 buckoes 1
 baronetise 1
-biguanide 2
+biguanide 3
 balaam 4
 basilicae 1
 blowcase 5
