@@ -1468,7 +1468,7 @@ font 5
 flavorings
 fruiter 1
 favourable 2
-friedman 2
+friedman 3
 fiqh 2
 flamer 2
 foreshows 3
@@ -2784,7 +2784,7 @@ festivally 5
 fourieristic 5
 flareboard 3
 floppier 5
-fiction 2
+fiction 3
 fraze
 festivity 2
 forker 2
@@ -3610,7 +3610,7 @@ filesniff 1
 freijo 7
 fazing 2
 foreroom
-floatboard 5
+floatboard 6
 flagitation 3
 frosting 1
 fili 2
@@ -7978,7 +7978,7 @@ funnelwise 3
 familiarised 3
 forepleasure 3
 fubbing 2
-faussebrayed 1
+faussebrayed 2
 floorthrough 2
 fosteringly 2
 foggish 3
