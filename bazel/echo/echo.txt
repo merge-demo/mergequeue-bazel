@@ -2362,7 +2362,7 @@ espaliering 3
 encore 2
 encomia 1
 evenlong 2
-electrocataphoresis 4
+electrocataphoresis 5
 equison 4
 ephedrine 1
 electrochronometric 1
@@ -3531,7 +3531,7 @@ elevens 2
 essential
 embassage 3
 ekes 2
-epepophysial 2
+epepophysial 3
 echelons 2
 embarras 2
 exhibit
@@ -6707,7 +6707,7 @@ enspirit 3
 esteriferous 2
 equilibriria 2
 ecosystems 2
-enterozoon 3
+enterozoon 4
 enterprise 1
 exploitations 1
 elongations 3
@@ -10657,7 +10657,7 @@ eudiometrical 3
 eudiometrically 1
 eudist 3
 eudoxian 4
-exogenic 1
+exogenic 2
 extentions 6
 euergetes
 epimyth 2
