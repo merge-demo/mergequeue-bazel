@@ -6232,7 +6232,7 @@ enological 4
 enterclose 4
 execs 2
 ellipsoid
-erasure
+erasure 1
 exodist 1
 enophthalmus 3
 enorm 3
@@ -12555,7 +12555,7 @@ embezzle 2
 exit 2
 encrypted 2
 exsects 3
-exite 2
+exite 3
 eranist 1
 extinction 3
 envied 1
@@ -13548,7 +13548,7 @@ engl 2
 esociform
 evildoer 2
 exserted 2
-empanoply 2
+empanoply 3
 embroidery 1
 eateries 4
 exsibilation 2
