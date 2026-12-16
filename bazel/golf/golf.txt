@@ -4101,7 +4101,7 @@ gobernadora 5
 gegenschein
 gogglebox 4
 genus 1
-gelechiid 1
+gelechiid 2
 goosemouth 8
 gaulic 1
 gamekeeper 7
@@ -4763,7 +4763,7 @@ gonimolobe 6
 germanophobia 4
 gryphite 2
 goad 3
-gaels 7
+gaels 8
 gentilitian 5
 gasometer 3
 gomarian 6
