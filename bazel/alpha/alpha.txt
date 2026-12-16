@@ -3200,7 +3200,7 @@ approvement 1
 antiaggressively 2
 arty
 anamnia 1
-admonished
+admonished 1
 acropathy
 actualistic 1
 annamese 2
@@ -8165,7 +8165,7 @@ abscised 1
 anachronous 1
 afterchrome 1
 algological
-algoman 3
+algoman 4
 algometrical 1
 approachabl 1
 algometrically 2
@@ -10150,7 +10150,7 @@ ambroid 1
 arboraceous 1
 ambrosiaceae 1
 adoptabilities 3
-ambrosias 1
+ambrosias 2
 argine 1
 ambrosiate
 affords
@@ -12870,7 +12870,7 @@ anglehook
 aphthitalite 3
 anglepod 1
 anglepods
-amianthine
+amianthine 1
 adffroze 1
 arousement 1
 angletouch 1
@@ -13645,7 +13645,7 @@ anesthesia
 abeam
 automa 1
 abolition 3
-annuler 2
+annuler 3
 anodontia 1
 allocable 1
 abys 3
@@ -16082,7 +16082,7 @@ adminiculum
 antiscale 2
 arteritis 1
 autocoenobium 3
-apocrita
+apocrita 1
 antischolasticism 2
 audibleness 2
 amharic 3
@@ -18750,7 +18750,7 @@ arche 3
 airships 3
 annulose
 archean
-archearl
+archearl 1
 andrew 2
 archebanc
 archebancs 1
@@ -19701,7 +19701,7 @@ acquittals 1
 argonauts 1
 antistate 1
 autobiographist
-ammoniate 1
+ammoniate 2
 armeniaceous
 anticathexis 1
 aristology 2
