@@ -4690,7 +4690,7 @@ fortitudes
 fixer 3
 fluey 1
 forefeeling 1
-fixidity 7
+fixidity 8
 fixing 2
 flannelleaf 2
 fixt 1
@@ -8373,7 +8373,7 @@ finickily 4
 foundations
 foliage 5
 fossilological 2
-forlain 3
+forlain 4
 fatten 4
 fetted 3
 flanning 1

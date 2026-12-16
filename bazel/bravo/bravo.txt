@@ -1562,7 +1562,7 @@ beknighting 1
 brummagem 5
 ballyhoo 1
 ballyrags
-bioelectrogenetic
+bioelectrogenetic 1
 belat
 ballised
 biradial 4
@@ -6843,7 +6843,7 @@ braying 3
 byously 1
 branchings 1
 blibe 3
-bruchid 3
+bruchid 4
 benignity 2
 blackmailed 4
 bacteriotoxic 3
