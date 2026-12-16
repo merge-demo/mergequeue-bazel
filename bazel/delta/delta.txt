@@ -14989,7 +14989,7 @@ dolomites 2
 diathermacy 1
 defogs
 dogdoms 2
-deprogram
+deprogram 1
 dissolving
 dogear 2
 dogears 1
