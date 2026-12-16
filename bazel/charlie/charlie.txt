@@ -11104,7 +11104,7 @@ chytridiosis 1
 chytroi 2
 chits 1
 chittack
-chitted
+chitted 1
 chitter
 chitterling
 chutney 1
