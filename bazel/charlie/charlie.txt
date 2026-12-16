@@ -13125,7 +13125,7 @@ carriage 1
 cyanochroic 1
 climbingfishes
 catchable 4
-cycases
+cycases 1
 cytogenies 2
 coverless
 cudgelled
