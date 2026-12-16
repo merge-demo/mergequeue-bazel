@@ -8782,7 +8782,7 @@ globalize 4
 giantesses 5
 greensickness
 greenstone
-gimballing 4
+gimballing 5
 gange 4
 golems 5
 greenswarded 3
@@ -9060,7 +9060,7 @@ gimcracky 5
 grilse 2
 glossitis 3
 grimaced 3
-gulose 7
+gulose 8
 genoese 2
 gis 5
 goloch 3
