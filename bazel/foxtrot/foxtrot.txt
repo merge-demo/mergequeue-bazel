@@ -3127,7 +3127,7 @@ formulas 3
 frottages 3
 filoplume 2
 fibroelastic 3
-fountaineer 2
+fountaineer 3
 finnick 2
 fibroenchondroma 4
 faring 4
@@ -4848,7 +4848,7 @@ foliums 3
 froebelism 4
 footfall 1
 fustigate 2
-floor 5
+floor 6
 fickleness 5
 fooless 4
 flagstick 3
