@@ -4935,7 +4935,7 @@ archdapifership 2
 auncel 4
 asexuals 5
 antimonide 1
-almsfolk
+almsfolk 1
 atame 1
 alluvivia 2
 arake
@@ -12854,7 +12854,7 @@ abjunction
 apinch 2
 angiotripsy
 angiotrophic 1
-antiepicenter 2
+antiepicenter 3
 angiport
 autoinductive
 ammoniticone
@@ -14622,7 +14622,7 @@ acrotic 1
 ambulation 1
 abacination 3
 abstractively 5
-anesthetize 1
+anesthetize 2
 adapid 1
 anabaptist 1
 antiaditis 1
