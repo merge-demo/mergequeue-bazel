@@ -7264,7 +7264,7 @@ beguard 2
 beta 1
 broombush 1
 bedraggle 1
-biogeographic 2
+biogeographic 3
 betacaine 1
 betacismus 1
 betag
@@ -8215,7 +8215,7 @@ bullfist
 brothership 3
 bespurt 2
 bulgaric
-biforate
+biforate 1
 biforking
 brombenzyl 1
 browache 1
