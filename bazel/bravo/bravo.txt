@@ -6310,7 +6310,7 @@ backswept 1
 benzalethylamine 2
 benzalphenylhydrazone 2
 beaconwise 4
-benzamide
+benzamide 1
 benzoxate 2
 badgerbrush 2
 benzamine 3
