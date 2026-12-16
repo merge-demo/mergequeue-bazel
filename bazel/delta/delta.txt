@@ -4678,7 +4678,7 @@ dreamsiness 1
 disintoxicate 5
 demythologization 1
 diplomatize 1
-demythologizer
+demythologizer 1
 duodecimal 5
 discretionally 2
 dees
