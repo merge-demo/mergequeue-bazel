@@ -7546,7 +7546,7 @@ cercolabes
 cercomonad 5
 cercomonadidae 1
 cercopid 2
-cercopithecid 1
+cercopithecid 2
 contracting 1
 cercopithecidae 1
 catodon 1
@@ -29646,7 +29646,7 @@ chat
 crocodility
 cattishly 1
 cognizer 1
-chemosterilant
+chemosterilant 1
 convulsiveness 2
 cotingid 1
 crocodylus
