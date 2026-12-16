@@ -11592,7 +11592,7 @@ cholecystostomy
 cholecystotomy
 choledochal 1
 culpability 1
-choledochoduodenostomy
+choledochoduodenostomy 1
 colpeurysis
 conformate 2
 collectorship
@@ -21068,7 +21068,7 @@ comsomol
 competingly 2
 cray 1
 countertheory
-comstockeries 1
+comstockeries 2
 castanet 2
 comtesse 2
 citrates 1
