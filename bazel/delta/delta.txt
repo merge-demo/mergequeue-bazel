@@ -3705,7 +3705,7 @@ dewlaps 1
 dehache 1
 dorsoepitrochlear 2
 dehypnotize
-dissonant 2
+dissonant 3
 disorganising 1
 desuetude 2
 defiantly
@@ -8617,7 +8617,7 @@ dyarchy 5
 deadbeat 4
 dehydrant 1
 drainless
-duckhouse 1
+duckhouse 2
 dyarchies 3
 disjunctor 4
 davis 1
@@ -13382,7 +13382,7 @@ depression 2
 deevey 1
 disquieter 2
 disquietingness
-dipicrylamine
+dipicrylamine 1
 disquietly 1
 disquietness 2
 disquietude
@@ -13613,7 +13613,7 @@ dalai 2
 defeasanced
 disservices 2
 disserving 1
-displacer
+displacer 1
 dissettle
 dissociality 1
 diagrydium 1
@@ -17132,7 +17132,7 @@ dryly 3
 discrediting
 dullish 1
 dematerialise
-divvers 1
+divvers 2
 drunkenness
 dero
 decuries 3
