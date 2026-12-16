@@ -4462,7 +4462,7 @@ fluency 2
 fingerlings 4
 fibroglioma 3
 fannings
-freeloads 3
+freeloads 4
 febricity 3
 fishplate 1
 feste 2
@@ -7435,7 +7435,7 @@ firefall 2
 floperoo 3
 forevalue 2
 firstship 3
-forcibility 5
+forcibility 6
 forcibleness 3
 filosa 3
 furnacite 3
@@ -8027,7 +8027,7 @@ flashbulb 3
 fungaceous 2
 forestal 2
 forestalling 2
-forestalls 4
+forestalls 5
 funerals 3
 flutterer 2
 fundraise 6
