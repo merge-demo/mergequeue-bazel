@@ -2994,7 +2994,7 @@ gendered 3
 galatine 1
 ghetti 2
 gasifier 4
-geologically 6
+geologically 7
 gondite 2
 gavialis 5
 gelly 4
@@ -3589,7 +3589,7 @@ glossa 1
 gambolled 1
 goniaster 1
 gnomelike 5
-gregarinaria 2
+gregarinaria 3
 gavial 3
 glutinose 2
 granulitization 2
@@ -7193,7 +7193,7 @@ grizzlies 2
 gutterwise 1
 gripman
 gainlessness 2
-gentoo 1
+gentoo 2
 grayest 2
 goodwillit 2
 gemellione 2
