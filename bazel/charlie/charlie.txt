@@ -11409,7 +11409,7 @@ chemotroph 1
 chlorpicrin 3
 chlorpromazine 5
 cheerfulsome
-ciboule
+ciboule 1
 chlorsalol 1
 confetto 2
 cabrioles 1
@@ -26238,7 +26238,7 @@ cossie 1
 cossnent 2
 contemn 2
 citydom
-costage
+costage 1
 costally 1
 costander
 costanoan
@@ -27496,7 +27496,7 @@ chumpiness 3
 cathartical
 cheongsam 2
 coal
-chimers 1
+chimers 2
 covariant
 colorism 1
 cathisma 1
