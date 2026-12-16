@@ -1605,7 +1605,7 @@ cretinization 1
 clothmaker 1
 callowman 1
 cleistogamic 1
-callowness 1
+callowness 2
 cholecystalgia 1
 clarice
 cinderella
@@ -9287,7 +9287,7 @@ chatti 2
 carbohydrates 1
 chattier
 cuspidors 1
-chairmending
+chairmending 1
 confragose 3
 chatties 4
 chattiest 4

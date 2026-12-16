@@ -1779,7 +1779,7 @@ deaving
 decolorization 1
 drydenism
 disregardfully 3
-dorsolum
+dorsolum 1
 dissevers
 divalence 1
 dissociated 2
@@ -10803,7 +10803,7 @@ drawnly 3
 directexamination
 diluteness
 decreement 3
-divaricatingly 2
+divaricatingly 3
 diseur 5
 directionalize 3
 directionally 1
@@ -13979,7 +13979,7 @@ dishboard 1
 dimolecular 1
 disannul 1
 disciplinant 2
-deoxidation 2
+deoxidation 3
 distorter 2
 druggister 2
 distorters 1
