@@ -1168,7 +1168,7 @@ acana 3
 antilopine
 anemophily 3
 acanonical 2
-antisupernaturalistic 1
+antisupernaturalistic 2
 acanthaceous 1
 aeacus
 applauses 1
@@ -1796,7 +1796,7 @@ agathism 3
 agapanthuses 1
 aluminum
 achlamydeae 2
-acentrous 2
+acentrous 3
 alizarine 3
 anastalsis
 acephali 1
@@ -3200,7 +3200,7 @@ approvement 1
 antiaggressively 2
 arty
 anamnia 1
-admonished
+admonished 1
 acropathy
 actualistic 1
 annamese 2
@@ -10150,7 +10150,7 @@ ambroid 1
 arboraceous 1
 ambrosiaceae 1
 adoptabilities 3
-ambrosias 1
+ambrosias 2
 argine 1
 ambrosiate
 affords
@@ -12870,7 +12870,7 @@ anglehook
 aphthitalite 3
 anglepod 1
 anglepods
-amianthine
+amianthine 1
 adffroze 1
 arousement 1
 angletouch 1
