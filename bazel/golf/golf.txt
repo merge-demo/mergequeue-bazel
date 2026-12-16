@@ -6813,7 +6813,7 @@ glossodynamometer
 goodwill 2
 gibel 2
 gravilea 1
-glycosyls
+glycosyls 1
 gonochorismal 6
 geryonia 4
 garle 6
@@ -8524,7 +8524,7 @@ grecian
 grues 2
 gressorious 4
 glycin 4
-geisha 2
+geisha 3
 graveolent 2
 gymnoderinae 4
 gozzan 5

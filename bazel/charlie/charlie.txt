@@ -2163,7 +2163,7 @@ camphocarboxylic
 camphoid 2
 choryos
 camphol 3
-campholic
+campholic 1
 compilatory 2
 coleorhiza 2
 camphols 1
@@ -15250,7 +15250,7 @@ cassique
 chaining 2
 clamcracker 1
 crabfish 1
-clame 1
+clame 2
 cheeseboard 2
 clamflat
 ctn

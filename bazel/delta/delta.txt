@@ -9822,7 +9822,7 @@ disenamour 1
 detonators 3
 descendant 1
 dinosaur 1
-dolphinfishes 2
+dolphinfishes 3
 dilutedly 2
 duresses 1
 dilutely 1
@@ -12888,7 +12888,7 @@ dysmnesia 2
 dysmorphophobia 2
 disquisiting 3
 dhikrs
-det 3
+det 4
 deceptible
 discepting 1
 dissatisfies 3

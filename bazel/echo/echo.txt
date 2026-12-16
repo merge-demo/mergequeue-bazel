@@ -3724,7 +3724,7 @@ ephemerons 3
 echelette 3
 exhaustivity 1
 egoistry
-embrittle 2
+embrittle 3
 enfranchised 1
 echinochrome 6
 escobilla
@@ -8734,7 +8734,7 @@ explodable 1
 equities 1
 equivalenced 2
 equivalent 2
-ensiles
+ensiles 1
 equivaluer 4
 exposited 1
 evulgation
