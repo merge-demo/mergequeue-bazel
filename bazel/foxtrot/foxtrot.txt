@@ -500,7 +500,7 @@ frieseite 5
 fiumara 4
 forcleave 2
 fakery 2
-flaxweed 3
+flaxweed 4
 foreconsider 1
 funbre 3
 friz 6
@@ -5744,7 +5744,7 @@ fels 5
 figureheadless 4
 fisher 3
 foredeserved 5
-farth 3
+farth 4
 fecket
 fringepod 1
 flyspecking 4
@@ -10873,7 +10873,7 @@ fractiously 1
 foreskins 5
 forehinting
 freestone 2
-flayer 2
+flayer 3
 furore
 fullish 1
 foeman 1
