@@ -2247,7 +2247,7 @@ gastrotome 3
 grifts 4
 glottology 1
 gefulltefish 2
-galax 2
+galax 3
 gonidiogenous 2
 gehlenite 3
 goblet 2
@@ -9874,7 +9874,7 @@ gasholder 3
 grasshoppers 2
 gemmae 3
 goodliest 2
-gravy 4
+gravy 5
 growth 3
 gastrochaena 5
 gladdens 2
