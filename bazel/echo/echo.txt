@@ -1537,7 +1537,7 @@ ethmoid 2
 endosternum 2
 exradio 3
 episcopised 1
-egoisticalness 2
+egoisticalness 3
 evoke 1
 embow 2
 encarnadine 5
@@ -6304,7 +6304,7 @@ electroengrave 1
 embolectomies 1
 enrober 5
 enrive 3
-enrockment 2
+enrockment 3
 eyeholes 1
 enroll 1
 enrollee 3
@@ -7404,7 +7404,7 @@ eyres 2
 epencephala 2
 embittering 2
 emprise 2
-ethidene
+ethidene 1
 enantiomorphously
 enskied 1
 electoral 3
