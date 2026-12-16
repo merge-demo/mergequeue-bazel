@@ -5991,7 +5991,7 @@ fixures 4
 flashness 4
 floorcloths 3
 fumid 4
-fluidizing 2
+fluidizing 3
 folkways 3
 foreplays 1
 fawny 6
@@ -10457,7 +10457,7 @@ ferruling 1
 farrant 1
 frontiersmen 3
 flnerie 3
-foregoer 4
+foregoer 5
 forbodes
 fosterland 2
 fibroin 1
@@ -11244,7 +11244,7 @@ forerunnings 1
 frontispieces 2
 fucivorous 3
 funmaking 3
-flit 1
+flit 2
 flakeless 6
 famble 2
 faciest 2
