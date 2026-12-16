@@ -5994,7 +5994,7 @@ fumid 4
 fluidizing 2
 folkways 3
 foreplays 1
-fawny 5
+fawny 6
 fluidrachm 5
 fidia 4
 fireproof 1
@@ -7645,7 +7645,7 @@ forefinger 3
 figary 1
 fixed
 fritillaries 2
-floruits 3
+floruits 4
 faeculence 3
 foreimagination 2
 flashlike 2
