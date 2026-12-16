@@ -9757,7 +9757,7 @@ chelator
 chelerythrine 1
 collisions 2
 conjunctiva 2
-chelicer 2
+chelicer 3
 cysts
 chelide 1
 csardas 1
@@ -13840,7 +13840,7 @@ cingula 3
 chazzan
 chorei 1
 chronogenetic 3
-cheapie 1
+cheapie 2
 contiguously
 carina
 cingulectomy 2

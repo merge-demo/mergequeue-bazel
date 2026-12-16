@@ -10368,7 +10368,7 @@ gullery 1
 grasshook 1
 gingerwort
 grike 4
-gapingstock
+gapingstock 1
 gullets 4
 generators 3
 giddied 3
