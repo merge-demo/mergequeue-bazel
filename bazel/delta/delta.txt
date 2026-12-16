@@ -841,7 +841,7 @@ danielle 3
 dalbergia 1
 demonetizes 2
 demicylindrical 3
-delignate
+delignate 1
 danism 1
 disheartenment 2
 dreamtime
@@ -4678,7 +4678,7 @@ dreamsiness 1
 disintoxicate 5
 demythologization 1
 diplomatize 1
-demythologizer
+demythologizer 1
 duodecimal 5
 discretionally 2
 dees
@@ -9254,7 +9254,7 @@ docibleness 2
 dier 4
 dyer 1
 dementis 3
-dochmii
+dochmii 1
 dieresis 3
 dihydrazone 1
 disemic
