@@ -7535,7 +7535,7 @@ greenbone 4
 gorbellies 4
 gymnast 3
 governmental 4
-garageman 3
+garageman 4
 gangman 2
 goldsmithing 8
 gunyah 2
@@ -9331,7 +9331,7 @@ gigantostracan 3
 grinder 1
 geomagnetically 5
 grond 3
-gront 1
+gront 2
 gamodeme 3
 genuflect 4
 gangtide 5
@@ -10561,7 +10561,7 @@ goustie 4
 gemmiest 1
 gatepost 2
 glyphs 5
-guanays 3
+guanays 4
 gunmaking 4
 gaun 2
 gerbo 1

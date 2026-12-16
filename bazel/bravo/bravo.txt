@@ -280,7 +280,7 @@ back 1
 brachiocubital 2
 backache 2
 burrknot 3
-bocardo 2
+bocardo 3
 backadation
 brumbies 2
 blossomy 1
@@ -6461,7 +6461,7 @@ broached 3
 bletted 1
 burge 2
 backdate 2
-bellon 5
+bellon 6
 bepatched 2
 bettergates 3
 bailo 2
@@ -13370,7 +13370,7 @@ backshift 4
 bothrenchyma 3
 bluenoses 1
 billsticker 2
-bandage 2
+bandage 3
 benjamite 2
 bothriocephalus 2
 brosimum 1
