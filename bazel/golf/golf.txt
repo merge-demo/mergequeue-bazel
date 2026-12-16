@@ -127,7 +127,7 @@ gyros 1
 gangrening 5
 gadroonage 2
 gadrooning 6
-gersum 5
+gersum 6
 glacises 1
 granulize 2
 gageable 5
@@ -8640,7 +8640,7 @@ guttered 4
 grip 2
 gladdy 2
 grantee 3
-greaseproofness 6
+greaseproofness 7
 gastronomical 2
 gests 2
 grizzliness 3
