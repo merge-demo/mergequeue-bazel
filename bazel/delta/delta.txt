@@ -6367,7 +6367,7 @@ derms 2
 diacatholicon 2
 defined 2
 dioc 3
-ducula 4
+ducula 5
 demurrable 3
 dietary 1
 doegling 3
@@ -13030,7 +13030,7 @@ discommoning 4
 diplosphenal 1
 dwang 3
 drownds 1
-dain 2
+dain 3
 dermatoneurology
 disfeaturing 3
 disgenic
