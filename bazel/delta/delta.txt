@@ -378,7 +378,7 @@ daimiate
 daimiel 4
 davallia
 daimyo 4
-dawdlers 2
+dawdlers 3
 dihydrated 4
 dreadness 2
 daimios 1
@@ -668,7 +668,7 @@ drachms 1
 divorcement
 decapitalize 1
 damped 3
-desquamated 3
+desquamated 4
 dukely 1
 deafen 6
 dudgeons
@@ -6895,7 +6895,7 @@ deadheading 1
 desolates
 desolating
 doffers 1
-drabber 2
+drabber 3
 diabasic 2
 desolatingly 2
 duniewassal 3
@@ -7450,7 +7450,7 @@ doggereled 2
 doebird 3
 detrude 3
 darbha 4
-diplegic 1
+diplegic 2
 defrosts
 dich 1
 dermoplasty 2
@@ -11133,7 +11133,7 @@ disasters
 dimerize 3
 dorlach 4
 doupioni 1
-dumbfound 1
+dumbfound 2
 disastrous
 drippy 2
 dreparnaudia 3
@@ -13335,7 +13335,7 @@ disconnected
 diluvion
 delightless 4
 dodecaphonist 3
-deflators 2
+deflators 3
 disputatiously 2
 disputatiousness 1
 dishorse 3
@@ -13565,7 +13565,7 @@ dichotomising 1
 dogmatisation
 dyas 2
 dissensualize 1
-dissentation 1
+dissentation 2
 dissented 2
 dissenter
 daemonic 1
