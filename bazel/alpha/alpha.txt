@@ -4293,7 +4293,7 @@ adrenocorticotrophic
 ammonolysis 1
 afterstain 2
 albuminosis 2
-adrenocorticotropic
+adrenocorticotropic 1
 anthracolithic 1
 astructive 1
 adstipulate 2
@@ -12011,7 +12011,7 @@ anarchist 2
 anarchists 2
 anarcho 1
 antisophistry
-atrium 2
+atrium 3
 aboriginals 3
 alpha
 amphithalmi
@@ -21942,7 +21942,7 @@ anatripsis 1
 austerus 1
 associativeness 1
 amplify 1
-armoring 1
+armoring 2
 associativity 3
 adicity
 autochthones
