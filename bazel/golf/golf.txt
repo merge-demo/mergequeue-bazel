@@ -3118,7 +3118,7 @@ gumdrops 5
 gomuti 3
 gymnocidium 3
 gastful 1
-guffaws 3
+guffaws 4
 gullage
 gurglet 6
 grees
@@ -8164,7 +8164,7 @@ granulocyte 3
 gerontal
 galbanum 5
 generalissimo 3
-grager
+grager 1
 gironde 2
 gordiaceous 1
 granulocytic 2
