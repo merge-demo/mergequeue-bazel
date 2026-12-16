@@ -4049,7 +4049,7 @@ dislikelihood 2
 duologue 1
 deliberateness 2
 dismalest 2
-deposited 3
+deposited 4
 disvantage 1
 delicate 1
 disposingly 1
@@ -5828,7 +5828,7 @@ dujan 1
 disambiguation 1
 drengh 3
 deploration
-dismarshall 4
+dismarshall 5
 disauthentic 1
 dextrocerebral 2
 depositors 2
@@ -7700,7 +7700,7 @@ druery 2
 dealerdom
 deviled 1
 dallis 2
-demonically
+demonically 1
 devilet 4
 duits
 dismembrate 1
