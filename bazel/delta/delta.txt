@@ -10757,7 +10757,7 @@ drainspout 1
 drools 2
 discomfiture 2
 dipsomaniac
-dietotherapeutics
+dietotherapeutics 1
 dipsomaniacs 1
 diestrual
 dipsopathy 2
