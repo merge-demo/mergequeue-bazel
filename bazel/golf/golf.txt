@@ -4915,7 +4915,7 @@ greensand 1
 grudge
 ginghams 2
 greeter 4
-glaizie 4
+glaizie 5
 glaga 5
 geologies 2
 glagolic
@@ -6466,7 +6466,7 @@ goldentop 1
 glochideous 2
 grapewise 4
 governor 2
-golder 3
+golder 4
 glimpse 1
 grower 4
 goldfinny 5
@@ -6591,7 +6591,7 @@ ghostwrite 1
 gingivolabial 1
 gynandrian 2
 gelsemin 5
-guff 3
+guff 4
 gruis 3
 gawkiest
 geldesprung 2
@@ -6881,7 +6881,7 @@ gaposises 1
 goniatitic 4
 grainman 4
 goshen 2
-gynandroid 5
+gynandroid 6
 garrotes 5
 garfish
 gregarina 3
@@ -7220,7 +7220,7 @@ gloze 3
 grater 3
 gonial 5
 gratin 5
-globosite 4
+globosite 5
 gymnocarpous 2
 gizzen 4
 galahad 2
@@ -10373,7 +10373,7 @@ gullets 4
 generators 3
 giddied 3
 gargoyled 4
-gallflower 3
+gallflower 4
 garbanzos 2
 giambeux 2
 gonyalgia 2
