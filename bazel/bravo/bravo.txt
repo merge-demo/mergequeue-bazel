@@ -2267,7 +2267,7 @@ brownly 1
 barbastelle
 barbate 2
 beblister 2
-boiled
+boiled 1
 bucculatrix 2
 barbatimao 1
 branchiosaurian 5
@@ -7982,7 +7982,7 @@ burntly 1
 bicycular 1
 biciliated
 bicylindrical
-boodler 1
+boodler 2
 beatus 2
 bicipital 2
 bewilderedness
@@ -12753,7 +12753,7 @@ burdalone 1
 bucorvinae 3
 becloaked 3
 bioelectric
-bullneck 1
+bullneck 2
 bitstocks 2
 biparous 2
 boce 2
