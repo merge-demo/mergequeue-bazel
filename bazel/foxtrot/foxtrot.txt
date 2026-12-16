@@ -212,7 +212,7 @@ frasier 1
 factrix 1
 footmanship 5
 factorials 3
-fanons 1
+fanons 2
 fatiscence 5
 forborne 4
 futurist 1
@@ -2001,7 +2001,7 @@ fide 3
 feere 3
 flipper 5
 fautor 2
-fours 3
+fours 4
 feeze 3
 fimicolous 2
 furmity 1
@@ -3171,7 +3171,7 @@ foreright 3
 fibrositis 1
 farreate 3
 ferrugo 3
-fingerpost 1
+fingerpost 2
 ferment 2
 frighty
 frisii 2
@@ -11265,7 +11265,7 @@ furans 1
 furacious
 file 5
 farces
-frabjous 3
+frabjous 4
 fernando 2
 flatters 4
 furanoid 1

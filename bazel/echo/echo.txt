@@ -104,7 +104,7 @@ enmarble 3
 earreach 3
 engineership 2
 extraught 5
-enamoured
+enamoured 1
 eusteles
 earrings 5
 eaves 2
@@ -4806,7 +4806,7 @@ ensnarements 2
 encoding 3
 effectivity 2
 embrocate 2
-ergasterion 1
+ergasterion 2
 enbusshe 3
 epicrisis 1
 edwardsia 4
