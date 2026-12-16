@@ -2264,7 +2264,7 @@ forgetters
 fenchene 2
 favn 1
 feluccas 3
-ficoid
+ficoid 1
 facaded 1
 florentinism 3
 flatulence 1
@@ -3462,7 +3462,7 @@ frauds 2
 fifties 2
 fiftieth 2
 florilegia 3
-figeater 3
+figeater 4
 floriate 3
 fascisti 4
 freesp 2
