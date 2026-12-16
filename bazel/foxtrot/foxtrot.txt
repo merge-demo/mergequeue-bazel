@@ -5562,7 +5562,7 @@ fluorite 2
 fascicle 1
 fibbing 1
 felon 1
-foliaceous 4
+foliaceous 5
 fungic 1
 familiary 2
 flacourtiaceae 3
@@ -5929,7 +5929,7 @@ freyr 3
 factitude 6
 familic 3
 frats 2
-fructiferous 4
+fructiferous 5
 flannelflower 5
 fineable 1
 flaughts
