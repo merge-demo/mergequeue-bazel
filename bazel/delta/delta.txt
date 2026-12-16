@@ -3676,7 +3676,7 @@ degorge 3
 degradative 2
 degraded 2
 degradement 1
-dozing 1
+dozing 2
 depsid 2
 disrupt
 decimalisation 1
@@ -4480,7 +4480,7 @@ deerstalker 2
 demibob 1
 dendrological 3
 demibuckram
-dysprosium 3
+dysprosium 4
 decadentism 3
 demicanon 1
 dishling
@@ -6511,7 +6511,7 @@ dactylogram 1
 demounted 2
 disanney
 dynamited 3
-demonist
+demonist 1
 doxological 1
 descends 1
 deviability 4
@@ -13483,7 +13483,7 @@ debenture
 ditrigonal
 dizygous 1
 disruddered 3
-disruly 2
+disruly 3
 dehepatize 1
 dairymaid 6
 disquietedness 2
