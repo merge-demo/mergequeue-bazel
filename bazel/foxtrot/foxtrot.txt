@@ -78,7 +78,7 @@ flysch 3
 fordeal 5
 fullfaces
 facundity 3
-facemark 2
+facemark 3
 flunkeyhood 1
 flocklike 2
 forme 8
