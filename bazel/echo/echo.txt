@@ -6232,7 +6232,7 @@ enological 4
 enterclose 4
 execs 2
 ellipsoid
-erasure
+erasure 1
 exodist 1
 enophthalmus 3
 enorm 3
