@@ -2001,7 +2001,7 @@ fide 3
 feere 3
 flipper 5
 fautor 2
-fours 3
+fours 4
 feeze 3
 fimicolous 2
 furmity 1
@@ -9859,7 +9859,7 @@ firebricks 2
 females 1
 fricando 2
 fakement 1
-feminize 4
+feminize 5
 funge 3
 feria 2
 fundatorial 2
