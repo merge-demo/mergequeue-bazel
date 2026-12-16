@@ -1411,7 +1411,7 @@ axilemmata 3
 accessioner 2
 accessive 3
 anoplocephalic 1
-aurichalcum
+aurichalcum 1
 awlessness 1
 alg 2
 aaru 2
@@ -12125,7 +12125,7 @@ antihumanist 3
 anatheme
 anatidae 3
 anatifer
-adumbrellar 1
+adumbrellar 2
 aggradational 2
 anatole 2
 abought 1
@@ -17447,7 +17447,7 @@ appalachians
 abominating 3
 automower 2
 athyris 3
-arriving
+arriving 1
 appalling 1
 alanin 1
 assigneeship
