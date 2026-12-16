@@ -6877,7 +6877,7 @@ consultee
 celotomies 1
 clonks
 cloze 2
-celsian 1
+celsian 2
 cashbox 1
 celt 1
 celtiberi 2
@@ -20052,7 +20052,7 @@ commentable 1
 catchments 1
 commentarialism
 corky 2
-chatoyance 1
+chatoyance 2
 covin
 cragsmen 1
 commentative 1
@@ -21773,7 +21773,7 @@ charkas
 conductional
 coquitos
 clambered
-climatotherapies
+climatotherapies 1
 couleur 1
 conductometer
 clerkish 2
@@ -22728,7 +22728,7 @@ consanguine 1
 coinsured 1
 chevise 2
 consanguinean 3
-caballeros 1
+caballeros 2
 consanguineous 1
 consanguineously
 caulocarpous 1
@@ -26768,7 +26768,7 @@ countercurrent 2
 countercurrently
 cubitometacarpal 2
 capelocracy
-countercurrentwise 1
+countercurrentwise 2
 conversant
 counterdance 4
 counterdeclaration
@@ -28057,7 +28057,7 @@ cramming 1
 chameleonic 2
 crammingly 2
 cramoisies 2
-cramp
+cramp 1
 cramped 2
 colonalgia 4
 cloriodid 1
@@ -31373,7 +31373,7 @@ curiate 1
 chromocollotypy
 clothespin
 chaetopodous 4
-criosphinges 1
+criosphinges 2
 cothurnate 1
 curie 1
 curiet
