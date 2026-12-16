@@ -13370,7 +13370,7 @@ backshift 4
 bothrenchyma 3
 bluenoses 1
 billsticker 2
-bandage 2
+bandage 3
 benjamite 2
 bothriocephalus 2
 brosimum 1
