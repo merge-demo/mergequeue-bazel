@@ -3375,7 +3375,7 @@ deflagrable 1
 desophistication 3
 dialling 2
 decolor
-disrestore 1
+disrestore 2
 dynagraph 2
 dithionate 1
 deflagrator 1
@@ -4400,7 +4400,7 @@ dizening 2
 drawk 3
 demeanor 1
 doit 2
-disallowableness
+disallowableness 1
 disembark 1
 demeanored 2
 dissidents
