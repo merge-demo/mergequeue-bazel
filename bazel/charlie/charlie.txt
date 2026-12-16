@@ -7389,7 +7389,7 @@ cephalophine 1
 cryostats
 cervisia 3
 consorted 1
-cryoprobe
+cryoprobe 1
 cephalopoda
 clodded
 convolvulinolic 2
