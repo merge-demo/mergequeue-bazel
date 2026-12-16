@@ -5699,7 +5699,7 @@ demigods 1
 desterilized 1
 dialysed 2
 disposit 1
-deplenish
+deplenish 1
 dialup 2
 depleteable 2
 decapodan 3
