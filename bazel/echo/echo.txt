@@ -5214,7 +5214,7 @@ expedition 3
 endogenous 3
 enlistment 3
 electo
-embroider 4
+embroider 5
 endoglobular 2
 eleme 1
 existibility 2
