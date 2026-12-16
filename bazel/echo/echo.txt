@@ -12634,7 +12634,7 @@ electrophore 4
 eranthemum 1
 extramurally 5
 emeus 2
-elephantidae
+elephantidae 1
 equiaxial 2
 epexegeses 3
 exodic
@@ -13884,7 +13884,7 @@ eucalyptus 3
 enviers 1
 extraessential
 extrafine 3
-espied 2
+espied 3
 eeyuck 4
 extragalactic 3
 enteraden 4
