@@ -3645,7 +3645,7 @@ adroitest
 adenolymphocele 2
 asexualized 1
 angelship 1
-adenoliomyofibroma 3
+adenoliomyofibroma 4
 aracari 1
 anarch 1
 agentry 1
@@ -8414,7 +8414,7 @@ aortostenosis
 alkahest 1
 agalaxy
 agistment 3
-allopath
+allopath 1
 advertency 4
 assoin 1
 apologised 1
@@ -21629,7 +21629,7 @@ alkalizes 4
 acetometrically 1
 anisomerous
 assayable
-afterpotential 1
+afterpotential 2
 argyroneta 1
 assayed 3
 aphonous 4
@@ -21906,7 +21906,7 @@ assman 1
 antiproductively 1
 assmanship 2
 angeleyes 2
-associability 3
+associability 4
 acceptably 2
 associable 2
 anchietin 2
