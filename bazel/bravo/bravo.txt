@@ -2567,7 +2567,7 @@ bootie 1
 bronzesmith
 banzai 2
 baris
-bodefulness
+bodefulness 1
 bearleap
 bromating 1
 behowls
