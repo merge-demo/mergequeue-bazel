@@ -1911,7 +1911,7 @@ brevipen 1
 bandore
 baselard 5
 balsa 3
-bandrol
+bandrol 1
 beatific 1
 befuddles 5
 bonniest 2
@@ -7678,7 +7678,7 @@ bezpopovets 1
 barged
 boatbuilder 3
 bountiousness 2
-bezzle
+bezzle 1
 blackmailing 1
 brachydactylous 3
 bumblebee 1
@@ -15107,7 +15107,7 @@ balter
 bulging
 berlina 1
 breviconic 1
-bunkered 4
+bunkered 5
 brevilingual
 bestirring 1
 besmearer 2
