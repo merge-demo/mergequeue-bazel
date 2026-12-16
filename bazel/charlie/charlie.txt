@@ -10692,7 +10692,7 @@ chimneyman 3
 chimneypiece 1
 chimopelagic
 chymotrypsinogen 2
-creedalism 1
+creedalism 2
 coilsmith
 canthari 1
 cisgangetic 1
@@ -29733,7 +29733,7 @@ cronet 1
 christianity 1
 crony 3
 collaboration
-chinar
+chinar 1
 compactify 1
 cuartillo
 communicated
@@ -31584,7 +31584,7 @@ curtilage 2
 curtsied 1
 curucaneca
 catcalled
-curucucu
+curucucu 1
 canadol 2
 curucui 1
 copromisor 4
