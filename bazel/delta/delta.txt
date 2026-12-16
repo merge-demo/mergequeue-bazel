@@ -587,7 +587,7 @@ damfool 4
 div 4
 digenea 2
 dodecaheddra 2
-diwata 3
+diwata 4
 decopperization 1
 downweight 2
 desmopathologist 1
@@ -1462,7 +1462,7 @@ dictional 2
 disinfect
 durain 1
 dihydrosphingosine 2
-domical
+domical 1
 deltation 3
 dietotoxicity 2
 dawtit
@@ -4725,7 +4725,7 @@ datatypes
 dunt 3
 desperateness 1
 disnaturalize 1
-dolente 3
+dolente 4
 diamondwise 2
 diffareation 3
 disrelish 1
