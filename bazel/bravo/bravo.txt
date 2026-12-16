@@ -2215,7 +2215,7 @@ bung 3
 bandgap 2
 barbara
 barbary 3
-baculiferous
+baculiferous 1
 blastier 1
 bast
 ballism 2
@@ -6266,7 +6266,7 @@ besmiling
 beshames 1
 brachycatalectic 2
 bucolics 2
-benthal 4
+benthal 5
 birkie
 beaverwood 1
 beys 1
@@ -10555,7 +10555,7 @@ blathers 1
 bazookamen 2
 biomicroscopy 2
 bivinyls
-bermudians 2
+bermudians 3
 bezoardic 1
 bespeech
 baptisteries 1
@@ -14515,7 +14515,7 @@ branchicolous 1
 besoothing
 branchiest
 blizz 1
-branchiferous 1
+branchiferous 2
 birthrates 1
 broma 1
 binman 3
