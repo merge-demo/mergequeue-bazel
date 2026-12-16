@@ -8112,7 +8112,7 @@ epiprecoracoid 3
 extrude 3
 elegant 1
 epipterous 3
-epipubis 3
+epipubis 4
 expostulations 2
 erminois 4
 esterifying 1
@@ -10739,7 +10739,7 @@ epornitic 4
 eulachans 3
 eulamellibranchiata 1
 electrical
-exanthemas 2
+exanthemas 3
 ethylenically 2
 etrier 1
 excelled 3
@@ -13186,7 +13186,7 @@ enties 3
 expiation 1
 ensilate 1
 expiational 2
-expiators 2
+expiators 3
 expirate 3
 endostracal 2
 echinopsine 2
@@ -13410,7 +13410,7 @@ escalates 1
 excitatory 1
 evilmouthed
 emaciates 4
-eltime 2
+eltime 3
 espadrilles 2
 energizer 5
 embruted 1
