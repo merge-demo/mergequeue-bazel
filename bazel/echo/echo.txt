@@ -8112,7 +8112,7 @@ epiprecoracoid 3
 extrude 3
 elegant 1
 epipterous 3
-epipubis 3
+epipubis 4
 expostulations 2
 erminois 4
 esterifying 1
