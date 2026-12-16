@@ -5828,7 +5828,7 @@ dujan 1
 disambiguation 1
 drengh 3
 deploration
-dismarshall 4
+dismarshall 5
 disauthentic 1
 dextrocerebral 2
 depositors 2
@@ -7700,7 +7700,7 @@ druery 2
 dealerdom
 deviled 1
 dallis 2
-demonically
+demonically 1
 devilet 4
 duits
 dismembrate 1
@@ -11403,7 +11403,7 @@ distrouser 1
 decarbonate
 disciplinatory 1
 datchas 3
-disciples 4
+disciples 5
 discipling 4
 disciplining 3
 depopulator 1
@@ -15586,7 +15586,7 @@ doodlers 3
 doodlesack 5
 demeanors 5
 dentolingual 1
-deconcatenate 1
+deconcatenate 2
 drying 5
 determinedly 4
 dool 2

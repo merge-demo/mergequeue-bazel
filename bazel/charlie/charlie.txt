@@ -7259,7 +7259,7 @@ cancrizans 2
 centum 2
 colorcaster
 cancellate 1
-copopsia 1
+copopsia 2
 catarinite 1
 cryptococcal 2
 cohobated 2
@@ -10747,7 +10747,7 @@ chindee
 chindi 1
 chined
 centraxonia
-chinela
+chinela 1
 chlor
 chines
 counterraising 1
@@ -25258,7 +25258,7 @@ culmigenous 2
 corkages 2
 corkboard 2
 conventionalized 1
-chachapuya
+chachapuya 1
 corker
 corkers
 corkier 1
@@ -25504,7 +25504,7 @@ coromell
 chronoscopv
 coronach 3
 coronachs 1
-coronadite 1
+coronadite 2
 coronado 1
 coronados 1
 coronae 4

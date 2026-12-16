@@ -3638,7 +3638,7 @@ blackball 1
 budded 1
 bumbleberry 1
 betacism 2
-brazenfacedly 1
+brazenfacedly 2
 botchery 1
 billheads 3
 bioplasm 1
@@ -6148,7 +6148,7 @@ bushlands 4
 bravo 2
 bisexuals 1
 benefices 3
-blackthorn
+blackthorn 1
 bluebonnet 2
 baccarat 2
 bromvoel 2
@@ -6591,7 +6591,7 @@ blastular 3
 bere 1
 butterbox 3
 brotula 1
-beetlers 4
+beetlers 5
 bacharach 3
 bukh 3
 bodyplate 1
@@ -7572,7 +7572,7 @@ biplicate 5
 bleater 2
 burele
 bywalker 1
-brakeages 1
+brakeages 2
 bibliophage 1
 bewhiten 2
 bifocals 1
@@ -7631,7 +7631,7 @@ britishness
 biacetylene 3
 backened 1
 biogenies 4
-beeper 1
+beeper 2
 burgling
 bewraps 1
 basilisks
@@ -15406,7 +15406,7 @@ bertha 4
 boloing 2
 bechauffeur
 bichir 2
-bimonthly
+bimonthly 1
 babajaga 3
 brigs
 bootlicks 1
