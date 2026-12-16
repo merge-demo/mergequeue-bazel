@@ -732,7 +732,7 @@ enormity 3
 economized 1
 enharmonical 3
 elucidated
-esthesises 6
+esthesises 7
 edifice 2
 extramolecular
 ensamples 3
@@ -1367,7 +1367,7 @@ excludability 4
 earlocks 1
 ethylated 2
 enopla 2
-exemplupla 3
+exemplupla 4
 eucalyptol 2
 echelon 2
 examinative 7
@@ -2718,7 +2718,7 @@ evovae 2
 electiveness
 enchodontid 3
 exogastritis 2
-electrotype 2
+electrotype 3
 entosphenoid 2
 electrotypy
 enolase
@@ -3791,7 +3791,7 @@ espigle 3
 enecate 4
 explored 1
 emceeing
-escalader 2
+escalader 3
 enquirer
 emcumbering 1
 eyewater 1

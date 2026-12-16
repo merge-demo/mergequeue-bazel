@@ -13015,7 +13015,7 @@ antioptimistic 1
 anhalouidine 2
 antisimoniacal 1
 annihilable 2
-anharmonic 1
+anharmonic 2
 abbreviating
 aluniferous
 aeroballistics
@@ -17806,7 +17806,7 @@ assertory 1
 anastatic 1
 apposability 1
 anthranone 1
-aegialitis
+aegialitis 1
 attacapan 2
 appose 1
 appeasable 2
