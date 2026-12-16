@@ -4771,7 +4771,7 @@ bedral 4
 bedraping
 bedread 1
 bedrench 2
-baldling
+baldling 1
 blast 1
 bed 6
 bedribble 5
@@ -6148,7 +6148,7 @@ bushlands 4
 bravo 2
 bisexuals 1
 benefices 3
-blackthorn
+blackthorn 1
 bluebonnet 2
 baccarat 2
 bromvoel 2
