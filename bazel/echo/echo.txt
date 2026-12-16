@@ -5776,7 +5776,7 @@ etherol 2
 extinguish 4
 ephorus 2
 enticers 2
-englacial
+englacial 1
 expose
 embossments 1
 esophagomalacia 5
