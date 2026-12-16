@@ -12854,7 +12854,7 @@ abjunction
 apinch 2
 angiotripsy
 angiotrophic 1
-antiepicenter 2
+antiepicenter 3
 angiport
 autoinductive
 ammoniticone
