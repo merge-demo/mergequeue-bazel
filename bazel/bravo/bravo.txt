@@ -1911,7 +1911,7 @@ brevipen 1
 bandore
 baselard 5
 balsa 3
-bandrol
+bandrol 1
 beatific 1
 befuddles 5
 bonniest 2
