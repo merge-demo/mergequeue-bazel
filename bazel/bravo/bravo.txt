@@ -4275,7 +4275,7 @@ bestialism 2
 beballed 1
 barretter 2
 bebang 1
-bebeerus 2
+bebeerus 3
 bryonin 4
 bizarre 2
 bewitchery 3
@@ -5796,7 +5796,7 @@ batfish 2
 bimetallism 2
 berengelite 5
 bonasa 4
-bellhouse 2
+bellhouse 3
 belli 1
 buckstone 3
 bellyache 2
@@ -9220,7 +9220,7 @@ bobbinet
 besting 2
 biphenylene 5
 biphenol 1
-bashfulness 1
+bashfulness 2
 bipinnariae 1
 bastnasite 4
 biordinal 1
@@ -10503,7 +10503,7 @@ bainie 3
 blastomycete 1
 benignities 2
 beadsmen 2
-blastoneuropore 2
+blastoneuropore 3
 bombinate
 billionaire 1
 bogan 1
@@ -11648,7 +11648,7 @@ beigy
 boatmanship 4
 boatmen 1
 boats 2
-boatsetter 5
+boatsetter 6
 bisymmetric 1
 badju
 boatsteerer 2
@@ -16718,7 +16718,7 @@ baronetise 1
 biguanide 2
 balaam 4
 basilicae 1
-blowcase 4
+blowcase 5
 breithauptite 3
 biospheres 2
 bolyaian
