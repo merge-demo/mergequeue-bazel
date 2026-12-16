@@ -1868,7 +1868,7 @@ gateposts 5
 gatewaying 4
 gatetender 5
 gawain 4
-ghibellinism 5
+ghibellinism 6
 gallonage 2
 gill 3
 gawkihood 5
@@ -3224,7 +3224,7 @@ gerah 2
 goodwily 3
 gloppen 2
 grammies 1
-geraniums 2
+geraniums 3
 gebur 3
 galoping 2
 giron 2
@@ -3429,7 +3429,7 @@ gerrymander 2
 gorgons 1
 goldwater 5
 gerrymanders 2
-guilts 5
+guilts 6
 genitofemoral 3
 goldenrod 3
 gers 4
@@ -6813,7 +6813,7 @@ glossodynamometer
 goodwill 2
 gibel 2
 gravilea 1
-glycosyls
+glycosyls 1
 gonochorismal 6
 geryonia 4
 garle 6

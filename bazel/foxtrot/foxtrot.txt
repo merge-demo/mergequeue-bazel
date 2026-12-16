@@ -1526,7 +1526,7 @@ flagellaria 6
 freely 3
 faurd 2
 foreseat 1
-feedbox 4
+feedbox 5
 flippant 1
 foodless 4
 fanfaron
@@ -4690,7 +4690,7 @@ fortitudes
 fixer 3
 fluey 1
 forefeeling 1
-fixidity 7
+fixidity 8
 fixing 2
 flannelleaf 2
 fixt 1
@@ -6976,7 +6976,7 @@ fissicostate 4
 formylation 2
 franks 3
 foetus 2
-foments 6
+foments 7
 fussiness 1
 fortuity 1
 fordless 5
@@ -7926,7 +7926,7 @@ firy 3
 fantasticness 1
 federalisation 3
 fopdoodle 3
-freeheartedness 4
+freeheartedness 5
 foreshadow 5
 filibustering 3
 frisket 1
@@ -8373,7 +8373,7 @@ finickily 4
 foundations
 foliage 5
 fossilological 2
-forlain 3
+forlain 4
 fatten 4
 fetted 3
 flanning 1
