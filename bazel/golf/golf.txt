@@ -188,7 +188,7 @@ gelled 2
 garred 1
 going 4
 glaky 4
-glede 1
+glede 2
 garbage 4
 gager 3
 governessdom 3
@@ -8357,7 +8357,7 @@ gopherroot 3
 gripy 2
 guamachil
 grasshouse 2
-gulling 2
+gulling 3
 globeflower 2
 gravest 1
 graminaceae 1
@@ -10111,7 +10111,7 @@ gnotobiologies 6
 grouping 3
 gaskets 4
 gabe 1
-gauderies 4
+gauderies 5
 grummels 3
 granado 3
 guetre 5
