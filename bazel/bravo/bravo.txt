@@ -4771,7 +4771,7 @@ bedral 4
 bedraping
 bedread 1
 bedrench 2
-baldling
+baldling 1
 blast 1
 bed 6
 bedribble 5
@@ -6148,7 +6148,7 @@ bushlands 4
 bravo 2
 bisexuals 1
 benefices 3
-blackthorn
+blackthorn 1
 bluebonnet 2
 baccarat 2
 bromvoel 2
@@ -7264,7 +7264,7 @@ beguard 2
 beta 1
 broombush 1
 bedraggle 1
-biogeographic 2
+biogeographic 3
 betacaine 1
 betacismus 1
 betag
@@ -7631,7 +7631,7 @@ britishness
 biacetylene 3
 backened 1
 biogenies 4
-beeper 1
+beeper 2
 burgling
 bewraps 1
 basilisks
@@ -8215,7 +8215,7 @@ bullfist
 brothership 3
 bespurt 2
 bulgaric
-biforate
+biforate 1
 biforking
 brombenzyl 1
 browache 1
