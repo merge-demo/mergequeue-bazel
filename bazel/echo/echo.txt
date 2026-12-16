@@ -769,7 +769,7 @@ ecoute 2
 exscinding 3
 ecphonema 2
 emotes 5
-echinal 4
+echinal 5
 euomphalid
 egger 2
 ecrase 3
