@@ -7588,7 +7588,7 @@ cerebrated
 cosmopolite
 cycloparaffin
 chivaried 2
-chiasmodontidae 1
+chiasmodontidae 2
 charer 1
 cerebrations 1
 cerebricity 2
@@ -7779,7 +7779,7 @@ certiorate 1
 certis 2
 certitudes 1
 circularized
-certosa
+certosa 1
 certose 1
 certosina
 canewares 1
@@ -10969,7 +10969,7 @@ churchgo 2
 commenceable
 chiropody 4
 cheekish
-comitatus
+comitatus 1
 chiropodial
 chiropodic 2
 chiropodical 2
@@ -11405,7 +11405,7 @@ chlorpheniramine 2
 cloggily
 carib 1
 cellulomonadeae 1
-chemotroph
+chemotroph 1
 chlorpicrin 3
 chlorpromazine 5
 cheerfulsome
@@ -21058,7 +21058,7 @@ chiam 2
 celoms
 comradely 2
 comradeliness 2
-comradeship
+comradeship 1
 caulked
 chargfaires 1
 coms 1
@@ -23454,7 +23454,7 @@ contemptuously
 cruelty
 cholecystocolotomy
 contended 2
-contendent 1
+contendent 2
 contending
 contendress
 cornstalk 1
@@ -28498,7 +28498,7 @@ caecectomy
 creatureling 1
 creatures 2
 carapo 2
-creatureship 1
+creatureship 2
 conversibility
 creaturize
 churchanity
