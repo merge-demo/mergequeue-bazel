@@ -28005,7 +28005,7 @@ careen 2
 caprid 2
 crined
 craniopuncture 2
-cachexia
+cachexia 1
 craigmontite 2
 colossi
 craik
