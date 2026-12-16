@@ -7588,7 +7588,7 @@ cerebrated
 cosmopolite
 cycloparaffin
 chivaried 2
-chiasmodontidae 1
+chiasmodontidae 2
 charer 1
 cerebrations 1
 cerebricity 2
@@ -7779,7 +7779,7 @@ certiorate 1
 certis 2
 certitudes 1
 circularized
-certosa
+certosa 1
 certose 1
 certosina
 canewares 1
@@ -10969,7 +10969,7 @@ churchgo 2
 commenceable
 chiropody 4
 cheekish
-comitatus
+comitatus 1
 chiropodial
 chiropodic 2
 chiropodical 2
