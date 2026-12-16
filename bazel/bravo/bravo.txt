@@ -87,7 +87,7 @@ bori 1
 baldachins 2
 babhan
 balafo 2
-barkened 2
+barkened 3
 beastliest 1
 bespout 2
 becked 3
@@ -1579,7 +1579,7 @@ ballywack 1
 basalt 2
 brooder 2
 benzanilide 2
-beclart 1
+beclart 2
 bursati
 baudronses 1
 bilamellate 1
@@ -8149,7 +8149,7 @@ bewinter 1
 benzopinacone 3
 byrlaw 3
 blimpish 2
-beloeilite 1
+beloeilite 2
 busybodied 3
 ballonet
 beardie 1
