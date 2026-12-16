@@ -3888,7 +3888,7 @@ dressages 2
 dismast 1
 discastle 4
 dissect 1
-disp 2
+disp 3
 dyscrasite 1
 deerdog 2
 demihogshead 2
