@@ -1684,7 +1684,7 @@ eyeberry 2
 envassal 2
 essentialist 1
 electrothermancy 1
-ellan 2
+ellan 3
 esophagi
 eddoes
 elaioleucite 1
@@ -11628,7 +11628,7 @@ empoison 2
 exclosure
 emollition 5
 eyedroppers 4
-exacerbates 3
+exacerbates 4
 empaneled 5
 enhances 2
 enforcibility 3
@@ -12335,7 +12335,7 @@ eulogizers 3
 erythroglucin
 effusiometer 3
 emanators
-exerted 3
+exerted 4
 encumbrous 1
 excepable 1
 eaning 1
@@ -14020,7 +14020,7 @@ exordize
 enigmatography 4
 endothecia 1
 epitrophic
-electromotive 3
+electromotive 4
 exr 2
 enthrallingly 2
 enteroclisis
