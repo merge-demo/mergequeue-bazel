@@ -2362,7 +2362,7 @@ espaliering 3
 encore 2
 encomia 1
 evenlong 2
-electrocataphoresis 4
+electrocataphoresis 5
 equison 4
 ephedrine 1
 electrochronometric 1
@@ -3935,7 +3935,7 @@ endplates 4
 enanthem 4
 emmett 1
 existentialism 2
-ethnic 1
+ethnic 2
 explicitly
 emmy 1
 epilabrum 1
