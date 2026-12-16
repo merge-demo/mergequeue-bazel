@@ -14171,7 +14171,7 @@ circumarticular 2
 circumaviate
 circumaviator
 cowlike 1
-circumaxial
+circumaxial 1
 cobles 1
 circumaxillary
 cymose 2
@@ -24330,7 +24330,7 @@ cookishly 1
 colloquia
 clodpates 1
 convert
-charbroiling
+charbroiling 1
 countryman
 coconstituent
 cookout
