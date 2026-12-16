@@ -8416,7 +8416,7 @@ chamecephalus
 cannibals 1
 chameleon
 chameleonlike 1
-cantilena 1
+cantilena 2
 commercialized
 cckw
 cultrirostral 1
@@ -13862,7 +13862,7 @@ councilwoman 4
 churoya 3
 cynipoid
 cynism 2
-cyanocarbonic
+cyanocarbonic 1
 cinnabar 1
 cinnabarine
 cinnabars 1
@@ -25161,7 +25161,7 @@ coriamyrtin 2
 corianders 1
 conditional 1
 cuttlebones 1
-cycled
+cycled 1
 calabar
 centesimate
 curvier 1
