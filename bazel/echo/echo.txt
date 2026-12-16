@@ -870,7 +870,7 @@ endophyte 3
 entailed 5
 ectomorph 4
 ectoparasite 1
-exemptionist 4
+exemptionist 5
 euxanthic 3
 ectoparasitica 2
 exhumating 4
@@ -9342,7 +9342,7 @@ eruptiveness 2
 endear 3
 earable 5
 eruptivity 6
-echinuliform 1
+echinuliform 2
 effierce 5
 esbatement 3
 exercite 1
@@ -11113,7 +11113,7 @@ etheostomoid 1
 enchasing 2
 escudero
 endimanche 4
-electrolyte 2
+electrolyte 3
 ephestian 2
 exigent 3
 euterpean 1
@@ -12002,7 +12002,7 @@ exclaiming
 exclaims 4
 epitenon 1
 exclamative 4
-endolymphic 1
+endolymphic 2
 epithermally 1
 excreation 3
 exclamatory

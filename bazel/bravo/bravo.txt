@@ -5660,7 +5660,7 @@ beleaguering 4
 bongar 2
 badgeless 5
 beleapt 4
-belection 1
+belection 2
 brining
 belecture
 burbush 1
@@ -8762,7 +8762,7 @@ bekissing
 basoche 2
 bual
 brewer 2
-buoying 1
+buoying 2
 bindweed 3
 bacillophobia 1
 bynedestin 1
@@ -10663,7 +10663,7 @@ balarao
 bleated 2
 butcherdom 4
 bleaty 2
-bleating 1
+bleating 2
 bibliognostic 2
 bluejoint 3
 bejesus 1
@@ -14796,7 +14796,7 @@ bedraggled 2
 bilgewater 2
 browbound
 biotech 2
-braziletto
+braziletto 1
 belletristic 2
 brazilite 2
 blotters 1
