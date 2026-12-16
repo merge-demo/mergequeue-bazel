@@ -1003,7 +1003,7 @@ gurian 2
 galenoid 5
 gabgab 4
 generously 2
-glissette 2
+glissette 3
 glossed 2
 gordunite 3
 ganga 4
@@ -4101,7 +4101,7 @@ gobernadora 5
 gegenschein
 gogglebox 4
 genus 1
-gelechiid 1
+gelechiid 2
 goosemouth 8
 gaulic 1
 gamekeeper 7
@@ -4763,7 +4763,7 @@ gonimolobe 6
 germanophobia 4
 gryphite 2
 goad 3
-gaels 7
+gaels 8
 gentilitian 5
 gasometer 3
 gomarian 6
@@ -7463,7 +7463,7 @@ goldfish 5
 geologising 3
 gourded 4
 gospelist 1
-granuliferous 3
+granuliferous 4
 gabbler 3
 guereza 1
 glossist 5

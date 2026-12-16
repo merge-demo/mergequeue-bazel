@@ -477,7 +477,7 @@ feateous 3
 fumble 2
 fanciers 3
 foreclosures 4
-fleetful
+fleetful 1
 fuseau 5
 fakeer 4
 fissiparism 3
@@ -8481,7 +8481,7 @@ fuzztail 3
 formularizing 3
 frontierman 4
 fumado 2
-frow 3
+frow 4
 figment 3
 forked 4
 formica

@@ -5575,7 +5575,7 @@ dyscrase 1
 depeinct 2
 dwarfing 1
 dependabilities 1
-donatistic 1
+donatistic 2
 dibber 1
 dustfall 2
 draftable 1
@@ -8878,7 +8878,7 @@ domiciliating 1
 dicacity 1
 deodorising 1
 dicaeidae 1
-dwarfed 1
+dwarfed 2
 dinergate 1
 direr
 dicalcium 1
@@ -16598,7 +16598,7 @@ deionization 3
 dispromise 3
 dragonesque 1
 daphnis
-dorados 1
+dorados 2
 distr 3
 darkhearted 1
 dragonfishes 3
