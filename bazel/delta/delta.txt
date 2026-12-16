@@ -2582,7 +2582,7 @@ declines 3
 declining 1
 directrices 1
 declivent
-derive 1
+derive 2
 dreamlike 1
 declivity
 ducklingship 1
@@ -5435,7 +5435,7 @@ dialysation
 denumerably 1
 denumerantive 1
 disestablished 3
-drumbledore 1
+drumbledore 2
 disinure 1
 denunciator 2
 discrownment 3
@@ -7938,7 +7938,7 @@ dignify 1
 democritean 1
 dresden 1
 dexes
-desertward 1
+desertward 2
 disestablismentarianism 2
 dexiotrope
 dyeable 1
@@ -9977,7 +9977,7 @@ dimissaries 1
 dimitry 1
 decamped 5
 democratian 2
-demoiselle 3
+demoiselle 4
 dauded 3
 demonstratability 2
 discographical

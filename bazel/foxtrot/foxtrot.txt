@@ -250,7 +250,7 @@ furmint 2
 fibrillous 2
 floozy
 freeload 4
-forspend 3
+forspend 4
 fidgets 2
 fluviation 4
 forwhy 1
@@ -8415,7 +8415,7 @@ fluoroscopes 6
 fullerboard 1
 folksy 2
 formalesque 1
-foistiness 2
+foistiness 3
 flatfootedly
 freshmanic 5
 formulize 4
@@ -9383,7 +9383,7 @@ foolhead 3
 flaxseed 3
 franklins 5
 flector 3
-frenchmen 1
+frenchmen 2
 faffy 3
 footgears 3
 firkins 3
