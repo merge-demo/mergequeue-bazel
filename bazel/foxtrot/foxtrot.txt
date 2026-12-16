@@ -4690,7 +4690,7 @@ fortitudes
 fixer 3
 fluey 1
 forefeeling 1
-fixidity 7
+fixidity 8
 fixing 2
 flannelleaf 2
 fixt 1
