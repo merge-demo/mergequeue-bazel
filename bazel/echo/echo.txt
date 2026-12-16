@@ -769,7 +769,7 @@ ecoute 2
 exscinding 3
 ecphonema 2
 emotes 5
-echinal 4
+echinal 5
 euomphalid
 egger 2
 ecrase 3
@@ -4634,7 +4634,7 @@ electorally
 exquisitiveness 3
 economist 2
 efficaciously 3
-externals 2
+externals 3
 enchymatous 2
 ervenholder 2
 ephebeia 3
@@ -8118,7 +8118,7 @@ erminois 4
 esterifying 1
 electrophotomicrography 4
 epicoelia 2
-encephalothlipsis 3
+encephalothlipsis 4
 electrovection
 embellish 1
 episarkine 3
