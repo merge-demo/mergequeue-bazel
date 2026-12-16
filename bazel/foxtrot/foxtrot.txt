@@ -321,7 +321,7 @@ flusker 2
 futureness 3
 fagaceae 6
 firesafe 4
-flamingo 1
+flamingo 2
 fessed 1
 fittage
 fornicatory
@@ -4855,7 +4855,7 @@ flagstick 3
 flagworm 4
 fandangle 3
 feramorz 3
-fittedness 3
+fittedness 4
 florida 3
 flivvers 1
 fairwater 1
@@ -7900,7 +7900,7 @@ fictionalizing 3
 foresail 6
 feuilletonistic 4
 fasten 2
-fork 5
+fork 6
 floes 1
 fetticus 4
 forewarned 2
@@ -8447,7 +8447,7 @@ fescues 1
 formamidine
 fasels 6
 fluorinating 3
-freethinking
+freethinking 1
 fulminous 1
 fuliginousness 2
 francomania 3
