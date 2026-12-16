@@ -148,7 +148,7 @@ entrept
 empight 2
 expurgations 2
 etymons 3
-examining 3
+examining 4
 enchylema 3
 enzygotic 1
 earthkin 1
@@ -3221,7 +3221,7 @@ evacuee 3
 electioneers
 epaule 2
 elseways 2
-extuberance 4
+extuberance 5
 ecliptical 4
 elaiosome 1
 elt 3
@@ -11628,7 +11628,7 @@ empoison 2
 exclosure
 emollition 5
 eyedroppers 4
-exacerbates 3
+exacerbates 4
 empaneled 5
 enhances 2
 enforcibility 3
@@ -14020,7 +14020,7 @@ exordize
 enigmatography 4
 endothecia 1
 epitrophic
-electromotive 3
+electromotive 4
 exr 2
 enthrallingly 2
 enteroclisis
