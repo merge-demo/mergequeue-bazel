@@ -17351,7 +17351,7 @@ coastally 1
 cohabitant
 coastguardman 2
 cheapskates 1
-coastguardsman 1
+coastguardsman 2
 coastguardsmen
 cacheted 1
 cruder 1
@@ -31088,7 +31088,7 @@ cunctative 1
 cunctator 1
 cunctatury
 corallus 2
-censed 3
+censed 4
 cund
 conjecturality 1
 cundeamor 1
