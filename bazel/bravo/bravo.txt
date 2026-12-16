@@ -5734,7 +5734,7 @@ beparody 2
 bedsheets 4
 barrator 2
 bechance
-belittle 1
+belittle 2
 bailees 2
 burnettize 5
 bewailingly 1
@@ -7604,7 +7604,7 @@ boons
 bewitchingly 2
 bewitchingness 1
 brownprint
-bewitchment 2
+bewitchment 3
 bounderishly 1
 bewizard 6
 bombycina
