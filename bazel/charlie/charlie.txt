@@ -14171,7 +14171,7 @@ circumarticular 2
 circumaviate
 circumaviator
 cowlike 1
-circumaxial
+circumaxial 1
 cobles 1
 circumaxillary
 cymose 2
@@ -17338,7 +17338,7 @@ chemigraph
 coreceiver
 cimline 1
 coassist 2
-coassistant 1
+coassistant 2
 culpas
 cupola
 coassume
@@ -24330,7 +24330,7 @@ cookishly 1
 colloquia
 clodpates 1
 convert
-charbroiling
+charbroiling 1
 countryman
 coconstituent
 cookout
@@ -24482,7 +24482,7 @@ creammaking
 copaene 4
 copaiba 4
 copaifera 1
-cupfuls 2
+cupfuls 3
 clr 1
 courtliness 2
 circovarian 1

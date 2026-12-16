@@ -4155,7 +4155,7 @@ beastish 3
 bowbells 5
 beastlier 1
 barkening
-brawled 1
+brawled 2
 bartlemy 3
 beastlike 1
 bodywise
@@ -10594,7 +10594,7 @@ blastomas 1
 bereft 3
 bohemia
 blaunner 2
-bein
+bein 1
 blawing 1
 bidery 3
 blawn 1
@@ -10786,7 +10786,7 @@ batyphone 4
 bienvenu 1
 bakership 1
 boul 2
-bavin
+bavin 1
 baulkier 2
 birthrate 2
 blocks 1
