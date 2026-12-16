@@ -19902,7 +19902,7 @@ armlessness 1
 armlets 3
 aiguellette 4
 asymbiotic
-aeolis 1
+aeolis 2
 armlike 1
 armlock 2
 armonicas
@@ -22903,7 +22903,7 @@ argilloid 2
 anocarpous 3
 agacella
 assegaied 1
-atony 1
+atony 2
 atonicity
 ageusia 1
 alcelaphus
