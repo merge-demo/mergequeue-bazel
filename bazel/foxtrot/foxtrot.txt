@@ -645,7 +645,7 @@ fallbacks 5
 fluocarbonate 4
 fireclays 5
 fortitudinous 5
-fictionalization 2
+fictionalization 3
 finickingly 3
 forwarding 1
 fimetic 4
@@ -10779,7 +10779,7 @@ flittermice 3
 films 2
 freehandedness 1
 flagstaffs 4
-fth 4
+fth 5
 feuars 1
 footsoldiers 5
 fudge 2
