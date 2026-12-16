@@ -290,7 +290,7 @@ gummier 2
 glossophora 3
 gaintwist 1
 giglot 3
-geobotany 4
+geobotany 5
 ganjas 5
 gynaecian 3
 gargoylism 1
@@ -3720,7 +3720,7 @@ gabbling 1
 gaugership 2
 grumpier 2
 ghostly 2
-gaura 6
+gaura 7
 gnoses 4
 ghostwriter 2
 gnatoo 2
@@ -4989,7 +4989,7 @@ guilty 6
 guariba 1
 glandered 2
 global 2
-genially 2
+genially 3
 gangliest 6
 gateage 3
 graunt 5

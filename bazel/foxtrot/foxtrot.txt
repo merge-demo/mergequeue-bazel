@@ -1033,7 +1033,7 @@ flourishing 4
 farinosel 2
 foussa 2
 fulfill 1
-farmeress 2
+farmeress 3
 fireling 2
 flerrying 2
 farmerly 6
@@ -3624,7 +3624,7 @@ factories 1
 fogus 4
 fanwort 3
 fenagler 1
-figurize 3
+figurize 4
 filibusterers 2
 faecula 3
 fourble 4
