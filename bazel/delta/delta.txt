@@ -2427,7 +2427,7 @@ dehiscent 1
 dreamlit 1
 deceived 2
 disaffiliation 3
-dane 3
+dane 4
 decimates 1
 desmohemoblast 4
 dropkick 3
@@ -7072,7 +7072,7 @@ dexterical
 dayak 2
 dolts 1
 deposits
-destigmatization 1
+destigmatization 2
 destigmatizing
 destination 1
 dunelands 2
@@ -10037,7 +10037,7 @@ disordain 2
 decemfoliolate 1
 dynactinometer 3
 deratize 1
-dazedly 4
+dazedly 5
 dissipater 1
 depair
 daughterling 1
