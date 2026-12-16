@@ -1685,7 +1685,7 @@ falsies 4
 felonous 2
 fearingly 4
 ferineness 1
-fearless 2
+fearless 3
 forehammer 5
 frangible 4
 ferrament 5
@@ -6202,7 +6202,7 @@ fulgurate 1
 foretops 2
 feebling 3
 frequency
-flagmaker 5
+flagmaker 6
 furbished 5
 fibroareolar 1
 farfetched 2
@@ -10049,7 +10049,7 @@ fleshling 2
 fibrosis 3
 fablemonger 7
 fait 4
-flabbiest 1
+flabbiest 2
 feloniously 4
 familistical 2
 fascinated 4
@@ -11158,7 +11158,7 @@ force 4
 figged
 frowy 2
 fungation 3
-fungia 6
+fungia 7
 fremdness 2
 flyblowing 3
 fungian 1
@@ -11511,7 +11511,7 @@ forethoughtless 3
 fuscin 3
 frictional 4
 fuscohyaline 3
-fundamentally 3
+fundamentally 4
 furthered 4
 foretopmen
 fibrolipomatous
