@@ -3290,7 +3290,7 @@ gunrack 2
 geriatrician 3
 geriatrist 2
 goxes 1
-german 4
+german 5
 geckos 5
 gunstocks 5
 germanify 4
@@ -5461,7 +5461,7 @@ gonfanon 4
 gallah 2
 gluing 6
 gladful 2
-goethite
+goethite 1
 gentlest 1
 garancin 1
 gilenyie 5
