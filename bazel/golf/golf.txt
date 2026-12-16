@@ -2810,7 +2810,7 @@ gathers 2
 gazettal 3
 grigris 1
 gormless 3
-glottalite 1
+glottalite 2
 gloiopeltis 5
 gentiobiose 1
 guardianess 1
@@ -3471,7 +3471,7 @@ gove 1
 gaveler 1
 geometers 3
 gudgeons 7
-gowl 3
+gowl 4
 gelatinated 2
 gastrologer 1
 glazing
