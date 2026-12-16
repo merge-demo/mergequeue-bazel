@@ -7720,7 +7720,7 @@ foreinstruct 5
 fallal 3
 fatherland 2
 flyman 1
-feudality 1
+feudality 2
 fruggin
 flyeater 2
 flaglike 7
