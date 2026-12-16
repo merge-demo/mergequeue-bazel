@@ -6705,7 +6705,7 @@ accredits 2
 aimless 2
 acropolis 1
 authorise 2
-aimlessly 4
+aimlessly 5
 amaut
 aimore 2
 architecturally 1
@@ -8526,7 +8526,7 @@ aphthae
 anabolin
 acheilia 1
 aerograms 4
-alkin
+alkin 1
 antioxygenating 2
 avarish 3
 anthologize
