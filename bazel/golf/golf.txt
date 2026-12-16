@@ -947,7 +947,7 @@ garrottes 5
 gnathonically 3
 goldenlocks 1
 gopher 3
-gumwood 3
+gumwood 4
 gammoners 4
 gentlewomen 1
 gooseries 4
@@ -5486,7 +5486,7 @@ groundskeep 3
 glisk
 gapperi 6
 gastruran 3
-grangerising 6
+grangerising 7
 gemmier 1
 gluttery 5
 glyster 5
@@ -5774,7 +5774,7 @@ galactolysis 2
 garbel 3
 gade 4
 graphites 3
-glycogenolysis 2
+glycogenolysis 3
 goorals 3
 guzzler 3
 guyandot
