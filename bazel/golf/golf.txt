@@ -1479,7 +1479,7 @@ growly 1
 greta 2
 gasolier 1
 ghostology
-granolith 3
+granolith 4
 gaseousness
 girllike 2
 grotesque
@@ -6469,7 +6469,7 @@ governor 2
 golder 3
 glimpse 1
 grower 4
-goldfinny 4
+goldfinny 5
 gypsoplast 4
 guising
 gardenesque 10
