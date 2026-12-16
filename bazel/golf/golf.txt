@@ -3596,7 +3596,7 @@ granulitization 2
 galvanic 1
 gyrocar 2
 greg 2
-gatewaymen 1
+gatewaymen 2
 gustus 2
 gyrochrome 3
 gynostegigia 1
@@ -4786,7 +4786,7 @@ glossematics 3
 glar 1
 gypsy 4
 givingness 2
-globes 3
+globes 4
 garrnishable 1
 gizz 2
 gorgoniaceous 4
