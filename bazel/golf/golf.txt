@@ -3184,7 +3184,7 @@ glycans
 geraniaceae 6
 gazon 4
 griffado 3
-gabler 1
+gabler 2
 glycyrrhiza 3
 gingelies 3
 grangerism 2
@@ -4003,7 +4003,7 @@ gravic 1
 geniculate 1
 gloomier 1
 gorgedly 3
-gastrology 1
+gastrology 2
 gnomological 1
 guatuso 4
 gearksutite 2
