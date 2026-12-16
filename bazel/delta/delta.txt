@@ -2418,7 +2418,7 @@ donny 2
 dripstick
 disaffects 3
 decima 1
-decimalism 1
+decimalism 2
 dueling 2
 decimalization 2
 displeases 2
@@ -9629,7 +9629,7 @@ dupers 3
 dihydrochloride 3
 draconin 1
 duplicable 2
-devastations 2
+devastations 3
 decolourizer 4
 dishonestly 1
 dollardom 2
@@ -11791,7 +11791,7 @@ delivering 1
 discretive 2
 discretiveness 2
 dousers
-discreteness
+discreteness 1
 dandification 1
 demirep 2
 diplococcoid 3
