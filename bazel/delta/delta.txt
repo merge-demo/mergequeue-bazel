@@ -4400,7 +4400,7 @@ dizening 2
 drawk 3
 demeanor 1
 doit 2
-disallowableness
+disallowableness 1
 disembark 1
 demeanored 2
 dissidents
