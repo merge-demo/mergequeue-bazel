@@ -8617,7 +8617,7 @@ dyarchy 5
 deadbeat 4
 dehydrant 1
 drainless
-duckhouse 1
+duckhouse 2
 dyarchies 3
 disjunctor 4
 davis 1
@@ -13382,7 +13382,7 @@ depression 2
 deevey 1
 disquieter 2
 disquietingness
-dipicrylamine
+dipicrylamine 1
 disquietly 1
 disquietness 2
 disquietude
