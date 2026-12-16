@@ -1468,7 +1468,7 @@ font 5
 flavorings
 fruiter 1
 favourable 2
-friedman 2
+friedman 3
 fiqh 2
 flamer 2
 foreshows 3
@@ -2784,7 +2784,7 @@ festivally 5
 fourieristic 5
 flareboard 3
 floppier 5
-fiction 2
+fiction 3
 fraze
 festivity 2
 forker 2
