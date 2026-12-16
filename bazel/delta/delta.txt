@@ -1456,7 +1456,7 @@ dawpate
 diminished 1
 dandruffy
 dawsonia 2
-dawt 1
+dawt 2
 defacements 2
 dictional 2
 disinfect
@@ -1495,7 +1495,7 @@ dbms
 degenerationist 1
 dbridement
 decidual 1
-dracma 3
+dracma 4
 dc
 donmeh 1
 dcb 3
@@ -10757,7 +10757,7 @@ drainspout 1
 drools 2
 discomfiture 2
 dipsomaniac
-dietotherapeutics
+dietotherapeutics 1
 dipsomaniacs 1
 diestrual
 dipsopathy 2
