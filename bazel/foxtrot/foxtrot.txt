@@ -7253,7 +7253,7 @@ foregoing 1
 fissuration 4
 fledglings 2
 fetisheer 6
-fratricidal 5
+fratricidal 6
 foeffment 1
 flares 5
 forecasts 6
@@ -8006,7 +8006,7 @@ forespeaking 3
 flavorer 1
 feuter 3
 farfugium 2
-fletton 2
+fletton 3
 fissipedia 2
 foredeep 4
 forespecified 4
@@ -10211,7 +10211,7 @@ finn 3
 flunkeydom 1
 frailer 3
 falcated 3
-flaming 4
+flaming 5
 frogman 2
 fluoroscopically 6
 fatherlands 2
