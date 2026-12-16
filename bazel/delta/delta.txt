@@ -791,7 +791,7 @@ delirament 4
 dissections 1
 diapsidan
 dandruffs 2
-dialytic 1
+dialytic 2
 discussment 1
 debile 1
 daubers 3
@@ -3797,7 +3797,7 @@ deicers 2
 defacingly 1
 deicides 3
 dismutation 1
-deictical
+deictical 1
 devilkin
 dreissiger 1
 dunno 1
@@ -6220,7 +6220,7 @@ derma 1
 depleted 1
 damascened 1
 digametic 3
-dermabrasion 1
+dermabrasion 2
 dithyramb 3
 degrades
 drabness 2
