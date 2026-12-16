@@ -1411,7 +1411,7 @@ axilemmata 3
 accessioner 2
 accessive 3
 anoplocephalic 1
-aurichalcum
+aurichalcum 1
 awlessness 1
 alg 2
 aaru 2
@@ -16315,7 +16315,7 @@ arborvitae
 armarium 1
 accusive 2
 antitragicus 2
-aricine 1
+aricine 2
 alphabetizing
 assuagement 1
 anthraphenone 1
