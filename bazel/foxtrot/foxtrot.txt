@@ -3980,7 +3980,7 @@ fingerer 1
 flaunch 5
 fingerers 3
 feed 3
-fono 2
+fono 3
 florissant 5
 freehanded 4
 falkland 2
