@@ -4791,7 +4791,7 @@ dodecatylic 1
 deair 2
 disseizor 2
 deanimalize 1
-diemaker
+diemaker 1
 dentalizing 1
 disenslave 1
 demography
