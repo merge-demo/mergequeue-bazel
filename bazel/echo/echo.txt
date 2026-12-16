@@ -4677,7 +4677,7 @@ evolve 2
 eremiteship 3
 enchoric 6
 encyclopedias 1
-ekoi 1
+ekoi 2
 entanglers
 exuberance 1
 entablement
@@ -5113,7 +5113,7 @@ eccentrically 4
 enslavers 1
 eremitic 1
 endochorion 2
-endochorionic 2
+endochorionic 3
 engrains 5
 elatha 3
 endocyst 1
