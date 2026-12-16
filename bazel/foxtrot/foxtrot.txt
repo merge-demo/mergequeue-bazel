@@ -4866,7 +4866,7 @@ foothook 2
 flues 6
 fasting 5
 frabbit 2
-forearm
+forearm 1
 froglet 5
 flagellatory 1
 ferocities 2
