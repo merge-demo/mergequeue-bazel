@@ -4388,7 +4388,7 @@ fixion 5
 fishboats 5
 fonduk 1
 fishbolts 1
-flechette 1
+flechette 2
 funt 3
 floorshifts 2
 flagged 1
