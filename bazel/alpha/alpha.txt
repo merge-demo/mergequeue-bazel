@@ -8381,7 +8381,7 @@ adpress 1
 aristolochia 1
 alison 2
 anticomet 2
-aerodromics
+aerodromics 1
 alisp 4
 alisphenoidal 1
 asynapsis 1
@@ -12296,7 +12296,7 @@ anilic 1
 alemannian
 addability 1
 asthmatic
-antiblennorrhagic 2
+antiblennorrhagic 3
 alysson
 anticipate 1
 anconas 1
@@ -18526,7 +18526,7 @@ arboriculture 1
 abject 1
 ateknia 2
 arte
-aporobranchia 4
+aporobranchia 5
 arborists
 arsmetrike
 arborize 1
@@ -20936,7 +20936,7 @@ amidid 1
 adherence 3
 ascariasis 5
 aerodynamicist 2
-assuefaction 2
+assuefaction 3
 anticlassicalness 1
 alimentally 1
 ascarid 1
