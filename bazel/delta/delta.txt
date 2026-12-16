@@ -378,7 +378,7 @@ daimiate
 daimiel 4
 davallia
 daimyo 4
-dawdlers 2
+dawdlers 3
 dihydrated 4
 dreadness 2
 daimios 1
@@ -11133,7 +11133,7 @@ disasters
 dimerize 3
 dorlach 4
 doupioni 1
-dumbfound 1
+dumbfound 2
 disastrous
 drippy 2
 dreparnaudia 3
