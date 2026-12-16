@@ -6919,7 +6919,7 @@ alec 1
 airspeeds 1
 az 2
 adrent 2
-airt
+airt 1
 actionability 2
 aphanozygous 1
 adibasi 3
@@ -12052,7 +12052,7 @@ auntship 2
 analogions 2
 antimachination 1
 amphitheatrically 2
-acromiohyoid 3
+acromiohyoid 4
 attributable
 arvicoline 3
 anaspides
@@ -14321,7 +14321,7 @@ anthesterin 1
 antiqued 1
 anthicidae
 arthroplastic 2
-amercements 1
+amercements 2
 anthills
 anthinae 1
 anthine 1

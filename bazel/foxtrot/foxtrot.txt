@@ -4388,7 +4388,7 @@ fixion 5
 fishboats 5
 fonduk 1
 fishbolts 1
-flechette 1
+flechette 2
 funt 3
 floorshifts 2
 flagged 1
@@ -9167,7 +9167,7 @@ filariasis 5
 fractostratus 6
 fiaschi 5
 florification 4
-feat 3
+feat 4
 foveole 3
 folded 2
 federations 1
