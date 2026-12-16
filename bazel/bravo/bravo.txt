@@ -8215,7 +8215,7 @@ bullfist
 brothership 3
 bespurt 2
 bulgaric
-biforate
+biforate 1
 biforking
 brombenzyl 1
 browache 1
