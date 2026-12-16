@@ -2674,7 +2674,7 @@ anticyclonic 1
 anax 3
 apex 1
 airpark
-acridiidae
+acridiidae 1
 allochiral 2
 amreetas 1
 amphisilidae 1
@@ -5070,7 +5070,7 @@ attainting
 aerotherapy
 ash 4
 arridge
-abthanage
+abthanage 1
 agronomic 1
 aerotonometry
 antirationally
@@ -16288,7 +16288,7 @@ anthochlor
 antitobacconist 2
 auscultative 2
 antitonic
-artistical 5
+artistical 6
 autoneurotoxin 1
 annuity
 apiararies 2
@@ -24285,7 +24285,7 @@ abulomania 1
 autopepsia
 astrophysical 2
 autophagous 1
-autophyte 1
+autophyte 2
 autophytic
 agister 2
 albespyne
