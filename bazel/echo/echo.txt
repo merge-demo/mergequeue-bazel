@@ -4957,7 +4957,7 @@ emporetic
 eurytomid 1
 emulsifiers 3
 earnestful 1
-ephemerally 4
+ephemerally 5
 endearedness 2
 enterocele 5
 endearingness 2
@@ -7761,7 +7761,7 @@ eggshells 2
 executable 3
 epidiascope 4
 engraff 4
-ecce 3
+ecce 4
 epichilia 1
 egoism 3
 embrocating 5
@@ -14161,7 +14161,7 @@ engouee 1
 encinctured 3
 eriobotrya 2
 emersonian 3
-eidoptometry 4
+eidoptometry 5
 extensive 3
 epiloia 3
 escamoteur
