@@ -8346,7 +8346,7 @@ diplois
 dejerate 1
 dargue 1
 daemonies 2
-disruptable
+disruptable 1
 dioestrum 4
 disincline 2
 duchies 2
