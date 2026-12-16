@@ -2850,7 +2850,7 @@ cephalothoraces 1
 coambassador
 canonising 3
 canonist 1
-canonistical 1
+canonistical 2
 canonized 1
 catapult 1
 carboxyhemoglobin 1
@@ -8179,7 +8179,7 @@ cordaitalean 2
 claxons 1
 chairmaking
 crystallogenetic
-chairmaning
+chairmaning 1
 chattack
 chairmanning 1
 chairmans 2
