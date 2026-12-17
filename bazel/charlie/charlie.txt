@@ -27912,7 +27912,7 @@ crackedness
 coelostat 1
 cracker
 coenobium 2
-correal 4
+correal 5
 cionoptosis 2
 crackerjacks 1
 crackers 3
@@ -29178,7 +29178,7 @@ chantlate
 cryophile 2
 chemawinite
 chalazae 1
-cryophyllite 1
+cryophyllite 2
 cryophyte
 criophore 2
 crannogs 1
@@ -30319,7 +30319,7 @@ crunchweed
 causewayman
 crunkle 2
 cabombas
-countervaunt
+countervaunt 1
 comm
 crunodes
 clifflet 2
