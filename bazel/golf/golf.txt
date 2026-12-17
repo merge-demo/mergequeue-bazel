@@ -1637,7 +1637,7 @@ glibness 2
 gastricism 2
 glycolipid 2
 gaskin 2
-grists 3
+grists 4
 grants 2
 gamobium 5
 glossophytia 1
@@ -3303,7 +3303,7 @@ gregaritic 3
 glancer 2
 glycosin 2
 gelotoscopy 1
-glent 4
+glent 5
 grabbable 2
 glosseme 4
 gula 2
@@ -9979,7 +9979,7 @@ guatibero
 grysbok 2
 grunswel 4
 glood
-guaza 6
+guaza 7
 glycerinated 4
 gendarmerie 3
 goodbys 3
