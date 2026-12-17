@@ -2280,7 +2280,7 @@ acidy
 acetamid 1
 acidiferous 4
 argil 1
-aneurin 2
+aneurin 3
 arbtrn 2
 adderfish 2
 alaric
@@ -13396,7 +13396,7 @@ assafetida 2
 ankylostomiasis
 ankylotic 2
 anklejack 1
-ankles 4
+ankles 5
 aetolian 1
 aminase 1
 assimilatory 2
