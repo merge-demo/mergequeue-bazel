@@ -8868,7 +8868,7 @@ draglines
 dropperful
 dovens 4
 dibstone
-degustation
+degustation 1
 doziness 2
 depthwise 1
 diffeomorphism 2
