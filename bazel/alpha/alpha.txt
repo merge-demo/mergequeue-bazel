@@ -5626,7 +5626,7 @@ aint
 afterworld
 antischool 3
 aneurine 3
-aftward 3
+aftward 4
 afunctional 1
 autocystoplasty 3
 anticorrosion
@@ -17706,7 +17706,7 @@ applejohn
 analogice 2
 antidotism 1
 apples 3
-applewoman
+applewoman 1
 adopts 2
 aestethic
 adaptationally 1
