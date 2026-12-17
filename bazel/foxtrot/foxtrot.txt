@@ -4932,7 +4932,7 @@ flidder 2
 frogflower 2
 facetiously 4
 flatteringly 3
-fergusite 3
+fergusite 4
 frenetic 2
 formly 3
 fchar 5
@@ -5679,7 +5679,7 @@ firebrands 2
 freeloader 1
 flingy 4
 funded 3
-fiddlestring 3
+fiddlestring 4
 flings 2
 freestyle 1
 fishwife 1
@@ -9767,7 +9767,7 @@ foresettled 1
 flyspeck 4
 flummoxed 4
 fastiia 2
-fascists 5
+fascists 6
 fencers 5
 frescoed 2
 fraxinella 4
