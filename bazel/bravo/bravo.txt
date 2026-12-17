@@ -7276,7 +7276,7 @@ betain 1
 bibiru 1
 broddle 2
 blanked 1
-betake
+betake 1
 buckshees 2
 barkevikite
 betakes 1
@@ -13974,7 +13974,7 @@ bozo 3
 basher 1
 bonesetter 2
 brittlest 2
-brontops
+brontops 1
 bismuthic 1
 bemeal 3
 brabanter
