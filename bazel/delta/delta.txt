@@ -2086,7 +2086,7 @@ drip 2
 demonologies 1
 digressingly 1
 decaliters 3
-dichopodial
+dichopodial 1
 decalitre 3
 dunlop 1
 dinornithid 1
@@ -5398,7 +5398,7 @@ duograph 1
 dolldom 2
 dilating 1
 disrate 3
-diasene 1
+diasene 2
 dentulous 1
 dentural 3
 dermatology
@@ -10951,7 +10951,7 @@ digressions 1
 disadvance 4
 dreamingful 1
 disadvancing 1
-disbursals 2
+disbursals 3
 disadvantageousness 1
 deminude 1
 disadvising 2
@@ -11587,7 +11587,7 @@ disconnector 4
 demicannon 3
 denotable 3
 dollarfish 5
-devillike 2
+devillike 3
 disconsent 1
 diphthongised
 dithering

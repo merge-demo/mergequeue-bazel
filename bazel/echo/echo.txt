@@ -4,7 +4,7 @@ equidurable 3
 exultet 1
 extrabronchial 1
 eably
-endecha 1
+endecha 2
 electrochronograph 4
 engirding 2
 epidermoid 6
@@ -1731,7 +1731,7 @@ exclaimers 2
 exonerated
 epacmaic 4
 eyelash 1
-euroclydon
+euroclydon 1
 eliding 3
 eyelessness 5
 epikia 1
@@ -2401,7 +2401,7 @@ electroscopes 1
 ethnotechnics 4
 epicaridan 1
 electrodeless
-exponentials 2
+exponentials 3
 ectogenetic 5
 energist 3
 electrodeposition
@@ -3221,7 +3221,7 @@ evacuee 3
 electioneers
 epaule 2
 elseways 2
-extuberance 5
+extuberance 6
 ecliptical 4
 elaiosome 1
 elt 3
@@ -5705,7 +5705,7 @@ emendator
 eflagelliferous 1
 evomit 1
 eppie 3
-extraventricular 3
+extraventricular 4
 extras 4
 episcopalism 2
 egotisticalness 4
@@ -9238,7 +9238,7 @@ educationalist 2
 extrapleural 5
 extrapolative 3
 element 1
-embryoid 2
+embryoid 3
 eyestrain 3
 erotogenesis 3
 effranchise 7
