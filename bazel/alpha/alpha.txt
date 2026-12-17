@@ -22656,7 +22656,7 @@ atheneums 2
 ait 1
 arteriotome 1
 aerates 3
-athenor
+athenor 1
 abdominohysterotomy 2
 athericera 2
 athericeran 2
