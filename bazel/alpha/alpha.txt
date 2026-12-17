@@ -3245,7 +3245,7 @@ aready
 abram 1
 aphidius
 aerogenes
-adductors 2
+adductors 3
 antilevelling 1
 accusatorial 3
 aleberry 1
@@ -6026,7 +6026,7 @@ agible 2
 agiel
 angor 3
 acknowledger 2
-agilawood
+agilawood 1
 asbestosis 3
 appomattox
 ambiversive
@@ -9476,7 +9476,7 @@ ambilateral 2
 annotatory 1
 arabia 2
 allochetite 3
-alternate
+alternate 1
 alternated
 alternately 1
 apheretic 2
