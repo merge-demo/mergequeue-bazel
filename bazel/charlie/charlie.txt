@@ -1819,7 +1819,7 @@ coala 1
 crassula
 camaca
 corol
-collochromate 1
+collochromate 2
 circularizing 1
 camay 1
 camaieu 1
@@ -12690,7 +12690,7 @@ chuckwalla
 chapeling 1
 cogovernment 1
 chandler 2
-congenitally
+congenitally 1
 chuddah 2
 cracowe
 courtesied 1
@@ -29687,7 +29687,7 @@ croydon 1
 croiik
 croyl
 chromogram
-chayroot
+chayroot 1
 croisade 1
 croise
 croisee
