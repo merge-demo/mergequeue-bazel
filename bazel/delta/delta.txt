@@ -4983,7 +4983,7 @@ draggled 1
 diamb 2
 demountable 3
 devastators 1
-demounts
+demounts 1
 dempsters 3
 deaerate 1
 demulcents 3
