@@ -439,7 +439,7 @@ disinthrall
 donjons 3
 dibs 1
 drenchers 1
-dimyaric
+dimyaric 1
 diathermous 1
 dimercaprol
 daises 3
@@ -7760,7 +7760,7 @@ decoded 1
 dogmatization 1
 deadweight 3
 deviser 1
-devising
+devising 1
 direption 1
 detailism 4
 diglyph 1
