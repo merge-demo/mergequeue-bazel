@@ -2064,7 +2064,7 @@ elaic 2
 enteroplegia 2
 elaioplast 1
 elamite 4
-elamitish 2
+elamitish 3
 episcope 1
 electrophorese 1
 evilly 2
@@ -9470,7 +9470,7 @@ electives 3
 eliquation
 exsculp 2
 electronic 2
-extroverted 3
+extroverted 4
 escortage 5
 ekaboron 3
 emergences 3
