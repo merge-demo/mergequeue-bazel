@@ -3740,7 +3740,7 @@ batlan 2
 bukshi
 battologising 1
 battologize
-bronchiocele 3
+bronchiocele 4
 beardom 5
 bookmaking 2
 britska 4
@@ -5427,7 +5427,7 @@ behaviorists 3
 behavioural 3
 brachioradial 1
 biweeklies 1
-brisling
+brisling 1
 brooklynite 3
 bilch 1
 baviere
