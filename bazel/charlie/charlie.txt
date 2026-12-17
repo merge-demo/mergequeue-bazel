@@ -4208,7 +4208,7 @@ chopin
 chapbooks
 cardo 1
 cardona 2
-colorum
+colorum 1
 cardoon
 cardoons 1
 cardophagus
@@ -15938,7 +15938,7 @@ cold 1
 cleptomaniac
 clerestoried
 cliched
-cinchonizing 1
+cinchonizing 2
 clergy
 clergyable
 cotoneaster
