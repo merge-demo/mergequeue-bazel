@@ -9551,7 +9551,7 @@ grouze 2
 gelatined 3
 glume 2
 gastornithidae 5
-groved 4
+groved 5
 greenskeeper 2
 gur 3
 groveled 2
@@ -10357,7 +10357,7 @@ glaur 2
 grouseberry 4
 gelate 7
 garretmaster 2
-gynic 6
+gynic 7
 gonidiospore 6
 gastrothecal 4
 gnashing
