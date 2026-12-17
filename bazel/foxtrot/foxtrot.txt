@@ -1134,7 +1134,7 @@ fennels 3
 flexures 3
 flippers 4
 filberts 2
-forefends 2
+forefends 3
 flockling 4
 fimbriodentate 3
 flagrance 1
@@ -1826,7 +1826,7 @@ figureheadship 2
 fellahin 3
 firebreaks 2
 feudalize 1
-fractured
+fractured 1
 flabellum 3
 fating 4
 feedbags 2
@@ -6161,7 +6161,7 @@ fcp 1
 fewneses 3
 farrieries 2
 fabella 3
-flowcharted 1
+flowcharted 2
 fungibles 4
 festivals 4
 fragmentized 2
