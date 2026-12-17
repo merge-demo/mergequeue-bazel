@@ -549,7 +549,7 @@ damagers
 damalic 2
 dextrorotation 1
 demobilized
-designations 2
+designations 3
 dialyzing 3
 diplosis 3
 deliverers 3
@@ -1232,7 +1232,7 @@ diapasonal 4
 dermatoskeleton 3
 dreggier 2
 daystars 2
-datebook 2
+datebook 3
 dilacerated
 doucine
 dibstones 3
@@ -10065,7 +10065,7 @@ diocoel 1
 dynamitical 3
 duroy 2
 dynamitically 4
-ditation 3
+ditation 4
 deerflies 2
 decolonizes 2
 dynamitism 1
@@ -14380,7 +14380,7 @@ drillmaster 2
 divagationally 4
 divan 1
 dipolsphene 5
-doley 2
+doley 3
 divans 2
 debatably 2
 distributivity 1
@@ -16235,7 +16235,7 @@ dendroceratina 2
 depurant 2
 dacryocystoblennorrhea 3
 dindymus 1
-downbeard 1
+downbeard 2
 distilled 2
 defease 2
 downcastness 3
@@ -18379,7 +18379,7 @@ deuteroconid 3
 dihalo 3
 dabbles
 disintrench
-decontrols 1
+decontrols 2
 daviesia 1
 duodenums 1
 dysphagia 2
