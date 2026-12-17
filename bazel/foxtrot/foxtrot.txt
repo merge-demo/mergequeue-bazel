@@ -161,7 +161,7 @@ factionalism 4
 factualness 1
 fow 5
 fullbodied 2
-freezers
+freezers 1
 fabes 13
 faradopalpation 3
 fictionary 2
