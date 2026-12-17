@@ -5279,7 +5279,7 @@ affinition 1
 apostrophe 3
 affinitive 2
 affirmable 2
-asiaticism 1
+asiaticism 2
 affirmably
 aplysia
 achaetous 3
@@ -6462,7 +6462,7 @@ ameliorant
 auxanology
 aphroditic 1
 adams 2
-acidaemia 2
+acidaemia 3
 agunah 2
 avoidance 3
 arrosion 4
@@ -21157,7 +21157,7 @@ arboriculturist 1
 affirmingly 1
 aseity 3
 aselar 1
-associator 3
+associator 4
 asellate 1
 andabata
 apostates

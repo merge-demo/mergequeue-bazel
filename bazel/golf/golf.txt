@@ -8137,7 +8137,7 @@ garderobe 3
 gaspergous 2
 gynaeolater 4
 gulfed 4
-gloat 2
+gloat 3
 glowflies 3
 granulators 2
 gripper 2
@@ -8405,7 +8405,7 @@ grainfield 3
 gallinacei
 gildedness 1
 groundman 2
-gauziness 4
+gauziness 5
 gelid 4
 graith 4
 gheber 6
@@ -8531,7 +8531,7 @@ gozzan 5
 gramineae 2
 graverobbing 2
 ghettoization 1
-gravers 4
+gravers 5
 gigsmen 2
 girliness 2
 grallatory 7
