@@ -1317,7 +1317,7 @@ flout 2
 fallowness 5
 frictionally 1
 fineleaf 3
-foramination 1
+foramination 2
 falser 4
 fyttes 2
 famose 6
@@ -3677,7 +3677,7 @@ fuzzing 7
 followeth 4
 funnelling 5
 friskers 3
-fertilised 3
+fertilised 4
 foreglow
 finedrawing 2
 fluxweed 3
@@ -7565,7 +7565,7 @@ fractionise
 forecourts 3
 freeholding 3
 fulmen 4
-frau 5
+frau 6
 furuncles 3
 faille 6
 fifers 1
@@ -8046,7 +8046,7 @@ fredricite 3
 fourteenthly
 forestation 5
 faceup 2
-fructiculture 2
+fructiculture 3
 foresteep 5
 flockmaster 5
 feyest 1
@@ -9701,7 +9701,7 @@ firebrat 3
 frenatae 1
 frenched
 futuramic 2
-furiously 2
+furiously 3
 frenchify 1
 fido
 freakful 3
@@ -10155,7 +10155,7 @@ farmwife 4
 foreannouncement 3
 forbit 4
 forepredicament 2
-feued 1
+feued 2
 frizing 4
 frizzante 6
 fishyback 3
