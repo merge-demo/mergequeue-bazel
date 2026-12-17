@@ -15644,7 +15644,7 @@ batterable 2
 buffone 1
 barrenest 1
 bulkheads
-burred 2
+burred 3
 belemnid 2
 benzoazurine
 broadcast 5
