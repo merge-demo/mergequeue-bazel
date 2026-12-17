@@ -5721,7 +5721,7 @@ fundament 6
 floodwater 2
 fitroot 2
 flippancies 3
-freshness 1
+freshness 2
 ferrary 2
 fetor 1
 flirty 3
@@ -7868,7 +7868,7 @@ franger 2
 farnesols 3
 floppers 3
 firestorm 2
-floretum 2
+floretum 3
 forepurpose 4
 fruitwomen 5
 fibrochondritis 1
