@@ -1915,7 +1915,7 @@ atomisation 2
 acetylating 3
 acetylative 1
 archbishopess
-autograft 1
+autograft 2
 amenders
 arguer 1
 acetylbenzoic
@@ -5737,7 +5737,7 @@ agrostographies 1
 augusta 1
 aminoacetone 1
 ambrosia 2
-amentiferous 2
+amentiferous 3
 arteriostrepsis 2
 ascrive 1
 acop
