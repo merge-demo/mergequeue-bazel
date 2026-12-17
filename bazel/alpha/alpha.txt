@@ -5468,7 +5468,7 @@ agaces 1
 attuned
 antiputrid
 aerobiological
-afrormosia 2
+afrormosia 3
 aft 2
 afteract 3
 appetitive 2
@@ -14769,7 +14769,7 @@ anaryan 1
 aetheogamous 4
 adversarial 2
 anticapitalist 2
-anticapitalistically 2
+anticapitalistically 3
 anticardiac 1
 anticarious 2
 aeronautism

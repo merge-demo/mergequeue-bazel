@@ -10258,7 +10258,7 @@ economical 2
 ethyne 1
 elucidatory 2
 endoscopist 1
-endosarcous 3
+endosarcous 4
 ethylation 4
 entrust 1
 earlap 1
@@ -13189,7 +13189,7 @@ expiational 2
 expiators 3
 expirate 3
 endostracal 2
-echinopsine 2
+echinopsine 3
 eyrar 1
 expiration
 exponentiation
@@ -13733,7 +13733,7 @@ extincted 2
 extincting 2
 enterostomies 3
 editable 3
-encephalomeningitis 6
+encephalomeningitis 7
 extinctions 1
 enantiopathic 2
 euphorbia 3
