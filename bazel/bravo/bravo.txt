@@ -408,7 +408,7 @@ brigadier 2
 backlogged 3
 bearcat 2
 babbled 3
-backouts 1
+backouts 2
 bheesties 2
 backpack 1
 bulimiform 3
@@ -6966,7 +6966,7 @@ breme 1
 bepaid 2
 beslobber 3
 besluit
-bespread 2
+bespread 3
 besmile 2
 besmiled
 bobtailing 3
@@ -16104,7 +16104,7 @@ babiana 4
 bedrape 2
 brumalia
 baluster
-boskiest
+boskiest 1
 brookier 4
 bluffers 1
 brookite 2
