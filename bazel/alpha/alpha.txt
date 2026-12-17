@@ -5626,7 +5626,7 @@ aint
 afterworld
 antischool 3
 aneurine 3
-aftward 3
+aftward 4
 afunctional 1
 autocystoplasty 3
 anticorrosion
@@ -16409,7 +16409,7 @@ antoecians
 agitator 1
 ascogonia 2
 anticonvention
-adramelech 2
+adramelech 3
 account
 affluence 2
 antoinette 4
@@ -17706,7 +17706,7 @@ applejohn
 analogice 2
 antidotism 1
 apples 3
-applewoman
+applewoman 1
 adopts 2
 aestethic
 adaptationally 1
