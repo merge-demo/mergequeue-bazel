@@ -4670,7 +4670,7 @@ dismantle 2
 demisuit 1
 dumminess 1
 dithyrambos 4
-diphthongous 1
+diphthongous 2
 dimissory 4
 disproved 1
 dapple 2
@@ -15340,7 +15340,7 @@ devoutlessly 1
 dedignation 1
 displeasureable 2
 descendability 4
-domba
+domba 1
 disbogue 4
 daimioate 2
 donationes 2
