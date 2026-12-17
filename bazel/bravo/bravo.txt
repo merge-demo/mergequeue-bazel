@@ -1815,7 +1815,7 @@ bandaging
 berylloid 4
 bowlin 2
 bushranging 1
-bandala 2
+bandala 3
 buggery
 bandanaed 2
 battlepiece 3
@@ -5691,7 +5691,7 @@ bora 1
 butterback 2
 birefracting 3
 backwasher 1
-belialic 1
+belialic 2
 belibel
 brimmered
 belie
