@@ -9158,7 +9158,7 @@ gripey
 gusain 5
 glaceed 2
 garapata 3
-geogonic
+geogonic 1
 gouldian 3
 glauconitization 2
 gripgrass 4
@@ -10407,7 +10407,7 @@ granitelike
 gigot 1
 geejee
 glareworm 1
-graduality 4
+graduality 5
 gnotobiotic 4
 guidecraft 2
 gutturalness 7
