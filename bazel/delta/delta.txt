@@ -12523,7 +12523,7 @@ disindividualize 1
 doorkeep 2
 dicotyledonary 2
 disinfectants 2
-drafter 1
+drafter 2
 dreg 3
 disinfected 2
 deceivers 2
@@ -13118,7 +13118,7 @@ discoverability 4
 diaphototropism 1
 dethyroidism 2
 decompositions
-defamer 4
+defamer 5
 dipeptidase 3
 diocese 2
 disperple
