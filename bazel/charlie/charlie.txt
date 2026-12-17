@@ -9843,7 +9843,7 @@ chemiotropic 2
 chemiotropism 1
 crinet 2
 chemisette 1
-chemism
+chemism 1
 choosy
 chemisorb 1
 coprophilic 2
@@ -19325,7 +19325,7 @@ childlessness 1
 colophenic 1
 conniving
 catechise 1
-colophony
+colophony 1
 corinthians 1
 cropland
 cavillatory 2
@@ -22986,7 +22986,7 @@ consolatorily 1
 chartophylax
 consolatrix
 console 1
-crain 1
+crain 2
 crossfire
 chambermaids 1
 coprinae 2
