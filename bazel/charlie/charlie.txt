@@ -21105,7 +21105,7 @@ conflab
 coercions 1
 coffinmaker
 conatus
-conaxial 1
+conaxial 2
 culminated 1
 concamerated
 christeners
