@@ -5953,7 +5953,7 @@ bawdily 1
 beltman
 belts 2
 backstitches 3
-bloodspilling 3
+bloodspilling 4
 beadlike 2
 bionomy 2
 broads 3
@@ -12980,7 +12980,7 @@ bopeep
 blueleg 3
 braciola
 bopped 2
-biosterin 1
+biosterin 2
 bombastical 2
 bokadam 2
 bailli 2
