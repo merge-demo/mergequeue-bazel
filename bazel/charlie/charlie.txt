@@ -13385,7 +13385,7 @@ calindas
 crossarm 1
 cyclotome 4
 cyclotomic
-camisias 3
+camisias 4
 cyclotosaurus
 cyclotrimethylenetrinitramine 4
 conquassate 2
@@ -15439,7 +15439,7 @@ cruzadoes 2
 clarifiant 1
 clarificant 2
 clarification 1
-clarifier 2
+clarifier 3
 clarifiers
 chiefry
 clarifying 1
