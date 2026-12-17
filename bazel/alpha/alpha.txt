@@ -6748,7 +6748,7 @@ abucco 2
 alt 3
 aftermarket 3
 arpeggio 1
-allomerize
+allomerize 1
 agglutination 2
 atrioporal 3
 abnormities 1
