@@ -4006,7 +4006,7 @@ carcinogenic 1
 carcinoid
 compartmental
 crystalloluminescence 1
-carcinolysin 1
+carcinolysin 2
 cycadiform
 carcinological 3
 carcinoma
