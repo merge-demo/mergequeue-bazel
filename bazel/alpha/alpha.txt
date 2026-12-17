@@ -1328,7 +1328,7 @@ accelerando
 analgize 1
 argentojarosite 1
 amnesias
-affiliated 3
+affiliated 4
 atom 2
 aiolis 1
 agnized 1
@@ -17706,7 +17706,7 @@ applejohn
 analogice 2
 antidotism 1
 apples 3
-applewoman
+applewoman 1
 adopts 2
 aestethic
 adaptationally 1
