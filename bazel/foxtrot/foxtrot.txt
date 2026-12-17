@@ -1886,7 +1886,7 @@ foredoom 1
 footstep 4
 fourdrinier 3
 flamboyantize 4
-faradizing 1
+faradizing 2
 frs 6
 fraidycat 1
 flybrush 3
