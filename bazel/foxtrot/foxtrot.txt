@@ -2076,7 +2076,7 @@ feudalisation
 famishes 1
 foremasthand 2
 felicity 3
-fructidor 1
+fructidor 2
 fusibleness 2
 freeform 4
 fideistic 1
@@ -3862,7 +3862,7 @@ fisticuffer 2
 furthermore 2
 fineless 1
 fract 7
-fiberglas 6
+fiberglas 7
 formicary 2
 fiberscope 4
 forgiveable 4
@@ -9941,7 +9941,7 @@ frighting 4
 fumiduct 1
 floridness 3
 friedrichsdor 3
-flaggingly 3
+flaggingly 4
 flutterless 4
 fakeers 4
 facileness 4
