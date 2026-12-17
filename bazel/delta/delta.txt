@@ -5356,7 +5356,7 @@ dorsimesal 1
 disblame
 decoyed 2
 daraf 2
-diaphoretic 4
+diaphoretic 5
 displaced 3
 dentical 2
 denticle 1
@@ -8788,7 +8788,7 @@ defrocking
 dictaphone
 dequeen 1
 dragsmen 1
-depeter 2
+depeter 3
 dragonkind
 diestruses 1
 deftness 1
@@ -16593,7 +16593,7 @@ dactylopius 1
 derout
 denotations 2
 dialuric
-decorations
+decorations 1
 deionization 3
 dispromise 3
 dragonesque 1

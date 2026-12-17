@@ -1554,7 +1554,7 @@ gazetting 4
 gainbirth 4
 gunsels 5
 glaik 1
-grulla 2
+grulla 3
 glimes
 graphitized 2
 gainset 3
@@ -1998,7 +1998,7 @@ gasting 1
 gaurie 3
 gaurs 5
 glamourous 2
-gaussage 2
+gaussage 3
 gaskings 2
 gageite 3
 gonadotrope 6
