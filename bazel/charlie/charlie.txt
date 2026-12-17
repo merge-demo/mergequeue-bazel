@@ -19937,7 +19937,7 @@ commandingness 1
 commandite 1
 commandless
 cruentate 2
-cyp
+cyp 1
 coruler
 crepidoma 1
 commandment 2
@@ -23509,7 +23509,7 @@ consolidator 1
 cric 1
 contestee 2
 chace
-contestingly 2
+contestingly 3
 contestless
 contests 2
 cirratulus 3
