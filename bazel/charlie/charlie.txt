@@ -22414,7 +22414,7 @@ chemosensitivity
 cormophyte 1
 coniines 1
 conylene
-conrey
+conrey 1
 ceric
 cree
 calends
@@ -24536,7 +24536,7 @@ copending
 colonialist 4
 calorizes 2
 copenetrate 2
-copenhagen
+copenhagen 1
 copepod
 copepoda
 chromolithograph
