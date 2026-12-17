@@ -1734,7 +1734,7 @@ dyad 3
 dishwiping 1
 deathify 4
 diobol 1
-deathiness
+deathiness 1
 dasewe 2
 discantus 1
 duckpond 1
@@ -9732,7 +9732,7 @@ deceive 1
 desugarize 2
 dudley 1
 diffracts 1
-days
+days 1
 dilatedness 1
 dreamtide
 dumpler 4
@@ -14942,7 +14942,7 @@ derricks 3
 dermatogen 3
 dramatist 1
 dreadless
-demophile 1
+demophile 2
 discoursively 1
 dodman 4
 dodoma 4
