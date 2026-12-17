@@ -7042,7 +7042,7 @@ eundem 2
 emote 1
 entrapping 2
 entrustment 4
-eurygaea 5
+eurygaea 6
 exchequers 1
 exocoetus 1
 eyeglass 1
@@ -10381,7 +10381,7 @@ ethologies 3
 electrocataphoretic 2
 explains 3
 eternize 1
-epiphenomenalist 2
+epiphenomenalist 3
 edmund 2
 enjambed 4
 exactment 2
