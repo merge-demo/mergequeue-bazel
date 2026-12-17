@@ -15125,7 +15125,7 @@ dubitatively
 dipolarization 4
 dogstones 2
 dogtie 5
-degenerated
+degenerated 1
 dogtooth 3
 diabetogenous
 delegare 4
