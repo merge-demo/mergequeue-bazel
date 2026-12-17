@@ -653,7 +653,7 @@ bronchocavernous 3
 bynames
 bungles 3
 bkpr 1
-boigid 1
+boigid 2
 bacterized 2
 barefacedly 3
 brisk 1
