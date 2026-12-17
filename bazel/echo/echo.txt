@@ -314,7 +314,7 @@ espousage 2
 exserting 3
 extortionate 1
 expedient 1
-ebon 2
+ebon 3
 eradicate 2
 esotericism 2
 extrema 3
@@ -3738,7 +3738,7 @@ enfranchise 2
 erodability 1
 expedited
 excessiveness 2
-enslaving 2
+enslaving 3
 encumbers 1
 enfetter 2
 embrocates 1
