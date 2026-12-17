@@ -12411,7 +12411,7 @@ bests 3
 bonbo 2
 bowerlike 2
 bakeout 1
-bonbon
+bonbon 1
 betsimisaraka 1
 behap 2
 bicapitate 3
@@ -15534,7 +15534,7 @@ biedermeier
 buglet 3
 bryonia 1
 belloot 1
-bryophyllum 2
+bryophyllum 3
 bouncy 2
 brios 1
 babirusa 1
