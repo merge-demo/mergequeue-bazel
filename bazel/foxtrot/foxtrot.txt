@@ -5721,7 +5721,7 @@ fundament 6
 floodwater 2
 fitroot 2
 flippancies 3
-freshness 1
+freshness 2
 ferrary 2
 fetor 1
 flirty 3
@@ -7868,7 +7868,7 @@ franger 2
 farnesols 3
 floppers 3
 firestorm 2
-floretum 2
+floretum 3
 forepurpose 4
 fruitwomen 5
 fibrochondritis 1
@@ -9050,7 +9050,7 @@ fib 4
 frumentaceous 1
 flotsan 3
 flashbacks 1
-faineantism 2
+faineantism 3
 fix 4
 fractionalize 3
 foreparents 2
@@ -11604,7 +11604,7 @@ for 4
 fetch 3
 forcarve 4
 frough 2
-frack 3
+frack 4
 forewinning 3
 fulgour 5
 formulizer 2
