@@ -166,7 +166,7 @@ earmarked 2
 eelbobber 2
 expiring 2
 expressive 5
-elses 3
+elses 4
 escallop 2
 enticed 7
 echinostome
@@ -2528,7 +2528,7 @@ emesidae 3
 entoiled
 eternity 2
 electrolytically 2
-exuviates
+exuviates 1
 ephemeromorph 1
 ensete 3
 entozoic 2
@@ -7699,7 +7699,7 @@ endotheliomata 4
 eboulement 2
 endlichite
 euphemiser 2
-electrotautomerism 2
+electrotautomerism 3
 expoundable 2
 epideistic 3
 enthymematical 3

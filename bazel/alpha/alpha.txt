@@ -364,7 +364,7 @@ astrogonic
 arrival
 aberration 2
 aberrational 1
-aberrative
+aberrative 1
 acinose 2
 avoyer 2
 abetments
@@ -2461,7 +2461,7 @@ acnemia
 argumentum 1
 adiaphoral 4
 acnes
-amperemeter 1
+amperemeter 2
 acnida 1
 arabizes
 airily 2
@@ -5227,7 +5227,7 @@ almendron 1
 ampulated 2
 agrias
 ameloblastic 1
-artifactual
+artifactual 1
 applotment 2
 almsman 2
 abnegative 1
@@ -14955,7 +14955,7 @@ anticommunistically 2
 anticonductor 1
 adenographic 2
 acale
-assassinates 1
+assassinates 2
 antozone
 arara 1
 anticonfederative
@@ -20307,7 +20307,7 @@ ayin
 arseniuretted 3
 achromobacterieae
 arrowlet 1
-adermine 1
+adermine 2
 antipathetically
 arrowlike 1
 aminoazobenzene 1
