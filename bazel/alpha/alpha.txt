@@ -22134,7 +22134,7 @@ annalist 2
 ampongue
 ancestries 1
 anthracosilicosis
-asthamatic
+asthamatic 1
 antimacassar
 astheny 1
 achroacyte
