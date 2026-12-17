@@ -653,7 +653,7 @@ bronchocavernous 3
 bynames
 bungles 3
 bkpr 1
-boigid 1
+boigid 2
 bacterized 2
 barefacedly 3
 brisk 1
@@ -1004,7 +1004,7 @@ biparental
 brichen 1
 bronchiocrisis 1
 barbarizes 1
-bitangent 1
+bitangent 2
 blain 2
 baigneuses 2
 beshrewed
@@ -9311,7 +9311,7 @@ birched 2
 besugo
 birchers 4
 bewater 4
-birchwood 1
+birchwood 2
 baccaras 2
 bromidrosis 2
 bindweb 1
