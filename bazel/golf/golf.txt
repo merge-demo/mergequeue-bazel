@@ -8142,7 +8142,7 @@ glowflies 3
 granulators 2
 gripper 2
 gynaecocracy 1
-guanidins 4
+guanidins 5
 gabblers 6
 gnatsnap 5
 goatling 2
