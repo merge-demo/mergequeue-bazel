@@ -4392,7 +4392,7 @@ elemi 5
 encages 2
 evilsayer 5
 elatinaceae 4
-enarched 5
+enarched 6
 eurypygidae 2
 electroamalgamation 1
 enarthrodia 2
@@ -7483,7 +7483,7 @@ ephetic 1
 epitaphs
 eclectist 1
 extricated 2
-eryx 3
+eryx 4
 ephialtes 1
 encipherments 3
 excusal
