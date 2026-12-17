@@ -15308,7 +15308,7 @@ catalyzes 2
 clancularly 1
 clandestine 1
 clandestinely 1
-clandestineness
+clandestineness 1
 clanfellow
 caddo
 compatriot 2
@@ -27237,7 +27237,7 @@ counterweighted 1
 counterweights 2
 counterwheel
 counterwilling 1
-counterwitness 2
+counterwitness 3
 counterwork
 counterworker 3
 counterworking
@@ -31546,7 +31546,7 @@ coffeecake
 cursorius 3
 cleveites 2
 copse 1
-culled 1
+culled 2
 conjobble 1
 cyriological 2
 cycliae 1
