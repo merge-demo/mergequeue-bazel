@@ -2694,7 +2694,7 @@ fervence 1
 fortnightlies 3
 futilize 5
 ferventness 2
-frighteningness 2
+frighteningness 3
 floodwall
 fishify 3
 flamant 3
@@ -6570,7 +6570,7 @@ footcloth 6
 fetiales 4
 fissions 4
 fo 4
-fireproofed 2
+fireproofed 3
 fuciphagous 1
 foalfoots 3
 ficula 5
