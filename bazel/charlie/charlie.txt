@@ -1354,7 +1354,7 @@ calycled
 curveted
 cistvaen 2
 cossyrite 1
-calicles
+calicles 1
 calycles 2
 calycli 1
 cormophytic 1
@@ -5350,7 +5350,7 @@ capillary 1
 castano
 crawler 2
 calibered
-castanopsis
+castanopsis 1
 castanospermum 1
 castaways
 casted
@@ -9502,7 +9502,7 @@ checkerberry
 checkerberries 1
 chorological
 checkerbloom 2
-calyciform
+calyciform 1
 checkery 1
 checkering 2
 consignifying 1
@@ -20824,7 +20824,7 @@ comported 1
 circleting 1
 carded 1
 corbiestep 2
-cerealism
+cerealism 1
 concurred 2
 capacitors
 conspissate 1
@@ -24251,7 +24251,7 @@ circuity 2
 chorion
 choky 3
 carolyn
-convulsibility
+convulsibility 1
 convulsing 1
 contritely 2
 constantinople 1

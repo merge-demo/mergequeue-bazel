@@ -8519,7 +8519,7 @@ gametophyte 3
 ganglioblast 4
 gyrophoric 1
 gulden 4
-gyromitra 1
+gyromitra 2
 grecian
 grues 2
 gressorious 4
@@ -8837,7 +8837,7 @@ gm 3
 gunne 3
 gadabout 3
 greegrees 1
-geoprumnon 4
+geoprumnon 5
 gooses 1
 girrit 1
 gastral 2
