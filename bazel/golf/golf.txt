@@ -1664,7 +1664,7 @@ graftage 2
 gastrocnemii 2
 groten 3
 gaffed 4
-granulometric 3
+granulometric 4
 goldarned 1
 gardeen 2
 gryphon 1
@@ -3244,7 +3244,7 @@ gormandizer 4
 gynecologists 5
 gerasene 8
 gesturer 4
-gutti 3
+gutti 4
 gigantism 3
 geratologous 3
 guidership 6
@@ -4180,7 +4180,7 @@ gastroarthritis
 goodly 2
 guaranin 2
 gemmule 3
-gaslit 2
+gaslit 3
 gainful
 gyrocompass 3
 geographical 3
@@ -7004,7 +7004,7 @@ greengrocers 1
 grumpiest 1
 gyrovague 1
 griefless 5
-guldengroschen 3
+guldengroschen 4
 geir 3
 glossopode 4
 gallerian 7
