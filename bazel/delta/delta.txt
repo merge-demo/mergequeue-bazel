@@ -2112,7 +2112,7 @@ doline
 diapasm 1
 daunts 1
 doab 3
-disinheritances 1
+disinheritances 2
 duddies 3
 despoilment 2
 decameron 4
