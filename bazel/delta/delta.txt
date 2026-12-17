@@ -14214,7 +14214,7 @@ disvoice 1
 depopulated 2
 dangerous 2
 diswashing
-dur 1
+dur 2
 diswere 1
 decurions 1
 diswit 3
