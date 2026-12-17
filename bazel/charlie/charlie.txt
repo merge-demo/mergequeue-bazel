@@ -2303,7 +2303,7 @@ canal
 clerks
 cookeys
 canalatura 1
-completer
+completer 1
 cromorne
 canalboat 2
 charales 1
@@ -16476,7 +16476,7 @@ catguts
 clodhead 2
 clodhopper 1
 clodhoppers
-curettage 1
+curettage 2
 clodhopping 1
 canchi 2
 cryogenic
