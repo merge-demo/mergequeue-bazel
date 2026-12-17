@@ -15374,7 +15374,7 @@ antiserumsera 2
 antileague 3
 abdicable 3
 antilegomena
-antilemic
+antilemic 1
 androgonidium
 abrosia 2
 antilethargic 5
@@ -17750,7 +17750,7 @@ aversation 1
 ameiurus
 adumbration
 antispasis 3
-applique 1
+applique 2
 appliques 2
 antinarcotics 1
 assorters 2
