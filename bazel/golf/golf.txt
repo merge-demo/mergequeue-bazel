@@ -2990,7 +2990,7 @@ grievers 3
 galliardness 4
 geoids 4
 gloriole 4
-gendered 3
+gendered 4
 galatine 1
 ghetti 2
 gasifier 4
@@ -9135,7 +9135,7 @@ gracious 4
 grinning
 gingerberry 2
 genoveva 4
-gildsmen 4
+gildsmen 5
 gramper 5
 gillenia 1
 grammatically 3
