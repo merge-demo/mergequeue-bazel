@@ -24034,7 +24034,7 @@ converge
 connive 2
 cuspal 3
 concealment
-caprimulgi
+caprimulgi 1
 cirrolite
 codfisheries 1
 convergence
