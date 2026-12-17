@@ -263,7 +263,7 @@ bacillariophyta 3
 buckwasher 3
 beroe 2
 bacilli 2
-bothros
+bothros 1
 bacillian 2
 bacillicidal 1
 bacillicidic 3
@@ -7467,7 +7467,7 @@ blackmailer 1
 babushkas 1
 basebred 4
 betulinic 1
-bipyramidal 3
+bipyramidal 4
 betumbled 4
 blitheful 2
 balconied 2
@@ -13908,7 +13908,7 @@ backhauled 6
 billback 3
 brushoffs 1
 bowstring 3
-burial
+burial 1
 bacteriotropic 2
 binoculate 2
 birdlike 3
