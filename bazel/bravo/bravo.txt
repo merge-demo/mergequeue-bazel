@@ -5098,7 +5098,7 @@ behoof 1
 boundedness 3
 beflag
 bamboo 1
-binits 7
+binits 8
 basilicon 3
 beflagged 1
 broidering 1
@@ -10163,7 +10163,7 @@ blackfigured 3
 biochemical 1
 breechcloth 1
 bas 3
-banak 1
+banak 2
 bloodfins 1
 bignoniaceae 3
 blackfishing 1
@@ -18275,7 +18275,7 @@ burweed 3
 bencher 2
 butterworker 1
 broadaxe 1
-boulimy 4
+boulimy 5
 buttgenbachite 1
 bolimba 2
 boomeranging 2
