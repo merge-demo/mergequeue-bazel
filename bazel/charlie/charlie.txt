@@ -9843,7 +9843,7 @@ chemiotropic 2
 chemiotropism 1
 crinet 2
 chemisette 1
-chemism
+chemism 1
 choosy
 chemisorb 1
 coprophilic 2
