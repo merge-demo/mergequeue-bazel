@@ -1684,7 +1684,7 @@ balunda
 balneotherapy 5
 balneotherapia 1
 berdaches 2
-bates 4
+bates 5
 bahera 1
 bunty 1
 bedumbing 2
@@ -5967,7 +5967,7 @@ blueblossom 1
 bridaler 2
 benchwarmer 5
 barothermohygrogram
-bosslet 4
+bosslet 5
 begripe 3
 bellarmine 1
 bemaddened 1
@@ -7020,7 +7020,7 @@ balsamous 2
 beryciform 3
 blepharedema 1
 brideknot 1
-boating 1
+boating 2
 bussings 3
 belletrist 2
 biometricist 2
@@ -12265,7 +12265,7 @@ boltlike
 blindling 1
 beaupers
 boltmaker 5
-bunga 2
+bunga 3
 blee 1
 bombaster 2
 bodock 3
@@ -18266,7 +18266,7 @@ barstool 3
 batea
 bunuelo 1
 baggage 2
-bde 1
+bde 2
 berryman 1
 basque 2
 brickmason
