@@ -5185,7 +5185,7 @@ electromedical 3
 endoenzyme 5
 epitrochoid 2
 entresol 3
-elytrorrhaphy 2
+elytrorrhaphy 3
 earbob 1
 epicarp 2
 encyclic 4
@@ -5195,7 +5195,7 @@ essonite 4
 exceedingness 2
 endothermically 3
 epimeride 4
-enounced 3
+enounced 4
 elephants 4
 electrology 2
 economists 3
@@ -7353,7 +7353,7 @@ erinaceus
 eunomian 1
 environmentalism 5
 euchlorophyceae 3
-edibile 3
+edibile 4
 eriophyes 1
 eased 1
 etiolates 5
@@ -10836,7 +10836,7 @@ electrocuting 3
 execrates 1
 etherealising 1
 eupepticity 1
-eelfish
+eelfish 1
 eloigners 1
 entosternum 1
 earache 2
