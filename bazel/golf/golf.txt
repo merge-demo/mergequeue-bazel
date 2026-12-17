@@ -2192,7 +2192,7 @@ guardians 2
 gecarcinian 3
 greasepaint 4
 gecarcinidae 3
-gynaecologist 4
+gynaecologist 5
 garrotte 2
 greedily 6
 grough 3
@@ -7810,7 +7810,7 @@ garlandry
 glucase 4
 gunline 6
 globefishes 2
-gravidas 2
+gravidas 3
 gooiest 3
 garneter 4
 glagol 6
