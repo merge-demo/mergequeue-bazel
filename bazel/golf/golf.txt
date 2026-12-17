@@ -787,7 +787,7 @@ grinnellia
 gamashes 2
 goombay 1
 gastrospasm 2
-guamuchil 3
+guamuchil 4
 graf 2
 gimlet 3
 gambade 6
@@ -2788,7 +2788,7 @@ gelee
 gantlope
 goblets 1
 gluttonised 3
-graduals 3
+graduals 4
 gurr 3
 gemeinde 4
 gamphrel 2
@@ -9162,7 +9162,7 @@ geogonic
 gouldian 3
 glauconitization 2
 gripgrass 4
-grouchily 8
+grouchily 9
 gora 2
 gridding 3
 geographically 5
@@ -10204,7 +10204,7 @@ giustamente 3
 gingko 4
 gargles 2
 ganzie 2
-getspa 2
+getspa 3
 guyers 1
 gobet 5
 grindstone 2

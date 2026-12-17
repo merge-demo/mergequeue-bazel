@@ -549,7 +549,7 @@ damagers
 damalic 2
 dextrorotation 1
 demobilized
-designations 2
+designations 3
 dialyzing 3
 diplosis 3
 deliverers 3
@@ -14387,7 +14387,7 @@ distributivity 1
 dysentery 2
 durian 3
 dehydrocorydaline 3
-desolative 1
+desolative 2
 detainable 4
 dephlogisticated 4
 dolicholus 2
@@ -18379,7 +18379,7 @@ deuteroconid 3
 dihalo 3
 dabbles
 disintrench
-decontrols 1
+decontrols 2
 daviesia 1
 duodenums 1
 dysphagia 2
