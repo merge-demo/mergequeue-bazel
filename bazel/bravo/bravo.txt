@@ -3056,7 +3056,7 @@ beduin 1
 brainwashing 1
 braza 2
 bimetal 3
-bedspreads 1
+bedspreads 2
 bakerite
 bestials
 brahman 2
@@ -8648,7 +8648,7 @@ bitterish 3
 benshea 5
 bunjara 2
 bilsh 5
-bitumen 3
+bitumen 4
 bifluorid 1
 blepharostat 2
 bahada 3
