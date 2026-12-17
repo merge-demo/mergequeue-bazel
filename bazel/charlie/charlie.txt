@@ -9843,7 +9843,7 @@ chemiotropic 2
 chemiotropism 1
 crinet 2
 chemisette 1
-chemism
+chemism 1
 choosy
 chemisorb 1
 coprophilic 2
@@ -14041,7 +14041,7 @@ clerklier
 condimental 1
 caecal 1
 cyprinodontes
-cyprinodontoid 1
+cyprinodontoid 2
 camstrary 2
 congenital 1
 colusite 1
@@ -19325,7 +19325,7 @@ childlessness 1
 colophenic 1
 conniving
 catechise 1
-colophony
+colophony 1
 corinthians 1
 cropland
 cavillatory 2
@@ -19937,7 +19937,7 @@ commandingness 1
 commandite 1
 commandless
 cruentate 2
-cyp
+cyp 1
 coruler
 crepidoma 1
 commandment 2
@@ -22986,7 +22986,7 @@ consolatorily 1
 chartophylax
 consolatrix
 console 1
-crain 1
+crain 2
 crossfire
 chambermaids 1
 coprinae 2
@@ -23509,7 +23509,7 @@ consolidator 1
 cric 1
 contestee 2
 chace
-contestingly 2
+contestingly 3
 contestless
 contests 2
 cirratulus 3
@@ -23730,7 +23730,7 @@ contraplete 1
 cataphoretically 2
 canulate 3
 cherogril
-carbonometry 1
+carbonometry 2
 contraplex 2
 contrapolarization
 cytopenia 1
