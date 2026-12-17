@@ -15007,7 +15007,7 @@ automatized 1
 anticosmetics 2
 agamogenesis 1
 anticouncil
-archrepresentative
+archrepresentative 1
 antenati 1
 anticourtier 1
 anticovenanter 1
@@ -20551,7 +20551,7 @@ absenteeship 2
 arthral
 amesace
 anginophobia 1
-academe 2
+academe 3
 adoptive 2
 amie
 arthrectomy 1
