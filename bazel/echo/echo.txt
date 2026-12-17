@@ -1189,7 +1189,7 @@ edulcorating
 enscroll 3
 ensweep 1
 educational 1
-extratracheal 4
+extratracheal 5
 estipulate 3
 estimation
 eroded 1
@@ -1685,7 +1685,7 @@ envassal 2
 essentialist 1
 electrothermancy 1
 ellan 3
-esophagi
+esophagi 1
 eddoes
 elaioleucite 1
 eyebright 3
