@@ -2372,7 +2372,7 @@ frapped 1
 falconiformes 2
 frogling
 feudist 2
-fibrocrystalline 1
+fibrocrystalline 2
 francic 1
 freeloving
 fenchol 2
@@ -10318,7 +10318,7 @@ fluoridized 4
 faceman 4
 fortiori 3
 flexible 3
-frondless 5
+frondless 6
 feezing 4
 ferrado 1
 fantasized 2
