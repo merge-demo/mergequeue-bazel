@@ -377,7 +377,7 @@ bossy
 borings 6
 backhoe 2
 bake 3
-backhooker 4
+backhooker 5
 bemoans 6
 backhouses
 baseballdom 1
@@ -4050,7 +4050,7 @@ brisure
 bumperette 3
 blanch 2
 bannerets 3
-becolme 1
+becolme 2
 babbie 2
 bulgers
 bearcats 3
