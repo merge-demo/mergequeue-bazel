@@ -2571,7 +2571,7 @@ ferryway 2
 finding 3
 finlike 4
 fumes 3
-forechase 1
+forechase 2
 ferrocene 3
 fogramity 3
 flongs 2
