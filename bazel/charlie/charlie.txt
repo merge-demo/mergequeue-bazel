@@ -151,7 +151,7 @@ cablegrams 1
 cruors 2
 clinopyroxene 1
 cablelaid 4
-cableless
+cableless 1
 cablelike 2
 cerberic 2
 chryseis 1
@@ -11317,7 +11317,7 @@ ceylanite
 chloroformate
 churched
 collarinos 2
-chalcophanite
+chalcophanite 1
 chloroformic
 conged
 cubica
