@@ -1826,7 +1826,7 @@ figureheadship 2
 fellahin 3
 firebreaks 2
 feudalize 1
-fractured
+fractured 1
 flabellum 3
 fating 4
 feedbags 2
