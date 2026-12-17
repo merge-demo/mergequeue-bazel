@@ -4421,7 +4421,7 @@ ads
 adulthood 3
 acerbitude
 adulticidal
-adulticide
+adulticide 1
 aberdavine 1
 adumbrated 1
 antirevisionist 1
@@ -17018,7 +17018,7 @@ anamorphose 2
 acouophonia 1
 agonia 1
 apjohnite
-ables 2
+ables 3
 apocarp
 apocarpy 5
 amaethon
