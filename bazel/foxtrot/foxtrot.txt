@@ -192,7 +192,7 @@ factorable 2
 flimsies 3
 forcut 2
 finitary 3
-factoryship 3
+factoryship 4
 floatiness 3
 fraudulence 1
 fusinite 4
@@ -4845,7 +4845,7 @@ fascicular 4
 furnishing
 fodder 3
 foliums 3
-froebelism 4
+froebelism 5
 footfall 1
 fustigate 2
 floor 6
