@@ -955,7 +955,7 @@ ecuadorian 4
 ecumenacy
 engraffing 3
 equilibristic 4
-ecumenicism 2
+ecumenicism 3
 expulser
 embalming 4
 entailments 4
@@ -4849,7 +4849,7 @@ equivocality 1
 encountered
 epigenesist 2
 endothecium 2
-entranceway 1
+entranceway 2
 encashing 5
 encountering 2
 eros 2
@@ -11428,7 +11428,7 @@ eluctation 2
 enhaloing 1
 expenditor 2
 encephalosis 1
-edgebone 2
+edgebone 3
 ependymary 4
 everted
 euouae 3
