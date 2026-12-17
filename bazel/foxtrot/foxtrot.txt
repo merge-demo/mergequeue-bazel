@@ -10966,7 +10966,7 @@ furors 3
 forgettable 1
 fink 3
 fumaroidal 5
-flappier 5
+flappier 6
 forerunning 6
 faipule 1
 foreadapt 2
@@ -11344,7 +11344,7 @@ fellic 2
 footsores 4
 fluoroid 2
 ferfel 1
-fustinella
+fustinella 1
 forewind 2
 fraxinus 3
 firepans
