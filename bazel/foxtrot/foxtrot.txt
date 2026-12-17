@@ -1873,7 +1873,7 @@ fanback 1
 frisson 3
 fallacious 3
 flexional 3
-frohlich 3
+frohlich 4
 fecundator 4
 fuligula 2
 feedwater 7
@@ -4297,7 +4297,7 @@ fleers 4
 fibroma 3
 fiancee 1
 follicule 2
-fibster 2
+fibster 3
 fenland 3
 fungology
 firmarii 1
@@ -7050,7 +7050,7 @@ fists
 floriparous
 francis 6
 floater 5
-fimbriae 1
+fimbriae 2
 functioning 2
 foodful 4
 fulfilled 3
@@ -9527,7 +9527,7 @@ freaks
 fatiguingly 1
 forested 2
 forfear 4
-founts 4
+founts 5
 flask
 fibrovasal 4
 foveate 3
