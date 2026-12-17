@@ -1519,7 +1519,7 @@ blacktopping 1
 beeherd 3
 burger 2
 bersiamite 1
-bulbiform 1
+bulbiform 2
 bdl 3
 bouton 1
 backsword 3
@@ -5273,7 +5273,7 @@ beeriest 5
 beggaring 1
 bicrescentic
 bringsel 2
-beggarlike 2
+beggarlike 3
 boshas 2
 bullom 1
 brimless 2
@@ -7684,7 +7684,7 @@ brachydactylous 3
 bumblebee 1
 bereareft 1
 backfilling 2
-bezzo 1
+bezzo 2
 bhabar 1
 belemnites 6
 bacchanalization 2
