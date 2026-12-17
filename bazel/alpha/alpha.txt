@@ -1366,7 +1366,7 @@ acceptability 1
 antistimulant 1
 amintor 1
 acceptance 2
-axisymmetrical 1
+axisymmetrical 2
 absorbent 2
 athalline 1
 achylia 1
@@ -20721,7 +20721,7 @@ alwise 3
 agrosteral 2
 aeroscopy 3
 articulators 1
-adfiliate 2
+adfiliate 3
 abelonian 2
 aces 1
 affrontingly 3
