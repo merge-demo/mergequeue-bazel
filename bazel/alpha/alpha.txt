@@ -2310,7 +2310,7 @@ anacardium 1
 acidometry 1
 antinationalization 2
 asmear
-anacamptically
+anacamptically 1
 acidoses 2
 antiradically
 afternoon
@@ -9962,7 +9962,7 @@ abayah
 antaranga 1
 abele
 abluents
-activator 1
+activator 2
 authenticities 1
 assayer
 ambaris
@@ -19982,7 +19982,7 @@ abatjour
 aals
 amasta
 armure 1
-armures 2
+armures 3
 arn 2
 antirachitic 1
 arf 2
