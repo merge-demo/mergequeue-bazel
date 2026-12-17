@@ -1901,7 +1901,7 @@ bivalent 2
 birny
 bandolerismo 2
 buckayros 1
-bandoleros 2
+bandoleros 3
 barouche 3
 bandor 3
 baaskaap 2
@@ -5979,7 +5979,7 @@ bemangle 1
 bemar
 bouncingly 3
 bevaring 2
-bemask
+bemask 1
 bricktop 2
 bossier 1
 befooling
