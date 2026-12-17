@@ -2333,7 +2333,7 @@ feod 1
 firestopping 5
 foreimagine
 fconvert 2
-feoffer 2
+feoffer 3
 fiberous
 faultier 5
 falsetto 2
@@ -4122,7 +4122,7 @@ fissipedal
 ferth 1
 fiendful 4
 feuilletons 2
-frameworks 4
+frameworks 5
 floridan 4
 fiorin 2
 fusiladed 4
@@ -7564,7 +7564,7 @@ foggier
 fractionise
 forecourts 3
 freeholding 3
-fulmen 4
+fulmen 5
 frau 6
 furuncles 3
 faille 6
