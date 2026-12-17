@@ -5098,7 +5098,7 @@ behoof 1
 boundedness 3
 beflag
 bamboo 1
-binits 7
+binits 8
 basilicon 3
 beflagged 1
 broidering 1
