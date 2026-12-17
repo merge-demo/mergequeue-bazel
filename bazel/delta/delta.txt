@@ -1232,7 +1232,7 @@ diapasonal 4
 dermatoskeleton 3
 dreggier 2
 daystars 2
-datebook 2
+datebook 3
 dilacerated
 doucine
 dibstones 3
@@ -10065,7 +10065,7 @@ diocoel 1
 dynamitical 3
 duroy 2
 dynamitically 4
-ditation 3
+ditation 4
 deerflies 2
 decolonizes 2
 dynamitism 1
