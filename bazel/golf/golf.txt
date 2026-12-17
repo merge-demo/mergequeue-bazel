@@ -367,7 +367,7 @@ gastrodynia 2
 gauric
 glovelike 3
 galactotrophy 5
-goodhumoredness 2
+goodhumoredness 3
 grandeeism 1
 gynobasic 5
 gelded 3
@@ -4805,7 +4805,7 @@ gibbosity 4
 governorship 2
 galgal 6
 gweducks 3
-gargoylishly
+gargoylishly 1
 gobiiform 2
 glucogenic 1
 glassware 4
@@ -10343,7 +10343,7 @@ gonoph 3
 grot 3
 glebal 5
 guarana 2
-gaums 4
+gaums 5
 gulfweeds 4
 gadgety 3
 gruffily
