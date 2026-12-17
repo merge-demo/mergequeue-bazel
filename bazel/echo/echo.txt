@@ -10830,7 +10830,7 @@ eupatrids 2
 eluent 2
 exemplars 2
 enoptromancy 2
-explodes 3
+explodes 4
 engine 1
 electrocuting 3
 execrates 1
