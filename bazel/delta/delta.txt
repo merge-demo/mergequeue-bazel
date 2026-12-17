@@ -1753,7 +1753,7 @@ dumble 1
 derogation
 disaccord 4
 deathtime 6
-diverticular
+diverticular 1
 dhotis 1
 diphenan 1
 dividend 1

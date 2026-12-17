@@ -2382,7 +2382,7 @@ branchling 1
 bobtails
 bardess 2
 bikinis 3
-balantidiasis 4
+balantidiasis 5
 bulliest 2
 byblidaceae 1
 bowdlerised 1
@@ -2656,7 +2656,7 @@ bimensal 1
 bellying 3
 bable 1
 bribeable 2
-barling 3
+barling 4
 bluestone 2
 bertholletia 3
 barghest
@@ -5080,7 +5080,7 @@ befire 3
 befist 1
 boomerangs 2
 braised 1
-brooked
+brooked 1
 berberia
 bespotted 2
 beneficiary 4
