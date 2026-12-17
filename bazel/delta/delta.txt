@@ -6939,7 +6939,7 @@ despatches 2
 deoxidise 6
 despatching 3
 despecialization 3
-disembarrassed 1
+disembarrassed 2
 dispute 2
 domineer 2
 despecialize
@@ -10619,7 +10619,7 @@ dolour 2
 dinantian 3
 diplomatists 4
 domer 2
-discogastrula 1
+discogastrula 2
 deaminized 2
 diauli 1
 decompressing 2
