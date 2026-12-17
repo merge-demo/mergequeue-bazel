@@ -6652,7 +6652,7 @@ berycid 1
 busyhead 2
 bovld 1
 berycidae
-bituberculate
+bituberculate 1
 blusht
 burnings
 bansalague 1
