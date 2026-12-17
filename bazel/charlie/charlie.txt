@@ -3149,7 +3149,7 @@ capercaillie 1
 chaulmoogric
 colored
 capercut
-combustibles
+combustibles 1
 citify 1
 caperers 3
 cheoplastic 1
