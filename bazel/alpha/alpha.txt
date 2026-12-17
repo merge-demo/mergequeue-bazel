@@ -5432,7 +5432,7 @@ arcosolia 1
 aspirator 1
 anguine
 aeonial 1
-aprioristic 1
+aprioristic 2
 aureately 1
 afresca 2
 alkalizable
@@ -7294,7 +7294,7 @@ alaskaite 1
 asexualising 1
 alaskas 2
 alaskite 5
-alastor 2
+alastor 3
 alate
 alated 1
 alatern
@@ -15853,7 +15853,7 @@ anatomiless 4
 almochoden 1
 antiplastic
 animalness
-antipleion 3
+antipleion 4
 advocation 1
 antiplurality 1
 antipodal 2
