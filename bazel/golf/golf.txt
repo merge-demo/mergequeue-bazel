@@ -1512,7 +1512,7 @@ glandless 6
 gorlin 5
 gregarinidal 1
 grote
-genapping 1
+genapping 2
 geratology 4
 gasman 1
 gillnet 6
@@ -1888,7 +1888,7 @@ geodic 1
 galacturia 4
 gardenwise 1
 grabber 6
-gatherers 5
+gatherers 6
 galumph 2
 gooma 4
 gamenesses 3
@@ -2607,7 +2607,7 @@ glottis 3
 geodete 2
 gemmification 2
 gunpapers 2
-gyrohorizon 4
+gyrohorizon 5
 glaucine 5
 glamourization 2
 gesticular 1
@@ -2814,7 +2814,7 @@ glottalite 2
 gloiopeltis 5
 gentiobiose 1
 guardianess 1
-gait 4
+gait 5
 gentlemanlikeness 3
 gossan 3
 gybing 2
@@ -3109,7 +3109,7 @@ garo 5
 geophilid 7
 galvanoscopic 2
 granula 4
-gymnasisia 3
+gymnasisia 4
 groined 1
 glucosine 5
 gelatinity 3
@@ -4533,7 +4533,7 @@ guastalline 2
 grumous 3
 gypster 5
 grandniece 2
-gamb 1
+gamb 2
 grapey 1
 gomutis 3
 gambrel 3
@@ -6355,7 +6355,7 @@ geotropism 3
 goety 3
 gummage 3
 gymnolaemata 1
-gloriosa
+gloriosa 1
 gippo 3
 gollywobbler 2
 gambelli 2
@@ -8232,7 +8232,7 @@ gansel 3
 gerontotherapies 2
 grisard
 graphitize 3
-gastrotubotomy 2
+gastrotubotomy 3
 glacioaqueous 3
 goldbug 4
 graphitizing 2
