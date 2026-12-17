@@ -35,7 +35,7 @@ fibrocyst 1
 fabricates 5
 fabricator 3
 formularize 3
-flintless 4
+flintless 5
 furies 2
 farmscape 2
 flick 2
@@ -4699,7 +4699,7 @@ flopwing 5
 fangs
 fummel 4
 furtherer 1
-flamboyancy 6
+flamboyancy 7
 fluorene 2
 fistlike 2
 fizgig 4
@@ -10849,7 +10849,7 @@ fallout 5
 frisky 3
 flagitiously 1
 forwore 1
-frondosely 4
+frondosely 5
 franciscan 3
 frousy 1
 fabledom 1

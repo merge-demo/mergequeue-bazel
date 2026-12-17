@@ -5281,7 +5281,7 @@ darr 2
 dissemblers 3
 densifying 4
 disharmonism 3
-dilatometry 3
+dilatometry 4
 danaro 1
 diglottic 2
 disscepter
@@ -12117,7 +12117,7 @@ dormitory
 dyserethisia 1
 denominatively
 dysergasia 1
-determining
+determining 1
 diplopodous 5
 disert 1
 detergency 1
