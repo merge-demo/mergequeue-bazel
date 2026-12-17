@@ -4935,7 +4935,7 @@ cassava 1
 carter 1
 clown
 carters
-cartesian
+cartesian 1
 cartful
 carthame 1
 counterradiation
