@@ -6477,7 +6477,7 @@ descale 2
 downrightly 6
 descant
 dentinoblast 2
-disencumber 3
+disencumber 4
 diffusedly 1
 deranged 4
 descanted 2
@@ -15839,7 +15839,7 @@ dorsocentral 1
 diminishing 1
 dayglow 1
 disfrancnise 5
-disaccredit
+disaccredit 1
 distillers 1
 disprovable 1
 dhurry 4
