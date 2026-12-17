@@ -1405,7 +1405,7 @@ baleise 1
 bougainvillaea 3
 beslave 1
 biporose
-bickern
+bickern 1
 bombastically 1
 boun 2
 balestra 4
@@ -15644,7 +15644,7 @@ batterable 2
 buffone 1
 barrenest 1
 bulkheads
-burred 2
+burred 3
 belemnid 2
 benzoazurine
 broadcast 5
