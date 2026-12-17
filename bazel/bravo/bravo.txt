@@ -1554,7 +1554,7 @@ burmanniaceous
 burlesques 1
 befiddle 1
 bacchanal 2
-brahminism
+brahminism 1
 ballies 4
 backrushes 2
 bifidity 1
@@ -5137,7 +5137,7 @@ bromhidrosis 4
 ballota 2
 bloodthirstiness 2
 baubling
-banco 3
+banco 4
 befools 2
 bridgeport 1
 budworm
@@ -6742,7 +6742,7 @@ bridehood 1
 billings 5
 bylander 1
 baikerinite 4
-basifies 2
+basifies 3
 bilirubinuria 2
 benetting 3
 beroidae 2
