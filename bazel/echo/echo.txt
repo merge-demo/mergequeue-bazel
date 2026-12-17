@@ -4440,7 +4440,7 @@ endenizen 5
 extispices 6
 enthymeme 3
 e 4
-espacement 1
+espacement 2
 ejaculation 3
 encaptive 3
 entomion 2
@@ -12065,7 +12065,7 @@ embalmed
 excortication 3
 eschewals
 enlightener 2
-eruptions 1
+eruptions 2
 epanaleptic 2
 expediate 3
 entrainer 2
