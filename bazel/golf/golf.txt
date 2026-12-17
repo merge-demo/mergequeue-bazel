@@ -195,7 +195,7 @@ governessdom 3
 gastronomic 1
 gaggery 4
 greenage 5
-gambone 2
+gambone 3
 gloxinias 2
 goaler
 genuinely 3
@@ -1580,7 +1580,7 @@ gassing 5
 gismos 5
 gondoliere 3
 globicephala 6
-gymnura 4
+gymnura 5
 gauntlet 2
 gutteral 3
 gulanganes 3
@@ -5939,7 +5939,7 @@ gaincome 4
 glummest 4
 gaggled 4
 generalific 5
-glumnesses
+glumnesses 1
 gederathite 3
 gephyrocercal 4
 gemeinschaft 2
