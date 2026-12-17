@@ -364,7 +364,7 @@ astrogonic
 arrival
 aberration 2
 aberrational 1
-aberrative
+aberrative 1
 acinose 2
 avoyer 2
 abetments
