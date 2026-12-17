@@ -4086,7 +4086,7 @@ hfmxvlsae 3
 hfmz 3
 hfndobait 1
 hfndtnwdp 1
-hfndyprag 2
+hfndyprag 3
 hfnerj 2
 hfnezz 2
 hfnf 1
@@ -6334,7 +6334,7 @@ hixdzcieaeqk 1
 hixe 2
 hixekmulu 4
 hixfajyexft 2
-hixfbzvf
+hixfbzvf 1
 hixh 1
 hixheth 1
 hixi 4

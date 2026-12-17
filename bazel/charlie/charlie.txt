@@ -4208,7 +4208,7 @@ chopin
 chapbooks
 cardo 1
 cardona 2
-colorum
+colorum 1
 cardoon
 cardoons 1
 cardophagus
@@ -5899,7 +5899,7 @@ complicacies
 colporrhea
 cates 1
 catesbaea
-catfaced 1
+catfaced 2
 constructable 1
 chivy
 catfacing 2
@@ -15938,7 +15938,7 @@ cold 1
 cleptomaniac
 clerestoried
 cliched
-cinchonizing 1
+cinchonizing 2
 clergy
 clergyable
 cotoneaster
@@ -23931,7 +23931,7 @@ conusant
 conuzee 1
 cicatricose 1
 cacological
-conv 1
+conv 2
 convalesced
 convalescence 2
 convalescently 2
@@ -24157,7 +24157,7 @@ cresolin 1
 connexive
 crystallisable 1
 convictment
-convicts 1
+convicts 2
 crosshatch
 cephalophus 2
 convinced 1
