@@ -4069,7 +4069,7 @@ caliginous
 cardiacle 3
 cardiagra 1
 celiolymph 2
-cardiagram
+cardiagram 1
 cardiagraph 2
 cardiagraphy
 cardial
