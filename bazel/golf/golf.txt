@@ -429,7 +429,7 @@ galcha 3
 growl 3
 garnishees 5
 grapeys 5
-galeage 2
+galeage 3
 goober 4
 gair 1
 guests 1
@@ -1355,7 +1355,7 @@ garnisheement 6
 glorifier 1
 gervao 4
 gitalin 2
-garlion 1
+garlion 2
 guhr 6
 guess 4
 gesturers
@@ -10047,7 +10047,7 @@ grandnephew 3
 gospelers 5
 gonidiferous 3
 gadflies 4
-geomorphologist
+geomorphologist 1
 gondoliers
 ginn 3
 gueridons 5
