@@ -419,7 +419,7 @@ foredesk 3
 fusetron 2
 festive 3
 familiariser 1
-flints 3
+flints 4
 fibrotic
 festae 2
 fibroligamentous 4
@@ -6758,7 +6758,7 @@ fleece 4
 feering 4
 foresworn 1
 felonweed 3
-foiter 3
+foiter 4
 fraxin 2
 felloe 5
 frayed 2
