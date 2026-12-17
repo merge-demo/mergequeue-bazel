@@ -3538,7 +3538,7 @@ doom 2
 defrayers 2
 defraying 2
 desaturate
-desiccated 1
+desiccated 2
 dagobas 4
 desmomyaria 2
 dufoil 2
