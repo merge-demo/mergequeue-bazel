@@ -2077,7 +2077,7 @@ famishes 1
 foremasthand 2
 felicity 3
 fructidor 2
-fusibleness 2
+fusibleness 3
 freeform 4
 fideistic 1
 fogle 2
@@ -5997,7 +5997,7 @@ foreplays 1
 fawny 6
 fluidrachm 5
 fidia 4
-fireproof 1
+fireproof 2
 foliole
 fictioneering 4
 feldsher 1
@@ -7505,7 +7505,7 @@ flocked 4
 feuilletonist 3
 fribbles 2
 fideos 3
-fleetest 2
+fleetest 3
 freeholders 1
 faultily 2
 fergus 3
