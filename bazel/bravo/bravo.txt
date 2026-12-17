@@ -3056,7 +3056,7 @@ beduin 1
 brainwashing 1
 braza 2
 bimetal 3
-bedspreads 1
+bedspreads 2
 bakerite
 bestials
 brahman 2
@@ -7495,7 +7495,7 @@ blubbered
 beurre 2
 benamidar 2
 bestowage 2
-beveil 2
+beveil 3
 bevelled
 bardism 1
 belayer 1
@@ -10163,7 +10163,7 @@ blackfigured 3
 biochemical 1
 breechcloth 1
 bas 3
-banak 1
+banak 2
 bloodfins 1
 bignoniaceae 3
 blackfishing 1
@@ -18031,7 +18031,7 @@ busses 1
 bussing 2
 bussock
 beneurous 3
-brothiest 1
+brothiest 2
 bodken
 bafyot
 bepaw 3
