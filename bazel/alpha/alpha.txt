@@ -5227,7 +5227,7 @@ almendron 1
 ampulated 2
 agrias
 ameloblastic 1
-artifactual
+artifactual 1
 applotment 2
 almsman 2
 abnegative 1
@@ -14955,7 +14955,7 @@ anticommunistically 2
 anticonductor 1
 adenographic 2
 acale
-assassinates 1
+assassinates 2
 antozone
 arara 1
 anticonfederative
