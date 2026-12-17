@@ -2431,7 +2431,7 @@ dane 4
 decimates 1
 desmohemoblast 4
 dropkick 3
-dusken 4
+dusken 5
 dihydronaphthalene
 decimating 5
 dacrya 1
@@ -17390,7 +17390,7 @@ doeth 2
 dribblers 1
 decollimate
 dividual 1
-destool 3
+destool 4
 droppage 2
 diffraction 3
 decennia 4
