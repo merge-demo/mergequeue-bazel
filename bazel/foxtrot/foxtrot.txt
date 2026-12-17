@@ -400,7 +400,7 @@ fallaway 2
 floozie 3
 farfara 2
 fairishly 3
-fister 3
+fister 4
 fronde 4
 farcy 1
 ficoes 2
@@ -3445,7 +3445,7 @@ fieriness 4
 fierte 3
 fifed 2
 flerried 3
-frontals 3
+frontals 4
 feminising 3
 fulmines 2
 forewarmer 1
@@ -5559,7 +5559,7 @@ fram 2
 fluffiest 3
 forecited 4
 fluorite 2
-fascicle 1
+fascicle 2
 fibbing 1
 felon 1
 foliaceous 5
@@ -6343,7 +6343,7 @@ ferments
 fumigatorium 3
 fpm 1
 frolicness 3
-forthcomingness 1
+forthcomingness 2
 furcraeas 8
 favela 2
 fluoboride 4
