@@ -4805,7 +4805,7 @@ gibbosity 4
 governorship 2
 galgal 6
 gweducks 3
-gargoylishly
+gargoylishly 1
 gobiiform 2
 glucogenic 1
 glassware 4
@@ -9135,7 +9135,7 @@ gracious 4
 grinning
 gingerberry 2
 genoveva 4
-gildsmen 4
+gildsmen 5
 gramper 5
 gillenia 1
 grammatically 3
