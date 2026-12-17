@@ -3566,7 +3566,7 @@ eupeptic 1
 epididymal 2
 entocone 5
 embolomalerism 3
-enervator 1
+enervator 2
 exceeder
 equoid 4
 epicureanism 3
@@ -4554,7 +4554,7 @@ ecclesiastic 1
 elevatedness 1
 externize 3
 euphyllopoda 2
-enureses 1
+enureses 2
 epitheliogenetic 1
 emplaned 3
 embarkation 1
@@ -7343,7 +7343,7 @@ epanorthidae 1
 electrojet 6
 ephorates 1
 enravishment 3
-epapophysis 3
+epapophysis 4
 easeled 2
 evangeliser
 exosphere 3
@@ -7864,7 +7864,7 @@ emancipating 1
 epigrammatic 1
 electrifiable 3
 epigrammatically 3
-epigamic 2
+epigamic 3
 ecca 1
 ephod 3
 enterolith 3
