@@ -429,7 +429,7 @@ exacerbation 3
 ebullioscopic 4
 ethenic 1
 epaxially 3
-excuse 1
+excuse 2
 exarchies 2
 eburin 3
 exobiologists 4
@@ -1609,7 +1609,7 @@ eumenorrhea 2
 ephorship 2
 evolutility 2
 epibiotic 4
-embroilment 3
+embroilment 4
 egotistic 1
 exscind 1
 elutriator
@@ -3566,7 +3566,7 @@ eupeptic 1
 epididymal 2
 entocone 5
 embolomalerism 3
-enervator 1
+enervator 2
 exceeder
 equoid 4
 epicureanism 3
