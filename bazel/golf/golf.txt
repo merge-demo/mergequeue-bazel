@@ -1393,7 +1393,7 @@ glossanthrax
 garnison 6
 greetingless 1
 garniture 2
-gaulsh
+gaulsh 1
 glycosemia 1
 germanize 4
 grecize 4
@@ -1554,7 +1554,7 @@ gazetting 4
 gainbirth 4
 gunsels 5
 glaik 1
-grulla 2
+grulla 3
 glimes
 graphitized 2
 gainset 3
@@ -1998,7 +1998,7 @@ gasting 1
 gaurie 3
 gaurs 5
 glamourous 2
-gaussage 2
+gaussage 3
 gaskings 2
 gageite 3
 gonadotrope 6
@@ -6179,7 +6179,7 @@ grandstanded 4
 guillotinement 1
 glandiferous 1
 gynecomastia
-givens 1
+givens 2
 glistened 4
 greenhead 5
 goliaths 5
@@ -6914,7 +6914,7 @@ geographer 4
 geneserine 2
 gangliglia 6
 gulosity 3
-gestations 4
+gestations 5
 galacthidrosis 1
 gaoling
 geochemically 8
@@ -8967,7 +8967,7 @@ germless 2
 gastrodidymus
 gridelin 1
 griding 6
-gasped 6
+gasped 7
 galvo 3
 greyhens 4
 greenbul 3

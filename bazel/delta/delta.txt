@@ -229,7 +229,7 @@ dojos 2
 dorstenia 2
 daftest 1
 donees
-daftness 5
+daftness 6
 dinnertime 2
 dorsula 2
 displanting 1
@@ -4235,7 +4235,7 @@ delphocurarine 2
 dermatopsy 4
 decoherer 2
 dels 1
-djelfa 1
+djelfa 2
 dumpy 1
 delsartian 3
 downplayed 1
@@ -4983,7 +4983,7 @@ draggled 1
 diamb 2
 demountable 3
 devastators 1
-demounts
+demounts 1
 dempsters 3
 deaerate 1
 demulcents 3
@@ -5356,7 +5356,7 @@ dorsimesal 1
 disblame
 decoyed 2
 daraf 2
-diaphoretic 4
+diaphoretic 5
 displaced 3
 dentical 2
 denticle 1
@@ -7203,7 +7203,7 @@ diemaking 3
 dotting 1
 detaches 1
 dicast 1
-dynamis 3
+dynamis 4
 demijohns 6
 demulsifying 2
 detain 1
@@ -8788,7 +8788,7 @@ defrocking
 dictaphone
 dequeen 1
 dragsmen 1
-depeter 2
+depeter 3
 dragonkind
 diestruses 1
 deftness 1
@@ -13294,7 +13294,7 @@ dittay 2
 degradable 1
 diligentness
 disprizes 2
-dermosynovitis 2
+dermosynovitis 3
 dreissensia 2
 disprofitable 1
 disproofs
@@ -16593,7 +16593,7 @@ dactylopius 1
 derout
 denotations 2
 dialuric
-decorations
+decorations 1
 deionization 3
 dispromise 3
 dragonesque 1
