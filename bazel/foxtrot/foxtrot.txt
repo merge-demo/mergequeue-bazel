@@ -1086,7 +1086,7 @@ fontinalaceous
 fam 4
 finkel 2
 fellatrixes 8
-fudgy 3
+fudgy 4
 fishling 3
 fastback 3
 farrisite 2
@@ -2077,7 +2077,7 @@ famishes 1
 foremasthand 2
 felicity 3
 fructidor 2
-fusibleness 2
+fusibleness 3
 freeform 4
 fideistic 1
 fogle 2
@@ -5997,7 +5997,7 @@ foreplays 1
 fawny 6
 fluidrachm 5
 fidia 4
-fireproof 1
+fireproof 2
 foliole
 fictioneering 4
 feldsher 1
@@ -7505,7 +7505,7 @@ flocked 4
 feuilletonist 3
 fribbles 2
 fideos 3
-fleetest 2
+fleetest 3
 freeholders 1
 faultily 2
 fergus 3
@@ -8658,7 +8658,7 @@ fellatory 2
 flaunt
 flawed 3
 fillebeg 3
-fumistery 5
+fumistery 6
 foretastes 4
 filicoids 4
 flanched 3
