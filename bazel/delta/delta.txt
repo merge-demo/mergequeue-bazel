@@ -12245,7 +12245,7 @@ deathshot 5
 dervishes 1
 disfurniture 1
 donax 1
-disgarnish
+disgarnish 1
 descartes
 deliberativeness 2
 dossiere 2
