@@ -29875,7 +29875,7 @@ crossbill 1
 crossbite 2
 capiatur 2
 curriculums 2
-crossbow
+crossbow 1
 crossbows 1
 culgee 1
 cladoselache
