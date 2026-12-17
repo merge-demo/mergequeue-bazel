@@ -2383,7 +2383,7 @@ bobtails
 bardess 2
 bikinis 3
 balantidiasis 4
-bulliest 1
+bulliest 2
 byblidaceae 1
 bowdlerised 1
 bardings 1
@@ -9080,7 +9080,7 @@ boylikeness 3
 bioscopy 6
 bioscopic 2
 bioastronautical 1
-bedecorate 4
+bedecorate 5
 ballistocardiograph 1
 biosensor 4
 bearishness 4
@@ -14525,7 +14525,7 @@ butterburr 4
 blockage 1
 blackcurrant
 betrail 1
-branchiogenous 3
+branchiogenous 4
 branchiomere 3
 baikie 4
 bibliogony 1
