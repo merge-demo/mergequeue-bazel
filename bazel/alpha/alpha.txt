@@ -10350,7 +10350,7 @@ aristocratically 2
 alkalic
 amerces 2
 amerciable 2
-amerciament 1
+amerciament 2
 agao
 amercing
 airfares 2
@@ -14946,7 +14946,7 @@ anticoagulator
 argental
 anticolic 2
 adiathermic 4
-associe
+associe 1
 appetizers 1
 academical
 airstrip 2
@@ -21867,7 +21867,7 @@ assyriology 1
 anaglyphics 3
 agnatic 2
 assyriological
-amowt
+amowt 1
 aspergilla 2
 astrobiology 1
 assyroid 1
