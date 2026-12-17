@@ -4983,7 +4983,7 @@ draggled 1
 diamb 2
 demountable 3
 devastators 1
-demounts
+demounts 1
 dempsters 3
 deaerate 1
 demulcents 3
@@ -13294,7 +13294,7 @@ dittay 2
 degradable 1
 diligentness
 disprizes 2
-dermosynovitis 2
+dermosynovitis 3
 dreissensia 2
 disprofitable 1
 disproofs
