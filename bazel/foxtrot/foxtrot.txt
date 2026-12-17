@@ -752,7 +752,7 @@ fanatism 2
 fabricating 5
 farcilite 5
 flybelt 2
-frozenness 1
+frozenness 2
 fishgrass 2
 figurines 3
 fluxions 2
@@ -3758,7 +3758,7 @@ foregirth 3
 fangotherapy 3
 floorward 2
 fingallian 3
-familiarising 2
+familiarising 3
 fibers 4
 flambeing 3
 folliculina 9
