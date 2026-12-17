@@ -4516,7 +4516,7 @@ blankest 2
 brigadiership 1
 barricaded 2
 burnsides 3
-batata 1
+batata 2
 balushai 1
 becudgels 1
 bosons 3
@@ -6513,7 +6513,7 @@ bequeathed 2
 bruges
 blooping 4
 biokinetics
-bootlegged 1
+bootlegged 2
 boson 1
 bartramiaceae 2
 bactericidin 4

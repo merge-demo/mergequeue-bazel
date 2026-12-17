@@ -314,7 +314,7 @@ espousage 2
 exserting 3
 extortionate 1
 expedient 1
-ebon 2
+ebon 3
 eradicate 2
 esotericism 2
 extrema 3
@@ -3738,7 +3738,7 @@ enfranchise 2
 erodability 1
 expedited
 excessiveness 2
-enslaving 2
+enslaving 3
 encumbers 1
 enfetter 2
 embrocates 1
@@ -6359,7 +6359,7 @@ emulgence 2
 emily 2
 elucidates 4
 exciters 1
-eulamellibranchiate 2
+eulamellibranchiate 3
 enseem 2
 exuberant 2
 enserfed 1
@@ -9045,7 +9045,7 @@ empyreans 4
 eperotesis 1
 epibranchial 2
 ectocyst 4
-erythrocytoblast 3
+erythrocytoblast 4
 explanate 3
 epizooty 3
 ebbets 2
