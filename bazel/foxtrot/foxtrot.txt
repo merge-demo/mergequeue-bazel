@@ -5721,7 +5721,7 @@ fundament 6
 floodwater 2
 fitroot 2
 flippancies 3
-freshness 1
+freshness 2
 ferrary 2
 fetor 1
 flirty 3
