@@ -2371,7 +2371,7 @@ ferforth 2
 frapped 1
 falconiformes 2
 frogling
-feudist 2
+feudist 3
 fibrocrystalline 2
 francic 1
 freeloving
@@ -11496,7 +11496,7 @@ fructuousness 3
 fashery 1
 furunculous 1
 furzeling 4
-furzy 4
+furzy 5
 fastest 2
 flammable 6
 flouncy 2
