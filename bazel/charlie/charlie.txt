@@ -24309,7 +24309,7 @@ cooingly 1
 cottonpicking 2
 cooja
 cook 1
-cookable
+cookable 1
 carbureter 2
 chapeau 1
 creation 1
