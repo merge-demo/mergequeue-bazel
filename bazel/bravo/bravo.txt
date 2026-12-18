@@ -2772,7 +2772,7 @@ bookies 3
 bookit 1
 been 3
 baroneting
-baronetize 4
+baronetize 5
 ballistocardiographic 1
 benzeneazobenzene 1
 bedcase 2
@@ -8888,7 +8888,7 @@ blabber 5
 bussed 1
 bioclimatologically 1
 bioclimatologist 2
-blowflies 2
+blowflies 3
 bouchons
 bowser 2
 blissfulness 2
