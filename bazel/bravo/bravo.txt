@@ -9896,7 +9896,7 @@ becapped 2
 birdlife
 bitterishness 2
 begulfs
-buildup
+buildup 1
 bitterness
 beggarly 1
 bitternut
