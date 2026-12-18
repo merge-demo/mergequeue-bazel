@@ -1495,7 +1495,7 @@ extemporaneously 1
 elasmobranchii 3
 explanatorily 1
 exonarthex
-epics 4
+epics 5
 endosiphonate 2
 equippers 1
 estivate 1
@@ -2965,7 +2965,7 @@ elicitors 2
 eloined 1
 endonuclear 8
 elicits
-engagee
+engagee 1
 equaeval 2
 epihydrinic 1
 emaciate 3
