@@ -1840,7 +1840,7 @@ bandfile 1
 bandh 2
 burdon 3
 brownism 1
-brython 1
+brython 2
 birken 2
 bandhook 3
 balladromic 3
@@ -9540,7 +9540,7 @@ buccaro 1
 bettered
 bught 2
 biblist 1
-bodewash 1
+bodewash 2
 budorcas 8
 breeching
 bisantler 3
@@ -13534,7 +13534,7 @@ binucleolate 3
 ballutes 4
 bepainted 1
 besnowed 2
-beatermen 1
+beatermen 2
 bouffancy 3
 beggarlice 3
 brunel 3
@@ -13631,7 +13631,7 @@ boundless 2
 bartizaned
 bounds 1
 beggaress 4
-buttressless 4
+buttressless 5
 backspliced 1
 bespecklement 2
 blights
@@ -13982,7 +13982,7 @@ blindfolder 3
 borderlander 2
 bloviates 2
 biophagous 3
-brabble 2
+brabble 3
 beep 1
 bicycling 4
 boxmaking 1
@@ -16385,7 +16385,7 @@ biosynthetic
 brushers 4
 burrish 2
 bewailable
-blueing 3
+blueing 4
 brummagen 6
 baculitic 1
 brummy 2
