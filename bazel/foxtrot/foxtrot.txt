@@ -2088,7 +2088,7 @@ fudger 5
 frightened 2
 foredefine 6
 fainty 2
-fesapo 4
+fesapo 5
 filletlike 4
 fear 3
 firmers 3
@@ -7821,7 +7821,7 @@ frounces 1
 forenote 1
 fastness 2
 feltyflier 4
-fleamy 4
+fleamy 5
 fashionableness 2
 fowlerite
 fleshen 2
