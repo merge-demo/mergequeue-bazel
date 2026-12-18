@@ -16730,7 +16730,7 @@ affrayer 2
 ambience 1
 anabaptized
 averse 2
-amylometer
+amylometer 1
 anterointerior 1
 accur 2
 ametaboly 3
