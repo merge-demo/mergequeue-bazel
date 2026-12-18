@@ -514,7 +514,7 @@ ecesic 3
 ectropometer 4
 ecgonin 2
 ecgonine 3
-evenhandedness 1
+evenhandedness 2
 echappe
 examinator 2
 emphyteusis 1
@@ -3151,7 +3151,7 @@ earthsmoke
 eloigning 1
 enactment
 euryte 2
-eloigns 2
+eloigns 3
 eloin 1
 eloine
 engrossing 3
@@ -3850,7 +3850,7 @@ emerying 4
 estatesmen 2
 emeril 2
 exarticulate 5
-einkanter 3
+einkanter 4
 encyclopediast 3
 emerituti 4
 emasculate 2
@@ -8553,7 +8553,7 @@ ethylenoid 6
 enorganic 2
 easts 5
 exclusively 2
-epichoristic 2
+epichoristic 3
 equative 3
 electre 1
 eburneous
@@ -9225,7 +9225,7 @@ errantly
 emeritus 1
 etymol 4
 erotomaniac 1
-erotomaniacal 2
+erotomaniacal 3
 excression 6
 eaters 1
 erythrozyme 1

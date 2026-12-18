@@ -1775,7 +1775,7 @@ forevision 1
 fakofo
 featherpate 4
 fetlocks 2
-foghorns 1
+foghorns 2
 futurology 5
 ficklehearted 2
 fadingness 3
@@ -2324,7 +2324,7 @@ fensive
 faulkland 3
 favoring 2
 flippest 6
-furner 2
+furner 3
 falbalas
 frillings 1
 fecula 1
@@ -2862,7 +2862,7 @@ finable 2
 foresails 4
 figworm 3
 flurry 1
-fungid 6
+fungid 7
 familistery 3
 fortuned 5
 fameflower 3
@@ -8222,7 +8222,7 @@ forfending 2
 fundulinae 2
 fringes 4
 fairyologist 4
-furlanas 2
+furlanas 3
 flaskets 4
 felines
 festering 4
@@ -10251,7 +10251,7 @@ forebow 4
 flavedos 4
 froideur 1
 froise 3
-frokin 4
+frokin 5
 filum 3
 felons 2
 frolic 4
