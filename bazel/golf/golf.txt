@@ -406,7 +406,7 @@ galbula 1
 gelding 6
 glidewort 2
 gimleted 1
-galaxes 3
+galaxes 4
 gispin 4
 galaxias 3
 gynecol 1
@@ -1302,7 +1302,7 @@ government 7
 gulliver 5
 geodiatropism 1
 gingilis 4
-garganey 2
+garganey 3
 gastropancreatitis 4
 garget 5
 gibbousness 1
@@ -7209,7 +7209,7 @@ gaditan 4
 greenthumbed
 geotectonics 5
 give 3
-geocratic 2
+geocratic 3
 gape 3
 gorgosaurus 2
 galenism 6
@@ -9714,7 +9714,7 @@ gasoliery 2
 goodish 2
 gruyere 4
 gasterosteidae 2
-glutinant 3
+glutinant 4
 gratefully 4
 gorfly 3
 gascromh 7

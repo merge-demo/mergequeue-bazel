@@ -1195,7 +1195,7 @@ fannon 2
 fascista 2
 fright 3
 fund 1
-fluoroscopy 2
+fluoroscopy 3
 fleech 3
 fears 2
 fascistization 3
@@ -8301,7 +8301,7 @@ forefronts 2
 fraps 3
 foxglove 4
 ferrule 2
-fosterage 2
+fosterage 3
 faultiness 5
 freestyler 5
 fusspots 1
@@ -8458,7 +8458,7 @@ factorship 1
 fincas 3
 filmdoms 4
 fittily 2
-foxes 3
+foxes 4
 formations 2
 footwall 3
 fatbrained 3
@@ -9116,7 +9116,7 @@ furtum 4
 fortresses 1
 fribblish 3
 filters 4
-fantasias 1
+fantasias 2
 fortifies 5
 fielded 1
 fleeceflower 5
@@ -11753,7 +11753,7 @@ fuzees 2
 faultfinders 2
 fuzzier 2
 fuzziest 4
-forstraught 6
+forstraught 7
 fertilitate 1
 fianna 2
 forloin 5
