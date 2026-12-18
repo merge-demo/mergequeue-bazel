@@ -2897,7 +2897,7 @@ bottleful 2
 broadcasts 2
 broadthroat 1
 biverbal 2
-beclatter 6
+beclatter 7
 bestride 1
 badinage
 barrater
@@ -11636,7 +11636,7 @@ baccare 1
 bittacle 4
 beachboys 2
 berend
-boxhead
+boxhead 1
 buchmanite 1
 boatless 2
 banjoes
