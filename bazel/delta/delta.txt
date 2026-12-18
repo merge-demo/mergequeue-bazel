@@ -2474,7 +2474,7 @@ diplodocus 2
 dipyre 4
 decision 2
 defeatists 1
-distinctly
+distinctly 1
 decisional 3
 decisions 1
 decisis
