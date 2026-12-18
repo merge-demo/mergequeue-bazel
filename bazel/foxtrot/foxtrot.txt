@@ -2,7 +2,7 @@ fodda 5
 firedrake 4
 first 2
 fallacia 3
-fimbrial 2
+fimbrial 3
 fabaceae 3
 farthermost 4
 floatmen 3
@@ -721,7 +721,7 @@ fired 3
 flagroot 6
 famous 2
 florigens 1
-featherlet 4
+featherlet 5
 famp 2
 famuli 2
 frustrater 4
