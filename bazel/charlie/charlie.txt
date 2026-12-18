@@ -3555,7 +3555,7 @@ clowre
 classier
 captivative
 captive
-caucus 2
+caucus 3
 calvarias
 captives
 comatulae 2
@@ -5212,7 +5212,7 @@ charet 1
 casings 2
 casiri 2
 casita
-casket
+casket 1
 corpl
 coemanate 1
 carmine
@@ -8837,7 +8837,7 @@ cuya 3
 cenospecific 1
 characins 1
 charity 1
-castigating 1
+castigating 2
 charact 1
 cutouts 3
 charactered
