@@ -5963,7 +5963,7 @@ begirdles 3
 belvedere
 bluewood 4
 belvedered 1
-blueblossom 1
+blueblossom 2
 bridaler 2
 benchwarmer 5
 barothermohygrogram
@@ -7148,7 +7148,7 @@ berhymes 4
 bullyboys 2
 bawling 1
 bevatron 1
-brambliest
+brambliest 1
 bifoliate 1
 biologist 2
 brightly 1

@@ -154,7 +154,7 @@ galactosyl 3
 galvanosurgery 2
 gybe 4
 glacialize 4
-graphorrhea 6
+graphorrhea 7
 guesthouse 4
 gingerroot 3
 guaiaretic 4
@@ -9699,7 +9699,7 @@ gamahe 4
 gifblaar 3
 gropple 3
 galloflavin 2
-gasses 7
+gasses 8
 geon 1
 gazet 4
 granola 5
