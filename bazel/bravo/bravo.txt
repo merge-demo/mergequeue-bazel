@@ -6196,7 +6196,7 @@ bengalese 1
 batavian 3
 bengola 2
 bipartient 3
-beni 5
+beni 6
 buckjumper
 benic 3
 benight 1
@@ -10448,7 +10448,7 @@ blarny 1
 blout 2
 bought
 begs 1
-blowth
+blowth 1
 blarnid
 bayoneteer
 brachysclereid 3
