@@ -29752,7 +29752,7 @@ colpheg 2
 confessory
 crookbacked 1
 crookbill 2
-castral
+castral 1
 crookedbacked 1
 cinuran 2
 commencement
