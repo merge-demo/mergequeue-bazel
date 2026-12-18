@@ -2544,7 +2544,7 @@ foreconceive 2
 fairyhood 4
 funduck 3
 ferryboat 3
-fatties
+fatties 1
 fitchews 8
 faithbreach
 fishpot 4
@@ -11056,7 +11056,7 @@ frictionizing 2
 funambulatory 2
 funambule 2
 fondaco 2
-fedia
+fedia 1
 flamenship 3
 frontality 1
 funambuloes 4
