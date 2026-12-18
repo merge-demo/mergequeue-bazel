@@ -6417,7 +6417,7 @@ fitchet 6
 flaking 2
 forescene 2
 fairm 1
-filiety 3
+filiety 4
 flaggier 6
 foliates 4
 fireflower 1
@@ -10550,7 +10550,7 @@ firebases 2
 fresh
 falding 1
 fibration 1
-foreland 4
+foreland 5
 fliping 5
 foughty 2
 foreloper 1
@@ -10959,7 +10959,7 @@ finally 3
 fumarases
 fouling 2
 fallfish
-firmless 1
+firmless 2
 freesias 2
 frigidaire 2
 furors 3
