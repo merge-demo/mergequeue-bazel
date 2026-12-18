@@ -6474,7 +6474,7 @@ desamidase 1
 desands 3
 desc 3
 descale 2
-downrightly 6
+downrightly 7
 descant
 dentinoblast 2
 disencumber 4
