@@ -1266,7 +1266,7 @@ gapper 2
 glutinosity 4
 guib 3
 grimaces 5
-galvanologist 1
+galvanologist 2
 garran 2
 gaia 2
 glenwood 4
@@ -9257,7 +9257,7 @@ grivna 1
 galeres 6
 grizzel 2
 gibingly 3
-glowworm 1
+glowworm 2
 guts 6
 grizzly 3
 gunsel 5
