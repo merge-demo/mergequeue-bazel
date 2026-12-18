@@ -2050,7 +2050,7 @@ corrections 1
 cropper 1
 capitalizer
 chicomecoatl 3
-cypresses 1
+cypresses 2
 cruelize
 colonial
 camoudie 1
@@ -18796,7 +18796,7 @@ coleoptera
 chalcedonic 4
 cardiotoxic 5
 coleopterist 2
-coleopterology 1
+coleopterology 2
 catteries
 comediettas
 coleopteron 1
@@ -28068,7 +28068,7 @@ cramping 2
 crampingly 5
 crampish
 carpentership 1
-chondroblast 1
+chondroblast 2
 crampits 2
 crampon 1
 crampons 1
