@@ -6510,7 +6510,7 @@ bequalm
 bioblast
 bklr 2
 bequeathed 2
-bruges
+bruges 1
 blooping 4
 biokinetics
 bootlegged 2
@@ -8867,7 +8867,7 @@ biochemic 3
 bromvogel 2
 boeotian
 brassish
-bonedog 1
+bonedog 2
 bearhugs 1
 buggeries
 biddings
@@ -14039,7 +14039,7 @@ brachyaxis
 brachycephali
 brachycephalism 3
 bragging 1
-berust 2
+berust 3
 browallia 3
 brigandism 3
 bedravel
@@ -16350,7 +16350,7 @@ bruited 2
 baduhenna 4
 bruiter 3
 bruits 2
-borofluorin 1
+borofluorin 2
 breadthen
 baddeleyite 1
 bacchius 3
