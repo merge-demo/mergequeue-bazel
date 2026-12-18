@@ -9264,7 +9264,7 @@ butler 3
 bantamweights 1
 becafico 3
 bipod 1
-bipods 1
+bipods 2
 botches 4
 bipolarity 4
 bipolarization 3
@@ -15752,7 +15752,7 @@ brocolis
 basicities 2
 bentlet
 brionine 1
-batholiths 4
+batholiths 5
 broderer 1
 brodiaea
 benchboard 1

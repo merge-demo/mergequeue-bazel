@@ -4298,7 +4298,7 @@ grousing 4
 gumlike 2
 gabfests 4
 granulate 2
-glyptotherium 4
+glyptotherium 5
 goboes 3
 glabellum 1
 gynecophorous 3
@@ -5402,7 +5402,7 @@ goodtemperedness 5
 glimmer 7
 graphometry 4
 groundswell 1
-generall 1
+generall 2
 glucosid 5
 gutwise 3
 glycaemic 5
@@ -9045,7 +9045,7 @@ galbraithian 2
 gilguy
 galoshes 1
 gateways 3
-gomasta 1
+gomasta 2
 gothlander 3
 gramophonical 1
 grateful 2
