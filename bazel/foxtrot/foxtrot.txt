@@ -1328,7 +1328,7 @@ fluxible 2
 fatherly
 fartherer 2
 feest 2
-features 4
+features 5
 frogginess 7
 fendering 6
 fbi 4
@@ -4854,7 +4854,7 @@ fooless 4
 flagstick 3
 flagworm 4
 fandangle 3
-feramorz 3
+feramorz 4
 fittedness 4
 florida 3
 flivvers 1
@@ -9146,7 +9146,7 @@ fractionalized 3
 forjudging 6
 ferriprussic 4
 fodient 1
-faired 3
+faired 4
 florulae
 feoffees 2
 flamineous 5
