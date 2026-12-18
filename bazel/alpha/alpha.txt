@@ -7615,7 +7615,7 @@ alchemy 1
 angiomata 3
 alchemic 1
 antiviral 4
-alchemies
+alchemies 1
 actinozoal 1
 antilepsis 1
 agonothet
