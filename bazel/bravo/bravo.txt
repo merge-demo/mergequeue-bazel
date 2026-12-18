@@ -7494,7 +7494,7 @@ booteries 1
 blubbered
 beurre 2
 benamidar 2
-bestowage 2
+bestowage 3
 beveil 3
 bevelled
 bardism 1
@@ -12006,7 +12006,7 @@ blusteration 2
 bootstrapped 2
 bohunks 3
 beverly 2
-beneficeless
+beneficeless 1
 boyard
 boyardism 3
 bartholomean 5
@@ -13384,7 +13384,7 @@ beothuk 2
 boltant 2
 bothway 2
 burgle 3
-bunched 2
+bunched 3
 bediapers 3
 botocudo 1
 berried 1
