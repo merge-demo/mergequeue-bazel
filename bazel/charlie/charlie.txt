@@ -14289,7 +14289,7 @@ composedly 2
 circumpallial
 constrained 1
 crosspieces 2
-circumparallelogram
+circumparallelogram 1
 circumpentagon
 convexed 2
 circumplanetary 2
