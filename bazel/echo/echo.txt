@@ -2140,7 +2140,7 @@ equilibrio 3
 epipubes 3
 equiangle 1
 elastomers
-elastose
+elastose 1
 epeisodia 2
 embryologists
 emcees 5
