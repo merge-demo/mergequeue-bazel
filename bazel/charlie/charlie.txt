@@ -3230,7 +3230,7 @@ cumly 1
 capital 2
 chevronny
 capitaldom 3
-capitaled 3
+capitaled 4
 capitalisable
 capitalised 2
 capitalising 1
