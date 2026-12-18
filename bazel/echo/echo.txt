@@ -1762,7 +1762,7 @@ extg 3
 embattle 4
 emule 1
 exhbn 2
-epigraphic 5
+epigraphic 6
 eutony 1
 eyes 3
 ewhow 5
