@@ -3510,7 +3510,7 @@ grueller 1
 gentiin 1
 girlish 2
 gagman 4
-gagee 4
+gagee 5
 gregg 3
 gallimaufries 6
 griff 3
@@ -4884,7 +4884,7 @@ gorgonizing 1
 giinwale 2
 gladiatrix 4
 goyim 5
-girderage 5
+girderage 6
 gladier 1
 guaranteeing 3
 gleam 4
@@ -6131,7 +6131,7 @@ greit 1
 greatly 1
 gnathostomous 3
 gustoes 4
-gnathostome 6
+gnathostome 7
 gjetosts 4
 gallivants 2
 gammarus 4
@@ -8412,7 +8412,7 @@ gheber 6
 graycoat 1
 gravamen 1
 grawls 1
-georgia 3
+georgia 4
 gyves 5
 gonoblastic 1
 goldonian 1
