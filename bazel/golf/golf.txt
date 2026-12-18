@@ -3541,7 +3541,7 @@ gumbotils 1
 gapo 1
 glucogene 3
 gilt 2
-grogginess 6
+grogginess 7
 gantangs 3
 gigtree 3
 griffe 1
@@ -4718,7 +4718,7 @@ galchic 4
 gifting 2
 gelatia 2
 giraffes 7
-generis 4
+generis 5
 gastraeas 5
 guzmania 6
 guanacos 4
@@ -10361,7 +10361,7 @@ gynic 7
 gonidiospore 6
 gastrothecal 4
 gnashing
-galactosamine 4
+galactosamine 5
 gardenly 4
 gordiid 3
 gullery 1

@@ -1529,7 +1529,7 @@ diagnosable 3
 dowsabel 1
 diglucoside 5
 decontaminations 2
-doatish 4
+doatish 5
 diddlers 2
 denture 1
 dieugard 5
@@ -2210,7 +2210,7 @@ decartelizing 2
 dowries 4
 decasepalous 2
 diplograph 3
-dreich 3
+dreich 4
 derivedly 2
 diatomaceae
 desultoriness
@@ -3871,7 +3871,7 @@ dissceptred 2
 decorationist 4
 deionizer 2
 dissipatedness 1
-deipnophobia
+deipnophobia 1
 disembarkations 1
 disprized 1
 dannemorite 1
@@ -5260,7 +5260,7 @@ dissymmetry 1
 densate 1
 diogenean 1
 deerstealer 2
-dalapon 2
+dalapon 3
 densely 2
 daviely 1
 dioptase
@@ -8549,7 +8549,7 @@ didacts
 diaphanometric 1
 dampishness 2
 debateful 3
-daimonion 1
+daimonion 2
 dewfall 3
 diaphanously 1
 douglas 1
@@ -8912,7 +8912,7 @@ disconnect 1
 dissolvability 3
 desex
 dichas 2
-dichasia 1
+dichasia 2
 decolonizing 3
 distributiveness
 dichasium 4
@@ -16581,7 +16581,7 @@ dragomanate
 disharmonic 3
 decompile 1
 disclaims 4
-daman 2
+daman 3
 dambose 1
 dissimilated 1
 denunciate 1

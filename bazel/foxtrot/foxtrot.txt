@@ -1583,7 +1583,7 @@ fourstrand 1
 falsettist
 fibrinogen 2
 filespec 3
-favorites 2
+favorites 3
 furstone 2
 fadges 4
 flavobacterium 5
@@ -2063,7 +2063,7 @@ fendillation
 favissae 2
 fusulas 5
 fieldfare 2
-frory 1
+frory 2
 forensically 2
 feldspathoid 3
 foys 3
@@ -3473,7 +3473,7 @@ frag 5
 franklinist 2
 forswearer 3
 flaccidly 5
-firmisternial 5
+firmisternial 6
 figgiest 2
 fraternisation 3
 fecundity 3
@@ -4273,7 +4273,7 @@ fetichist
 foreyard 3
 fatless 5
 flail 3
-fireward 2
+fireward 3
 forehead 2
 firewater 1
 fictionisation 5
