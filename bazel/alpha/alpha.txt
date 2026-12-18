@@ -6878,7 +6878,7 @@ abroma 4
 aristomonarchy
 airplanist
 airgraph 2
-analogism 2
+analogism 3
 algarad 1
 appendiculated
 acieral
@@ -8893,7 +8893,7 @@ asherim 2
 amphistomoid 1
 algetic 1
 apiaries
-alloeostropha
+alloeostropha 1
 areason
 anhedron 1
 airlifted
@@ -22656,7 +22656,7 @@ atheneums 2
 ait 1
 arteriotome 1
 aerates 3
-athenor
+athenor 1
 abdominohysterotomy 2
 athericera 2
 athericeran 2
@@ -25377,7 +25377,7 @@ absolutists 1
 acrometer 1
 alveolated 1
 azovernine 1
-anatomy 3
+anatomy 4
 antelegal 2
 azoxine 1
 azoxytoluidine
