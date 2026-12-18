@@ -588,7 +588,7 @@ forlornity 2
 fallowist 2
 fardh 3
 forerunners
-fivefold 1
+fivefold 2
 floorless 1
 fellon 1
 foreknows 2
@@ -6250,7 +6250,7 @@ fluidic 5
 flapdragon 2
 friendlike
 frankeniaceous 4
-fecit 3
+fecit 4
 fluidified 1
 fluoarsenate 1
 ferromagnet 5
