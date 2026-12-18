@@ -9405,7 +9405,7 @@ djinni 1
 duplicator 4
 diffusers 1
 disenthralment 2
-diffuses 1
+diffuses 2
 danaidean 2
 dechlore 2
 demilitarizing 3
