@@ -2323,7 +2323,7 @@ enterohepatitis 1
 excavated 4
 epicotyl 1
 errorful 2
-escalate 4
+escalate 5
 encrypting 1
 eyras
 electroacoustic 3
@@ -13207,7 +13207,7 @@ expires 2
 earthworms 3
 esteemable
 expressivity 5
-eastertide
+eastertide 1
 encephala 1
 echinite 1
 empyreal 5
