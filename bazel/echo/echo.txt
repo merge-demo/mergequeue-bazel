@@ -1903,7 +1903,7 @@ extrovert 3
 errata 2
 eximiousness 1
 encashes 1
-enwisen 2
+enwisen 3
 evanescency 2
 eulogically 2
 expulsion 2
@@ -4684,7 +4684,7 @@ entablement
 energico
 euphoniad
 embezzled 4
-electrophonically 1
+electrophonically 2
 encyclics 2
 extroversive 1
 eisodic 2
@@ -5189,7 +5189,7 @@ elytrorrhaphy 3
 earbob 1
 epicarp 2
 encyclic 4
-eurystheus 3
+eurystheus 4
 erava 2
 essonite 4
 exceedingness 2
@@ -13934,7 +13934,7 @@ extraneousness
 elytrorrhagia 2
 ethoxyl 1
 emplanes 2
-eyestalk 1
+eyestalk 2
 extraofficial 1
 earnestly 2
 expertship 1
@@ -14049,7 +14049,7 @@ equationism 5
 emes 1
 excitonic 1
 enterochromaffin 2
-extravagance 4
+extravagance 5
 extravagantly 1
 enchantingly 2
 euemerism 1
