@@ -11998,7 +11998,7 @@ embosses 2
 excitosecretory 2
 excitovascular 1
 enamouring 2
-exclaiming
+exclaiming 1
 exclaims 4
 epitenon 1
 exclamative 4
