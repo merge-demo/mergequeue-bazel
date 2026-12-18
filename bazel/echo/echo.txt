@@ -3487,7 +3487,7 @@ emblazers 1
 erke 1
 emblazes 1
 envies 1
-evelight 2
+evelight 3
 emblazoned
 emblazoner 5
 emblazonments 2
@@ -5274,7 +5274,7 @@ escartelly 2
 euphuizing 2
 esphresis 1
 expenseless 3
-euphonium 4
+euphonium 5
 endopods 2
 epistolarily 2
 endoproctous 1

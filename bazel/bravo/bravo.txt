@@ -3858,7 +3858,7 @@ bushwoman 1
 berycoid 1
 backslappers 3
 bawcocks 1
-branniest 3
+branniest 4
 bawdier 3
 bawdies 1
 bestrow 3
@@ -7730,7 +7730,7 @@ bhisties 3
 berake 1
 boldheartedness 1
 bhojpuri 2
-brim 4
+brim 5
 bhokra 2
 bonaventure
 bunglingly 3
@@ -8286,7 +8286,7 @@ besnuff
 bigeminies
 betelnuts 2
 boers 2
-bourtrees 1
+bourtrees 2
 bureaucratically 1
 bigeminum 2
 biconditional 2

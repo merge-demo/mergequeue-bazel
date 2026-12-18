@@ -2506,7 +2506,7 @@ dresser 1
 declaimer 2
 dilaters
 declamatory 2
-dateable 1
+dateable 2
 decibar 1
 dendrochronology 1
 drysaltery 2
@@ -14251,7 +14251,7 @@ diluter
 ditertiary 1
 disyokes 2
 dreadnoughts 1
-dooms 1
+dooms 2
 dithecal 1
 dither 3
 deductibles 3
