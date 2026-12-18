@@ -3940,7 +3940,7 @@ farmy 1
 formature 5
 fischerite 1
 forebrain 5
-firmamental 6
+firmamental 7
 fraple 1
 ferrocyanogen 3
 falsehearted 1
@@ -5739,7 +5739,7 @@ fathoms 3
 furnage 3
 fungistatic 1
 frequentation 1
-fractuosity 3
+fractuosity 4
 fels 5
 figureheadless 4
 fisher 3
@@ -6615,7 +6615,7 @@ forecondemn 4
 fogey 1
 foulbrood 3
 focalizes 4
-forwrap 4
+forwrap 5
 federacies
 forgave 4
 femalely 3
