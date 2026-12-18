@@ -9666,7 +9666,7 @@ equaling 2
 editchar 1
 espino 2
 erythroplastid 4
-esplanade 2
+esplanade 3
 enhancements 1
 elkhounds 3
 exsec 3
@@ -10393,7 +10393,7 @@ ethologists 1
 euphonical 1
 expediently 4
 edulcorator
-eruct 4
+eruct 5
 edmond 2
 embrase 3
 exhance 1
