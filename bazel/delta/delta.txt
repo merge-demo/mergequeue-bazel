@@ -2210,7 +2210,7 @@ decartelizing 2
 dowries 4
 decasepalous 2
 diplograph 3
-dreich 3
+dreich 4
 derivedly 2
 diatomaceae
 desultoriness
@@ -3871,7 +3871,7 @@ dissceptred 2
 decorationist 4
 deionizer 2
 dissipatedness 1
-deipnophobia
+deipnophobia 1
 disembarkations 1
 disprized 1
 dannemorite 1
@@ -5260,7 +5260,7 @@ dissymmetry 1
 densate 1
 diogenean 1
 deerstealer 2
-dalapon 2
+dalapon 3
 densely 2
 daviely 1
 dioptase
@@ -8549,7 +8549,7 @@ didacts
 diaphanometric 1
 dampishness 2
 debateful 3
-daimonion 1
+daimonion 2
 dewfall 3
 diaphanously 1
 douglas 1
@@ -16220,7 +16220,7 @@ dowitchers 1
 determinedness 2
 dares 2
 demagogs 2
-decanters 5
+decanters 6
 derange 2
 darneder 3
 defusing 1
