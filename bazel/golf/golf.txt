@@ -4718,7 +4718,7 @@ galchic 4
 gifting 2
 gelatia 2
 giraffes 7
-generis 4
+generis 5
 gastraeas 5
 guzmania 6
 guanacos 4
@@ -9013,7 +9013,7 @@ girned
 glacis 1
 guzzlers 1
 glory 3
-garoter 5
+garoter 6
 grifting 2
 graving 2
 gwantus 6
@@ -9275,7 +9275,7 @@ grobian 2
 gesithcund 1
 gravies 2
 gigabyte 2
-gigglesome 1
+gigglesome 2
 groceryman 6
 goitre 3
 gardnap 2
@@ -10361,7 +10361,7 @@ gynic 7
 gonidiospore 6
 gastrothecal 4
 gnashing
-galactosamine 4
+galactosamine 5
 gardenly 4
 gordiid 3
 gullery 1
