@@ -8113,7 +8113,7 @@ grassplat 1
 gallet 2
 graustark 3
 grindelia 1
-gastrostomize 2
+gastrostomize 3
 gristmill 3
 grantors 3
 grantsman 3
@@ -10639,7 +10639,7 @@ gyascutus 2
 gerontologies 2
 giganticness 3
 gargets 6
-gorrel 4
+gorrel 5
 genera 4
 guppies 5
 galee 3
