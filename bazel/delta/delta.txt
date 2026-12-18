@@ -9479,7 +9479,7 @@ demark 1
 digestible
 dite 1
 digestibleness 3
-digestibly
+digestibly 1
 delesseriaceae 3
 disconfirmation 3
 decline 1
