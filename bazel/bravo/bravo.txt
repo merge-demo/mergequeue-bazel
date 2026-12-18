@@ -307,7 +307,7 @@ baize 2
 backbitingly 1
 backblow 1
 backboard 3
-benthamic 2
+benthamic 3
 brieflessness 1
 braws 1
 bannerless 2
@@ -8569,7 +8569,7 @@ bringing 1
 bearlike 1
 bibliothecas 1
 bimillenial 1
-billiard 4
+billiard 5
 bellyfull 1
 bioactivity 2
 bronchial 4
@@ -10968,7 +10968,7 @@ blissful 5
 bughead 3
 bookcase 3
 blissom 1
-balden
+balden 1
 buxomer 1
 blistered 2
 baclin 2
@@ -11757,7 +11757,7 @@ bargees 1
 becoom 3
 benevolentness 1
 biopyribole 3
-besmoothed 1
+besmoothed 2
 burmannia 1
 barnful 1
 br
@@ -13601,7 +13601,7 @@ boogaloo 2
 boullework 2
 biurate 2
 bodying
-besand 3
+besand 4
 bowstrings
 beknived 1
 boult
@@ -17451,7 +17451,7 @@ bandwork
 buffi 3
 boccies 3
 baltis 3
-bunking 2
+bunking 3
 babeldom 2
 browny 2
 bunny
