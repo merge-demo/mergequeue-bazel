@@ -588,7 +588,7 @@ forlornity 2
 fallowist 2
 fardh 3
 forerunners
-fivefold
+fivefold 1
 floorless 1
 fellon 1
 foreknows 2
@@ -8202,7 +8202,7 @@ forewritten 2
 fundamentals 5
 forgeries 3
 fatigated 1
-fictioneer 2
+fictioneer 3
 feudalities 3
 flaggelated 4
 friezing 3
@@ -8566,7 +8566,7 @@ frightment 3
 fanfarons 10
 frownful 1
 fornaxid 3
-foraminule 5
+foraminule 6
 fratchety 2
 featherer 1
 frogtongue 2
