@@ -8444,7 +8444,7 @@ citellus
 crookeder
 checkerboarded
 confiscator 1
-choribi 1
+choribi 2
 cuttable 1
 chamoisite 2
 chamoline 2
@@ -16512,7 +16512,7 @@ cowsharn
 cosmos 2
 calendar 2
 coinheritance 1
-correlative
+correlative 1
 clogmaking 2
 clogwheel 4
 canners
@@ -18028,7 +18028,7 @@ cytogeneticist 1
 choriphyllous 1
 clitoridectomy
 chaffingly 1
-concaptive 2
+concaptive 3
 coherers 1
 coppice 1
 coenacle 1
@@ -28090,7 +28090,7 @@ coastwise 1
 crane
 craned 1
 cerveliere 1
-cichoriaceae
+cichoriaceae 1
 cranelike 1
 cautionry 3
 cholesterinuria 2
