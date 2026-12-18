@@ -200,7 +200,7 @@ bismanol 4
 bridleless
 beguiling 5
 bloodwood 4
-bees 2
+bees 3
 bushrope 1
 bookiness
 bacchic
@@ -11642,7 +11642,7 @@ boatless 2
 banjoes
 bewonder
 belace 3
-bankerdom 3
+bankerdom 4
 boatloader 2
 beigy
 boatmanship 4
