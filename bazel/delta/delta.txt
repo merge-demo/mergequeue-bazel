@@ -1253,7 +1253,7 @@ drink 3
 durational 1
 daterman 1
 diabolification 2
-dates
+dates 1
 datil 1
 devotement 2
 dating 4
@@ -9506,7 +9506,7 @@ digestory
 decide 3
 digesture 2
 dinarzade
-disapproval 1
+disapproval 2
 diggable 3
 digged 3
 deuterostome 4
