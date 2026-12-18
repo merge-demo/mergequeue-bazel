@@ -5881,7 +5881,7 @@ depreciate 1
 deponents 1
 despots 6
 drago
-depreciation 4
+depreciation 5
 deoxygenization 1
 dryopians 4
 deforceor 1
@@ -15085,7 +15085,7 @@ dicycle 3
 deboshed 1
 doglike 4
 dekabrist 2
-dufrenite
+dufrenite 1
 delicti 3
 domitian
 dedicative 3
