@@ -8945,7 +8945,7 @@ bucare 2
 blennothorax 3
 bacteriotropin 3
 biogenetics 2
-bezetta 1
+bezetta 2
 backspace 2
 bushlet 2
 bohemias 3
@@ -12357,7 +12357,7 @@ benzoxyphenanthrene 1
 broguery
 bonkers 4
 beplaided
-bab
+bab 1
 berime 1
 band 1
 buckshee 2
@@ -18089,7 +18089,7 @@ butacaine 1
 bidi
 butadiyne 1
 beshout 3
-berthierite 1
+berthierite 2
 butane 2
 butanoic 2
 bismuthite
