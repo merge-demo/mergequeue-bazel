@@ -8077,7 +8077,7 @@ chafery 1
 chiles
 cagayan 2
 capitulum 1
-chaferies
+chaferies 1
 chafers 2
 caranx
 chafes
@@ -12497,7 +12497,7 @@ calamistrate 2
 clairvoyants 1
 chromophore
 chromophorous 2
-chromophotography 1
+chromophotography 2
 chromophotographic
 cranky 1
 corundophilite 1
@@ -15413,7 +15413,7 @@ candescently 4
 calipering 2
 canneries 3
 claques
-claqueur 2
+claqueur 3
 conducement
 clarain 1
 camelidae 2
@@ -25471,7 +25471,7 @@ corocleisis
 caricaturable
 corody 1
 corodiary 1
-corodiastasis 1
+corodiastasis 2
 convicting
 corodies
 cocowood 1
