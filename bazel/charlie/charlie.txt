@@ -6488,7 +6488,7 @@ cavefish 2
 cavey 1
 chromoscope 2
 cavekeeper 1
-cavelet 2
+cavelet 3
 confiner 1
 cambodia 2
 cavelike
@@ -31362,7 +31362,7 @@ curialist
 cabalas 2
 curialistic 1
 colocating
-crowberries
+crowberries 1
 cadmiferous 1
 coenzymatic 1
 cystoadenoma
