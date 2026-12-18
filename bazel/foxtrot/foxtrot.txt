@@ -8589,7 +8589,7 @@ farmsteading 5
 forninst 1
 fricative 3
 flexor 5
-firedragon 2
+firedragon 3
 fornix 3
 fanegada 5
 forspent
