@@ -3829,7 +3829,7 @@ baure 3
 botonny 3
 bausond 3
 birthland 2
-bautta 1
+bautta 2
 bauxite 1
 balsamically 2
 blistery 1
@@ -7602,7 +7602,7 @@ bryological
 beswink 1
 boons
 bewitchingly 2
-bewitchingness 1
+bewitchingness 2
 brownprint 1
 bewitchment 3
 bounderishly 1
@@ -8749,7 +8749,7 @@ birotatory 3
 bobbysoxers 2
 barkevikitic 3
 binderies 1
-barterer 1
+barterer 2
 beggars 1
 baptizers 1
 banjos 1
@@ -16294,7 +16294,7 @@ bullhead 1
 bridgemen 3
 bladelet 2
 blaeberry 1
-brrr 1
+brrr 2
 bruang 1
 brotherless 4
 bitume 1
