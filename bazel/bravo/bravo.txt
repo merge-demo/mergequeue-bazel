@@ -3829,7 +3829,7 @@ baure 3
 botonny 3
 bausond 3
 birthland 2
-bautta 1
+bautta 2
 bauxite 1
 balsamically 2
 blistery 1
@@ -7602,7 +7602,7 @@ bryological
 beswink 1
 boons
 bewitchingly 2
-bewitchingness 1
+bewitchingness 2
 brownprint 1
 bewitchment 3
 bounderishly 1
