@@ -1829,7 +1829,7 @@ backstabber 1
 bandelette 2
 banderma 2
 banderol 2
-banderole 1
+banderole 2
 bindings 3
 brigading
 banders
