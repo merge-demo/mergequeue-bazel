@@ -5409,7 +5409,7 @@ envolupen 2
 evocatory
 endotheliomas 3
 excercise 4
-explicators
+explicators 1
 esquiline 2
 empyreum 2
 eophyte 4
