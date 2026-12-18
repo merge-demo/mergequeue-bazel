@@ -5290,7 +5290,7 @@ deligated 4
 drammer 2
 density 3
 defat
-degasifier 4
+degasifier 5
 dispositioned 3
 diatomaceoid 1
 denouncers 1
