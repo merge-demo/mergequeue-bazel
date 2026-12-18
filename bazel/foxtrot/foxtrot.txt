@@ -1541,7 +1541,7 @@ farrow 6
 forepayment 1
 frundel 3
 festival 3
-fauvette 3
+fauvette 4
 flowcontrol 4
 fishbowl 5
 fauvism 2
@@ -2929,7 +2929,7 @@ flock 2
 frizzen 2
 factoring 4
 fumier 2
-flagonless 3
+flagonless 4
 flyboy 2
 fingian 2
 farinha 7
@@ -5677,7 +5677,7 @@ firking 5
 fountains 2
 firebrands 2
 freeloader 1
-flingy 4
+flingy 5
 funded 3
 fiddlestring 4
 flings 2
