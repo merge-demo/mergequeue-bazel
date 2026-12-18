@@ -11275,7 +11275,7 @@ cynocephalus 1
 chesterbed 1
 ceresin
 chlormethane 3
-chrysidella
+chrysidella 1
 chloroacetone
 childe
 conservation 3
@@ -13641,7 +13641,7 @@ coattests 1
 chalazal 1
 cristi 1
 chairwoman
-chalkboards 4
+chalkboards 5
 coppras
 chiropraxis 1
 cocuisa
@@ -25914,7 +25914,7 @@ coeternally 1
 cortexes
 cortication
 cortices 1
-corticiferous
+corticiferous 1
 cordula 2
 corticifugally 1
 catchier
