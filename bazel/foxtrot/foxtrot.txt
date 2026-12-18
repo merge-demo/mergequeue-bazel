@@ -3933,7 +3933,7 @@ formalised 5
 filopodia 3
 fellowing
 false 1
-filea 1
+filea 2
 fined 1
 faulty 2
 farmy 1
@@ -4674,7 +4674,7 @@ freety 3
 fayettism 3
 filicinean 2
 fearsome 1
-flatnose
+flatnose 1
 figurante 2
 flaunched 5
 flections 3
@@ -7672,7 +7672,7 @@ fiesta 1
 fled 7
 forehandedness 4
 fellingbird 2
-forwardest 1
+forwardest 2
 flowering 1
 fishergirl 2
 fideist 1
@@ -9497,7 +9497,7 @@ fibdom 2
 functionalism 3
 faveoluli 2
 frazzling 4
-folkishness 3
+folkishness 4
 fentanyl 2
 freaked 1
 fart 4
@@ -9645,7 +9645,7 @@ flabrum 2
 freewheelingness 2
 forfoughen 1
 fluoborate 2
-foresides 4
+foresides 5
 fathers 2
 flocculous 5
 fourths 1
@@ -10632,7 +10632,7 @@ freezingly 5
 friandise 6
 fruitbearing 2
 foremark 2
-fusc 5
+fusc 6
 frankness 2
 fiddlededee 2
 frogstool 7
