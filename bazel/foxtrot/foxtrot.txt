@@ -343,7 +343,7 @@ forkful 2
 failingness 2
 facultative 3
 foresound 1
-floss 3
+floss 4
 favourer 1
 frogleg
 flacian
@@ -6322,7 +6322,7 @@ floreted 3
 flunkey 1
 frilal 2
 fiddlery 5
-fumatories 5
+fumatories 6
 fissipeda 1
 frags 3
 fluidity 2
@@ -9666,7 +9666,7 @@ fruit 3
 fowled 4
 flipflop
 foretoken 5
-faldstool 1
+faldstool 2
 fringe 3
 fouquieria 2
 foldouts 1

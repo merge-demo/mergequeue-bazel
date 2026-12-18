@@ -593,7 +593,7 @@ beclothed 1
 bedrabble 1
 bacteremic
 bacteriaceae 3
-bacteriaemia
+bacteriaemia 1
 brobdingnagian 3
 brooched 1
 baggyrinkle 3
@@ -10798,7 +10798,7 @@ bullbeggar 1
 bugbeardom
 blepharomelasma 2
 blepharoncosis 5
-beplumed 3
+beplumed 4
 broses 3
 blepharoplastic 2
 bassan 1
@@ -16170,7 +16170,7 @@ balklines 3
 brotheler 2
 bulla 1
 brimstony 2
-bristletail 6
+bristletail 7
 bayonetted 1
 bred
 brazilians
