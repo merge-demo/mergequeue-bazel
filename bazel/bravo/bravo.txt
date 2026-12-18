@@ -17280,7 +17280,7 @@ baubles 4
 blotched 1
 bumkin 2
 beating 2
-burseed 1
+burseed 2
 berretta 1
 beman 2
 bateman 3
@@ -17842,7 +17842,7 @@ barabara 3
 brouille
 botein 3
 burthen 3
-bluewing 1
+bluewing 2
 bacteriaceous 1
 burthens 2
 burthensome 3
@@ -17918,7 +17918,7 @@ bractless 2
 broadaxes 2
 bahmanid 3
 belton 3
-befortune 1
+befortune 2
 brahmanda 1
 bungy
 besour
