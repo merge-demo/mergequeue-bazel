@@ -3584,7 +3584,7 @@ adelarthrosomatous 2
 azoospermia
 angionosis 2
 allyl
-anthratetrol 3
+anthratetrol 4
 abattises 2
 acumination 1
 adharma 1
@@ -7142,7 +7142,7 @@ amusements 2
 abarthrosis
 atopite 1
 akre 1
-akrochordite
+akrochordite 1
 allophore 1
 akroter
 akroteria 2
