@@ -8077,7 +8077,7 @@ chafery 1
 chiles
 cagayan 2
 capitulum 1
-chaferies
+chaferies 1
 chafers 2
 caranx
 chafes
@@ -12497,7 +12497,7 @@ calamistrate 2
 clairvoyants 1
 chromophore
 chromophorous 2
-chromophotography 1
+chromophotography 2
 chromophotographic
 cranky 1
 corundophilite 1
@@ -24529,7 +24529,7 @@ capillus
 coetaneously 1
 copehan 1
 copeia
-copelata 1
+copelata 2
 copeman 1
 copemate 2
 copending
