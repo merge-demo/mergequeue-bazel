@@ -8781,7 +8781,7 @@ clothesbasket 1
 chapon 3
 corrugators
 cuppa 1
-crips 4
+crips 5
 chapote
 collimators 1
 cave 1
@@ -12243,7 +12243,7 @@ caliche 1
 camphorphorone
 chrysosperm 2
 chrysosplenium
-chrysothrix
+chrysothrix 1
 chrysotile 1
 cheirospasm 2
 chrysotis 1
