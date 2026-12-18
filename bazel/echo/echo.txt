@@ -4721,7 +4721,7 @@ esthematology 1
 epanaphora 5
 electroencephalographs 1
 enmuffle 4
-entrammel 2
+entrammel 3
 ensuance 2
 englishism 1
 enciphering 3
@@ -13690,7 +13690,7 @@ externalities 3
 externalization 4
 eupractic 2
 externalized
-externalizes 1
+externalizes 2
 earbash 3
 exocardial 2
 enarration 1
