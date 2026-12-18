@@ -4674,7 +4674,7 @@ freety 3
 fayettism 3
 filicinean 2
 fearsome 1
-flatnose
+flatnose 1
 figurante 2
 flaunched 5
 flections 3
@@ -7672,7 +7672,7 @@ fiesta 1
 fled 7
 forehandedness 4
 fellingbird 2
-forwardest 1
+forwardest 2
 flowering 1
 fishergirl 2
 fideist 1
@@ -9497,7 +9497,7 @@ fibdom 2
 functionalism 3
 faveoluli 2
 frazzling 4
-folkishness 3
+folkishness 4
 fentanyl 2
 freaked 1
 fart 4
