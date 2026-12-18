@@ -2826,7 +2826,7 @@ athonite
 acromiocoracoid
 amateurishly 1
 alite 1
-abominability 1
+abominability 2
 antenniform
 areometer 2
 arianrhod 1
@@ -15985,7 +15985,7 @@ antirabies 2
 aponeurositis
 anisomelia
 antirachitically 3
-acubens 2
+acubens 3
 arecolidine 3
 albumenise
 asterwort 1
@@ -22656,7 +22656,7 @@ atheneums 2
 ait 1
 arteriotome 1
 aerates 3
-athenor
+athenor 1
 abdominohysterotomy 2
 athericera 2
 athericeran 2
