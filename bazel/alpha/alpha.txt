@@ -7688,7 +7688,7 @@ amassed
 antepyretic 3
 ambigenous 2
 abelicea 3
-adaw 1
+adaw 2
 alcoholize 1
 alcoholmeter 2
 airmass 1
@@ -7704,7 +7704,7 @@ actualise 1
 arthrolith 2
 administrants
 albumenize 3
-aquilino
+aquilino 1
 alcoholometric 1
 antitaxation
 alcohols
@@ -23824,7 +23824,7 @@ austrium
 acouchy
 ambash
 archicleistogamous 2
-adaptational
+adaptational 1
 austrogaea
 ampules 3
 atheriogaea
