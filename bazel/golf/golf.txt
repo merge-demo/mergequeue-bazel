@@ -1217,7 +1217,7 @@ galegine 2
 gratulate
 guilelessness 2
 garage 7
-guatemaltecan 3
+guatemaltecan 4
 galapago 3
 gastrotricha 4
 garapato 4
@@ -1335,7 +1335,7 @@ gignate 1
 gra 4
 ganoine 1
 goanese 3
-guslee 1
+guslee 2
 greenhouse 3
 goldsmiths 1
 garishly 2
@@ -3111,7 +3111,7 @@ galvanoscopic 2
 granula 4
 gymnasisia 4
 groined 1
-glucosine 5
+glucosine 6
 gelatinity 3
 grassie 3
 gumdrops 5
@@ -4662,7 +4662,7 @@ gironny 1
 graphophobia 4
 gyronny 5
 gamophyllous 2
-gyrophoraceous 4
+gyrophoraceous 5
 glance 2
 gringophobia 2
 ghafir 8
@@ -7241,7 +7241,7 @@ guarani
 gimblet 5
 guarneri 2
 gavages 2
-grievously 3
+grievously 4
 gorillian 2
 glabella 3
 gelatinisation 1
@@ -9125,7 +9125,7 @@ geopolitics 3
 grummel 5
 gambier 4
 grandiose 2
-gluily 4
+gluily 5
 gavelkinder 2
 grisounite 3
 gelong 7
