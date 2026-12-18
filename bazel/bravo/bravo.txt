@@ -1646,7 +1646,7 @@ ballstock
 ballup 3
 ballweed 2
 botony
-balmarcodes 2
+balmarcodes 3
 balmawhapple 3
 bimodality 5
 birdwatch
