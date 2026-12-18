@@ -1797,7 +1797,7 @@ goutiest 6
 gonadial 2
 genealogizer 3
 gastroscopist 5
-gavelled 2
+gavelled 3
 gasterosteid 2
 glossolaly 4
 gutterblood 5
@@ -1855,7 +1855,7 @@ generalcies 4
 gousty 1
 goloshes 1
 geographize
-gossypium 5
+gossypium 6
 gatemaker 4
 gladfully 5
 glyconics 1
@@ -3377,7 +3377,7 @@ ganapati 1
 globiferous 2
 girland 3
 goniodoris 1
-germon 5
+germon 6
 ghostcraft 4
 germs 4
 glaucescence 3
@@ -4230,7 +4230,7 @@ gynaecium 4
 gunned 4
 grovel 1
 goloka 3
-gois 5
+gois 6
 gaetuli 6
 gyromagnetic 1
 galvanomagnetism 3
