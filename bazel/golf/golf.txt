@@ -1089,7 +1089,7 @@ gegenion 3
 glares 4
 guarding 4
 gainfully 2
-graphicness 1
+graphicness 2
 gowdy 1
 goularo 3
 gormandizers 3
@@ -3233,7 +3233,7 @@ girtonian 1
 gap 1
 ghosty 2
 gilgul 7
-goldenwing 4
+goldenwing 5
 galoot 4
 greatish 4
 getatability 4
