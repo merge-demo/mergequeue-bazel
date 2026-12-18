@@ -9635,7 +9635,7 @@ equipper 2
 entia 1
 epenthesize 2
 epacris 4
-espagnole
+espagnole 1
 elaeagnus 3
 enfrai 2
 esparsette 1
@@ -11810,7 +11810,7 @@ erraticness 2
 exasperatingly 2
 exauctorate 3
 empoisoned 2
-epiphytous 2
+epiphytous 3
 enrolment 1
 elaphrium 2
 euryon 4
