@@ -8095,7 +8095,7 @@ disables 1
 disembowelled
 drawable 2
 dhurra 2
-detrimentalness 3
+detrimentalness 4
 definienda 3
 di
 diabetes 1
@@ -11880,7 +11880,7 @@ disdainer 1
 dongon 2
 distrouble 2
 dihelium 1
-diallagoid 3
+diallagoid 4
 disdainfulness 2
 delations 3
 deflagrating 1
