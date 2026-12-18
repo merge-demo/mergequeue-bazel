@@ -2264,7 +2264,7 @@ electress
 excessive 5
 epitomist
 exla 3
-electret
+electret 1
 electrets 2
 esophagogastrostomy 2
 exploitive 4
