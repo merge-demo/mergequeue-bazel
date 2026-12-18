@@ -5209,7 +5209,7 @@ apostasies 1
 arbutinase
 atoneness 4
 affectional
-affectionally
+affectionally 1
 affectionateness 1
 affectioned 1
 anemographic 1
@@ -7615,7 +7615,7 @@ alchemy 1
 angiomata 3
 alchemic 1
 antiviral 4
-alchemies
+alchemies 1
 actinozoal 1
 antilepsis 1
 agonothet
