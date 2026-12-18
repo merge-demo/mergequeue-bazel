@@ -1756,7 +1756,7 @@ guernseys 4
 gaullism 2
 gastropexy 3
 gutte 1
-greaseproof 1
+greaseproof 2
 gastrophile 4
 garroo 3
 gorgonacea 2
@@ -5002,7 +5002,7 @@ gingelis 3
 germanization 3
 genom 1
 ganof 6
-gurgoyl 1
+gurgoyl 2
 gastrelcosis 4
 ginger 6
 grisliest 1
@@ -6282,7 +6282,7 @@ gothicizer 6
 gobbledygook 3
 gelatinised 2
 graecian 4
-gyroidal 5
+gyroidal 6
 grundyist
 galop 1
 governessy 1
