@@ -968,7 +968,7 @@ bahutu 3
 besiren 2
 baya 3
 brissotine 2
-beinly 2
+beinly 3
 buddh 1
 bayadere 2
 boragineous 3
@@ -15795,7 +15795,7 @@ brokage 5
 bulletin 1
 brokages 2
 broke
-begohm
+begohm 1
 banande 2
 bihalve 1
 barebones 1
@@ -16575,7 +16575,7 @@ butyrochloral 1
 bt 2
 btry 3
 bots 2
-brocho
+brocho 1
 bracingness 1
 beaverish 2
 buaze 2
