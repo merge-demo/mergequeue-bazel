@@ -149,7 +149,7 @@ flayers 1
 fifthly 2
 folden
 fellaheen 3
-facks 4
+facks 5
 forefront 4
 fumitories 4
 foremostly 2
@@ -2250,7 +2250,7 @@ fenced 1
 fencelessness 1
 forkiest 1
 fengite 3
-fanout 3
+fanout 4
 frolics 3
 filigerous 3
 fayalite 2

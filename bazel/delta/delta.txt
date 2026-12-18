@@ -11866,7 +11866,7 @@ dispels 5
 disulphone 1
 dromomania 2
 dunked
-denying 3
+denying 4
 diadems 2
 diffusionist 1
 discussionist 2
@@ -17754,7 +17754,7 @@ ducats 2
 dewiness
 demises 1
 ducdame 2
-diplocoria 1
+diplocoria 2
 defector 1
 duchan 1
 diagraph 1
