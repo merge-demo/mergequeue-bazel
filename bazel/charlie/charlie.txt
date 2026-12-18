@@ -16512,7 +16512,7 @@ cowsharn
 cosmos 2
 calendar 2
 coinheritance 1
-correlative
+correlative 1
 clogmaking 2
 clogwheel 4
 canners
