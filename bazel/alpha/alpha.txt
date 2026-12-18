@@ -10845,7 +10845,7 @@ antitrypsin 5
 ankaramite
 ammoniated 3
 ammoniating
-antioxygenator 1
+antioxygenator 2
 ammoniation 3
 ammonic
 ammonical 1
@@ -10965,7 +10965,7 @@ autodialers 3
 asbestine 2
 amoebobacter 1
 anglomaniac
-apulse 1
+apulse 2
 abolitionary 4
 amyridaceae 1
 amoebobacterieae 2
