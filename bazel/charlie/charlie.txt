@@ -7418,7 +7418,7 @@ cephalous 2
 cephas 1
 cepheid 1
 conchucu 2
-cepheids 1
+cepheids 2
 cephen
 coastings 2
 cardionephric
@@ -29149,7 +29149,7 @@ cryobiologist 2
 criobolium 2
 courtman 2
 credit 2
-coelacanthini
+coelacanthini 1
 cacodorous 2
 crioceras 2
 crioceratite 2
