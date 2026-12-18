@@ -1840,7 +1840,7 @@ bandfile 1
 bandh 2
 burdon 3
 brownism 1
-brython 1
+brython 2
 birken 2
 bandhook 3
 balladromic 3
@@ -9540,7 +9540,7 @@ buccaro 1
 bettered
 bught 2
 biblist 1
-bodewash 1
+bodewash 2
 budorcas 8
 breeching
 bisantler 3
