@@ -10261,7 +10261,7 @@ doura 2
 dutch 4
 distruss 3
 decrepid
-denitrator
+denitrator 1
 dryops 1
 dositheans 1
 debateable 1
