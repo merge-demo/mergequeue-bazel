@@ -7418,7 +7418,7 @@ cephalous 2
 cephas 1
 cepheid 1
 conchucu 2
-cepheids 1
+cepheids 2
 cephen
 coastings 2
 cardionephric
@@ -18988,7 +18988,7 @@ collection 1
 cinnamon
 collectivise
 collectivism
-collectivist
+collectivist 1
 circumcircle 1
 collectivistically
 cocainization
