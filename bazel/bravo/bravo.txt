@@ -157,7 +157,7 @@ baboonroot
 blowzed 2
 busboys 1
 babouvism 1
-babouvist
+babouvist 1
 boatbills 2
 babracot 3
 babs 1
@@ -4803,7 +4803,7 @@ bemeans 2
 brakesman 2
 befancy 3
 bits 2
-bedside 4
+bedside 5
 bedsonia 4
 bedsore 3
 bakers 1
@@ -7603,7 +7603,7 @@ beswink 1
 boons
 bewitchingly 2
 bewitchingness 1
-brownprint
+brownprint 1
 bewitchment 3
 bounderishly 1
 bewizard 6
@@ -7723,7 +7723,7 @@ bullan 2
 breakover 1
 brocard 2
 bhindi 2
-bowstave 3
+bowstave 4
 bhishti 3
 bhistie 4
 bhisties 4
@@ -9896,7 +9896,7 @@ becapped 2
 birdlife
 bitterishness 2
 begulfs
-buildup
+buildup 1
 bitterness
 beggarly 1
 bitternut
