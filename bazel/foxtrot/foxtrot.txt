@@ -2340,7 +2340,7 @@ falsetto 2
 feoffs 1
 fasciole 2
 fra 4
-fiftyfold 4
+fiftyfold 5
 footstalk
 formalizing 6
 fer 2
@@ -3404,7 +3404,7 @@ feignedly 1
 filtre 2
 faculative 2
 finmarks 1
-filename 2
+filename 3
 flighting
 foxish 3
 foresters 2
@@ -8030,7 +8030,7 @@ forestalling 2
 forestalls 5
 funerals 3
 flutterer 2
-fundraise 6
+fundraise 7
 fitment 3
 fimble
 faroese 1
