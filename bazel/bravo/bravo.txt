@@ -8030,7 +8030,7 @@ ballerine 1
 browband 1
 bicorn
 bourrelet 2
-blanque 1
+blanque 2
 boatman 4
 buckbeans 2
 busked 1
@@ -13522,7 +13522,7 @@ bichromate 1
 beleft 6
 boisterousness
 becursing 1
-backhanded 3
+backhanded 4
 butterbough 3
 barnacled 1
 bibliophile 4

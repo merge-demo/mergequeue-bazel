@@ -1465,7 +1465,7 @@ calisayas
 clave
 chicks 1
 calistheneum 2
-commercializes
+commercializes 1
 calisthenics 3
 calite
 calyx 1
@@ -4167,7 +4167,7 @@ cariogenic 2
 calculating
 cardiologist 1
 cardiologists 2
-cardiomegaly 1
+cardiomegaly 2
 cyclus
 cardiomelanosis
 contradivide 1
