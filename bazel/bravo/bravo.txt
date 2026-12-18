@@ -5281,7 +5281,7 @@ bubbies 3
 batrachoididae 4
 botulinal
 bontebuck 2
-brawn 3
+brawn 4
 beady 2
 betsy 1
 beggiatoaceae 3
@@ -8909,7 +8909,7 @@ blattered 1
 bocal 2
 bioecological 2
 bounty 2
-bioecologically 2
+bioecologically 3
 balatong 2
 bioelectrical 1
 bioengineering 4
