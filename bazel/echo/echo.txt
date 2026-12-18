@@ -3869,7 +3869,7 @@ emeses
 effigiate 5
 epalpate
 ethnobotanical 1
-emesis 2
+emesis 3
 entrapment 2
 easiness 2
 exemplarily 2
@@ -6132,7 +6132,7 @@ erythroderma 5
 euchorda
 expiscating 5
 enlivener 6
-elvis 2
+elvis 3
 encina 6
 erminites 5
 extremum 1
@@ -12571,7 +12571,7 @@ exoascales 1
 enkindled 1
 exobasidiaceae 2
 ebionize 7
-epruinose 1
+epruinose 2
 exobasidiales 5
 etc 3
 exclaim
@@ -12844,7 +12844,7 @@ echoic 5
 emendated 3
 extinctor 3
 eisteddfods 2
-enumerations
+enumerations 1
 evangelistship 2
 efecks 1
 exoticist
