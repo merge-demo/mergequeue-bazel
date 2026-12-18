@@ -9605,7 +9605,7 @@ goitered 1
 gemses 5
 gossipmonger 1
 gr 3
-ghostwriting 4
+ghostwriting 5
 guzerat 4
 glaucophanization 3
 gallize 3
