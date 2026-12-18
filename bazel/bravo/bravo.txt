@@ -8144,7 +8144,7 @@ brawlier 2
 bossa 2
 bellicoseness 3
 bielding 2
-brunts
+brunts 1
 bewinter 1
 benzopinacone 3
 byrlaw 3
