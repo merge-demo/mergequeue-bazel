@@ -10845,7 +10845,7 @@ antitrypsin 5
 ankaramite
 ammoniated 3
 ammoniating
-antioxygenator 1
+antioxygenator 2
 ammoniation 3
 ammonic
 ammonical 1
@@ -10965,7 +10965,7 @@ autodialers 3
 asbestine 2
 amoebobacter 1
 anglomaniac
-apulse 1
+apulse 2
 abolitionary 4
 amyridaceae 1
 amoebobacterieae 2
@@ -14876,7 +14876,7 @@ anticynical 3
 asway 1
 anticipant 2
 alveolary 1
-anticipatable
+anticipatable 1
 anodic
 anomorhomboidal
 anticipates
@@ -16015,7 +16015,7 @@ attackingly
 ambaree 2
 actinomorphous 5
 antirealist 1
-askoye 1
+askoye 2
 angekut
 aestuation
 akee
@@ -20313,7 +20313,7 @@ arrowlike 1
 aminoazobenzene 1
 arrowplate 2
 abortifacient 2
-annoying 1
+annoying 2
 arrowsmith
 arrowworm
 arroz 2
@@ -23824,7 +23824,7 @@ austrium
 acouchy
 ambash
 archicleistogamous 2
-adaptational
+adaptational 1
 austrogaea
 ampules 3
 atheriogaea
