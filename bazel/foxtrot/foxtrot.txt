@@ -4378,7 +4378,7 @@ fibroplastic 1
 flyte 3
 figureheads 3
 flavo 3
-furied 2
+furied 3
 frogfishes 2
 fathomed 1
 fishability 1
@@ -6087,7 +6087,7 @@ foxhounds 1
 filchery
 florisugent 3
 fanfare 4
-flauntingly 4
+flauntingly 5
 forsook 2
 feak 2
 foretriangle 2

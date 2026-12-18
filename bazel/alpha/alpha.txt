@@ -8458,7 +8458,7 @@ adjoint 1
 angustate 3
 abdomens 1
 adaptable 2
-alacreatinine 1
+alacreatinine 2
 alkalize 2
 alkalizer 2
 afforested 1
@@ -24756,7 +24756,7 @@ aviatrice
 amadan 1
 amar 1
 aviatrices 2
-avicennia 2
+avicennia 3
 arayne
 avicolous
 avicula
