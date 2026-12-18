@@ -5891,7 +5891,7 @@ glucoses 1
 glances 2
 glucoside 4
 goshawk 2
-grandparents
+grandparents 1
 grantha 1
 gestening 5
 gynephobia 2
@@ -8359,7 +8359,7 @@ guamachil
 grasshouse 2
 gulling 3
 globeflower 2
-gravest 1
+gravest 2
 graminaceae 2
 galvanoglyphy 6
 glucofrangulin 6
