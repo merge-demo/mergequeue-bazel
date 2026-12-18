@@ -5195,7 +5195,7 @@ authoritarianism 3
 amores 3
 affectations
 affected 3
-adorners
+adorners 1
 affectibility 2
 affecting 2
 aerophore 2
@@ -12303,7 +12303,7 @@ anconas 1
 anconeus 1
 ancony
 amblyopsis 4
-anconoid 2
+anconoid 3
 aruncus
 argufiers 2
 ancora
