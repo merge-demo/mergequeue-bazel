@@ -1997,7 +1997,7 @@ descloizite
 decadary 3
 dimethylcarbinol 2
 depaysee 1
-demagnify
+demagnify 1
 dynapolis
 dolichocephal 5
 documentalist 2
@@ -5094,7 +5094,7 @@ describing 5
 disenabling 3
 deadrise 1
 dendrocygna 1
-discomfit 3
+discomfit 4
 dedimus 1
 dispone 3
 dissipated 1
@@ -15948,7 +15948,7 @@ donable 3
 dotes 1
 dispreads
 disbudded 2
-decadist 4
+decadist 5
 doth 1
 disorganize 2
 dipterist
