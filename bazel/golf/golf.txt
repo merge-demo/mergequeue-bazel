@@ -1836,7 +1836,7 @@ gouts 3
 gemmiparity 5
 guinean 2
 gullah 5
-gingiva 2
+gingiva 3
 gatekeeper 2
 grizel
 grassy 3
@@ -5007,7 +5007,7 @@ gastrelcosis 4
 ginger 6
 grisliest 1
 glamoured 2
-germanic 3
+germanic 4
 greatmouthed 2
 grolier 3
 glebeless 3
