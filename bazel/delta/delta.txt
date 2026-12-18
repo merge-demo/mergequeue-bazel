@@ -9405,7 +9405,7 @@ djinni 1
 duplicator 4
 diffusers 1
 disenthralment 2
-diffuses 1
+diffuses 2
 danaidean 2
 dechlore 2
 demilitarizing 3
@@ -12472,7 +12472,7 @@ dishwatery 2
 disidentify
 deracinate 5
 declassifying
-doubtably 2
+doubtably 3
 dertrum 1
 damageableness 1
 dancette
@@ -14831,7 +14831,7 @@ distinctness
 distributive 3
 diallage
 doctorless
-diffusibly 2
+diffusibly 3
 dimissorial 5
 disorderly 2
 doctress 2
