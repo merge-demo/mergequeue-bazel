@@ -9753,7 +9753,7 @@ bistred 1
 beknights 2
 bradylexia 4
 baronetage 2
-beglitter 2
+beglitter 3
 basiating 1
 blemish 2
 bemixing 3
@@ -13915,7 +13915,7 @@ birdlike 3
 bowstrung
 behavior 2
 bowtell 1
-barographic 2
+barographic 3
 backpointer 1
 byspell 3
 broadened
