@@ -2088,7 +2088,7 @@ fudger 5
 frightened 2
 foredefine 6
 fainty 2
-fesapo 4
+fesapo 5
 filletlike 4
 fear 3
 firmers 3
@@ -6076,7 +6076,7 @@ flavoring 2
 floristically 4
 feringhee 2
 ferrivorous
-funker 7
+funker 8
 fizzling 1
 frecken 3
 faculty 2
@@ -7782,7 +7782,7 @@ fettucine 1
 foremother 4
 frithbot 2
 flyblew 5
-flickery 5
+flickery 6
 faint 1
 fraenum 3
 forgathering 3
@@ -7821,7 +7821,7 @@ frounces 1
 forenote 1
 fastness 2
 feltyflier 4
-fleamy 4
+fleamy 5
 fashionableness 2
 fowlerite
 fleshen 2

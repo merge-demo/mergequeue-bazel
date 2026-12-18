@@ -3941,7 +3941,7 @@ emmy 1
 epilabrum 1
 emodins 4
 efflorescent 5
-emollience 1
+emollience 2
 elevenths 3
 eyliad 1
 estruate 1
@@ -6897,7 +6897,7 @@ extremism 4
 epaulets 3
 evitable 1
 entomosporium 3
-ethically 3
+ethically 4
 ellipsoidal 4
 endangered
 electrum 2
@@ -8925,7 +8925,7 @@ egestive 2
 essive 1
 epiphanies 1
 errhine 3
-eudaemonist 6
+eudaemonist 7
 erical 4
 exoskeletal 2
 eteoclus 2
@@ -9096,7 +9096,7 @@ electroencephalographic 3
 ethinyl 3
 empidonax 3
 escalloniaceae
-erythrophleine 4
+erythrophleine 5
 emigrate 1
 erythropia 4
 enveil 1
