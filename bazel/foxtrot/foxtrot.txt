@@ -1582,7 +1582,7 @@ fleecelike
 fourstrand 1
 falsettist
 fibrinogen 2
-filespec 2
+filespec 3
 favorites 2
 furstone 2
 fadges 4
@@ -5822,7 +5822,7 @@ froust 3
 filemark 2
 farts 1
 ferr 3
-freakdom 2
+freakdom 3
 ferox 5
 forestallment 4
 fenestration 3
@@ -9266,7 +9266,7 @@ fetishist 1
 fixtures 2
 fleuret 1
 fourchet 1
-friesic 5
+friesic 6
 fayalites 3
 freckling 3
 fungate 3
