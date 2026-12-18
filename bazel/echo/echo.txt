@@ -514,7 +514,7 @@ ecesic 3
 ectropometer 4
 ecgonin 2
 ecgonine 3
-evenhandedness 1
+evenhandedness 2
 echappe
 examinator 2
 emphyteusis 1
@@ -8553,7 +8553,7 @@ ethylenoid 6
 enorganic 2
 easts 5
 exclusively 2
-epichoristic 2
+epichoristic 3
 equative 3
 electre 1
 eburneous
