@@ -13695,7 +13695,7 @@ cowleech 1
 cinchoninic 4
 coronation
 cinchonisation 1
-cinchonise
+cinchonise 1
 clashed 2
 chambul 2
 colan
@@ -22579,7 +22579,7 @@ chamferer
 connecticut 1
 chieftainships
 cairba 1
-cogenial 1
+cogenial 2
 connection
 connectival 1
 connective

@@ -764,7 +764,7 @@ demagnetisable 1
 delimitized 2
 dominicale
 drapeable 1
-diapnotic 1
+diapnotic 2
 dermoidal 3
 dispiteously 1
 dandis 2
@@ -7978,7 +7978,7 @@ drunkometer 3
 dextroglucose
 distensive 1
 dextrolactic 2
-despotes 2
+despotes 3
 diphenylthiourea 2
 dorosternal 1
 dextrolimonene 1
