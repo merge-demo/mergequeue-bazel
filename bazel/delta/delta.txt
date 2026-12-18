@@ -17167,7 +17167,7 @@ disentrammel 3
 dimensions 2
 dryopithecus 1
 diander 1
-dryopteroid
+dryopteroid 1
 disagio 1
 dysmerism
 dripolator 2
