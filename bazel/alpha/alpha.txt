@@ -12501,7 +12501,7 @@ adelarthrosomata 1
 anemic 2
 anemically
 adipogenic 2
-anemobiagraph
+anemobiagraph 1
 anemochord
 anemochore 2
 aleutic
