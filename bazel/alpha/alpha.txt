@@ -6864,7 +6864,7 @@ airmark 1
 attention 2
 astomatous 1
 aphorises 2
-apanages 3
+apanages 4
 antiagglutinative 1
 albacora 1
 awry 1
@@ -16447,7 +16447,7 @@ aspring 2
 antrovert 1
 assiduities
 alfirk 1
-atropic
+atropic 1
 antrustion
 ants
 antsiest 1
