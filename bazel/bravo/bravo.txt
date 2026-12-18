@@ -1829,7 +1829,7 @@ backstabber 1
 bandelette 2
 banderma 2
 banderol 2
-banderole 1
+banderole 2
 bindings 3
 brigading
 banders
@@ -2652,7 +2652,7 @@ broadener 1
 barleycorn 2
 bournonite 2
 bilge 2
-bimensal 1
+bimensal 2
 bellying 3
 bable 1
 bribeable 2
@@ -3514,7 +3514,7 @@ bubos 1
 bogglish 3
 broadax 3
 batete 1
-brabbling 1
+brabbling 2
 balotade
 blue 1
 batfishes 2
@@ -5117,7 +5117,7 @@ belching 1
 borderers 2
 boussingaultite 4
 bunrakus 1
-beflecked
+beflecked 1
 bebed 3
 bookless 4
 bradytelic 4
@@ -7095,7 +7095,7 @@ bespelled 2
 bespend 1
 bespew 1
 biparietal 4
-boucherism 1
+boucherism 2
 bandfiling 3
 batan 3
 bonking 2
@@ -11345,7 +11345,7 @@ bambusa 5
 bescatter 4
 bewitchedness 3
 benmost 5
-bakeapple
+bakeapple 1
 bendingly 2
 beguiled
 bluebeard 2
@@ -16263,7 +16263,7 @@ brownnose 2
 bereavements
 bloodguilt 1
 brassy 1
-brownnoser 1
+brownnoser 2
 beachmen 1
 bubo
 bemajesty
@@ -17009,7 +17009,7 @@ bure 3
 blazoner 3
 baaing 1
 bulgari 1
-brachycranial 2
+brachycranial 3
 bulge 1
 behemoth 3
 braziers 4
