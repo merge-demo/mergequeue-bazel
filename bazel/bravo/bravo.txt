@@ -9264,7 +9264,7 @@ butler 3
 bantamweights 1
 becafico 3
 bipod 1
-bipods 1
+bipods 2
 botches 4
 bipolarity 4
 bipolarization 3
