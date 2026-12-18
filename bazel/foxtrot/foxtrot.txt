@@ -2573,7 +2573,7 @@ finlike 4
 fumes 4
 forechase 2
 ferrocene 3
-fogramity 3
+fogramity 4
 flongs 2
 ferrocyanate 9
 ferroelectric 4
