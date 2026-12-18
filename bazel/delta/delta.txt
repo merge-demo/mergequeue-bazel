@@ -10345,7 +10345,7 @@ dioptra 4
 depurative 2
 demove 3
 dioptric 2
-dioptrical
+dioptrical 1
 duhr 5
 diorama 2
 daroo 2
