@@ -5212,7 +5212,7 @@ charet 1
 casings 2
 casiri 2
 casita
-casket
+casket 1
 corpl
 coemanate 1
 carmine
