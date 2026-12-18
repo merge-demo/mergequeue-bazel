@@ -5071,7 +5071,7 @@ ganged 1
 gret 1
 glassful 2
 gonotocont 2
-grapplers 5
+grapplers 6
 gloxinia 7
 glasshouses 5
 gateaux 2
