@@ -157,7 +157,7 @@ baboonroot
 blowzed 2
 busboys 1
 babouvism 1
-babouvist
+babouvist 1
 boatbills 2
 babracot 3
 babs 1
@@ -7723,7 +7723,7 @@ bullan 2
 breakover 1
 brocard 2
 bhindi 2
-bowstave 3
+bowstave 4
 bhishti 3
 bhistie 4
 bhisties 4
