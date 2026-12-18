@@ -693,7 +693,7 @@ epithelial 1
 ecol 3
 ethnogeny 1
 earlesss 2
-enchronicle 4
+enchronicle 5
 earthed 5
 endomictic 2
 exclusivist 2
@@ -12042,7 +12042,7 @@ exploitage 1
 episcias 3
 extra 4
 entackle 2
-ervum 4
+ervum 5
 excommunicative 2
 excommunicator 3
 expetible 2
