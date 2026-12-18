@@ -15492,7 +15492,7 @@ diapery 2
 disbands 1
 denunciant 3
 donator 3
-detergence
+detergence 1
 discodactyl
 deceivableness 2
 dispell 3
