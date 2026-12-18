@@ -1089,7 +1089,7 @@ gegenion 3
 glares 4
 guarding 4
 gainfully 2
-graphicness 1
+graphicness 2
 gowdy 1
 goularo 3
 gormandizers 3
@@ -9718,7 +9718,7 @@ glutinant 4
 gratefully 4
 gorfly 3
 gascromh 7
-gundygut 5
+gundygut 6
 gastrogenic 2
 grievant 5
 goldeneyes 4
@@ -10432,7 +10432,7 @@ grosbeaks 1
 groundsill 1
 gilia 2
 goudy 1
-gesneraceous 3
+gesneraceous 4
 gomphodont 2
 geobiologic 2
 gumdigging 2
