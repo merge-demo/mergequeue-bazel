@@ -1794,7 +1794,7 @@ debark 2
 dropseed 3
 drawknife 1
 debarking 3
-digamist 1
+digamist 2
 dishpanful 1
 discede 3
 dwelled 1
@@ -13399,7 +13399,7 @@ disquisite 1
 dermophlebitis 1
 distillment 3
 despoliation 2
-diazotic 3
+diazotic 4
 diarsenide 2
 disesteem
 decolourize
