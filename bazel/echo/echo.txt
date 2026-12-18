@@ -13207,7 +13207,7 @@ expires 2
 earthworms 3
 esteemable
 expressivity 5
-eastertide
+eastertide 1
 encephala 1
 echinite 1
 empyreal 5
