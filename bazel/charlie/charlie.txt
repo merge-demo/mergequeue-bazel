@@ -6084,7 +6084,7 @@ catnip 4
 comical
 coroado
 catoblepas 1
-catocarthartic 2
+catocarthartic 3
 catoctin 2
 catogenic 1
 categorizing
@@ -7315,7 +7315,7 @@ chloro
 caucasus
 crushes
 cinchomeronic 3
-cedared 2
+cedared 3
 choachyte
 cephalacanthus 2
 compartner 1
@@ -15659,7 +15659,7 @@ candidature
 clausula
 chiffonnier 1
 chiasmodontid 1
-cirrigrade
+cirrigrade 1
 clausule
 cheekily 1
 clausure
@@ -16118,7 +16118,7 @@ cliffsman
 cliffweed
 clift
 clifty
-crystallitis 1
+crystallitis 2
 clarify 1
 climaciaceae
 crawtae 1
@@ -23078,7 +23078,7 @@ caecocolic 1
 cottoneer
 cyanochlorous
 conspicuously
-cabalic 1
+cabalic 2
 conspiracy
 conspirant 2
 conspiration
