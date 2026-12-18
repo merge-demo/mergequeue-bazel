@@ -6488,7 +6488,7 @@ cavefish 2
 cavey 1
 chromoscope 2
 cavekeeper 1
-cavelet 2
+cavelet 3
 confiner 1
 cambodia 2
 cavelike
