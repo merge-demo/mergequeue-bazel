@@ -2956,7 +2956,7 @@ flitchen 3
 furnacing
 franklinian 2
 feveret 2
-forefending
+forefending 1
 forefault 1
 forworden 3
 flicks
