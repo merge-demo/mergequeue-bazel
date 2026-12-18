@@ -11283,7 +11283,7 @@ evaporability 3
 emanating 5
 enwrapped
 ectoplasy 2
-extraversive 4
+extraversive 5
 eutaxy 2
 eikonogen 4
 evaporates 3
