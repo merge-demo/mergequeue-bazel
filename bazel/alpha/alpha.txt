@@ -6878,7 +6878,7 @@ abroma 4
 aristomonarchy
 airplanist
 airgraph 2
-analogism 2
+analogism 3
 algarad 1
 appendiculated
 acieral
@@ -8893,7 +8893,7 @@ asherim 2
 amphistomoid 1
 algetic 1
 apiaries
-alloeostropha
+alloeostropha 1
 areason
 anhedron 1
 airlifted
