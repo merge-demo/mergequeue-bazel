@@ -6006,7 +6006,7 @@ floorwise 1
 featishness 3
 fusty 5
 foolscaps 5
-felspars 1
+felspars 2
 flacon 3
 fumattoria 3
 foo 3
