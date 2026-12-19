@@ -2666,7 +2666,7 @@ decompensations 1
 dasylirion 1
 doorkeeper 2
 decompiler 1
-decomposable 1
+decomposable 2
 diceman 1
 deviceful 4
 decomposer 5
