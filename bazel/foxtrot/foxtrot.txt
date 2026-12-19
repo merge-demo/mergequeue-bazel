@@ -8931,7 +8931,7 @@ flotative 6
 foragers 2
 flu 4
 fountain 1
-fragged 3
+fragged 4
 fossicker 3
 flueman 3
 filosus 3
