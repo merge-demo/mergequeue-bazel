@@ -8359,7 +8359,7 @@ foveolated 1
 faradmeter 6
 forgot 2
 frontenis 2
-fightable 2
+fightable 3
 forking 1
 flaveria 2
 forkless 3
