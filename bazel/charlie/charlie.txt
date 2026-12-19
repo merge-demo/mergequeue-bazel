@@ -932,7 +932,7 @@ caky 1
 clientelage 1
 conformant 2
 consecration
-cols
+cols 1
 caking 1
 collagist 4
 chazzanut 2
