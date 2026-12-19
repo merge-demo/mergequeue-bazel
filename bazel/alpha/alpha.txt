@@ -6821,7 +6821,7 @@ amyctic 1
 airflow 3
 antimoralist
 aglipayan
-airfoil
+airfoil 1
 airfoils 2
 airglows
 airgraphics 1
