@@ -16678,7 +16678,7 @@ debouchure 1
 draisine
 duodiode
 detach 4
-darnel 2
+darnel 3
 drinking 1
 despondent 3
 doruck 3
