@@ -15901,7 +15901,7 @@ antinarrative 3
 antipredeterminant 2
 amphetamine 1
 antiprelate
-antiprelatic
+antiprelatic 1
 aliquot
 antiprelatist 2
 archils 1
