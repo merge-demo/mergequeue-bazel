@@ -3402,7 +3402,7 @@ gnatling 2
 gorkun 2
 galbe 3
 glaciable 3
-gyroscopic 6
+gyroscopic 7
 gainor 1
 guttulate 1
 gymnoceratous 3
