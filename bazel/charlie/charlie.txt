@@ -18246,7 +18246,7 @@ coffeehouses 4
 coffeeman 1
 classico 1
 coffeepots 2
-colloidize
+colloidize 1
 coffeeroom 1
 coffees 1
 counterview
