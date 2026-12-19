@@ -12642,7 +12642,7 @@ equipped 4
 encincturing
 emeralds 7
 essancia
-ergotize
+ergotize 1
 elateroid 2
 egurgitating 5
 excussio 1
