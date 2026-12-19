@@ -1842,7 +1842,7 @@ downwarp 1
 declinograph 1
 dewberry 1
 doorstead
-doughnut
+doughnut 1
 debellator 3
 darapti 2
 drugmaker 3
