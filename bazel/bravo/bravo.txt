@@ -1920,7 +1920,7 @@ boreus 2
 bandsawn 1
 bandsman 2
 bandstand 3
-beacon 3
+beacon 4
 beseechment 2
 broadly 2
 bisection 3
