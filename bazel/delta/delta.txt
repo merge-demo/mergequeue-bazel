@@ -16310,7 +16310,7 @@ downriver 1
 defended
 downshift 2
 downshifted 1
-downshore
+downshore 1
 dephlegmatize 2
 dibbler 1
 dragonism
