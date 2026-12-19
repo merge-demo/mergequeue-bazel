@@ -12589,7 +12589,7 @@ deifications
 disintegrators 3
 dextrer
 disintegrity 1
-disinter
+disinter 1
 disinterest 3
 disinterestedly 1
 disinterestedness 2
