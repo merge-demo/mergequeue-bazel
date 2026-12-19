@@ -11223,7 +11223,7 @@ bespeaker 2
 bisilicate 2
 blotty 3
 buckets 3
-battakhin
+battakhin 1
 barmskin 2
 bopyridae
 blottier 2
