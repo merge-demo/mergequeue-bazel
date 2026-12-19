@@ -15274,7 +15274,7 @@ autonitridation 3
 antileveling 1
 antigonon 3
 antigonorrheic
-afflue
+afflue 1
 antigovernmentally
 antigrammatical 1
 aminoacetanilide 2
