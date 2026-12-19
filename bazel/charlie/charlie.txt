@@ -12060,7 +12060,7 @@ cymbalo 1
 cerfoil
 clansman 1
 casula
-carpophalangeal
+carpophalangeal 1
 chose
 chophouses
 coursed 1
