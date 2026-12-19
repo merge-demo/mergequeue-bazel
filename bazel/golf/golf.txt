@@ -3138,7 +3138,7 @@ glucina 1
 geopotential 3
 gelosin 1
 grassplot
-georgemas 3
+georgemas 4
 germanite 4
 gurgles 3
 georgics 2
