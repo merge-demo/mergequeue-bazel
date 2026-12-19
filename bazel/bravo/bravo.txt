@@ -7063,7 +7063,7 @@ barracks
 bannerette 1
 briquetting
 bespeak 1
-bodyless 2
+bodyless 3
 biggings 1
 bimorphs 2
 bushing 3
