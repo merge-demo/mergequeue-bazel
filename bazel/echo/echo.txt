@@ -3183,7 +3183,7 @@ epiplastral 1
 exhaustiveness 2
 eom 2
 emmarble 2
-elaborate
+elaborate 1
 evinced
 egghead 1
 entertainingness 3
