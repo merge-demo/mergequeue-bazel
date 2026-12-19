@@ -18182,7 +18182,7 @@ butlery
 belief 2
 bouche
 butleries
-butlerlike
+butlerlike 1
 butlers 1
 butlership 1
 bichy 1
