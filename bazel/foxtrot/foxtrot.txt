@@ -11361,7 +11361,7 @@ foreassign 6
 fizzes 2
 frousier 1
 flayed 2
-fluencies
+fluencies 1
 fornicated 5
 fremescence
 frothless 2
