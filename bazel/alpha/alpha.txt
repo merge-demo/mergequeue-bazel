@@ -12850,7 +12850,7 @@ awardable
 antefuture 1
 angiotonic 1
 almoravide 2
-abjunction
+abjunction 1
 apinch 2
 angiotripsy
 angiotrophic 1
