@@ -10728,7 +10728,7 @@ eaver 1
 enwraps 1
 exedra 6
 elicitory 2
-equiformal
+equiformal 1
 employless 1
 egriot 4
 eulachan
