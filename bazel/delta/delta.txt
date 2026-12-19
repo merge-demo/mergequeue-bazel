@@ -8624,7 +8624,7 @@ davis 1
 dinge
 debugging
 distilment 3
-dialyses
+dialyses 1
 diary 3
 diaglyph 3
 disimprove
