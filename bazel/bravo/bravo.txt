@@ -3117,7 +3117,7 @@ betokener 2
 boosting 3
 boneset 1
 baselevel 1
-biradiate 2
+biradiate 3
 bismarck 1
 bustards 4
 boswellize
