@@ -12419,7 +12419,7 @@ backcast 2
 begloom 1
 bonbons
 batell 1
-barker 1
+barker 2
 bareboats 3
 bushiness 2
 bureaux 2
