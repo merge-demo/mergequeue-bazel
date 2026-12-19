@@ -14794,7 +14794,7 @@ anticensorious 3
 anticensorship
 anticentralization
 automanual 1
-autoindex
+autoindex 1
 acceptancy 1
 archgomeral
 arthrocele
