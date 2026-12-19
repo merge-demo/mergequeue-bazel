@@ -1250,7 +1250,7 @@ datemark
 disenter 1
 dentalise 1
 drink 3
-durational 1
+durational 2
 daterman 1
 diabolification 2
 dates 1
