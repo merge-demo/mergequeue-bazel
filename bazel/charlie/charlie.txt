@@ -4004,7 +4004,7 @@ croquettes
 carcinogenesis 1
 carcinogenic 1
 carcinoid
-compartmental
+compartmental 1
 crystalloluminescence 1
 carcinolysin 2
 cycadiform
