@@ -10517,7 +10517,7 @@ blastoporal 1
 blastosphere 1
 balanus 1
 bromal 2
-buttonhold 3
+buttonhold 4
 belligerent 4
 badasses 1
 blastula
