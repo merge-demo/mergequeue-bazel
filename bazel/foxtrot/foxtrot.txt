@@ -2044,7 +2044,7 @@ facedown 1
 faucalize 1
 fireboat 3
 flindosa 3
-forwander 5
+forwander 6
 flatlander 1
 faunlike
 fogbows 2
