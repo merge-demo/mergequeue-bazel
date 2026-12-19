@@ -29261,7 +29261,7 @@ choices
 cryptobranchiate 2
 collides 1
 ciphered 1
-claquer 1
+claquer 2
 calibrate 2
 cryptobranchus
 candil
