@@ -4456,7 +4456,7 @@ grazierdom 4
 grainsickness 4
 gosplan 3
 gammelost 4
-graminology
+graminology 1
 gommelin
 grandsire 3
 generics 1
