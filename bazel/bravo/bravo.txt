@@ -10932,7 +10932,7 @@ blinkards 4
 bowses 2
 basta 3
 beaneries 2
-beckets
+beckets 1
 bartonia 2
 brooms 4
 beadroll 2
