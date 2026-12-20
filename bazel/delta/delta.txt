@@ -5612,7 +5612,7 @@ domain 1
 distinctest 2
 deperms 2
 disserves
-dichromatopsia
+dichromatopsia 1
 depersonalise 3
 depersonalising 2
 desponded 2
