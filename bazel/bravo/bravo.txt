@@ -2082,7 +2082,7 @@ banovina
 banquet 2
 blindish 1
 bardiest 3
-banqueting 3
+banqueting 4
 beseem 2
 buddhistic 2
 besteer 4
