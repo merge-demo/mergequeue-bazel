@@ -4886,7 +4886,7 @@ dailies 3
 detecting 1
 demonography
 demonographies 5
-denature 1
+denature 2
 dramseller 1
 deactivator 1
 demonolater 2
