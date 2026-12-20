@@ -8323,7 +8323,7 @@ chalkone
 chalkos 3
 chalkotheke 1
 chalkpit 2
-chalkrail 1
+chalkrail 2
 circumflect 1
 catechizable 3
 chalkworker
