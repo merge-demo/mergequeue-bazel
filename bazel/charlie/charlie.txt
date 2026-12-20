@@ -12957,7 +12957,7 @@ cyanhydric
 cyanhydrin
 citrean 2
 cyanid 1
-collects
+collects 1
 casel
 circumhorizontal
 catamenial
