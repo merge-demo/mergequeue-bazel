@@ -1312,7 +1312,7 @@ endocardiac 1
 exopeptidase 4
 effective 4
 euryphagous 1
-epimachinae
+epimachinae 1
 entomologists
 extrapolating 2
 episynaloephe
