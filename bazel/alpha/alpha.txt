@@ -21432,7 +21432,7 @@ aspect
 aspectable 2
 aspectant 3
 aspects
-acyclically 1
+acyclically 2
 aspens 2
 asper
 amnesties
