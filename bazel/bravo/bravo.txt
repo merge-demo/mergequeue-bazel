@@ -540,7 +540,7 @@ butyl 1
 bernard 3
 blit 3
 backwardness 1
-bootboy
+bootboy 1
 blastema 2
 befriendment 1
 biggishness 1
