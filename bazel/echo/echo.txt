@@ -2994,7 +2994,7 @@ enfelon
 etiologies
 embind 5
 explait
-emony
+emony 1
 equiprobabilism 2
 eliminated 2
 ectopia 3
