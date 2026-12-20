@@ -7251,7 +7251,7 @@ germanocentric 5
 getah 1
 gangion 5
 garlicmonger 5
-governorate
+governorate 1
 gourmands 3
 glassmaker 3
 generosity 5
