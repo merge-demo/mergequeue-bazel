@@ -27238,7 +27238,7 @@ counterweights 2
 counterwheel
 counterwilling 1
 counterwitness 3
-counterwork
+counterwork 1
 counterworker 3
 counterworking
 committee 1
