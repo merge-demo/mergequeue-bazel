@@ -5200,7 +5200,7 @@ affectibility 2
 affecting 2
 aerophore 2
 archinformer 1
-antitangent 2
+antitangent 3
 autopoint 1
 aloeswood 2
 aratinga 1
