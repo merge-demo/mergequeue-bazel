@@ -31905,7 +31905,7 @@ carcased
 cutwater 1
 cutweed 3
 cutwork
-cutworm 3
+cutworm 4
 claimless 1
 cutworms 1
 coldblooded 1
