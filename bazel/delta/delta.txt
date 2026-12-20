@@ -8352,7 +8352,7 @@ disincline 2
 duchies 2
 dialed
 depredation 2
-disvouch 4
+disvouch 5
 decalobate 1
 dyed
 dromed 3
