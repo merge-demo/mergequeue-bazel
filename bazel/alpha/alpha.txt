@@ -20488,7 +20488,7 @@ arcula
 anticorrosively 1
 admov 2
 aristological 2
-asterospondylous
+asterospondylous 1
 arteriocapillary
 arteriogenesis
 arteriograph 3
