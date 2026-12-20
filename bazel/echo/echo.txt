@@ -9985,7 +9985,7 @@ endamnify 3
 ensures 2
 etamins 1
 enamdar
-entepicondylar 2
+entepicondylar 3
 etape
 escruage 2
 etapes 2
