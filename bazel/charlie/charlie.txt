@@ -10693,7 +10693,7 @@ chimneypiece 1
 chimopelagic
 chymotrypsinogen 2
 creedalism 2
-coilsmith
+coilsmith 1
 canthari 1
 cisgangetic 1
 companionless 1
