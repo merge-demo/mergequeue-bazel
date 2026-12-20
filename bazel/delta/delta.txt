@@ -16269,7 +16269,7 @@ dowels 2
 decrown 4
 demiowl 2
 duchery 1
-ductilimeter
+ductilimeter 1
 diaheliotropism 3
 dramalogue
 downgraded 1
