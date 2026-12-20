@@ -26306,7 +26306,7 @@ costogenic
 costoinferior 1
 cephaloconic 1
 clinandrium 3
-clutter
+clutter 1
 censorious 1
 consultative 1
 chacoli 1
