@@ -1740,7 +1740,7 @@ goldstone 1
 genotypes 1
 glike
 gunsmiths 1
-geogonical 5
+geogonical 6
 gastronosus 4
 gnarrs 1
 gammon 3
