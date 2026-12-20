@@ -17453,7 +17453,7 @@ delphacid 3
 desectionalize 2
 drouthier 3
 defame 2
-definitude 1
+definitude 2
 datums 3
 deertongue 4
 delegatee 2
