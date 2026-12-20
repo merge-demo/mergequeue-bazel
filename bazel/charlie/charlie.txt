@@ -2141,7 +2141,7 @@ coniopterygidae
 channeler
 campers 1
 chiloma
-coadjacence
+coadjacence 1
 campesinos 2
 campestral 1
 campground 2
