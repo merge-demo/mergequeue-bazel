@@ -2255,7 +2255,7 @@ effluve 1
 endoplasma 4
 elector
 exhume 7
-elks
+elks 1
 encyclopedian 3
 encell 1
 epauletted 1
