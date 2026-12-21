@@ -654,7 +654,7 @@ bynames
 bungles 3
 bkpr 1
 boigid 2
-bacterized 2
+bacterized 3
 barefacedly 3
 brisk 1
 bullroarer
