@@ -5390,7 +5390,7 @@ erogeny 3
 extradotal 3
 endothecial 5
 equator
-elaterids
+elaterids 1
 egers 1
 emeroid 2
 elateridae 3
