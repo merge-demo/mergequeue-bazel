@@ -5435,7 +5435,7 @@ ed 4
 equid 1
 emigrants 1
 eightsman 2
-example 1
+example 2
 elsewhither 2
 electronvolt 4
 endowment
