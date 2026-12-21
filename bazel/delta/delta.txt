@@ -16443,7 +16443,7 @@ datum
 difflugia 2
 downtimes 1
 dunnesses
-dacoities 1
+dacoities 2
 drabbling
 doubler 2
 drabler 2
