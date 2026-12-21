@@ -11457,7 +11457,7 @@ bluetongue 1
 bedmates 1
 bluetop 3
 berths 3
-burgware 3
+burgware 4
 bravos 1
 bundlers 1
 bandsmen 1
