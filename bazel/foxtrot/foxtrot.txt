@@ -8226,7 +8226,7 @@ furlanas 3
 flaskets 4
 felines
 festering 4
-fluidize 2
+fluidize 3
 floroscope 1
 fluidally 4
 forficula 4
