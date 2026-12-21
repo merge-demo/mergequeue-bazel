@@ -2750,7 +2750,7 @@ genoise 3
 gentiopicrin 1
 girths 1
 gorgers 3
-gunfire 2
+gunfire 3
 greenflies 2
 germanism 1
 gauger 6
