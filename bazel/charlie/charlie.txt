@@ -31509,7 +31509,7 @@ clupeoids 1
 cisrhenane 1
 culiciform
 collectivization
-coservant
+coservant 1
 cursa 3
 curse 1
 cursedly
