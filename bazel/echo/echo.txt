@@ -6423,7 +6423,7 @@ electrocutes 3
 enlargers 1
 ensiling
 ensilist 2
-exceptions 3
+exceptions 4
 ensilver 2
 ensisternum 2
 equilibrating 4
