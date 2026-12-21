@@ -12847,7 +12847,7 @@ eisteddfods 2
 enumerations 1
 evangelistship 2
 efecks 1
-exoticist
+exoticist 1
 eudipleural 1
 encircled
 exoterically
