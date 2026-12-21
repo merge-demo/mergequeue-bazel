@@ -4805,7 +4805,7 @@ befancy 3
 bits 2
 bedside 5
 bedsonia 4
-bedsore 3
+bedsore 4
 bakers 1
 bemirrorment 2
 belvederes 1
