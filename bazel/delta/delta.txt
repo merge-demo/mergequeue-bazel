@@ -11424,7 +11424,7 @@ dockyard 1
 dissuader 5
 demivotary 3
 determinoid
-debug 1
+debug 2
 discloser 4
 disclosive 1
 disclosure
