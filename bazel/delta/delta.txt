@@ -16612,7 +16612,7 @@ deveins
 dissent 2
 dwellers 3
 decorates
-dragonish
+dragonish 1
 drunkeness 2
 dragonroot 2
 dilutant 1
