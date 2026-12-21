@@ -7426,7 +7426,7 @@ fans 1
 firefang
 footmen 5
 ferrocerium 5
-forwarder 2
+forwarder 3
 filicides 3
 fileable 2
 fillemot 3
