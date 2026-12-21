@@ -14115,7 +14115,7 @@ circuits
 clochan 1
 cardioneural
 capsulize 1
-circulant 2
+circulant 3
 circular 1
 colistins
 chuffing 1
