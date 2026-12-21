@@ -3783,7 +3783,7 @@ deia
 deadpanner 3
 dyostyle 1
 detest 2
-dor 1
+dor 2
 dwale
 disgracia 2
 drillable
