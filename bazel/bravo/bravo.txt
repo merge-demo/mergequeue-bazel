@@ -4099,7 +4099,7 @@ beriberi
 betoil 3
 boyishness 1
 biassing 2
-ballistics
+ballistics 1
 baroclinicity 1
 blamableness 2
 bicompact
