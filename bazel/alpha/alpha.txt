@@ -3523,7 +3523,7 @@ addr 1
 allotheistic 2
 actinography
 azores 2
-addressable
+addressable 1
 antics 1
 avestan
 addressers
