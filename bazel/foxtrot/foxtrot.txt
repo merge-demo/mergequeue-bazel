@@ -8596,7 +8596,7 @@ forspent 1
 flocculus 1
 feower 3
 freehold 3
-fainters 5
+fainters 6
 floodmark 5
 foam 2
 farmplace 1
