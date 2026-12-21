@@ -13325,7 +13325,7 @@ eyewear 3
 encomendero 1
 expone 2
 ephoralty 3
-exponency 1
+exponency 2
 extrared 2
 educated 1
 exponentiates 2
