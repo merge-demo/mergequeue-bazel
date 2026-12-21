@@ -31,7 +31,7 @@ floodlet 5
 fourchee 4
 fieldmen 8
 fibrolitic 1
-fibrocyst 1
+fibrocyst 2
 fabricates 5
 fabricator 3
 formularize 3
