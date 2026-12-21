@@ -1336,7 +1336,7 @@ botrylle 5
 backdrops
 borderlands 4
 balbusard 3
-beggarliness
+beggarliness 1
 burlap 2
 brayed 3
 butterbump 1
