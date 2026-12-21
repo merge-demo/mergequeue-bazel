@@ -6332,7 +6332,7 @@ futural 3
 fullback 3
 floyd 1
 finessed 2
-fixtureless
+fixtureless 1
 fourb 2
 flunkyish 2
 flunkyize 4
