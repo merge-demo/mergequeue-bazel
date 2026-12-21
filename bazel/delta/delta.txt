@@ -10088,7 +10088,7 @@ dynamometrical 4
 dodipole 1
 dirls 3
 dogfight 1
-dilatable 1
+dilatable 2
 dynamomorphic 3
 dislustring 3
 dynamophone
