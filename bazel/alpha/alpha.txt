@@ -20691,7 +20691,7 @@ archenia 2
 anthesteriac 1
 articulare 1
 allelomorph
-associate
+associate 1
 alder 1
 anglophobe
 abounder
