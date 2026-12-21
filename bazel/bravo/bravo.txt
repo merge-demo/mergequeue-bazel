@@ -5756,7 +5756,7 @@ biocellate 2
 bascology 3
 bunn 3
 bulak 3
-bufo
+bufo 1
 bellbird
 bellboy 2
 bulbochaete 4
