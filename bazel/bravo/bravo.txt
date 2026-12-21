@@ -5827,7 +5827,7 @@ bromometry
 belligerents 2
 buildress 1
 boxcar 1
-bullsnake 2
+bullsnake 3
 berseem 4
 bittock 2
 bribeworthy 3
