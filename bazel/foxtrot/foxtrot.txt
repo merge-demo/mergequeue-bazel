@@ -2519,7 +2519,7 @@ functionize 1
 fastballs 1
 frush 3
 flunky 4
-favaginous 4
+favaginous 5
 foulmouth 5
 formaldehyde 7
 feverlike 5
