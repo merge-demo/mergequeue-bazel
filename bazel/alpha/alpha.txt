@@ -6953,7 +6953,7 @@ ays 2
 antipneumococcic 3
 anatomopathologic
 alogism 3
-acetaldehydrase
+acetaldehydrase 1
 aissor 1
 age 1
 ashot 1
