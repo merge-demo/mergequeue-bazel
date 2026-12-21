@@ -7381,7 +7381,7 @@ cephalomere
 cyclostylar 3
 cephalometric 1
 clysis
-cephalonasal 1
+cephalonasal 2
 cephalopathy 1
 cephalopharyngeal
 cephalophyma 2
