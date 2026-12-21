@@ -10006,7 +10006,7 @@ fen 2
 florid 3
 frilling 7
 flee 3
-flatwork 4
+flatwork 5
 fantod 4
 flavoury 2
 flor 7
