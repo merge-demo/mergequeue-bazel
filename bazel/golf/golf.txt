@@ -2938,7 +2938,7 @@ gavelkind 7
 growleries 2
 glycol 2
 gaeldom 1
-geocyclic 1
+geocyclic 2
 gnat 2
 gorsy 2
 glideless 1
