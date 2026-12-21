@@ -6518,7 +6518,7 @@ fip 2
 failsoft 3
 frotted
 forspread 1
-furcular 2
+furcular 3
 fluther 7
 foldskirt 2
 fortifying 2
