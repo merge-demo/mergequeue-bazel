@@ -9618,7 +9618,7 @@ dihedron
 dhootie 1
 dodecatemory
 discipleship 2
-dishumour
+dishumour 1
 diplobacterium 2
 disruption 4
 dowing 3
