@@ -14059,7 +14059,7 @@ anchorate
 autocatalytic 1
 antechoirs 2
 axostyle
-antecolic 1
+antecolic 2
 antecornu 1
 antecourt 2
 antecubital 1
