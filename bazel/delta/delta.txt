@@ -7954,7 +7954,7 @@ dextran
 dextranase 3
 doublelunged 3
 disallowable 1
-demicylinder 1
+demicylinder 2
 defunctive 1
 downsteepy 2
 diathermal 1
