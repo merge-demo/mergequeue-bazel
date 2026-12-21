@@ -8575,7 +8575,7 @@ griqua 4
 gravity 4
 gnathostomi 6
 germinal
-gradually 1
+gradually 2
 gawsy 4
 gravitic 1
 gretchen
