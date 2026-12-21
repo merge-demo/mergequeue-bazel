@@ -4954,7 +4954,7 @@ glaives 6
 get 6
 gent 3
 galangal 4
-grangerizing 3
+grangerizing 4
 gamdia 5
 gardens 1
 grenadierly 3
