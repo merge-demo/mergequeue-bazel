@@ -22932,7 +22932,7 @@ consignificative
 consignificator 1
 cylindroidal 2
 causse 1
-consigning
+consigning 1
 consignments
 consiliary 1
 consilience
