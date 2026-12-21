@@ -9229,7 +9229,7 @@ bladebone
 balanoid 1
 bipinnarias 2
 bipinnated
-bipinnatipartite 3
+bipinnatipartite 4
 butyrals 2
 bow 1
 bipinnatisect 1
