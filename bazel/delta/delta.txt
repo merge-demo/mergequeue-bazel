@@ -2953,7 +2953,7 @@ dipterans
 disalicylide 3
 displayer
 dedit 2
-dediticiancy
+dediticiancy 1
 dedogmatize 3
 discounted 1
 dedolation
