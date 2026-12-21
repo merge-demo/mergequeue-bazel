@@ -6322,7 +6322,7 @@ dermestid 2
 dermatoneural 1
 dextrogyration 3
 deject
-debit 1
+debit 2
 disseminating
 defensorship 3
 dermic 4
