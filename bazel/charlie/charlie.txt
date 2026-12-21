@@ -8320,7 +8320,7 @@ chalklike 3
 chalkline
 columnated
 chalkone
-chalkos 3
+chalkos 4
 chalkotheke 1
 chalkpit 2
 chalkrail 1
