@@ -17627,7 +17627,7 @@ blay 1
 bunchflower 2
 burgoyne 3
 burgomasters 2
-bullfighting
+bullfighting 1
 burgomastership 1
 burgundy 3
 bishareen
