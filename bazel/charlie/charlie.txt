@@ -2833,7 +2833,7 @@ canonicalization
 cinctures 4
 canonicalized 1
 canonicalizes
-croaked 1
+croaked 2
 circumventive 1
 congealer 2
 cremor
