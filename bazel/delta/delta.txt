@@ -8627,7 +8627,7 @@ distilment 3
 dialyses
 diary 3
 diaglyph 3
-disimprove
+disimprove 1
 diarist
 dibbuk 1
 denatured 3
