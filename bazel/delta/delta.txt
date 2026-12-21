@@ -2067,7 +2067,7 @@ devotion 1
 dimedon 3
 downgate
 debilities 1
-decaying
+decaying 1
 diopsimeter 2
 diety 2
 dummy 1
