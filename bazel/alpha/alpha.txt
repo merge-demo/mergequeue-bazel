@@ -7989,7 +7989,7 @@ apprizer 1
 argasid
 assapan 1
 auscultations 1
-alternates
+alternates 1
 aleurodes 3
 aleurometer 6
 aleuronat
