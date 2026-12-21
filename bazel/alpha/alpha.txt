@@ -17207,7 +17207,7 @@ agonist 1
 aphodus 1
 adeptship 1
 assistantship 2
-automatization
+automatization 1
 aspired 4
 androphagous 3
 althaeas 1
