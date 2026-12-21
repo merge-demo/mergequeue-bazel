@@ -1824,7 +1824,7 @@ featureliness 2
 furrows 7
 figureheadship 2
 fellahin 3
-firebreaks 2
+firebreaks 3
 feudalize 1
 fractured 1
 flabellum 3
