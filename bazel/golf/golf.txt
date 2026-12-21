@@ -3647,7 +3647,7 @@ gillnetting 1
 gonadotropic 2
 genearch 2
 ghostdom 2
-gardenin 5
+gardenin 6
 gipsylike 1
 gaffkya 2
 genotypicity 2
