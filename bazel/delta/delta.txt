@@ -14805,7 +14805,7 @@ docmac 4
 docoglossan 1
 disulphoxid 2
 detests
-docoglossate
+docoglossate 1
 diswarren
 decidua 2
 docs 1
