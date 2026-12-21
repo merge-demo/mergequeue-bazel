@@ -7103,7 +7103,7 @@ estivage 2
 emulsible 1
 estuous 1
 edicule 2
-equiprobability
+equiprobability 1
 electrophoric 2
 enchainments 3
 epiplankton 4
