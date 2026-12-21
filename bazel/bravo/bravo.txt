@@ -6309,7 +6309,7 @@ beedom 1
 backswept 1
 benzalethylamine 2
 benzalphenylhydrazone 2
-beaconwise 4
+beaconwise 5
 benzamide 1
 benzoxate 2
 badgerbrush 2
