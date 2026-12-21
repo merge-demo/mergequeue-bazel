@@ -6274,7 +6274,7 @@ eelcatcher 2
 elimination 2
 evasively 4
 electrofishing 3
-extraepiphyseal
+extraepiphyseal 1
 ecstatica 2
 enrapt 5
 eurygaean 2
