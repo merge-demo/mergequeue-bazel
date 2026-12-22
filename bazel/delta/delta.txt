@@ -2796,7 +2796,7 @@ desmogen 2
 dugal 1
 dop 3
 dorsalward
-disharmonize
+disharmonize 1
 decremeter 1
 dicyemida 3
 demarches 1
