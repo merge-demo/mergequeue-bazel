@@ -18326,7 +18326,7 @@ brightens
 brewst 1
 botherheaded 1
 buttons 3
-bescratch
+bescratch 1
 breviaries 4
 buttonwood 3
 baragouin 1
