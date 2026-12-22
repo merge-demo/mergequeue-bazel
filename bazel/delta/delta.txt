@@ -10594,7 +10594,7 @@ displants 5
 domestic 2
 dolorimeter
 documented
-decoctible
+decoctible 1
 diploidic 1
 dunderbolt 3
 dominus 1
