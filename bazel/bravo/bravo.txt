@@ -2827,7 +2827,7 @@ baudery 1
 beclap 3
 barothermograph 4
 barotrauma 1
-bulgurs 2
+bulgurs 3
 behowling 5
 bravest 2
 barotraumas 1
