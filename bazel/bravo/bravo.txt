@@ -12859,7 +12859,7 @@ boondoggling 1
 banishers
 boonfellow 1
 betrayers 4
-bondslave 1
+bondslave 2
 behorror 5
 bifoil 1
 birthplace 2
