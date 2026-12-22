@@ -11639,7 +11639,7 @@ ew 2
 exacerbatingly 3
 etoiles 2
 expulses 5
-enddamaged 1
+enddamaged 2
 exactable 6
 extemporising 3
 exactas 2
