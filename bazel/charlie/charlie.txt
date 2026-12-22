@@ -9566,7 +9566,7 @@ capacitively
 checkweighmen
 closeted 4
 checkwork 1
-cosmologist
+cosmologist 1
 checkwriter 1
 concurrence 1
 cascading
