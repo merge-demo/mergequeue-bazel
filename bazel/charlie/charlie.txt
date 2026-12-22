@@ -7326,7 +7326,7 @@ coudee 2
 cephalaspis
 condurrite 1
 cephalate 2
-cephalhematoma
+cephalhematoma 1
 coracovertebral 5
 cephalic 2
 chequering
