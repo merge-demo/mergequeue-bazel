@@ -18815,7 +18815,7 @@ colessor 2
 colessors 1
 conventionalization 2
 compliers 1
-colet
+colet 1
 cobego
 coleur 1
 chromizes 2
