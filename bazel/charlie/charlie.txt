@@ -17317,7 +17317,7 @@ constrains 2
 cadis 1
 coarsely
 cranched 1
-coarsened
+coarsened 1
 circumsail
 coarseness 1
 canonizations 1
