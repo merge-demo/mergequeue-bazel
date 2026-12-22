@@ -23208,7 +23208,7 @@ cardoncillo 2
 cajon
 construability 2
 clerestory 1
-cataractine
+cataractine 1
 cabernets 1
 constructibility
 constructible 1
