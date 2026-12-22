@@ -10032,7 +10032,7 @@ blenders 1
 bairntime 1
 byzantine 3
 byzantinize 2
-barmecide 1
+barmecide 2
 bottlemaking 3
 brasser
 blamability 2
