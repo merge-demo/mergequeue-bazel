@@ -5256,7 +5256,7 @@ flavorsome 2
 falda 2
 fossilage
 fstore 4
-flot 1
+flot 2
 fissiped 2
 figgery 3
 flavoured 5
