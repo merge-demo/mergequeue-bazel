@@ -5355,7 +5355,7 @@ emim 4
 everglades 1
 exsertion 2
 endospore 3
-evidentness 1
+evidentness 2
 encharm 3
 epiphyte 3
 epituberculous 3
