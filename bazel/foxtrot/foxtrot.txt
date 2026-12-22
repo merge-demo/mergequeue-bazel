@@ -8600,7 +8600,7 @@ fainters 5
 floodmark 5
 foam 2
 farmplace 1
-frequence 3
+frequence 4
 fiscs 1
 forrard 4
 flammigerous 2
