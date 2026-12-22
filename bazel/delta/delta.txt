@@ -1558,7 +1558,7 @@ doublure 5
 deadlier 1
 deaden 3
 droops 2
-docked 1
+docked 2
 drippings
 dices 5
 deputising 2
