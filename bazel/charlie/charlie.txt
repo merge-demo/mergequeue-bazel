@@ -2311,7 +2311,7 @@ canale 1
 canaled
 cobs
 cithrens
-carthaginian
+carthaginian 1
 canaler 1
 chimeres 2
 caprone 1
