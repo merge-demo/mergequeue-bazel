@@ -11392,7 +11392,7 @@ chloroprene
 creature 1
 chloroquine 2
 coronas 4
-camagon 3
+camagon 4
 cyclamates 2
 cloudlessly 4
 counterpillar 1
