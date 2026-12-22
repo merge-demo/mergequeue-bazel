@@ -13610,7 +13610,7 @@ disservice
 decisteres 2
 durries
 dalai 2
-defeasanced
+defeasanced 1
 disservices 2
 disserving 1
 displacer 1
