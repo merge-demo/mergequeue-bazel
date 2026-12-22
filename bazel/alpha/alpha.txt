@@ -7924,7 +7924,7 @@ alembicated
 antetype 3
 alemmal 1
 aeolia
-acidoproteolytic 1
+acidoproteolytic 2
 abiogenesist 2
 abasio
 alen

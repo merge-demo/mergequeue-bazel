@@ -7196,7 +7196,7 @@ compensability
 centrifugalisation 1
 crossing 2
 corruptest
-centrifugalize 2
+centrifugalize 3
 catawba
 clamors 1
 centrifugaller
