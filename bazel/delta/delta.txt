@@ -15551,7 +15551,7 @@ diascord 4
 demodulator 2
 drummers 4
 donnas 4
-defeasible 2
+defeasible 3
 dereligionize 5
 dittander 1
 donnerd 2
