@@ -10646,7 +10646,7 @@ fitzroy
 feltlike 3
 forblack 3
 flocculency 4
-fruitester 3
+fruitester 4
 fargood 2
 fivepence 3
 fitments 4
