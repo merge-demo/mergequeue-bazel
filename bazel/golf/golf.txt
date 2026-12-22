@@ -1841,7 +1841,7 @@ gatekeeper 2
 grizel
 grassy 3
 glummer 3
-gabbier
+gabbier 1
 gatekeepers 4
 glos 3
 gentile 5
