@@ -2315,7 +2315,7 @@ dewatering 4
 decentralizing 3
 daphne
 defensory 1
-dishwash
+dishwash 1
 dismounted 2
 diagraphs 6
 dekaparsec 1
