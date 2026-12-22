@@ -3919,7 +3919,7 @@ enalid
 exede 1
 examinability 2
 epiglottis 1
-endexine 2
+endexine 3
 emissory 3
 emitting 2
 entamebas 5
