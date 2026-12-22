@@ -7710,7 +7710,7 @@ esprise 1
 extruder 2
 ellipticalness 1
 epidemically
-exalt
+exalt 1
 escurialize 2
 evidentiary 1
 erythrine 4
