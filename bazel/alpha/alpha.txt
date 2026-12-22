@@ -2592,7 +2592,7 @@ aspiratory 1
 altaid 3
 adffrozen
 adjacent 1
-acquest 1
+acquest 2
 armenite 1
 actutate 3
 applies 2
