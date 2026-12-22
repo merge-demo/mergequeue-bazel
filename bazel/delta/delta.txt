@@ -11490,7 +11490,7 @@ discolored
 dar
 doest 3
 defalcations
-deads
+deads 1
 discolorment 2
 discolouring 2
 discolourization 4
