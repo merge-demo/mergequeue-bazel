@@ -10839,7 +10839,7 @@ generality 2
 gyrofrequency 3
 genethlialogical 5
 gyrograph 3
-guttar 1
+guttar 2
 guaiacum 3
 guzul 3
 genotypical 1
