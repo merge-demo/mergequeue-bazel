@@ -2826,7 +2826,7 @@ dithymol 2
 duplicative 3
 defi 1
 deferred 3
-dossers 1
+dossers 2
 declarator 3
 decried 2
 desistive 3
