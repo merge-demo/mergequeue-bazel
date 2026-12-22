@@ -12827,7 +12827,7 @@ basiliscine
 blink 1
 barnabite 2
 bioprecipitation 1
-blizzardous
+blizzardous 1
 barthite 1
 birdbrains 1
 boomslang 3
