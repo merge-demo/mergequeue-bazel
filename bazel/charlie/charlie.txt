@@ -17250,7 +17250,7 @@ confederated
 cytoplasm
 cleans 1
 crumple 2
-coalizer
+coalizer 1
 coalless
 coalmouse
 commentaries 1
