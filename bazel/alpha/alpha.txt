@@ -16641,7 +16641,7 @@ average 2
 aperiodicity
 antiradiation
 acaroid 1
-apert
+apert 1
 arsonation
 asperates 1
 archelaus 2
