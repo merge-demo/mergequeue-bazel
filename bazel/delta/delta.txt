@@ -423,7 +423,7 @@ devaluate 1
 dogfighting 1
 dithered 1
 dorsoanterior 2
-drinker
+drinker 1
 dairywomen 1
 daunder 1
 descanting 1
