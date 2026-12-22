@@ -3390,7 +3390,7 @@ deflations
 disconfirmed
 desolator 1
 disperser 2
-dorey
+dorey 1
 defleaed 2
 dicotyledons 2
 damnum 2
