@@ -2802,7 +2802,7 @@ awork 1
 antiferromagnetic 2
 austronesian 2
 amaxomania
-asphyxiative
+asphyxiative 1
 acidophile 1
 axiological 1
 altruisms 1
