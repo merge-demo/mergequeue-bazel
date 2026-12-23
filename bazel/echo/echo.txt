@@ -9984,7 +9984,7 @@ etalage 3
 endamnify 3
 ensures 2
 etamins 1
-enamdar
+enamdar 1
 entepicondylar 2
 etape
 escruage 2
