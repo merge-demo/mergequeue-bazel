@@ -6035,7 +6035,7 @@ catholicos
 curarize 1
 coraciiform
 cleg
-cyanide
+cyanide 1
 catholyte 1
 cathouse 2
 carryable 1

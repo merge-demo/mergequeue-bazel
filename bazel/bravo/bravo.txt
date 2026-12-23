@@ -1294,7 +1294,7 @@ bury
 bedbug 1
 bedust 5
 boleite 1
-bacterioprecipitin 1
+bacterioprecipitin 2
 beltings 1
 bate 1
 binational 1
