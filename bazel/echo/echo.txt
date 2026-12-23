@@ -5438,7 +5438,7 @@ eightsman 2
 example 1
 elsewhither 2
 electronvolt 4
-endowment
+endowment 1
 ectene 3
 excantation 3
 earthtongue 3
