@@ -8756,7 +8756,7 @@ chapels
 chapelward 1
 chaperno 1
 custodia 1
-chicos 1
+chicos 2
 chaperonage 1
 chaperonless
 cerinthe 1
