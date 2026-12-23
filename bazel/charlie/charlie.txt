@@ -16436,7 +16436,7 @@ costumist 2
 chaunt 2
 cloakmaker 2
 constrainer 1
-cloakmaking
+cloakmaking 1
 cymbaline 1
 cloakroom 2
 cloakrooms
