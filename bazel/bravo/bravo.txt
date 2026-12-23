@@ -3284,7 +3284,7 @@ bandaite
 babbler 2
 bloodiest 1
 basions 2
-backstabbed
+backstabbed 1
 bronzes 1
 beadlery 3
 backpacking 2
