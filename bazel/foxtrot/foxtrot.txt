@@ -4467,7 +4467,7 @@ febricity 3
 fishplate 1
 feste 2
 fate 6
-fishpole 2
+fishpole 3
 fishpoles 3
 flueless 3
 flameproof 4
