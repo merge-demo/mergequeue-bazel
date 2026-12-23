@@ -31814,7 +31814,7 @@ cyathia
 cuticolor 2
 cuticula 1
 credenzas
-cuticulate
+cuticulate 1
 chrysothamnus 2
 codamine
 cutiduris 2
