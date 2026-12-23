@@ -9755,7 +9755,7 @@ dilatometer 1
 dilatometrically 5
 dynamometers 2
 dcbname 2
-dilatoriness 1
+dilatoriness 2
 daypeep 1
 denaturiser 2
 dreamingly 1
