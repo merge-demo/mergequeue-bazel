@@ -17878,7 +17878,7 @@ duelling 1
 duellist 3
 diplomata 1
 debromination 1
-disgrace
+disgrace 1
 disburser 4
 deterministically 3
 durance 2
