@@ -900,7 +900,7 @@ geognost 4
 grassfire 1
 gobioid 5
 gusseted 1
-goosebird
+goosebird 1
 gez 3
 gelatinizability 3
 genome 2
