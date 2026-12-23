@@ -10869,7 +10869,7 @@ disyoke 3
 deindustrialize
 daekon 2
 disedge 5
-dirity 5
+dirity 6
 daised 1
 dirked 3
 dhabb 3
