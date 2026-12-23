@@ -1593,7 +1593,7 @@ ferroaluminum 3
 formidability 1
 favosites 3
 fixings 6
-finer 5
+finer 6
 florae 1
 fiddlebow 5
 forereaching 2
