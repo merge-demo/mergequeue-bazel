@@ -4058,7 +4058,7 @@ denier 1
 darknesses 2
 domicil 1
 dismissible 1
-delicatessen
+delicatessen 1
 dynam
 dustoor
 dominance 1
