@@ -22362,7 +22362,7 @@ congustable 2
 carpophagous
 cronian 1
 coerects 2
-contradicted
+contradicted 1
 coni 4
 conia 3
 coniacian
