@@ -10334,7 +10334,7 @@ delf 3
 discounter 2
 dioptometer 1
 deoxidized 1
-disnature 1
+disnature 2
 denudation
 deducement 1
 desilverizer
