@@ -5654,7 +5654,7 @@ fluidising 3
 fireable 3
 flimsiness 4
 fairleads 3
-flinch 2
+flinch 3
 flagleaf 5
 fatted 3
 feck 2
