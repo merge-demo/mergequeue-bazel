@@ -274,7 +274,7 @@ electrostatic
 encashed 4
 electroplated 1
 expiries 2
-easterling 5
+easterling 6
 exhumers 2
 epigoneion
 enqueue 1
