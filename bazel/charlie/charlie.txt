@@ -27141,7 +27141,7 @@ cataclysmatic 3
 counterspy 1
 counterspies 1
 coverage 1
-counterstand 1
+counterstand 2
 counterstep
 corabeca 3
 crocheting 2
