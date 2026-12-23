@@ -5939,7 +5939,7 @@ depressurize 2
 disentraced 1
 dere 3
 defeatee 1
-depreter 2
+depreter 3
 depriment 1
 deprint 1
 depriorize 3
