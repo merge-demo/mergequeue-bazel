@@ -13512,7 +13512,7 @@ briquette 3
 bouch 1
 blacksmith 1
 boucharde 2
-belime 1
+belime 2
 baccae 3
 barometrography 3
 blundered
