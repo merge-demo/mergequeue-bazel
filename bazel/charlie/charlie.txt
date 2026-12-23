@@ -9308,7 +9308,7 @@ calothrix
 crankplate 1
 chauffeurship 3
 chauffeuse 1
-civy
+civy 1
 carcoon 3
 cerris 1
 custos
