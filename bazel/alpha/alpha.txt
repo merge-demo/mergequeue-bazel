@@ -2577,7 +2577,7 @@ acousticolateral
 acousticon 2
 allotriognathi 1
 assist
-acoustoelectric 1
+acoustoelectric 2
 acpt
 acridinic 1
 acquaint 1
