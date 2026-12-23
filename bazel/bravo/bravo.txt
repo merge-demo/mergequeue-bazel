@@ -3569,7 +3569,7 @@ bathythermograph 1
 bathkol 1
 bipartite 3
 bathmat
-bathmats 2
+bathmats 3
 broodsac 3
 bereaven 3
 basion 2
