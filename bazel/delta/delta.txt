@@ -12809,7 +12809,7 @@ declension 2
 datagrams 1
 diathermancy 1
 doubty 1
-dismail
+dismail 1
 democratising
 dismal 3
 dialogs 3
