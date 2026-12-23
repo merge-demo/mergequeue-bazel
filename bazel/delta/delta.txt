@@ -350,7 +350,7 @@ disinsection
 dropling 6
 daybreaks 4
 diplostichous 4
-dreamt
+dreamt 1
 daygoing
 desiccation 3
 daiker 1
