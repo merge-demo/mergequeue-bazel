@@ -4401,7 +4401,7 @@ drawk 3
 demeanor 1
 doit 2
 disallowableness 1
-disembark 1
+disembark 2
 demeanored 2
 dissidents
 diphtheritis 1
