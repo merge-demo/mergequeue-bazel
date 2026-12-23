@@ -7130,7 +7130,7 @@ edicts 1
 engaud
 enemy 1
 exported 5
-entices
+entices 1
 epiplexis
 extrabranchial 4
 employees 1
