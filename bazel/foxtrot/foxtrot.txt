@@ -11376,7 +11376,7 @@ fruitade 1
 faute 2
 furnacelike 1
 firetraps 5
-fosters 4
+fosters 5
 furnaces 4
 ferromagneticism 1
 flashlamp 4
