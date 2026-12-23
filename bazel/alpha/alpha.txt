@@ -17407,7 +17407,7 @@ applot 1
 airship 1
 adiate 2
 antiarchi 2
-apothegmatically
+apothegmatically 1
 apothegmatist
 atriensis 1
 antiattrition 2
