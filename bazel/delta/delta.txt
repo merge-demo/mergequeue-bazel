@@ -15677,7 +15677,7 @@ doorposts 2
 dopier 1
 dogstone
 desi
-docile
+docile 1
 dunce 1
 dartrose 3
 didrachma 4
