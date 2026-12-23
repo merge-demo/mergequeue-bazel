@@ -5699,7 +5699,7 @@ extrarenal 2
 endophasic 3
 erotism 5
 entrough 1
-expectorants
+expectorants 1
 eustacies 2
 emendator
 eflagelliferous 1
