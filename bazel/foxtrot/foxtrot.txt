@@ -4835,7 +4835,7 @@ flinthead 2
 fleay 4
 fainer 2
 foil 4
-finlet
+finlet 1
 fatagaga 4
 factorylike
 festinately 1
