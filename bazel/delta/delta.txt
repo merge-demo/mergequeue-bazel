@@ -7451,7 +7451,7 @@ doebird 3
 detrude 3
 darbha 4
 diplegic 2
-defrosts
+defrosts 1
 dich 1
 dermoplasty 2
 djellab 1
