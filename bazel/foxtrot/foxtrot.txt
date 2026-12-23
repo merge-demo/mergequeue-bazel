@@ -768,7 +768,7 @@ fibreboard
 fanciless 3
 foliicolous 2
 forestaff 3
-fragrance 3
+fragrance 4
 fallows 3
 fandangos 4
 fandoms 5
