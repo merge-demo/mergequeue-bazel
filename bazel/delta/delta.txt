@@ -7412,7 +7412,7 @@ downgone 2
 dischargee 1
 detoxication 1
 detoxicator 1
-detoxifier
+detoxifier 1
 draperess 1
 directress 1
 disapproved 2
