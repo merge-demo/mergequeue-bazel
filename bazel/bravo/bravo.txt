@@ -8754,7 +8754,7 @@ beggars 1
 baptizers 1
 banjos 1
 broker
-binding 2
+binding 3
 bookkeep 2
 bindingness 3
 breakfasted
