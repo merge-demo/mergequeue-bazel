@@ -4582,7 +4582,7 @@ beltlines 1
 bloodstone 4
 belial 3
 biddelian
-beats
+beats 1
 bedazement 2
 bigeminate 4
 bedazzle
