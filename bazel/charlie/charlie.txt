@@ -8734,7 +8734,7 @@ concion 1
 convalescency
 crenelle 1
 chapelgoing 1
-cockpits
+cockpits 1
 chapelize 1
 chirpier
 coccolithophorid
