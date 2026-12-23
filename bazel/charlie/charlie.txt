@@ -27538,7 +27538,7 @@ coroplast 2
 creaturehood
 cover 1
 containable
-coverable 2
+coverable 3
 coverages 1
 cuselite 1
 coverall
