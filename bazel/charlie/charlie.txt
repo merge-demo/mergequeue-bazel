@@ -4876,7 +4876,7 @@ carryons 4
 compense
 carryout 2
 carryouts
-crosshatched
+crosshatched 1
 carritches 3
 carriwitchet
 carrocci 1
