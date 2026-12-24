@@ -575,7 +575,7 @@ convokes
 colloque
 confort 3
 caduac
-cruiseway 1
+cruiseway 2
 commilitant
 catalineta 4
 caducean
