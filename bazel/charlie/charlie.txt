@@ -2569,7 +2569,7 @@ cambial
 crocoisite 1
 candlewasting
 coyan 3
-cordwoods
+cordwoods 1
 codlins
 conners
 candlewicks 2
