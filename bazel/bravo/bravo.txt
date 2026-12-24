@@ -13914,7 +13914,7 @@ binoculate 2
 birdlike 3
 bowstrung
 behavior 2
-bowtell 1
+bowtell 2
 barographic 3
 backpointer 1
 byspell 3
