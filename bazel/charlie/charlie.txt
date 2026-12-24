@@ -3020,7 +3020,7 @@ cellocut 1
 cantoning 1
 cantonize
 colectomy 1
-countergager 1
+countergager 2
 cantoral
 cantoria
 cardsharps
