@@ -4308,7 +4308,7 @@ cargoes 1
 carhop
 carhops
 contorted 1
-continuing
+continuing 1
 cary
 caryatid
 caryatidal 2
