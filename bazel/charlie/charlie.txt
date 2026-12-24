@@ -31457,7 +31457,7 @@ completions
 chresards 1
 contradict 2
 conscripted 1
-currantworm
+currantworm 1
 caulking
 countermen
 crewelist 1
