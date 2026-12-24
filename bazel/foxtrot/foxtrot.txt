@@ -5470,7 +5470,7 @@ fernbrake 3
 ferreter 2
 flora 3
 funniness 3
-frequentness 4
+frequentness 5
 flemishes 1
 flensed 3
 frillers 6
