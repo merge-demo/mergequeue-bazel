@@ -3134,7 +3134,7 @@ faring 4
 fulminancy 2
 fibroferrite 2
 fundic 4
-firewarden
+firewarden 1
 furioso 1
 franciscans 3
 facile 3
