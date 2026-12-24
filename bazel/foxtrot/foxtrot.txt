@@ -1067,7 +1067,7 @@ fiberboard 3
 ferriages 1
 frontons 2
 farrage 4
-ferroelectricity 3
+ferroelectricity 4
 furziest 3
 farrago 2
 franchisement 3

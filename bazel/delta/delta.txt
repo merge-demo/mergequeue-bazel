@@ -8867,7 +8867,7 @@ dozinesses 1
 draglines
 dropperful
 dovens 4
-dibstone
+dibstone 1
 degustation 1
 doziness 2
 depthwise 1
