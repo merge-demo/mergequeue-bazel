@@ -3748,7 +3748,7 @@ bribers
 batts
 blowpipe 1
 befouler
-boing 3
+boing 4
 brahmanic 2
 broideress 1
 biologese 2
