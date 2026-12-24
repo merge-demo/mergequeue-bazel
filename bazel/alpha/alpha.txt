@@ -24022,7 +24022,7 @@ acetobacter 2
 autoclave 2
 allemands
 autoclaving 3
-aspheric
+aspheric 1
 autocollimators
 autocombustion 1
 autoconduction 2
