@@ -7971,7 +7971,7 @@ daphnes 2
 dedicature 1
 disincorporation 2
 drowse 2
-diagnosticated
+diagnosticated 1
 dorsibranch
 drawpoint 2
 drunkometer 3
