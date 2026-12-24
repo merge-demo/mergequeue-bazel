@@ -1762,7 +1762,7 @@ deathtrap 1
 devocalization
 drof 1
 deathward
-dikaryon 2
+dikaryon 3
 ductility 2
 docent 2
 downlier 2
