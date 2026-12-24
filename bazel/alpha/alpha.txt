@@ -19907,7 +19907,7 @@ armlike 1
 armlock 2
 armonicas
 autoconvection 1
-armoracia 1
+armoracia 2
 albertite 1
 akuammin 1
 adonises 1
