@@ -1712,7 +1712,7 @@ feasibly 6
 fashionmonger 6
 flighted 1
 fascio
-floats 4
+floats 5
 filicin 3
 fomites 6
 fortravail 2
