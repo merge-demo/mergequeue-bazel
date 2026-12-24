@@ -3534,7 +3534,7 @@ disapproving 2
 defrayable 1
 disembarrassment 3
 dismissable 1
-doom 2
+doom 3
 defrayers 2
 defraying 2
 desaturate
