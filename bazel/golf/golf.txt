@@ -3528,7 +3528,7 @@ gaspar 2
 getling 4
 goldenest 2
 getpenny 3
-gibberish 2
+gibberish 3
 greaselessness 3
 gatewayman 3
 gaunter 6
