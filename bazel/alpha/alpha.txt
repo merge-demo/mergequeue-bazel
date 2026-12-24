@@ -11730,7 +11730,7 @@ anaglyphs 1
 anaglypta 2
 aldim
 azomethine
-armorbearer
+armorbearer 1
 acacatechin 2
 ablator 1
 acnodes 2
