@@ -6159,7 +6159,7 @@ fuses 2
 fewness 1
 fcp 2
 fewneses 3
-farrieries 2
+farrieries 3
 fabella 3
 flowcharted 2
 fungibles 5
