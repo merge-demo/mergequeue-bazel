@@ -11264,7 +11264,7 @@ chicote
 counterion
 chlorite 1
 coenures
-chloritic
+chloritic 1
 carlie
 continuities 1
 chloritization 1
