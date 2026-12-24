@@ -6372,7 +6372,7 @@ ametrometer 1
 agriculturist 4
 aftergood 2
 anticreep 1
-agrilus
+agrilus 1
 aureola 2
 adultress 1
 abohms 1
