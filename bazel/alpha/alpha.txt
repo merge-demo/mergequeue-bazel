@@ -11399,7 +11399,7 @@ admirers 3
 airlight 1
 abody
 amps 2
-assigner
+assigner 1
 approximant
 adversive
 admire 2
