@@ -11593,7 +11593,7 @@ bisontine 3
 boarded 2
 besmudged 2
 blastoffs 1
-boardings
+boardings 1
 boardsmanship 2
 boatloads 1
 blonde 1
