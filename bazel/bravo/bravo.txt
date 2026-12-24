@@ -14917,7 +14917,7 @@ bitthead 1
 breaster 3
 breastfast 4
 bura 3
-bearing
+bearing 1
 balantidium 2
 breastheight
 baldie
