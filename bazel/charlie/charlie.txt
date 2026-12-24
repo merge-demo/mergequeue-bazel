@@ -25482,7 +25482,7 @@ congenialness 1
 cephaelis
 coroll 1
 cartooning 1
-corollary
+corollary 1
 centrosymmetric 1
 chastens 2
 cervicohumeral 1
