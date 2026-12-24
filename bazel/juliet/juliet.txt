@@ -10832,7 +10832,7 @@ jrtoi 3
 jrtokyjpd
 jrtox 1
 jrts 3
-jrtsqalqu 3
+jrtsqalqu 4
 jrttads 2
 jrtucylqlx 5
 jrtxoacq 5
