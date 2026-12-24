@@ -5576,7 +5576,7 @@ filamentar 2
 fiendlike 1
 flaxlike 1
 folkvangr 3
-flockowner 2
+flockowner 3
 fossicking 6
 firefight 2
 forgette 3
