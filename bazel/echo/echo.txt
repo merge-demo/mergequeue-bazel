@@ -10219,7 +10219,7 @@ ensporia 4
 externalisation 2
 exoticity 2
 eavesdropped 3
-equisized
+equisized 1
 eclair 6
 emotionalistic 1
 euphausia
