@@ -7317,7 +7317,7 @@ foaminess 1
 ferromolybdenum 2
 fixation 4
 foraying 5
-frognose 3
+frognose 4
 foralite
 foram 4
 franchisers 4
