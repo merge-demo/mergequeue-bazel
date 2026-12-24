@@ -17107,7 +17107,7 @@ batches 1
 bulletless
 branchiobdella 3
 basecoat 5
-bulletlike 1
+bulletlike 2
 burghmote 2
 braconniere 2
 breadseller 2
