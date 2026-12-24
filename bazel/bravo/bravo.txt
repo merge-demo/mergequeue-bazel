@@ -6980,7 +6980,7 @@ bewelter 2
 brae
 besmirchers 3
 bactris 1
-bankfull
+bankfull 1
 besmooth
 besmooths 4
 betrust 3
