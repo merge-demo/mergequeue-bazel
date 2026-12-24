@@ -12135,7 +12135,7 @@ arterioverter 1
 acedia
 anatomicopathologic 3
 arteriofibrosis
-anatomiser
+anatomiser 1
 adulterates
 anatomize 1
 anopsy
