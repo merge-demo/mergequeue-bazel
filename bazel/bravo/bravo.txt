@@ -7161,7 +7161,7 @@ bessie 4
 ballon 3
 bestad 2
 biarticulated 1
-bacteriemia
+bacteriemia 1
 bernicles 2
 bierstube
 bestay 5
