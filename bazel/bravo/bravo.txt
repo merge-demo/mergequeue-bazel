@@ -8982,7 +8982,7 @@ bitting
 biologics 5
 busybodyish 5
 bedstands 1
-bioluminescence
+bioluminescence 1
 bewhite 2
 brender 2
 bremsstrahlung 2
