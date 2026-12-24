@@ -9252,7 +9252,7 @@ dossils 1
 dimnesses
 docibleness 2
 dier 4
-dyer 1
+dyer 2
 dementis 3
 dochmii 1
 dieresis 3
