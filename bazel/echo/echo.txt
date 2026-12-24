@@ -7131,7 +7131,7 @@ engaud
 enemy 1
 exported 5
 entices
-epiplexis
+epiplexis 1
 extrabranchial 4
 employees 1
 electrophysiologically 2
