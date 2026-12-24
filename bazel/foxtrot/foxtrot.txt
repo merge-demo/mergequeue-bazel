@@ -5833,7 +5833,7 @@ footback 2
 forgrown 5
 fallers 1
 filariid 6
-floatage
+floatage 1
 farmeries
 fayal 2
 feverously 3
