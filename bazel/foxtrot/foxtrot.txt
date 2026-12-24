@@ -6721,7 +6721,7 @@ fighters 7
 feast 2
 forelegs 2
 fogon 3
-fogproof 3
+fogproof 4
 frugally 2
 flaughter 1
 fellator 8
