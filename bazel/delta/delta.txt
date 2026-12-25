@@ -13810,7 +13810,7 @@ driftpin 1
 dramatis 2
 dogvane 3
 decapod 2
-diamondizing
+diamondizing 1
 digram
 dindle 2
 distain 4
