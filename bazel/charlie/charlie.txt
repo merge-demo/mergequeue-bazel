@@ -19025,7 +19025,7 @@ collembola
 collembole 3
 cokernut
 collembolous
-checkweighman
+checkweighman 1
 collencyte 1
 collery
 candyh 1
