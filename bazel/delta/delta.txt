@@ -3520,7 +3520,7 @@ delvers 3
 deformable 2
 darkey 4
 deformation 2
-deflections 2
+deflections 3
 delete 1
 deformations 1
 deformedly
