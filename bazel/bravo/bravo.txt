@@ -4432,7 +4432,7 @@ becoiffed
 bulkiness 2
 bludging 1
 beclogs 1
-bretonian
+bretonian 1
 bilabials 1
 beclothe 1
 banting 1
