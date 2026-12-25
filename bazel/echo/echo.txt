@@ -4499,7 +4499,7 @@ encenter 1
 ensilage 3
 endolithic 2
 encephalartos 3
-encephalasthenia
+encephalasthenia 1
 effloresced 5
 escocheon 2
 erythrophagous 7
