@@ -7722,7 +7722,7 @@ fatherland 2
 flyman 1
 feudality 2
 fruggin
-flyeater 2
+flyeater 3
 flaglike 7
 foreknew 1
 fiord 5
