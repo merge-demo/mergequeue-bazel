@@ -8560,7 +8560,7 @@ garcons 2
 ganoidal 2
 gitana 3
 grandada 4
-glasslike
+glasslike 1
 grouped 2
 gravisphere
 guiltlessly 3
