@@ -9460,7 +9460,7 @@ fratricelli
 furculum 5
 fastwalk 1
 fidele 3
-fraternities
+fraternities 1
 fumarates 4
 figboy 4
 fantasm 5
