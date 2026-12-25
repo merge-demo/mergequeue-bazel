@@ -9537,7 +9537,7 @@ furnace 1
 fieldmouse
 fruitfullness 6
 financier 5
-favouress 3
+favouress 4
 flyted 4
 fuseless 2
 frecklier
