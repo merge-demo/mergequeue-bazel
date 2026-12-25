@@ -21282,7 +21282,7 @@ concession 2
 concessionaire
 concessional
 chausseemeile
-concessions
+concessions 1
 concessit
 craniate
 concessiveness 4
