@@ -10448,7 +10448,7 @@ deticking
 diphenoxylate 1
 diphysite 4
 dosimeters 1
-damask
+damask 1
 discolith
 devinct 1
 disinflame
