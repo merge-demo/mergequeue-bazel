@@ -3736,7 +3736,7 @@ chetty 1
 caravans
 caravanserai
 chromoxylography
-caravanserial
+caravanserial 1
 companeros 2
 caravel 1
 confuse
