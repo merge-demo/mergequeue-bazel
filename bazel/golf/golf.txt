@@ -1811,7 +1811,7 @@ gangwaymen 3
 gastrostenosis 3
 gatehouses 4
 grueler 3
-gastrotomic
+gastrotomic 1
 gulsach 2
 glycine 5
 gastrocolostomy 3
