@@ -11947,7 +11947,7 @@ esthesis
 endemic 4
 electrooptical 1
 ensampler 1
-ecoid 3
+ecoid 4
 extracostal 4
 endotheliolysin
 epicedial 3
