@@ -2813,7 +2813,7 @@ cursitor 1
 cannulating 2
 chinafish 2
 colius 1
-canoeist
+canoeist 1
 canoeload 1
 canoes 1
 cardiogenesis
