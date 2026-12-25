@@ -1363,7 +1363,7 @@ dauphines
 drooping 5
 drawboard
 drapable 1
-dauri 1
+dauri 2
 dorter 1
 dreyfusism 1
 demobilised 4
