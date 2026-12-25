@@ -18894,7 +18894,7 @@ countermoving 1
 cornulite 2
 collabent
 collaborates
-collaborating
+collaborating 1
 celibataire 2
 collaborationists 1
 collaborative
