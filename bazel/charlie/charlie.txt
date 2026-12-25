@@ -1480,7 +1480,7 @@ calks 3
 callainite 1
 croze
 counterservice
-cystidicolous
+cystidicolous 1
 callais
 callaloo
 caviares
