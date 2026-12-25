@@ -5888,7 +5888,7 @@ forehear
 ferrichloride 1
 furnishings 5
 flocculent 1
-flushes 1
+flushes 2
 flaxier 1
 flocker 1
 filaree 2
