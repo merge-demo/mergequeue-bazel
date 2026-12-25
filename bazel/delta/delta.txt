@@ -2267,7 +2267,7 @@ demnition 1
 decemcostate 5
 durax
 dyewoods 1
-decemfoliate 1
+decemfoliate 2
 dogmas 2
 decempedal 3
 demotion
