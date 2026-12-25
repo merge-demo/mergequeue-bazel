@@ -9758,7 +9758,7 @@ falchion
 fessways 6
 foolhardiest 3
 fascet 2
-fatigability 3
+fatigability 4
 fishworm 3
 farfel 4
 fluentness 1
