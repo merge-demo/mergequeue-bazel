@@ -9961,7 +9961,7 @@ chequebook 2
 croup 1
 chequer
 chequered
-chequers
+chequers 1
 creosoted 2
 chalukya
 chequerwork
