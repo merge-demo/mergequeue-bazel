@@ -2557,7 +2557,7 @@ gumption 6
 gingle 3
 grue 3
 generations 8
-gastrula
+gastrula 1
 gobangs 1
 ganch 6
 generalities 2
