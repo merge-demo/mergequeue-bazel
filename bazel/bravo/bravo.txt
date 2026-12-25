@@ -7652,7 +7652,7 @@ bilabiate 1
 bezan 3
 biplace 2
 bezanty 1
-brassiness
+brassiness 1
 bargain 1
 bezants
 bezazzes 5
