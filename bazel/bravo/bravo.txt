@@ -1015,7 +1015,7 @@ burnweed 3
 bail 1
 buxeous 2
 bringer 3
-barfs 2
+barfs 3
 bailable
 baile
 bezazz 1
