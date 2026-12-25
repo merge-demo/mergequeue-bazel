@@ -10915,7 +10915,7 @@ isfju 2
 isfkcou
 isfkzlzxndp 4
 isfmgerans
-isfnnpl 4
+isfnnpl 5
 isfomrt 2
 isfphitvl 3
 isfsbs 4
