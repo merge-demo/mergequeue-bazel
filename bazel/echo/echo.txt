@@ -13645,7 +13645,7 @@ extenuates
 empicture 1
 eerier 3
 eliminates 2
-enfurrow
+enfurrow 1
 earths 4
 extenuations 2
 enskying
