@@ -5755,7 +5755,7 @@ depolarization 2
 dernly
 depolarize 3
 dextrorsal 1
-decouple 1
+decouple 2
 downstroke 1
 diaphany 3
 downloads 2
