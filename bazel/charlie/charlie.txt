@@ -23824,7 +23824,7 @@ chair 1
 clavel
 contributable 3
 civilisedness
-cutins 1
+cutins 2
 contribution 1
 chenier
 criterium 1
