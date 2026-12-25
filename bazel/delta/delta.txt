@@ -11018,7 +11018,7 @@ deoxidization 1
 dodona 1
 downbend 2
 doorframe 1
-disallow 2
+disallow 3
 displaying 4
 dorneck 3
 disconformably
