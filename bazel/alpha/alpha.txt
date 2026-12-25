@@ -3544,7 +3544,7 @@ addrest 1
 astricts
 adduced 2
 aragonese
-adducer 2
+adducer 3
 adduces 1
 auricles 1
 adducible
