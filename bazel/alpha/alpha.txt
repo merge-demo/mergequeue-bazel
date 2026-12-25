@@ -9399,7 +9399,7 @@ anthraquinol
 annularity 2
 alquier 3
 aversions
-amenorrhea
+amenorrhea 1
 antipoetic 1
 aerobated 1
 assessments 3
