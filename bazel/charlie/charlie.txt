@@ -19755,7 +19755,7 @@ corotation 3
 caesiums
 chromatism 1
 copolymers 2
-combustible
+combustible 1
 cornloft 1
 chambellan 1
 cressed 1
