@@ -13583,7 +13583,7 @@ deuterotoky 1
 diplomacies 1
 demicritic 3
 drawnet 2
-dorcopsis
+dorcopsis 1
 dissentive 2
 diavolo 4
 datakit
