@@ -10692,7 +10692,7 @@ acidophilic 1
 autodiffusion 1
 aminobenzaldehyde 1
 anthrachrysone 1
-antichrome
+antichrome 1
 aminobenzoic
 appetency
 aminoglutaric
