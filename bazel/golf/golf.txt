@@ -735,7 +735,7 @@ gunner 4
 giantlikeness 1
 gollywog 2
 gonoplasm 1
-galvanoglyph 2
+galvanoglyph 3
 gerbillinae 5
 gar 4
 goniometric 4
