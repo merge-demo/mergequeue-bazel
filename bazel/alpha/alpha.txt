@@ -15350,7 +15350,7 @@ arbuscle 2
 antiinsurrectionists 1
 anamniotic
 antikathode
-abatements
+abatements 1
 angioparalysis 1
 adulterate
 antikenotoxin 3
