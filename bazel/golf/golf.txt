@@ -6264,7 +6264,7 @@ gobber 1
 gazettes 2
 goateed 4
 guitarlike
-gregariousness 8
+gregariousness 9
 guttural
 ghostiest
 gconv 3
