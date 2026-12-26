@@ -10450,7 +10450,7 @@ bought
 begs 1
 blowth 1
 blarnid
-bayoneteer
+bayoneteer 1
 brachysclereid 3
 blashy 2
 bhutan 2
