@@ -4252,7 +4252,7 @@ fatting 5
 fireplug 6
 firepot 7
 foreflank 2
-fructoside 5
+fructoside 6
 forebooms 4
 flots 2
 frangipanni
