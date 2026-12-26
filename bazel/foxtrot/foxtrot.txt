@@ -7433,7 +7433,7 @@ fillemot 3
 faience 1
 firefall 2
 floperoo 3
-forevalue 2
+forevalue 3
 firstship 3
 forcibility 6
 forcibleness 3
