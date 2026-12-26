@@ -11823,7 +11823,7 @@ euglenida
 ectothermic 3
 exists 2
 exauthorate 3
-exauthorizeexc 2
+exauthorizeexc 3
 exceptio
 epileptics 1
 eplot 5
