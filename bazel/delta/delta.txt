@@ -15060,7 +15060,7 @@ delightable 2
 dimply 2
 doggish 5
 doggishness 3
-doggle
+doggle 1
 drownings
 doggo 3
 distinguisher
