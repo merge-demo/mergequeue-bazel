@@ -9228,7 +9228,7 @@ batussi 1
 bladebone
 balanoid 1
 bipinnarias 2
-bipinnated
+bipinnated 1
 bipinnatipartite 3
 butyrals 2
 bow 1
