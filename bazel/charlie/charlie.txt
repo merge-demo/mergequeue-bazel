@@ -20511,7 +20511,7 @@ chlorider 2
 compatriotic 3
 chilicote
 chays
-compatriots
+compatriots 1
 compd
 cusparia 3
 carnose 1
