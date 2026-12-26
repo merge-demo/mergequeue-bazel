@@ -6823,7 +6823,7 @@ cellite
 currs 1
 continua 2
 cellmates 1
-cello 4
+cello 5
 chambermaid 2
 celloid
 chairmaker
