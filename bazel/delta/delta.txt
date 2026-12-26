@@ -1405,7 +1405,7 @@ decephalize 1
 diorites 2
 daviesite
 deleted 1
-demilitarize 2
+demilitarize 3
 dispel 1
 downdale 3
 dismain 3
