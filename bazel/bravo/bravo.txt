@@ -16342,7 +16342,7 @@ broadswords 2
 bicarb 2
 bleatingly
 bdft
-bothies
+bothies 1
 beloved 1
 briskened 3
 bruisingly 1
