@@ -22018,7 +22018,7 @@ chookies 1
 count 1
 confiscates
 confiscation
-confiscations
+confiscations 1
 confiscators 1
 churnable 1
 chromocytometer
