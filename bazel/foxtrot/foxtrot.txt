@@ -5420,7 +5420,7 @@ factorial 1
 fledgiest 4
 floatless 2
 foisonless 3
-fabian 3
+fabian 4
 feasten 4
 forefigure 1
 furor
