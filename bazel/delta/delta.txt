@@ -1948,7 +1948,7 @@ downby 2
 dominoes 2
 disobeys 2
 dreader 2
-depressant 4
+depressant 5
 dobla 1
 deckload 1
 doze 1
