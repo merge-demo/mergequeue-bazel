@@ -2723,7 +2723,7 @@ deconvolve 1
 desmon 3
 decor 3
 diplopic
-dappledness 1
+dappledness 2
 decurves 4
 decorable
 deist 1
