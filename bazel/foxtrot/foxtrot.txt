@@ -1521,7 +1521,7 @@ foamers 3
 franklinite 3
 fattenable 1
 fauntleroy 1
-frankability
+frankability 1
 flagellaria 6
 freely 3
 faurd 2
