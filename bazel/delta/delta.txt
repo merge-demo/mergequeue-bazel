@@ -7605,7 +7605,7 @@ devaloka 2
 drenched 3
 declinable 3
 devaluates
-droppingly
+droppingly 1
 durandarte 5
 devalues 2
 devas 3
