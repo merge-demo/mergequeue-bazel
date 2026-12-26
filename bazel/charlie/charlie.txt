@@ -16439,7 +16439,7 @@ constrainer 1
 cloakmaking
 cymbaline 1
 cloakroom 2
-cloakrooms
+cloakrooms 1
 conquer 1
 caterwaul 2
 cloakwise 1
