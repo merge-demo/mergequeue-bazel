@@ -4188,7 +4188,7 @@ fingent 4
 floodtime 1
 firebrick 3
 foulmouthed 4
-foretokening 5
+foretokening 6
 firebug 3
 flagstones
 fado 4
