@@ -9533,7 +9533,7 @@ chemitypies
 checkpointing
 combmaking
 checkpoints 1
-commonize
+commonize 1
 cogitative 1
 checkrack
 casehardens 1
