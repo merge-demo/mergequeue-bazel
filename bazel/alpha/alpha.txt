@@ -22386,7 +22386,7 @@ ananas
 agenda
 asteriskless 2
 ans
-armourers
+armourers 1
 anteriorness 3
 astrogony 3
 aspartyl
