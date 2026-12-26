@@ -11093,7 +11093,7 @@ beddings 3
 bedawn 1
 bathyal 1
 blockship 2
-blodite 2
+blodite 3
 besmeared 2
 breakfasts
 barrooms 1
