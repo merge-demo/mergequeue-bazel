@@ -12801,7 +12801,7 @@ boolya
 blebs 1
 braiding
 barrelhouse 1
-boomable 3
+boomable 4
 best 1
 boomah
 boo 2
