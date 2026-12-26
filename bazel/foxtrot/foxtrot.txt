@@ -8545,7 +8545,7 @@ foreanswer 1
 forehatchway 2
 flusterate 3
 figs
-fumaroles 1
+fumaroles 2
 fortification 4
 flatweed 4
 formulated 3
