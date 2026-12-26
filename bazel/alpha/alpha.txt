@@ -8480,7 +8480,7 @@ amebocyte 2
 autophyllogeny 4
 acanthosis 2
 alkapton 3
-alkaptone
+alkaptone 1
 ascent 1
 alkaptonuric 1
 alkarsin 2
