@@ -13894,7 +13894,7 @@ botanomancy 2
 bows 1
 bootlessness 2
 benzopyran 2
-bankroll
+bankroll 1
 bodkinwise
 bacteriotherapy 1
 baccalaurean 3
