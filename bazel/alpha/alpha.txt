@@ -8768,7 +8768,7 @@ anglist 2
 anticeremonially 1
 allied 3
 allies
-alligated
+alligated 1
 acceders 3
 autoagglutinating
 arctoid
