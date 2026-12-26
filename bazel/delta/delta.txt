@@ -8231,7 +8231,7 @@ dablet
 divers 1
 damasked 3
 dissectors 3
-dulcor
+dulcor 1
 diorism 2
 diadochic 2
 diadochite 2
