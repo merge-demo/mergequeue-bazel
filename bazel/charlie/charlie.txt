@@ -24312,7 +24312,7 @@ cook 1
 cookable 1
 carbureter 2
 chapeau 1
-creation 1
+creation 2
 crull 1
 creatable 2
 classist 2
