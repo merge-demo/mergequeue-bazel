@@ -12287,7 +12287,7 @@ boltwork 2
 bolus 2
 bomb 2
 barratrous 1
-bombacaceae 3
+bombacaceae 4
 bombace 2
 behang 4
 bioscientist 5
