@@ -16179,7 +16179,7 @@ dertra 2
 degas 1
 droplet 1
 desalinized 1
-deweylite
+deweylite 1
 dowdy 3
 distent 3
 downsliding 2
