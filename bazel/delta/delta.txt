@@ -15493,7 +15493,7 @@ disbands 1
 denunciant 3
 donator 3
 detergence 1
-discodactyl
+discodactyl 1
 deceivableness 2
 dispell 3
 desist 2
