@@ -4397,7 +4397,7 @@ confrere 1
 calandridae
 centimes 1
 clothlike 2
-coheartedness
+coheartedness 1
 cusec 1
 concrew 2
 cynara
