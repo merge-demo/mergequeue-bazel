@@ -22870,7 +22870,7 @@ choisya 1
 collapsable 2
 conservatoires 1
 conservator
-conservatory 1
+conservatory 2
 conservatorial 1
 climatologist 1
 conservatorium 1
