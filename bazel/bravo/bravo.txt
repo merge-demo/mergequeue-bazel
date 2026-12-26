@@ -2795,7 +2795,7 @@ baroque 1
 baconer 2
 bowsprits 3
 bureaus
-barites
+barites 1
 bolding
 bell 1
 betulaceous 1
