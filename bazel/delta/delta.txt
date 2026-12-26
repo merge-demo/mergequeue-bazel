@@ -8485,7 +8485,7 @@ diaminogen 1
 downset 2
 directionize
 dodecyl
-draconitic 1
+draconitic 2
 downgrades 4
 diamondbacked 1
 debaucher
