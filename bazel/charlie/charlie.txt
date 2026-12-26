@@ -16143,7 +16143,7 @@ climant
 centiles 2
 climata
 celebesian 1
-climatal
+climatal 1
 corticate
 climatarchic 1
 climate 2
