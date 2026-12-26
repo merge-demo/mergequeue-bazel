@@ -27532,7 +27532,7 @@ complementizer 1
 covenanter 4
 cameroon 2
 covent
-coventrate
+coventrate 1
 coventry 2
 coroplast 2
 creaturehood
