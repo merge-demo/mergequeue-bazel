@@ -364,7 +364,7 @@ defames 1
 daylights 2
 deutomalar 3
 desalters 2
-dayman 1
+dayman 2
 droughtiness 2
 detruss 1
 daymares 1
