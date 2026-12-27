@@ -5015,7 +5015,7 @@ flashtester 4
 faith 2
 fissive 3
 filmcard 3
-flaneur 2
+flaneur 3
 frescoes 2
 functioned 1
 foremartyr 3
