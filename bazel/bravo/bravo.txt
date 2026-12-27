@@ -15553,7 +15553,7 @@ bination 3
 barometer
 beavers
 brewsterite 1
-barbacan
+barbacan 1
 brises 1
 brisker
 buttonmould 3
