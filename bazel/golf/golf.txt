@@ -264,7 +264,7 @@ gizmo 5
 glyph 3
 gumminess
 grapta 1
-graziery 1
+graziery 2
 geoplagiotropism 2
 grenada 2
 gnomon 6
