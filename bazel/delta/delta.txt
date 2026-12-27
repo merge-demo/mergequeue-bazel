@@ -3293,7 +3293,7 @@ defibrillatory 3
 dropax 2
 dissatisfactory 2
 defier
-drogues
+drogues 1
 disguisal 1
 deracinated 1
 denuded 3
