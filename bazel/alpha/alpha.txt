@@ -1364,7 +1364,7 @@ accept 1
 approximating 2
 acceptability 1
 antistimulant 1
-amintor 1
+amintor 2
 acceptance 2
 axisymmetrical 2
 absorbent 2
