@@ -1579,7 +1579,7 @@ demand 2
 disposition
 determinatively 1
 desitive 2
-disembody 2
+disembody 3
 deadlocking
 decipolar 2
 duplicia 3
