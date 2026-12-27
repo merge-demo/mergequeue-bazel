@@ -3677,7 +3677,7 @@ gillnets 2
 gigantine 3
 ghizite 3
 glops
-gurgly
+gurgly 1
 governorships 4
 gadgeteers 2
 glyptician
