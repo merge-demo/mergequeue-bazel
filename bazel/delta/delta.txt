@@ -7253,7 +7253,7 @@ dimetric
 detenue 3
 decussorium 3
 desulfurize 2
-detenues 1
+detenues 2
 dephlegmator 2
 deter 2
 deterged 2
