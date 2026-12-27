@@ -3084,7 +3084,7 @@ capability 2
 charks 3
 capable 2
 capableness 2
-clayoquot
+clayoquot 1
 challengingly
 cirque 1
 capabler 2
