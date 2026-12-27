@@ -14830,7 +14830,7 @@ doctorize
 distinctness
 distributive 3
 diallage
-doctorless
+doctorless 1
 diffusibly 3
 dimissorial 5
 disorderly 2
