@@ -10179,7 +10179,7 @@ ambulator
 ambulatory 3
 additiment
 aluminas 2
-affluent
+affluent 1
 apanage 1
 ambulatories 3
 ambulatorium 1
