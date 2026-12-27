@@ -31345,7 +31345,7 @@ curfew
 curfewed 1
 clerete
 curfews
-concordats 1
+concordats 2
 curfs 2
 colophany
 cury 1
