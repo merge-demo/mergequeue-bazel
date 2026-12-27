@@ -2391,7 +2391,7 @@ busyness 2
 becalms
 bardlike 1
 barkiest 1
-bazar 5
+bazar 6
 brinks
 bilaterality
 bardocucullus
