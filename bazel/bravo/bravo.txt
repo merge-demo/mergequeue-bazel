@@ -1956,7 +1956,7 @@ babesiasis 2
 bange 1
 boardroom 1
 browns 3
-bronchoscopy
+bronchoscopy 1
 brachydactyl 3
 byplace 2
 bulbous 4
