@@ -1637,7 +1637,7 @@ difficulty 1
 daylong 2
 dimetrodon 1
 deodate
-datolitic 1
+datolitic 2
 domify
 devertebrated 1
 daydrudge 3
