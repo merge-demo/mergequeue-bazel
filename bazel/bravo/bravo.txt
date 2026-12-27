@@ -3989,7 +3989,7 @@ beslur 1
 bonyfish
 believer 2
 beacons 3
-buoyancy
+buoyancy 1
 beadeye 3
 beader
 bellmaker 4
