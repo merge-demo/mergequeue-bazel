@@ -7093,7 +7093,7 @@ fingerstall 2
 forgeability 1
 fungicide 3
 foolproof 2
-foolproofness 3
+foolproofness 4
 ferret 1
 fibulare 3
 frocking 2
