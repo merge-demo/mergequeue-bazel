@@ -1703,7 +1703,7 @@ buskers 1
 brokerage 2
 botan
 borealis 5
-brachypyramid
+brachypyramid 1
 broon
 byline 2
 boutonniere
