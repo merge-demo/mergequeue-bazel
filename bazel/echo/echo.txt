@@ -13368,7 +13368,7 @@ envassalage 2
 encrownment 1
 enrichers
 esthesiometry 2
-exsanguinity
+exsanguinity 1
 everydeal 5
 elytral
 expository 1
