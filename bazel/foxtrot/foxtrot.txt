@@ -10783,7 +10783,7 @@ fth 5
 feuars 1
 footsoldiers 5
 fudge 2
-fanned 4
+fanned 5
 freinage 1
 factualistic 2
 flue 6
