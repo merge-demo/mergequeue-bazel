@@ -11625,7 +11625,7 @@ enfrenzy 1
 ersatz 4
 ethnocentricity 1
 empoison 2
-exclosure
+exclosure 1
 emollition 5
 eyedroppers 4
 exacerbates 4
