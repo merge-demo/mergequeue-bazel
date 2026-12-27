@@ -7450,7 +7450,7 @@ endogenously
 extraperiodic 3
 extracurricular 3
 exercise 5
-elohimic 1
+elohimic 2
 enfile 1
 ecchondrotome 1
 effusions 1
