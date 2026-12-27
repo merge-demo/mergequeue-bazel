@@ -3017,7 +3017,7 @@ blechnoid
 brilliancy 4
 blood 1
 bullace 1
-bartholomewtide
+bartholomewtide 1
 bartisan 1
 ballrooms 1
 barflies 1
