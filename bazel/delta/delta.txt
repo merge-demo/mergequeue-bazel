@@ -12003,7 +12003,7 @@ decoic 3
 disenabled
 duplicates
 differen
-disenchant 2
+disenchant 3
 dowd 2
 disenchantments
 disenchantress
