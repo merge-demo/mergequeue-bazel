@@ -1489,7 +1489,7 @@ borstal 2
 bistable
 booked 3
 bedsick 3
-balladic 2
+balladic 3
 balladised
 balladism 1
 braked
