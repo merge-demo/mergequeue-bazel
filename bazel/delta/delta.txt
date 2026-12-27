@@ -3414,7 +3414,7 @@ decolorisation 1
 disadorn 2
 donet 1
 deflector 1
-dichlorvos 4
+dichlorvos 5
 devitrifying 2
 deflesh 2
 deflexibility 3
