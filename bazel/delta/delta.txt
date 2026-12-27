@@ -4257,7 +4257,7 @@ destructible
 dineros 2
 danseuses
 deltohedron 3
-dogvanes 1
+dogvanes 2
 delubra 2
 deluce
 delude 2
