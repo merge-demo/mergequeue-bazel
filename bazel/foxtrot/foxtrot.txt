@@ -6285,7 +6285,7 @@ factory 1
 fluigram 1
 filestatus 5
 forepoling 4
-frankincensed 4
+frankincensed 5
 flybelts 2
 fornicators 2
 fescennine 1
