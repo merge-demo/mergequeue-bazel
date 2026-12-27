@@ -9502,7 +9502,7 @@ debenzolize
 desiliconize 3
 discussable 4
 digestor 1
-digestory
+digestory 1
 decide 3
 digesture 2
 dinarzade
