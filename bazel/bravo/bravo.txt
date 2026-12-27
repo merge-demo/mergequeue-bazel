@@ -10715,7 +10715,7 @@ bullets
 backswimmer 2
 blennenteria 4
 box
-biti 1
+biti 2
 benzalhydrazine 2
 balian 1
 bandfish 1
