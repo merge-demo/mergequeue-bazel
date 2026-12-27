@@ -6696,7 +6696,7 @@ enterosepsis 1
 enterotome 3
 encharged 1
 enright 4
-enterotoxemia 4
+enterotoxemia 5
 enterotoxication 1
 evenmindedness 2
 enlight
