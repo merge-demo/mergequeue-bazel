@@ -14792,7 +14792,7 @@ achor 3
 antidromal 1
 anticensorious 3
 anticensorship
-anticentralization
+anticentralization 1
 automanual 1
 autoindex
 acceptancy 1
