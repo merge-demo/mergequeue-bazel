@@ -1430,7 +1430,7 @@ floorer 1
 follow 2
 fanwork 3
 fall 4
-fiddled 3
+fiddled 4
 funis 5
 fattishness
 fother 3
