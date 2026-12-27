@@ -2759,7 +2759,7 @@ festerment 4
 footway 1
 feis 3
 flanges 3
-fortescure
+fortescure 1
 fascisms 2
 ferrimagnet 3
 festy 2
