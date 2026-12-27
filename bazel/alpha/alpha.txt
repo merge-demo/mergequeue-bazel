@@ -24198,7 +24198,7 @@ antherless 2
 autolithograph 3
 autoinfection 3
 alnein
-autolyzate
+autolyzate 1
 autolyzes 1
 autoloader 1
 autology 1
