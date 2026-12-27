@@ -1130,7 +1130,7 @@ environage 3
 edition 2
 endere 1
 editorialization 4
-elsa 3
+elsa 4
 ecphory 2
 expunction 1
 enclosed 2
