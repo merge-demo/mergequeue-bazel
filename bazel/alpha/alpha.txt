@@ -4060,7 +4060,7 @@ agentival 1
 admissibility 1
 asci 3
 anestri
-admissive 1
+admissive 2
 automan 1
 astrophotometrical 2
 amaracus
