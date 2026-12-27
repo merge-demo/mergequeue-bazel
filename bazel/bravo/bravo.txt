@@ -13509,7 +13509,7 @@ brief 1
 brodequin 2
 bijouterie 3
 briquette 3
-bouch 1
+bouch 2
 blacksmith 1
 boucharde 2
 belime 1
