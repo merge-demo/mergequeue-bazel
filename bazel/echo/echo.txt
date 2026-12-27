@@ -1307,7 +1307,7 @@ effacers
 ellipsis 1
 exhilarated 1
 exumbrellar 3
-effect
+effect 1
 endocardiac 1
 exopeptidase 4
 effective 4
