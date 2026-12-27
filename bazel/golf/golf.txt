@@ -5611,7 +5611,7 @@ groundwall 3
 goldseed 5
 grisping 3
 guayroto 1
-glochid 4
+glochid 5
 geranial 2
 gemology 1
 garnice 5
