@@ -17608,7 +17608,7 @@ culrage 1
 coccochromatic 1
 coccogone 1
 coccogoneae
-concyclically 1
+concyclically 2
 coccoidal
 coccolite
 counterresolution 1
