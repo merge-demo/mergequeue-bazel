@@ -11144,7 +11144,7 @@ disattaint 2
 disattune 1
 defiling 5
 diplomacy 3
-dysautonomia 1
+dysautonomia 2
 disguster
 disavail 1
 dayroom 1
