@@ -4698,7 +4698,7 @@ cytinaceous
 composograph 1
 carpenters
 charlock 1
-carpet
+carpet 1
 carpetbag 3
 carpetbagger 3
 carpetbaggery
