@@ -3190,7 +3190,7 @@ basicerite
 basicity 1
 baloneys 3
 benzins 5
-balancers
+balancers 1
 booklores 1
 byland 3
 bhaga
