@@ -19081,7 +19081,7 @@ collimates
 collimation 4
 collimator
 considered 2
-colline
+colline 1
 collections 1
 classicistic
 coxy 1
