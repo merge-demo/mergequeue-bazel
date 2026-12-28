@@ -1792,7 +1792,7 @@ engravers 4
 embankments
 electrification 2
 encompasser 2
-enable 1
+enable 2
 estimates 4
 entresse 4
 eocene 2
