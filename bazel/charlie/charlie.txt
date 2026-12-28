@@ -8986,7 +8986,7 @@ cryptal 1
 countersignature 2
 compartment 1
 charism 1
-charismata
+charismata 1
 chokecherry 3
 consuete 1
 charismatic
