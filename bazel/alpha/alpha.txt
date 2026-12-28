@@ -24101,7 +24101,7 @@ autoette 1
 antigenicity 1
 autofrettage
 autogamic 4
-armament
+armament 1
 afreets 1
 autolaryngoscopic 1
 approvedness
