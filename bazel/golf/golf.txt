@@ -4232,7 +4232,7 @@ grovel 1
 goloka 3
 gois 6
 gaetuli 6
-gyromagnetic 1
+gyromagnetic 2
 galvanomagnetism 3
 gynaecological 1
 gabbiness 3
