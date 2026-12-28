@@ -19683,7 +19683,7 @@ combat 3
 criminal
 combatable 2
 chroma 2
-chrismale
+chrismale 1
 combatant
 cimbalom
 combater 1
