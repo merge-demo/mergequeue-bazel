@@ -15948,7 +15948,7 @@ clergymen 1
 chandleries 1
 clergion
 clergywoman 2
-clementine
+clementine 1
 culverfoot 1
 clerical
 clericalists 4
