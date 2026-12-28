@@ -15545,7 +15545,7 @@ classicalist 1
 classicality 5
 chaya
 classicise
-chromophoric
+chromophoric 1
 classicism
 classicist
 classicists
