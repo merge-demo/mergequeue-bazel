@@ -4325,7 +4325,7 @@ fet 3
 flamethrower 1
 funditor 4
 fructiferousness 4
-fretworked 3
+fretworked 4
 foddering 3
 fauces 4
 frailty
