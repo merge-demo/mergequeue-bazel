@@ -5248,7 +5248,7 @@ begass 1
 bitless 2
 backmost 1
 blastocyst 1
-begats 2
+begats 3
 bolters 2
 bastes 3
 bothsided 4
