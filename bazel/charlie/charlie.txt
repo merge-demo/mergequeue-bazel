@@ -30508,7 +30508,7 @@ cubane 1
 cubangle 1
 cubanite
 cubatory 1
-contraclockwise 1
+contraclockwise 2
 counterweighed 1
 cubby 1
 cavin 2
