@@ -3193,7 +3193,7 @@ delegatory 3
 dislevelment 3
 descendible 2
 despiteous
-dulcineas
+dulcineas 1
 determinant 3
 deracine 3
 deinotherium 1
