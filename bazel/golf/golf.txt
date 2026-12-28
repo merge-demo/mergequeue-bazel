@@ -9032,7 +9032,7 @@ geohydrologic 2
 groomer 5
 grillee 2
 gatehouse 3
-golem 6
+golem 7
 gramashes 5
 granatum 2
 geomorphogenist 4
