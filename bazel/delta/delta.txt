@@ -3567,7 +3567,7 @@ disfrock
 disseminate 1
 diethylamine 3
 disenchanter 3
-defunctionalize 1
+defunctionalize 2
 defusion 2
 deformalize 1
 dingles 2
