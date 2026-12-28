@@ -2816,7 +2816,7 @@ buffaloback
 bedarken 1
 bruta 2
 beisa 1
-biquadrate 1
+biquadrate 2
 baroswitch
 bld 3
 bitis
