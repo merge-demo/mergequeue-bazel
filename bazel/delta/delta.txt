@@ -17457,7 +17457,7 @@ definitude 1
 datums 3
 deertongue 4
 delegatee 2
-drove
+drove 1
 drovers 2
 dereism 2
 drownd 2
