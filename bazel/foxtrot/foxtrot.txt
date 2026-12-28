@@ -817,7 +817,7 @@ formfitting 4
 fixatives 3
 fluctuations 4
 fanjet 2
-fastened 7
+fastened 8
 flemings 3
 forerequest 4
 fiddlehead 4
