@@ -25955,7 +25955,7 @@ cacoeconomy 1
 convolute 4
 colley 2
 coruco
-circuitousness
+circuitousness 1
 chlamydoselachus
 corve 3
 cousiny
