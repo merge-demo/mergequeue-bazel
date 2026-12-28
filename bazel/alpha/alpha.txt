@@ -5878,7 +5878,7 @@ archprototype 2
 agrionid 1
 archsnob
 agents
-ageometrical
+ageometrical 1
 advisor 4
 absence
 anophyte 2
