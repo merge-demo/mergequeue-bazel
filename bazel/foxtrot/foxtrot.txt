@@ -10658,7 +10658,7 @@ foodstuffs 3
 fruitiness 5
 fieldworker 4
 flagless 1
-fist 4
+fist 5
 footler 2
 famish 5
 frightable 3
