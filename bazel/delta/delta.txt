@@ -6475,7 +6475,7 @@ desands 3
 desc 3
 descale 2
 downrightly 7
-descant
+descant 1
 dentinoblast 2
 disencumber 4
 diffusedly 1
