@@ -572,7 +572,7 @@ halrsmmsztv 2
 halrvu
 halsal 3
 halsdprm 1
-halsm 2
+halsm 3
 halt 1
 haltfhj 1
 haltnmgho 1
