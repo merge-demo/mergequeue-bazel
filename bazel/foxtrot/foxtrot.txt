@@ -4852,7 +4852,7 @@ floor 6
 fickleness 5
 fooless 4
 flagstick 3
-flagworm 4
+flagworm 5
 fandangle 3
 feramorz 4
 fittedness 4
