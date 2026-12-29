@@ -13127,7 +13127,7 @@ deflourish
 decurved 1
 didactive 1
 dispersedness 2
-detonates 1
+detonates 2
 desynonymization 1
 dispersers
 dreigh 2
