@@ -28551,7 +28551,7 @@ comd
 checkerwork 3
 creditive 1
 creditless 1
-creditor
+creditor 1
 curial 1
 creditress 1
 creditrix 1
