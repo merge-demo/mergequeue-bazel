@@ -7146,7 +7146,7 @@ eild 1
 exclusions 1
 echar 1
 elan 2
-estanciero 3
+estanciero 4
 eudaemonism 2
 everyday 2
 endocolitis 1
