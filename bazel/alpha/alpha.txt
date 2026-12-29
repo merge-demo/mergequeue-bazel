@@ -6216,7 +6216,7 @@ avirulent 1
 annexer
 activable
 amphioxis
-audile 1
+audile 2
 amyluria
 alchemise 1
 adjutantship 2
