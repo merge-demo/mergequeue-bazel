@@ -10253,7 +10253,7 @@ boracic 1
 blacksmithing 1
 biochemy 1
 beastdom
-botargo
+botargo 1
 boyang 1
 biflorous 2
 beehead 2
