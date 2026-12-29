@@ -981,7 +981,7 @@ exhumes
 entera 4
 expanse 1
 excavatory 2
-emasculating
+emasculating 1
 enthymematic 2
 ensaffron 5
 ensealing 1
