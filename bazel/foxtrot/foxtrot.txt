@@ -10442,7 +10442,7 @@ fwd 2
 fisted 3
 flche 4
 frontstall 2
-forstall
+forstall 1
 frizes 4
 fellah 1
 ferocity 3
