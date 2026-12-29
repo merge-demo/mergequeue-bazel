@@ -5663,7 +5663,7 @@ debe 1
 diopsidic 2
 depigmentate 2
 depigmentation
-depigmentize 2
+depigmentize 3
 dissidence 1
 devilized 2
 dynamite 2
