@@ -9038,7 +9038,7 @@ entria 2
 ephesine 4
 emlen 1
 endothermic 2
-exocyclic 2
+exocyclic 3
 equiglacial 2
 episcenium
 empyreans 4
