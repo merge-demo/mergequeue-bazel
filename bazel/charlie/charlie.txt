@@ -12913,7 +12913,7 @@ clavus 2
 colorblindness 1
 carroming 1
 cucullus
-clodpolls
+clodpolls 1
 critism
 coronoid 3
 cleidocranial
