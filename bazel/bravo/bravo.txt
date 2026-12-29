@@ -12277,7 +12277,7 @@ boltrope 1
 begrave 6
 bonellia
 barbarea 4
-bindis
+bindis 1
 budgeteer
 brunetness 2
 blanquillo 3
