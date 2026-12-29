@@ -980,7 +980,7 @@ fleshhood 3
 famelic 2
 friarbird 3
 fares 4
-feats
+feats 1
 fastigated 5
 faretta 3
 financialist 2
