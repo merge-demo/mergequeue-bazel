@@ -8655,7 +8655,7 @@ dato 5
 doomlike 1
 delfs 2
 diascope
-domed 1
+domed 2
 distracted 1
 didactyl 2
 dissection 1
