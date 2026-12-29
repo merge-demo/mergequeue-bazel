@@ -7252,7 +7252,7 @@ getah 1
 gangion 5
 garlicmonger 5
 governorate
-gourmands 3
+gourmands 4
 glassmaker 3
 generosity 5
 gribble 4
