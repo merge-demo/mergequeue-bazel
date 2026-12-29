@@ -2492,7 +2492,7 @@ fordo 4
 forehatch 2
 flavic 2
 freightage 4
-fawningness 1
+fawningness 2
 fortunize
 fluters 2
 fatales
