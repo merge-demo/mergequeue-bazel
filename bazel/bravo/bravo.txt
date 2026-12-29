@@ -4776,7 +4776,7 @@ blast 1
 bed 6
 bedribble 5
 bhalu 1
-burglarizes
+burglarizes 1
 bibracteate 1
 billfold 2
 barbarize
