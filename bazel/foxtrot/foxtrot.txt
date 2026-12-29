@@ -6340,7 +6340,7 @@ fuzziness 1
 fidepromission 5
 forefingers 4
 ferments
-fumigatorium 3
+fumigatorium 4
 fpm 1
 frolicness 3
 forthcomingness 2
