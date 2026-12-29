@@ -7533,7 +7533,7 @@ foams 2
 ferial 5
 ferrocyanhydric 2
 foment 4
-feazes 2
+feazes 3
 foredesignment 3
 forecastle 3
 forecastlehead 2
