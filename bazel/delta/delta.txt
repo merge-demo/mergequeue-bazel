@@ -1503,7 +1503,7 @@ depressure
 deaccessioning
 drawbolt 5
 dingbats 2
-draughts 2
+draughts 3
 definiendum 1
 deformers 4
 diazines 1
