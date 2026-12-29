@@ -9818,7 +9818,7 @@ chemicodynamic 1
 caliches 1
 chemicoluminescent
 cyclostome 1
-chemicomineralogical 1
+chemicomineralogical 2
 carcinogenicity 2
 chemicophysical 1
 carbonized
