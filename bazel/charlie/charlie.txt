@@ -28986,7 +28986,7 @@ compositions 4
 chlorinize 2
 cynomorphous 3
 cochair
-cartelize
+cartelize 1
 cricotus 1
 criddle 1
 cried 2

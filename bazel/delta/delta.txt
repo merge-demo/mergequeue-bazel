@@ -12820,7 +12820,7 @@ downhaul 1
 dyemaking 2
 daubs
 devolutive
-deliquiesce
+deliquiesce 1
 demiparadise 1
 dismals 3
 dithalous
