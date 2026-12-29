@@ -6833,7 +6833,7 @@ forger 4
 foliaged 2
 firetower 3
 fustigator 3
-fussify 3
+fussify 4
 flipjack 3
 fourhanded 5
 fabled 4
