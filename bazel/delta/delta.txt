@@ -384,7 +384,7 @@ dreadness 2
 daimios 1
 dadap 3
 daimyos 1
-drinkers 1
+drinkers 2
 daimiote 3
 defension 1
 deployable 2
