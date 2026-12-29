@@ -6999,7 +6999,7 @@ dithionite 3
 douter
 diets 5
 dript 1
-despoil
+despoil 1
 despoiled 2
 destroyers
 despoiler 3
