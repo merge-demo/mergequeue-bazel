@@ -9847,7 +9847,7 @@ chemism 1
 choosy
 chemisorb 1
 coprophilic 2
-copperytailed
+copperytailed 1
 chemistry
 chemists 2
 coenactor 2
