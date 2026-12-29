@@ -3130,7 +3130,7 @@ ascendance 1
 antimonous
 action 1
 albiflorous 3
-antagonizer 1
+antagonizer 2
 allotrophic 2
 antispirochetic 1
 antisupernaturalist 3
