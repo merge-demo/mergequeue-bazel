@@ -7441,7 +7441,7 @@ deviate 1
 dancer 3
 drumfire 1
 disequilibriums 1
-densitometry
+densitometry 1
 disseised 2
 detrivorous
 dervish
