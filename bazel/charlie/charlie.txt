@@ -11731,7 +11731,7 @@ chondrites 1
 chondritic 1
 chondroalbuminoid 1
 chondroangioma 1
-credential
+credential 1
 coexchangeable 1
 countercouchant
 chondroarthritis
