@@ -22888,7 +22888,7 @@ applicabilities 3
 atomology 2
 auras
 afb 1
-atonable 2
+atonable 3
 atonalistic 1
 atone 1
 amhran 1
