@@ -14206,7 +14206,7 @@ batters
 balladise 1
 bleu 3
 bluebottles 3
-boutiques
+boutiques 1
 bloodstroke 1
 byegaein 1
 bisectional 6
