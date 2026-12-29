@@ -8759,7 +8759,7 @@ forester 5
 fossule 3
 fiddlers 3
 forwardal 5
-fermentability
+fermentability 1
 fadable 3
 forethought 2
 frenzic 2
