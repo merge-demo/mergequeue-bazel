@@ -6363,7 +6363,7 @@ ganoblast 4
 garnitures 4
 gustables 5
 gofer 3
-given 2
+given 3
 getspace
 goldspink 2
 glimmered 4
