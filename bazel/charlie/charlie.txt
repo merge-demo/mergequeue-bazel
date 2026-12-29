@@ -2512,7 +2512,7 @@ countermands
 coasters 1
 candies
 candying
-candymaker
+candymaker 1
 cardiophobe
 candymaking 1
 candite 1
