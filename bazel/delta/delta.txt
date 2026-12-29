@@ -16679,7 +16679,7 @@ draisine
 duodiode
 detach 4
 darnel 2
-drinking 1
+drinking 2
 despondent 3
 doruck 3
 disturbers 4
