@@ -8142,7 +8142,7 @@ chainless 1
 counteractions 1
 crosscheck 1
 chlortetracycline
-chumping
+chumping 1
 craspedon
 chainlike 1
 confrontal 2
