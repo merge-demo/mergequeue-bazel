@@ -8544,7 +8544,7 @@ flapped
 foreanswer 1
 forehatchway 2
 flusterate 3
-figs
+figs 1
 fumaroles 1
 fortification 4
 flatweed 4

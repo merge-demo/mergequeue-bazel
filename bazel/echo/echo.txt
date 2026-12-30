@@ -4257,7 +4257,7 @@ emulations 4
 echograph 2
 exporters 1
 expiree 4
-escarping 1
+escarping 2
 escambio 2
 emulousness 4
 eaux 4
