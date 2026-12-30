@@ -6286,7 +6286,7 @@ gyroidal 6
 grundyist
 galop 1
 governessy 1
-gid 5
+gid 6
 gobbles 3
 glaucescent 6
 ginzoes 4
