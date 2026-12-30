@@ -5156,7 +5156,7 @@ copolar
 caseolysis
 caseose
 caseous
-caserios
+caserios 1
 cyphering 2
 caserne 1
 casernes
