@@ -2390,7 +2390,7 @@ bardings 1
 busyness 2
 becalms
 bardlike 1
-barkiest 1
+barkiest 2
 bazar 5
 brinks
 bilaterality
