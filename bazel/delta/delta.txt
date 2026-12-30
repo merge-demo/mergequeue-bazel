@@ -2268,7 +2268,7 @@ decemcostate 5
 durax
 dyewoods 1
 decemfoliate 1
-dogmas 2
+dogmas 3
 decempedal 3
 demotion
 dominiums 4
