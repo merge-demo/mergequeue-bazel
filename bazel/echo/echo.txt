@@ -842,7 +842,7 @@ endophytic 2
 efficient 3
 electrolyser
 excrementous 3
-enchair
+enchair 1
 exocarps 2
 elong 1
 ectodermosis
