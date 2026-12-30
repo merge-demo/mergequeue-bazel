@@ -5162,7 +5162,7 @@ caserne 1
 casernes
 costumery 2
 caserns 1
-cases 1
+cases 2
 caseum 1
 cordis 2
 caseworks 1
