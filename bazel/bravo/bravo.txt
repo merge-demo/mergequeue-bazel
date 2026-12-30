@@ -11584,7 +11584,7 @@ bathers 1
 bighorns 1
 brooklime 3
 becomma 5
-badgeman
+badgeman 1
 baggageman 1
 boa 1
 brushite 1
