@@ -4289,7 +4289,7 @@ carex
 cottages 1
 carfare
 carfares
-carfloat
+carfloat 1
 coater
 carfuffle 1
 capiteaux 1
