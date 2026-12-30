@@ -6056,7 +6056,7 @@ gymnocarpic 4
 giesel 3
 gunate 1
 geyerite 2
-grungy
+grungy 1
 grislier 6
 glovemen 3
 glycemia 4
