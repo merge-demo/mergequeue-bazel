@@ -7838,7 +7838,7 @@ croh 3
 cervicomuscular 2
 cerviconasal 1
 cholelithotripsy
-cribrous 2
+cribrous 3
 crotchy
 cervicothoracic
 cervicovesical
