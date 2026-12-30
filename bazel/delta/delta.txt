@@ -18592,7 +18592,7 @@ dustbins 4
 dustcart 1
 devocalisation 3
 distance 2
-dustcover 2
+dustcover 3
 diatonicism 1
 dustee 2
 dusters 2
