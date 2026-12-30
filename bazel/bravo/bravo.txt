@@ -11615,7 +11615,7 @@ bacauan 1
 blacks
 bizant 1
 boarwood 2
-boas
+boas 1
 boaster 2
 boastfully
 boastfulness 3
