@@ -16392,7 +16392,7 @@ deducive
 dultie 1
 drawtube 1
 doeuvre
-downwind
+downwind 1
 droukit 4
 dowp
 dowse 3
