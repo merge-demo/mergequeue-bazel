@@ -3559,7 +3559,7 @@ barricade
 byronish 3
 brushy 2
 battleground 1
-berkeleyite 2
+berkeleyite 3
 bien 1
 bathysophical 2
 bathysphere 1
