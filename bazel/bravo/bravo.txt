@@ -5982,7 +5982,7 @@ bevaring 3
 bemask 1
 bricktop 2
 bossier 1
-befooling
+befooling 1
 brewis 1
 bribeability 5
 bruises 2
