@@ -4307,7 +4307,7 @@ dem
 demagnetisation 1
 dovelet 2
 detraining 4
-divisiveness
+divisiveness 1
 demagnetising
 diacranteric 2
 decomposes 2
