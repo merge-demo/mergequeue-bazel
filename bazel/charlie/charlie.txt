@@ -4733,7 +4733,7 @@ carpetmaking 1
 clubability 1
 captivation 1
 carpets 1
-chant 2
+chant 3
 concolorous 3
 carpetweb 1
 change 1
