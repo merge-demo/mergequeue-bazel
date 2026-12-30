@@ -3573,7 +3573,7 @@ deformalize 1
 dingles 2
 dermatotome
 drawbeam 2
-dissheathe
+dissheathe 1
 dehwar 3
 defuze 1
 dolman 2
