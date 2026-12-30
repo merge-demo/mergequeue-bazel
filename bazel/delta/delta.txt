@@ -8489,7 +8489,7 @@ draconitic 1
 downgrades 4
 diamondbacked 1
 debaucher
-declassify
+declassify 1
 dunites 2
 desiringly 1
 denigrating 2
