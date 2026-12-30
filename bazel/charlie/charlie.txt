@@ -31352,7 +31352,7 @@ cury 1
 causeys 1
 chauldron
 countertrespass 1
-curia 2
+curia 3
 clodpoles 4
 curiae 1
 cobwebbing
