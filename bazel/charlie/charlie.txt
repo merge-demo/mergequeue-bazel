@@ -14639,7 +14639,7 @@ concomitancy
 cystopyelitis 3
 coquelicot 1
 cystoplegia
-cystoproctostomy
+cystoproctostomy 1
 cystopteris 1
 cystoptosis 3
 cystopus
