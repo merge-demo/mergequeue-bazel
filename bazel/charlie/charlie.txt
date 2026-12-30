@@ -11760,7 +11760,7 @@ chondrography
 cytomegalic 1
 conduplication 1
 chondroitic
-chondroitin
+chondroitin 1
 cucurbitaceae 2
 chondromatous
 chondromyces
