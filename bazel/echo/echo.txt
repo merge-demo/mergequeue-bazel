@@ -4967,7 +4967,7 @@ ecliptics 3
 estrada 2
 emulatress 2
 endeavour 1
-endamaging 2
+endamaging 3
 estreated 1
 ericeticolous 3
 exilable 5
