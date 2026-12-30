@@ -9492,7 +9492,7 @@ eczematoid 2
 entach 2
 enarch 1
 escout 1
-enstore 1
+enstore 2
 equipondious 1
 escry 2
 escribientes 2
