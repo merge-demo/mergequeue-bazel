@@ -9355,7 +9355,7 @@ gyrostat 4
 gimmick
 gonocoel 5
 gravestones 6
-groop 6
+groop 7
 gallerygoer 2
 glamorize 3
 goggliest 5
