@@ -8264,7 +8264,7 @@ deathcup 1
 diploetic 2
 diagnostician 2
 diagnosticians 2
-dispopularize
+dispopularize 1
 dizzy 2
 draped 3
 disputableness 1
