@@ -22860,7 +22860,7 @@ aquo 1
 atmosphereless 3
 announces
 almendro 2
-antidyscratic
+antidyscratic 1
 axometry 2
 asrama
 alkalemia 3
