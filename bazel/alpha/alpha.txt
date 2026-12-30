@@ -5481,7 +5481,7 @@ antiutilitarian
 atmospheres 2
 afterblow 1
 aerarium 2
-augurer
+augurer 1
 alpian 1
 anele 1
 afterburning 1
