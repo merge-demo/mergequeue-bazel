@@ -682,7 +682,7 @@ despairs
 dampproof 1
 dampproofing 2
 dyspepsy 2
-determinist 2
+determinist 3
 doumaist 2
 distend 4
 distributes 2
