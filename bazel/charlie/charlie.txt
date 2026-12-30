@@ -25464,7 +25464,7 @@ caddisflies
 clong
 cornuto 2
 cornutos 1
-cornwall
+cornwall 1
 cornwallite 1
 cutdown 2
 corocleisis
