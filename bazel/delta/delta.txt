@@ -3478,7 +3478,7 @@ dehydroffrozen 1
 defoedation 1
 defogged
 disyllable
-dormered
+dormered 1
 drogh 1
 didelphous 2
 dorism 2
