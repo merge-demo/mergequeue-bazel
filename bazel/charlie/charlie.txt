@@ -19055,7 +19055,7 @@ cepous 3
 collier 1
 circuli
 cuprite
-chariots 1
+chariots 2
 colliery
 crises 2
 callable 2
