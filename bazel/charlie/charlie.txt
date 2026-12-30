@@ -3152,7 +3152,7 @@ capercut
 combustibles 1
 citify 1
 caperers 3
-cheoplastic 1
+cheoplastic 2
 cachepots 3
 crosshatcher 4
 calibanism
