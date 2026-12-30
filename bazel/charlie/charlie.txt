@@ -9221,7 +9221,7 @@ chastities 1
 chockstone
 chasubled 1
 cooper 2
-categorize
+categorize 1
 chataka 2
 chatchka 1
 croziers 1
