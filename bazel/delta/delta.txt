@@ -14795,7 +14795,7 @@ dockland 2
 doublehandedly
 docklands
 dominica 4
-dialogue 2
+dialogue 3
 dolors 3
 desmectasia 5
 dennet 2
