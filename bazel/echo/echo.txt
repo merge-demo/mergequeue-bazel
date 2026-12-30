@@ -6234,7 +6234,7 @@ execs 2
 ellipsoid
 erasure 1
 exodist 1
-enophthalmus 3
+enophthalmus 4
 enorm 4
 explorement 1
 exhalations 5
