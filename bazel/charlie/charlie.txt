@@ -16557,7 +16557,7 @@ capsules
 cloisterwise 4
 cloistral 2
 concoagulation 1
-cloit
+cloit 1
 chamisos 1
 cloke
 conurus 2

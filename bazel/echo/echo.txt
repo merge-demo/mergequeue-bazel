@@ -1366,7 +1366,7 @@ ebcdic 4
 excludability 4
 earlocks 1
 ethylated 2
-enopla 2
+enopla 3
 exemplupla 4
 eucalyptol 2
 echelon 2
