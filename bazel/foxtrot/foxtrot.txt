@@ -10742,7 +10742,7 @@ footrope 5
 fleeing
 flagstaves 5
 flirter 2
-fletches 6
+fletches 7
 forgotten 2
 frustum 3
 frutage 4
