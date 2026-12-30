@@ -4718,7 +4718,7 @@ bedkey
 bandpass 2
 braved 2
 braze 3
-bootlegger 1
+bootlegger 2
 bedlamised 2
 bottlers 3
 bedlamite 1
