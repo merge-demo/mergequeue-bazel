@@ -6869,7 +6869,7 @@ fattiest 2
 farewell 2
 fiery 2
 flasks 1
-friability 3
+friability 4
 flourished 1
 flioma 3
 folky 6
