@@ -12116,7 +12116,7 @@ administer 3
 alchemize 3
 antambulacral 4
 accepter
-artou
+artou 1
 aegeriid 1
 appels 3
 anathematizer 2
