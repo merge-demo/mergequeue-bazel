@@ -13435,7 +13435,7 @@ courb
 cyesis 2
 cif 1
 countergage 1
-camerawork 2
+camerawork 3
 cig 3
 cigarette
 cystenchyma 2
