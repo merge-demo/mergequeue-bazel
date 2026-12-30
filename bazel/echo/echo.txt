@@ -9631,7 +9631,7 @@ ewer 4
 endoblast 2
 encense 1
 entangleable 1
-equipper 2
+equipper 3
 entia 1
 epenthesize 2
 epacris 4
