@@ -18245,7 +18245,7 @@ coffeehouse 1
 coffeehouses 4
 coffeeman 1
 classico 1
-coffeepots 2
+coffeepots 3
 colloidize
 coffeeroom 1
 coffees 1
