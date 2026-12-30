@@ -2506,7 +2506,7 @@ ecosphere 1
 epicanthic 3
 exterminative 3
 electrokinetics
-elasticum
+elasticum 1
 electroless 3
 exsecants 1
 educables 1
