@@ -9419,7 +9419,7 @@ dereling 1
 dowerless 2
 dredge 3
 dismountable 2
-dejunkerize 1
+dejunkerize 2
 diffusions
 diffusive 3
 diffusors 4
