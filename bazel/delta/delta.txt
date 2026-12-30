@@ -13694,7 +13694,7 @@ dissipation 5
 disaltern 1
 distils 2
 dissident 2
-decentered 1
+decentered 2
 dosimeter
 duecento 2
 disulphuric 3
