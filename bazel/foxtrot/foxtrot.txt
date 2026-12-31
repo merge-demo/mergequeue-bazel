@@ -2508,7 +2508,7 @@ fainthearted 2
 faction 2
 farted 1
 facinorousness
-fluxgraph
+fluxgraph 1
 fatihah 1
 fuzzily 3
 faldworth 3
