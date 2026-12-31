@@ -6806,7 +6806,7 @@ fluidics 3
 foreshadowing 1
 ferme 4
 fiendliness 2
-frontal 3
+frontal 4
 flaccidity 5
 footbeat 1
 forfalt 3
