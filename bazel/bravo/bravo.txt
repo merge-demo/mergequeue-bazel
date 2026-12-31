@@ -7502,7 +7502,7 @@ belayer 1
 beveller
 bookbinder 2
 bardelle 3
-biathlon 2
+biathlon 3
 bedgery 3
 bevenom 1
 bever 1
