@@ -7151,7 +7151,7 @@ gordioid 3
 gearboxes 3
 gored 2
 gores 1
-goldenness 7
+goldenness 8
 guango 3
 gingerbready
 giggler 4
