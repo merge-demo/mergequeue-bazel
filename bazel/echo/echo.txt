@@ -4803,7 +4803,7 @@ endocarpic 2
 encode 5
 exitance 2
 ensnarements 2
-encoding 3
+encoding 4
 effectivity 2
 embrocate 2
 ergasterion 2
