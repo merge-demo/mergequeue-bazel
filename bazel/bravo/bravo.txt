@@ -12261,7 +12261,7 @@ behold 3
 boltheading 1
 boltin 3
 beslimed 3
-boltlike
+boltlike 1
 blindling 1
 beaupers
 boltmaker 5
