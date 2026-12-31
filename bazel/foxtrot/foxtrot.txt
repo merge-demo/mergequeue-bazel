@@ -1371,7 +1371,7 @@ flaxdrop 4
 filecard 2
 flenser 3
 fatiscent 2
-fullword
+fullword 1
 filicology
 fishboat 4
 fatly 1
