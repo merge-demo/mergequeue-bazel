@@ -7916,7 +7916,7 @@ footeite 1
 ferd 5
 footslog 2
 fletching 2
-foreseer 1
+foreseer 2
 foresees
 fonder 1
 foreseize 1
