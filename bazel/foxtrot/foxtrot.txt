@@ -795,7 +795,7 @@ flipe 1
 flea
 floosy 5
 fustanelle 2
-fantasticalness
+fantasticalness 1
 forcible 2
 flautists 3
 frisk 3
