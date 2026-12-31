@@ -18426,7 +18426,7 @@ dipsticks 3
 dupion 2
 disendowing 2
 duplation
-downrush
+downrush 1
 dukkha 1
 dedicatedly 2
 duplexers

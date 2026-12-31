@@ -2566,7 +2566,7 @@ allylene 1
 alumins 3
 autogeneal 4
 aljamiah
-ancestrial
+ancestrial 1
 arctomys 2
 acouometer 3
 azocoralline 1
