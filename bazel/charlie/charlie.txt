@@ -30440,7 +30440,7 @@ csch 1
 csect 1
 cpu
 cholecystectomies 1
-csmp
+csmp 1
 crimpled 1
 csp 2
 csw
