@@ -7894,7 +7894,7 @@ dewdrop 3
 dewdropper 2
 dogteeth
 drillet 4
-dooryard
+dooryard 1
 dewflower 1
 distantly
 doxographer
