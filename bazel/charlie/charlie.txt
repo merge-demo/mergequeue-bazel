@@ -22386,7 +22386,7 @@ champlainic
 conidioid
 conidiophorous 3
 conidiospore 2
-copy
+copy 1
 conidium
 conifer 1
 coniferae
