@@ -800,7 +800,7 @@ dovecote 2
 diuretical
 danegelds 4
 dungeon 2
-deckhead 1
+deckhead 2
 daneweed 1
 daneweeds 3
 detections 3
