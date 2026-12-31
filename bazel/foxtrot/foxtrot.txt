@@ -2879,7 +2879,7 @@ ferlies 4
 fetterlock 2
 flatfish 5
 forewing 3
-foxship 3
+foxship 4
 frisettes 2
 fantasize 3
 fogies
