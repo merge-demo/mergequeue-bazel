@@ -2013,7 +2013,7 @@ bv 3
 beflecking 1
 bank 4
 bankalachi 2
-beshivers
+beshivers 1
 bidactyl 3
 bloodstones 2
 bankcard 2
