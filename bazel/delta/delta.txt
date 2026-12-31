@@ -1010,7 +1010,7 @@ daneball 1
 darkens 2
 disruptions 3
 deformeter 1
-digest
+digest 1
 daffling 3
 dypnone 1
 dolorimetric 2
