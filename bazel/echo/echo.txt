@@ -46,7 +46,7 @@ eardropper 3
 euchromosome 1
 earflap 2
 expender 1
-enzyms 4
+enzyms 5
 excites 3
 exciton 2
 electroretinograph 3
