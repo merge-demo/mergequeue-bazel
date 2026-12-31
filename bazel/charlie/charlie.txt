@@ -16944,7 +16944,7 @@ cosignitary 1
 clupeids 2
 creatureliness 2
 classis
-cachalot 1
+cachalot 2
 caviar
 clupien 2
 cenotaphs
