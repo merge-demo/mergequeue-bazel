@@ -7610,7 +7610,7 @@ grabhook 2
 grabouche 3
 gripsack
 gigolo 5
-gerenda
+gerenda 1
 garpike 3
 gilbertite 4
 gubernacula 3
