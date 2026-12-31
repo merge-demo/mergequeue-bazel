@@ -13597,7 +13597,7 @@ cimicide 1
 cene
 cimiciform 2
 chickens
-cimicifuga
+cimicifuga 1
 compressure 1
 cimicoid 3
 conformableness 2
