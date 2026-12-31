@@ -14008,7 +14008,7 @@ expirers 2
 exiling 4
 exsertile 2
 elderbrotherly
-extrasocial 2
+extrasocial 3
 ectophyte
 eshin 2
 enripen
