@@ -14885,7 +14885,7 @@ breakfronts 3
 butlerage 3
 breaking
 busera 4
-barkeep 1
+barkeep 2
 breakings 1
 bovicide
 breaklist
