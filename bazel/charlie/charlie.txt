@@ -16866,7 +16866,7 @@ casebooks 3
 clubroots
 clubs 1
 clubstart 4
-clubster
+clubster 1
 carpogonium
 clubweed
 cionocranian
