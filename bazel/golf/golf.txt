@@ -10106,7 +10106,7 @@ glottid 3
 gazetteer 2
 gonystylus 2
 goldenfleece 2
-gnomic
+gnomic 1
 gnotobiologies 6
 grouping 3
 gaskets 4
