@@ -18748,7 +18748,7 @@ axioms 2
 alkanes 2
 arche 3
 airships 3
-annulose
+annulose 1
 archean
 archearl 1
 andrew 2
