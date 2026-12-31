@@ -4548,7 +4548,7 @@ diwans
 demilitarisation 1
 demilitarised 1
 demilitarising 3
-demilitarization
+demilitarization 1
 dehydrogenase 2
 dibranchiate 4
 demilitarized
