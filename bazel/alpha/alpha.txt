@@ -5910,7 +5910,7 @@ arenaceous
 arri
 agglutinative 2
 adamantine
-agglutinatively
+agglutinatively 1
 aarrghh 1
 agamobium
 agglutinize
