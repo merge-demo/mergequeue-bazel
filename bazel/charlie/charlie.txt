@@ -7614,7 +7614,7 @@ celiopyosis 4
 carduaceous 2
 cerebron
 cerebronic
-cerebroparietal
+cerebroparietal 1
 cerebropedal
 coppy
 cerebropsychosis
