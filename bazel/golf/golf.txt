@@ -4952,7 +4952,7 @@ greenbottle 1
 gestural 4
 glaives 6
 get 6
-gent 3
+gent 4
 galangal 4
 grangerizing 3
 gamdia 5
