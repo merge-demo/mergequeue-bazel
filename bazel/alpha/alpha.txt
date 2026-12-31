@@ -11384,7 +11384,7 @@ alupag
 autocephaly 1
 absorptance
 aiguiere 1
-amplication 1
+amplication 2
 amplicative 2
 autoelectrolytic 1
 amplificate
