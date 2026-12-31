@@ -11044,7 +11044,7 @@ chiseling 1
 chiseller 1
 chiselly 1
 chisellike
-chiselling 2
+chiselling 3
 coevolvedcoevolves 1
 collectable 2
 chiselmouth 2
