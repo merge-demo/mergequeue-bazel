@@ -15572,7 +15572,7 @@ brisking 1
 briss
 backwoodsman 2
 bolsterer 1
-brist 3
+brist 4
 bombproof 2
 bristled 1
 bakhtiari 3
