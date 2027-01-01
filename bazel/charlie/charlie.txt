@@ -11262,7 +11262,7 @@ chlorinator 1
 chlorines
 chicote
 counterion
-chlorite 1
+chlorite 2
 coenures
 chloritic
 carlie
