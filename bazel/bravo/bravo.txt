@@ -12255,7 +12255,7 @@ bolt 1
 boltage 1
 bluestockings 1
 biasses 1
-boltcutter 1
+boltcutter 2
 bookmark
 behold 3
 boltheading 1
