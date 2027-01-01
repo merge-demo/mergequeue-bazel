@@ -2066,7 +2066,7 @@ bannerline
 bannerole 2
 blossomry 4
 bronchus
-bcf 2
+bcf 3
 baldest 2
 blesses 1
 bannerols
