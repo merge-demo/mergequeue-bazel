@@ -4115,7 +4115,7 @@ frostation
 fergusonite 1
 featherbrain 2
 fattable 3
-fanterie 5
+fanterie 6
 formal 3
 fatalness 3
 fissipedal
