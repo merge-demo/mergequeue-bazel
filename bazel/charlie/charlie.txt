@@ -6825,7 +6825,7 @@ continua 2
 cellmates 1
 cello 4
 chambermaid 2
-celloid
+celloid 1
 chairmaker
 cathodofluorescence 2
 celloidin 1
