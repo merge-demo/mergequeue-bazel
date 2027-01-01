@@ -276,7 +276,7 @@ electroplated 1
 expiries 2
 easterling 5
 exhumers 2
-epigoneion
+epigoneion 1
 enqueue 1
 enantioblastic 5
 endognath
