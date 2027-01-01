@@ -16730,7 +16730,7 @@ disauthorize 3
 disentomb 1
 drape 1
 disharmonized
-decourse
+decourse 1
 dolichocephaly 3
 dult 2
 disjoin
