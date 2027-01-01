@@ -10384,7 +10384,7 @@ fizzle 3
 focus 2
 furoid 3
 feedable
-feared 3
+feared 4
 frangipanis 4
 fatalist 3
 friller 2
