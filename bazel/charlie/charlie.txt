@@ -26493,7 +26493,7 @@ coopt
 cottager 1
 cottagers 4
 cottars 1
-cahuy
+cahuy 1
 cottas 3
 cotte 2
 cotted 3
