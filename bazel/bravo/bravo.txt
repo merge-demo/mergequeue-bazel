@@ -1522,7 +1522,7 @@ bersiamite 1
 bulbiform 2
 bdl 3
 bouton 1
-backsword 3
+backsword 4
 ballastic 2
 ballata 3
 brisked 2
