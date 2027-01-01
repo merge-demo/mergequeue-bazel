@@ -6323,7 +6323,7 @@ dermatoneural 1
 dextrogyration 3
 deject
 debit 1
-disseminating
+disseminating 1
 defensorship 3
 dermic 4
 delint 1
