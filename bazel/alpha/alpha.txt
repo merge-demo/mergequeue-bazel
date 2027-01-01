@@ -4287,7 +4287,7 @@ addu 2
 adrenitis 1
 archcount 1
 adrenochrome 1
-adrenocortical 2
+adrenocortical 3
 adrenosterone 3
 adrenocorticotrophic
 ammonolysis 1
