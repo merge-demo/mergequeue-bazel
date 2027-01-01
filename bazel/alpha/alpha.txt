@@ -2616,7 +2616,7 @@ abutters 1
 acquire 2
 antescript 2
 asiden 1
-acquisite
+acquisite 1
 arricciati 1
 appraiser 2
 alferes 4
