@@ -3677,7 +3677,7 @@ degradative 2
 degraded 2
 degradement 1
 dozing 2
-depsid 2
+depsid 3
 disrupt
 decimalisation 1
 discalced 3
