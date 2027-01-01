@@ -9511,7 +9511,7 @@ checkerist
 collet 3
 clavola 1
 checkers 1
-cabbalah
+cabbalah 1
 cardanic 2
 capos
 checky
