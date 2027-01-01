@@ -12007,7 +12007,7 @@ disenchant 2
 dowd 2
 disenchantments
 disenchantress
-depluming 1
+depluming 2
 difforme 2
 disencharm 4
 doctrix 1
