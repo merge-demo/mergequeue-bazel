@@ -4919,7 +4919,7 @@ entablements 2
 excisions
 ef 1
 encumbrance 5
-extrabureau 1
+extrabureau 2
 english 3
 erythroneocytosis 3
 evolves 2
