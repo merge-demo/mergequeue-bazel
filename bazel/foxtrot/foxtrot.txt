@@ -1696,7 +1696,7 @@ forehandsel 3
 floridian 3
 fearsomeness 2
 foreshape 3
-feased
+feased 1
 folic 3
 fumigant 4
 fingrigo
