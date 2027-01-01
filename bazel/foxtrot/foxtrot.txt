@@ -1466,7 +1466,7 @@ flix 2
 felicitators 6
 font 5
 flavorings
-fruiter 1
+fruiter 2
 favourable 2
 friedman 3
 fiqh 2
