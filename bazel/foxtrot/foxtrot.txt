@@ -11375,7 +11375,7 @@ fibropolypus 3
 fruitade 1
 faute 2
 furnacelike 1
-firetraps 5
+firetraps 6
 fosters 4
 furnaces 4
 ferromagneticism 1
