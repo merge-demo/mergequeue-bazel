@@ -4563,7 +4563,7 @@ atypicality 3
 advice 5
 advices 3
 atomatic 1
-antas
+antas 1
 advisableness 2
 amidon 1
 anicca
