@@ -13208,7 +13208,7 @@ caryota 1
 cyclic 1
 cyclical 2
 cyclizing 2
-cyclically 1
+cyclically 2
 cyclicalness 1
 cyclide 2
 cubeb 1
