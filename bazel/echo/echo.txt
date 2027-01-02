@@ -5282,7 +5282,7 @@ elutor 4
 endopterygota
 errorist 1
 exudatory 5
-endoradiosonde 1
+endoradiosonde 2
 extract 2
 exfiguration 1
 embryotrophy 3
