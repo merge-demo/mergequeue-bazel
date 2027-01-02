@@ -1666,7 +1666,7 @@ digitize 1
 daws 2
 daw 3
 dextraural
-deamination 1
+deamination 2
 deaminize 3
 deammonation
 deashing 1
