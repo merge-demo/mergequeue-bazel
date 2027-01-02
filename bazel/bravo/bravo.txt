@@ -11852,7 +11852,7 @@ barytocelestine 2
 bodysurfed 1
 bodysurfer 2
 bodywear
-benthopelagic 2
+benthopelagic 3
 buteos 3
 bodywork 3
 bodyworks
