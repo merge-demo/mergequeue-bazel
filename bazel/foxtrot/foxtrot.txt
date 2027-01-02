@@ -3142,7 +3142,7 @@ finca 3
 flip 1
 fences 8
 fibroins
-founderous 2
+founderous 3
 fairlead 4
 fantastic 3
 foretokened 1
