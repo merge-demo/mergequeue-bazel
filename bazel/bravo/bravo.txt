@@ -4343,7 +4343,7 @@ bromhydric 1
 blockishness
 bossdoms 5
 beche 1
-becheck 1
+becheck 2
 befool 1
 bechic 1
 bechignoned 3
