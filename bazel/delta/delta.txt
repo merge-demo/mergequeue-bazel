@@ -1501,7 +1501,7 @@ donmeh 1
 dcb 3
 depressure
 deaccessioning
-drawbolt 5
+drawbolt 6
 dingbats 2
 draughts 2
 definiendum 1
