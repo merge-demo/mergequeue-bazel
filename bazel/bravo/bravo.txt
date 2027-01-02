@@ -1393,7 +1393,7 @@ backjoint 1
 balearica 4
 balebos 2
 baled 3
-baleen
+baleen 1
 bobance 1
 battable 1
 balefires
