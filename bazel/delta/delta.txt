@@ -2795,7 +2795,7 @@ decreet
 desmogen 2
 dugal 1
 dop 3
-dorsalward
+dorsalward 1
 disharmonize
 decremeter 1
 dicyemida 3
