@@ -12555,7 +12555,7 @@ embezzle 2
 exit 2
 encrypted 2
 exsects 4
-exite 3
+exite 4
 eranist 1
 extinction 3
 envied 1
