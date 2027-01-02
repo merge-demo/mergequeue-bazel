@@ -17453,7 +17453,7 @@ capax 1
 cobbled
 commixes 2
 cobblerfish
-cobblerism 2
+cobblerism 3
 cobblers 1
 cobblership 1
 cobbles 2
