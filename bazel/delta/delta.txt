@@ -9182,7 +9182,7 @@ desoxycinchonine 1
 decalog 2
 diptych 2
 dialyse 3
-doors
+doors 1
 delobranchiata 3
 dyeability 4
 denazification
