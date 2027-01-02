@@ -1846,7 +1846,7 @@ bandhook 3
 balladromic 3
 bandicoy 2
 bonzes 3
-befoam
+befoam 1
 bloodier 4
 bella 3
 bandidos 3
