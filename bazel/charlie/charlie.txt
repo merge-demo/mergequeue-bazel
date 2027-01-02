@@ -27493,7 +27493,7 @@ chelicerae
 curtailer 1
 covariable
 chumpiness 3
-cathartical
+cathartical 1
 cheongsam 2
 coal
 chimers 2
