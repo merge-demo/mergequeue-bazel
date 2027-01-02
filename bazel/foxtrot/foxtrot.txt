@@ -4525,7 +4525,7 @@ favissa 6
 farmlands 3
 feer 3
 forheed 2
-foreigner 3
+foreigner 4
 forslake 3
 flooded 3
 fountainhead 3
