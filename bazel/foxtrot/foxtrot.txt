@@ -4189,7 +4189,7 @@ floodtime 1
 firebrick 3
 foulmouthed 4
 foretokening 5
-firebug 3
+firebug 4
 flagstones
 fado 4
 flickertail 2
