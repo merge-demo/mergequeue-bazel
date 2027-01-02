@@ -5544,7 +5544,7 @@ coulometer
 catadioptrical
 catadioptrics 2
 conserved
-chantment
+chantment 1
 catadrome
 chlorophaeite
 catadupe 1
