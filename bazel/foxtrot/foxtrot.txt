@@ -1713,7 +1713,7 @@ fashionmonger 6
 flighted 1
 fascio
 floats 4
-filicin 3
+filicin 4
 fomites 6
 fortravail 2
 frippet 7
