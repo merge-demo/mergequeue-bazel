@@ -350,7 +350,7 @@ electrolyzability 2
 exigible 1
 eaten
 eighty 1
-electrodynamic 2
+electrodynamic 3
 enchantment 4
 empeirema 2
 epacridaceous 3
