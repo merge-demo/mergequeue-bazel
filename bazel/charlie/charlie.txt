@@ -5486,7 +5486,7 @@ casus
 cat
 catabaptist 3
 contos 3
-catabases
+catabases 1
 capoc 1
 catabasion
 catabasis
