@@ -194,7 +194,7 @@ daemony 2
 deforesting 3
 debitumenize
 dealfish 2
-daemons
+daemons 1
 daemonurgist
 defecant
 dak
