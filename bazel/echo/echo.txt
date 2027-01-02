@@ -9041,7 +9041,7 @@ endothermic 2
 exocyclic 2
 equiglacial 2
 episcenium
-empyreans 4
+empyreans 5
 eperotesis 2
 epibranchial 2
 ectocyst 4
