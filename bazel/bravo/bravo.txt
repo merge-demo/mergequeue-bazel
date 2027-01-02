@@ -4896,7 +4896,7 @@ bloomage 1
 backspeer 4
 bomarea
 beechwood 2
-bright 1
+bright 2
 bourbons 3
 belaud 3
 blackeyes 2
