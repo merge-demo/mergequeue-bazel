@@ -13919,7 +13919,7 @@ barographic 3
 backpointer 1
 byspell 3
 broadened
-bargelli
+bargelli 1
 belugas 1
 barylite
 brooky 2
