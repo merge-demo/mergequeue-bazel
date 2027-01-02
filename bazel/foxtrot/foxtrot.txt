@@ -5964,7 +5964,7 @@ floodlilit 2
 fivepins 2
 futileness 4
 frightening 4
-fallibility 4
+fallibility 5
 floodlit 1
 fibromembrane 1
 floods 3
