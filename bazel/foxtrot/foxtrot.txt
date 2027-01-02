@@ -5850,7 +5850,7 @@ fulcrums 7
 flidge
 fitz 2
 farine 4
-fertilisable 1
+fertilisable 2
 fowling 4
 factorially 3
 floristic 1
