@@ -2332,7 +2332,7 @@ fenzelia 3
 feod 1
 firestopping 5
 foreimagine
-fconvert 2
+fconvert 3
 feoffer 3
 fiberous
 faultier 5
